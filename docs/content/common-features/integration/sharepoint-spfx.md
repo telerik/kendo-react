@@ -24,16 +24,18 @@ Use SPFx version 1.7 or later. Earlier SPFx versions do not support KendoReact v
 
 1. Install and import any of the following KendoReact themes that are available:
 
-    - [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/)
-    - [Material theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/material/)
+    - [Meridian theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/)
     - [Bootstrap theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/bootstrap/)
+    - [Material theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/material/)
+    - [Fluent theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/fluent/)
+    - [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/)
 
     ```jsx
-        npm i @progress/kendo-theme-default
+        npm i @progress/kendo-theme-meridian
     ```
 
     ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
+    import '@progress/kendo-theme-meridian/dist/all.css';
     ```
 
 ## Sample Project

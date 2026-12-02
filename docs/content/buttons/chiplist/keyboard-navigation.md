@@ -3,7 +3,7 @@ title: Keyboard Navigation
 description: 'Use the KendoReact ChipList keyboard navigation in React projects.'
 components: ['chiplist']
 slug: keyboard_navigation_chiplist
-position: 6
+position: 9
 ---
 
 # Keyboard Navigation
@@ -14,8 +14,8 @@ The ChipList supports the following keyboard shortcuts:
 
 | SHORTCUT      | DESCRIPTION                                    |
 | :------------ | :--------------------------------------------- |
-| `Left Arrow`  | Sets the focus on the next available chip.     |
-| `Right Arrow` | Sets the focus on the previous available chip. |
+| `Left Arrow`  | Sets the focus on the previous available chip. |
+| `Right Arrow` | Sets the focus on the next available chip.     |
 | `Enter`       | Toggle the selection for the focused chip.     |
 | `Del`         | Delete the focused chip if it is allowed.      |
 

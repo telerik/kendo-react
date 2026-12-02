@@ -1,9 +1,9 @@
 ---
 title: Panning and Zooming
 description: 'Enable panning and zooming for the KendoReact Chart in React projects.'
-components: ["chart"]
+components: ['chart']
 slug: panzoom_chart_charts
-position: 7
+position: 8
 ---
 
 # Panning and Zooming

@@ -6,6 +6,8 @@ slug: ranges_numerictextbox
 position: 13
 ---
 
+# Ranges
+
 You can control the value ranges by providing values for the [`min`]({% slug api_inputs_numerictextboxprops %}#toc-min)  and [`max`]({% slug api_inputs_numerictextboxprops %}#toc-max)  properties of the NumericTextBox. The component cannot hold a value that is greater than max and smaller than min.
 
 The following example showcases how to set a value between `0` and `5`

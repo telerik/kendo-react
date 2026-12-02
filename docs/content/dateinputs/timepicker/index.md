@@ -6,7 +6,7 @@ slug: overview_timepicker
 position: 1
 ---
 
-# React Time Picker Overview
+# Time Picker Overview
 
 The KendoReact TimePicker represents a time-list where the user can enter or pick time values.
 

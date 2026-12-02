@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the `from` labels. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the `from` labels. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the `from` labels. Accepts a valid CSS color string, inc
 <td class="table-cell-comment">
 
 
-The border of the `from` labels.
+Specifies the border of the `from` labels.
 
 
 </td>
@@ -120,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the `from` labels. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the `from` labels. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -139,7 +139,7 @@ The text color of the `from` labels. Accepts a valid CSS color string, including
 <code>
 
 
-(e: any) => string
+(e: [SeriesLabelsContentArgs]({% slug api_charts_serieslabelscontentargs %})) => string
 
 
 </code>
@@ -155,16 +155,8 @@ The text color of the `from` labels. Accepts a valid CSS color string, including
 <td class="table-cell-comment">
 
 
-The function which returns the `from` label content of the Chart series. You can split the text into multiple lines by using line feed characters (`"\n"`).
-
-The available fields in the function argument are:
-- `category`&mdash;The category name. Available for the Area, Bar, Column, Bubble, Donut, Funnel, Pyramid, Line, and Pie series.
-- `dataItem`&mdash;The original data item used to construct the point. If binding to an array, it will be `null`.
-- `percentage`&mdash;The point value represented as a percentage value. Available for the Donut, Funnel, Pyramid and Pie series.
-- `series`&mdash;The data series.
-- `value`&mdash;The point value. Can be a number or object which contain each bound field.
-- `runningTotal`&mdash;The sum of point values since the last `"runningTotal"` summary point. Available for the Waterfall series.
-- `total`&mdash;The sum of all previous series values. Available for the Waterfall series.
+Specifies the function which returns the `from` label content of the Chart series.
+You can split the text into multiple lines by using line feed characters (`"\n"`).
 
 
 </td>
@@ -199,7 +191,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the from labels.
+Specifies the font style of the from labels.
 
 
 </td>
@@ -234,7 +226,8 @@ string
 <td class="table-cell-comment">
 
 
-The format of the `from` labels. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) of IntlService.
+Specifies the format of the `from` labels.
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
 
 
 </td>
@@ -269,7 +262,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the `from` labels. A numeric value sets all margins.
+Specifies the margin of the `from` labels. A numeric value sets all margins.
 
 
 </td>
@@ -304,7 +297,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the `from` labels. A numeric value sets all paddings.
+Specifies the padding of the `from` labels. A numeric value sets all paddings.
 
 
 </td>
@@ -339,7 +332,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the series `from` labels. By default, the Chart series from labels are not displayed.
+Determines whether the Chart displays the series `from` labels.
+When set to `true`, the labels are visible. By default, the Chart series from labels are not displayed.
 
 
 </td>

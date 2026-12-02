@@ -29,6 +29,7 @@ API_KEY = 'my-key';
 
 const openai = new OpenAI({
     apiKey: API_KEY,
+    // Exposes the key to the browser; use only for demos, or proxy requests through a server.
     dangerouslyAllowBrowser: true
 });
 ```

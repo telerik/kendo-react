@@ -3,118 +3,113 @@ title: Appearance
 description: 'Learn how to customize the appearance of the KendoReact SpeechToTextButton component.'
 components: ['speechtotextbutton']
 slug: appearance_speechtotextbutton
-position: 7
+position: 5
 ---
 
-# Appearance
+# SpeechToTextButton Appearance
 
-The KendoReact SpeechToTextButton provides a variety of options to customize its appearance to match your application's design.
+The KendoReact SpeechToTextButton provides predefined appearance options such as different sizes, border radii, fill modes, and theme colors. If you omit an appearance property, the active Kendo theme supplies its default value.
 
-You can configure each individual aspect of the appearance of the SpeechToTextButton.
+Apart from the default vision of the SpeechToTextButton, these alternative styling options enable you to configure each individual aspect of the appearance of a SpeechToTextButton.
 
--   [Configure the size](#size)
--   [Configure the border radius](#border-radius)
--   [Configure the fill mode](#fill-mode)
--   [Configure the theme color](#theme-colors)
--   [Customizing further the button's styling](#custom-styling)
--   [Customizing the active state styling](#active-state-styling)
+-   [Size](#size)
+-   [Roundness](#roundness)
+-   [Fill Mode](#fill-mode)
+-   [Theme Color](#theme-color)
+-   [Custom Styling](#custom-styling)
+-   [Active State Styling](#active-state-styling)
 
-The following example demonstrates all available appearance options of the SpeechToTextButton in action.
+The following example demonstrates all the available appearance options of the SpeechToTextButton in a single, configurable demo.
 
-{% meta height:500 %}
-{% embed_file speechtotextbutton/button-appearance/app.tsx preview %}
-{% embed_file speechtotextbutton/button-appearance/main.tsx %}
-{% embed_file speechtotextbutton/button-appearance/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/speechtotextbutton/button-appearance/" height="500"></demo>
 
 ## Size
 
-The [`size`](slug://api_buttons_speechtotextbuttonprops#size) property controls the size of the SpeechToTextButton. The available options are:
+The KendoReact SpeechToTextButton enables you to configure its size by using the [`size`](slug:api_buttons_speechtotextbuttonprops#size) property.
 
--   `small`&mdash;A smaller-sized button
--   `medium` (default)&mdash;A medium-sized button
--   `large`&mdash;A larger-sized button
+The [`size`](slug:api_buttons_speechtotextbuttonprops#size) option supports the following values:
 
-{% meta height:200 %}
-{% embed_file speechtotextbutton/size/app.tsx preview %}
-{% embed_file speechtotextbutton/size/main.tsx %}
-{% embed_file speechtotextbutton/size/styles.css %}
-{% endmeta %}
+-   `xs`
+-   `small`
+-   `medium`
+-   `large`
 
-## Border Radius
+The following example demonstrates how to define the size of the SpeechToTextButton.
 
-The [`rounded`](slug://api_buttons_speechtotextbuttonprops#rounded) property controls the corner radius of the button. The available options are:
+<demo metaUrl="buttons/speechtotextbutton/size/" height="200"></demo>
 
--   `small`&mdash;Slightly rounded corners
--   `medium` (default)&mdash;Moderately rounded corners
--   `large`&mdash;Prominently rounded corners
--   `full`&mdash;Fully rounded corners (creates a circular or pill-shaped button)
--   `none`&mdash;No rounded corners (sharp corners)
+## Roundness
 
-{% meta height:200 %}
-{% embed_file speechtotextbutton/rounded/app.tsx preview %}
-{% embed_file speechtotextbutton/rounded/main.tsx %}
-{% embed_file speechtotextbutton/rounded/styles.css %}
-{% endmeta %}
+The SpeechToTextButton lets you apply different roundness to the component through its [`rounded`](slug:api_buttons_speechtotextbuttonprops#rounded) property.
+
+The [`rounded`](slug:api_buttons_speechtotextbuttonprops#rounded) option supports the following values:
+
+-   `small`
+-   `medium`
+-   `large`
+-   `full`
+-   `none`
+
+The following example demonstrates how to define the border radius of the SpeechToTextButton.
+
+<demo metaUrl="buttons/speechtotextbutton/rounded/" height="200"></demo>
 
 ## Fill Mode
 
-The [`fillMode`](slug://api_buttons_speechtotextbuttonprops#fillmode) property determines how the button is filled with color. The available options are:
+The SpeechToTextButton allows you to set different fill modes by using its [`fillMode`](slug:api_buttons_speechtotextbuttonprops#fillMode) property.
 
--   `solid` (default)&mdash;Button with a solid background color
--   `outline`&mdash;Button with a colored outline and transparent background
--   `flat`&mdash;Button with no background or border, but colored text
--   `link`&mdash;Button that appears like a link but maintains button behavior
+The [`fillMode`](slug:api_buttons_speechtotextbuttonprops#fillMode) option supports the following values:
 
-{% meta height:200 %}
-{% embed_file speechtotextbutton/fill-mode/app.tsx preview %}
-{% embed_file speechtotextbutton/fill-mode/main.tsx %}
-{% embed_file speechtotextbutton/fill-mode/styles.css %}
-{% endmeta %}
+-   `solid`
+-   `flat`
+-   `outline`
+-   `clear`
+-   `link`
 
-## Theme Colors
+The following example demonstrates how to define the fill mode of the SpeechToTextButton.
 
-The [`themeColor`](slug://api_buttons_speechtotextbuttonprops#themecolor) property determines the color scheme of the button. The available options are:
+<demo metaUrl="buttons/speechtotextbutton/fill-mode/" height="200"></demo>
 
--   `base` (default)&mdash;The base theme color
--   `primary`&mdash;The primary theme color
--   `secondary`&mdash;The secondary theme color
--   `tertiary`&mdash;The tertiary theme color
--   `info`&mdash;The information theme color
--   `success`&mdash;The success theme color
--   `warning`&mdash;The warning theme color
--   `error`&mdash;The error theme color
--   `inverse`&mdash;The inverse theme color
+## Theme Color
 
-{% meta height:200 %}
-{% embed_file speechtotextbutton/theme-color/app.tsx preview %}
-{% embed_file speechtotextbutton/theme-color/main.tsx %}
-{% embed_file speechtotextbutton/theme-color/styles.css %}
-{% endmeta %}
+The SpeechToTextButton allows you to set different theme colors with its [`themeColor`](slug:api_buttons_speechtotextbuttonprops#themeColor) property.
+
+The [`themeColor`](slug:api_buttons_speechtotextbuttonprops#themeColor) option supports the following values:
+
+-   `base`
+-   `primary`
+-   `secondary`
+-   `tertiary`
+-   `info`
+-   `success`
+-   `warning`
+-   `error`
+-   `inverse`
+
+The following example demonstrates how to define the theme color of the SpeechToTextButton.
+
+<demo metaUrl="buttons/speechtotextbutton/theme-color/" height="200"></demo>
 
 ## Custom Styling
 
-You can apply custom styles to the SpeechToTextButton using the [`style`](slug://api_buttons_speechtotextbuttonprops#style) and [`className`](slug://api_buttons_speechtotextbuttonprops#classname) properties:
+The SpeechToTextButton lets you apply custom styles through its [`style`](slug:api_buttons_speechtotextbuttonprops#toc-style) and [`className`](slug:api_buttons_speechtotextbuttonprops#toc-className) properties.
 
-{% meta height:160 %}
-{% embed_file speechtotextbutton/custom-styling/app.tsx preview %}
-{% embed_file speechtotextbutton/custom-styling/main.tsx %}
-{% embed_file speechtotextbutton/custom-styling/styles.css %}
-{% endmeta %}
+The following example demonstrates how to apply an inline style and a custom CSS class to the SpeechToTextButton.
+
+<demo metaUrl="buttons/speechtotextbutton/custom-styling/" height="160"></demo>
 
 ## Active State Styling
 
-When speech recognition is active, the SpeechToTextButton automatically adds the `k-listening` CSS class and changes its icon to a stop icon. You can use this class to apply custom styles for the active state:
+While speech recognition is active, the SpeechToTextButton adds the `k-listening` class and displays a stop icon. Target the class to style the active state.
 
-{% meta height:350 %}
-{% embed_file speechtotextbutton/active-state/app.tsx preview %}
-{% embed_file speechtotextbutton/active-state/main.tsx %}
-{% embed_file speechtotextbutton/active-state/styles.css %}
-{% endmeta %}
+The following example animates the SpeechToTextButton while speech recognition is active.
+
+<demo metaUrl="buttons/speechtotextbutton/active-state/" height="350"></demo>
 
 ## Suggested Links
 
--   [SpeechToTextButton Icons](slug://icons_speechtotextbutton)
--   [SpeechToTextButton Disabled State](slug://states_speechtotextbutton)
--   [SpeechToTextButton API Reference](slug://api_buttons_speechtotextbuttonprops)
--   [Kendo UI Themes](slug://themesandstyles)
+-   [API Reference of the SpeechToTextButton](slug:api_buttons_speechtotextbuttonprops)
+-   [SpeechToTextButton Icon Options](slug:icons_speechtotextbutton)
+-   [SpeechToTextButton Disabled State](slug:states_speechtotextbutton)
+-   [Kendo UI Themes](slug:themesandstyles)
+-   [Creating Custom Styles with ThemeBuilder](slug:themebuilder)

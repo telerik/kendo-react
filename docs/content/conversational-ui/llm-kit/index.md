@@ -7,7 +7,7 @@ components: ["llmkit"]
 tier: free
 ---
 
-# KendoReact LLM Kit Overview
+# LLM Kit Overview
 
 The KendoReact LLM Kit is a collection of purpose-built components that surface AI agent activity inside your application.
 

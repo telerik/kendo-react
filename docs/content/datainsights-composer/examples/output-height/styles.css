@@ -1,0 +1,38 @@
+.di-control {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.di-control label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.di-hint {
+    margin: 0;
+    font-size: 13px;
+    color: var(--kendo-color-subtle, #5c6670);
+}
+
+.di-height-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.di-height-controls label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.di-height-controls input {
+    width: 80px;
+}
+
+.di-height-controls button[aria-pressed='true'] {
+    font-weight: 600;
+    outline: 2px solid var(--kendo-color-primary, #6366f1);
+}

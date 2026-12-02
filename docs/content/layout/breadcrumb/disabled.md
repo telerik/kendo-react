@@ -6,7 +6,9 @@ slug: disabled_breadcrumb
 position: 4
 ---
 
-# Disabled Item
+# Disabled Mode
+
+## Disabled Item
 
 To disable Breadcrumb items: inside the [data]({% slug api_layout_breadcrumbprops %}#toc-data) object property of the desired items, set `disabled` to `true`.
 
@@ -16,7 +18,7 @@ To disable Breadcrumb items: inside the [data]({% slug api_layout_breadcrumbprop
 {% endmeta %}
 
 
-# Disabled Breadcrumb Component
+## Disabled Breadcrumb Component
 
 The Breadcrumb component can be disabled by setting the [disabled]({% slug api_layout_breadcrumbprops %}#toc-disabled) property to `true`.
 

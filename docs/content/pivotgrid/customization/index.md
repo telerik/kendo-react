@@ -6,7 +6,7 @@ slug: customization_pivotgrid
 position: 0
 ---
 
-# Customization 
+# Customization
 
 The KendoReact `PivotGrid` component renders multiple internal components like `rows`, `columns`, and `cells`. Each of this component can be customized through render props.
 
@@ -51,6 +51,7 @@ To customize a PivotGrid component, first create a new React Component which [co
 
 ```jsx
 const CustomCell = React.forwardRef((props, ref) => {
+    // Forward the ref and props so the internal components keep working; color only total cells.
     return <PivotGridCell ref={ref} {...props} style={{color: props.total ? 'red' : undefined}} />
 })
 ```

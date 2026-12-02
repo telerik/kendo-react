@@ -6,7 +6,7 @@ slug: overview_input
 position: 0
 ---
 
-# KendoReact Input Overview
+# Input Overview
 
 The KendoReact Input component offers a highly customizable interface for the user to submit a value on a single line.
 

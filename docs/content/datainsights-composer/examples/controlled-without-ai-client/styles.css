@@ -1,0 +1,146 @@
+.di-host-layout {
+    display: grid;
+    grid-template-columns: minmax(300px, 0.8fr) minmax(0, 1.2fr);
+    align-items: start;
+    gap: 28px;
+}
+
+.di-host-side,
+.di-host-preview {
+    min-width: 0;
+}
+
+.di-host-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.di-host-section-heading h2,
+.di-host-preview h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.di-host-control {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 24px;
+}
+
+.di-host-control label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.di-host-hint {
+    margin: 0;
+    color: var(--kendo-color-subtle, #666666);
+    font-size: 12px;
+}
+
+.di-host-log {
+    max-height: min(60vh, 560px);
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    list-style: none;
+    border-top: 1px solid var(--kendo-color-border, #dedede);
+}
+
+.di-host-log-empty {
+    margin: 0;
+    padding: 12px 0;
+    color: var(--kendo-color-subtle, #666666);
+}
+
+.di-host-log-entry {
+    padding: 8px 0 8px 10px;
+    border-bottom: 1px solid var(--kendo-color-border, #dedede);
+    border-inline-start: 3px solid var(--di-host-source-color);
+    font-size: 13px;
+}
+
+.di-host-log-entry--composer {
+    --di-host-source-color: var(--kendo-color-primary, #176b57);
+}
+
+.di-host-log-entry--host {
+    --di-host-source-color: #8a8f94;
+}
+
+.di-host-log-entry--llm {
+    --di-host-source-color: #c47f00;
+}
+
+.di-host-log-meta {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    color: var(--kendo-color-subtle, #666666);
+    font-size: 11px;
+}
+
+.di-host-log-source {
+    color: var(--di-host-source-color);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.di-host-log-title {
+    margin-top: 2px;
+    font-weight: 600;
+    font-family: var(--kendo-font-family-monospace, monospace);
+}
+
+.di-host-log-text {
+    margin-top: 2px;
+    overflow-wrap: anywhere;
+    color: var(--kendo-color-subtle, #666666);
+}
+
+.di-host-log-entry details {
+    margin-top: 4px;
+}
+
+.di-host-log-entry summary {
+    cursor: pointer;
+    color: var(--kendo-color-primary, #176b57);
+}
+
+.di-host-log-entry pre {
+    max-height: 240px;
+    margin: 6px 0 0;
+    padding: 8px;
+    overflow: auto;
+    white-space: pre-wrap;
+    border: 1px solid var(--kendo-color-border, #dedede);
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.di-host-preview {
+    padding-inline-start: 24px;
+    border-inline-start: 1px solid var(--kendo-color-border, #dedede);
+}
+
+.di-host-preview h2 {
+    margin-bottom: 16px;
+}
+
+@media (max-width: 900px) {
+    .di-host-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .di-host-preview {
+        padding: 24px 0 0;
+        border-inline-start: none;
+        border-top: 1px solid var(--kendo-color-border, #dedede);
+    }
+}

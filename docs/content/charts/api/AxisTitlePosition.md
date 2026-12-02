@@ -7,8 +7,16 @@ slug: api_charts_axistitleposition
 ---
 
 # AxisTitlePosition
-The position of an axis title.
+Specifies the position of an axis title.
 
+The possible values are:
+- `"top"`&mdash;Positions the title at the top of the axis.
+- `"bottom"`&mdash;Positions the title at the bottom of the axis.
+- `"left"`&mdash;Positions the title at the left of the axis.
+- `"right"`&mdash;Positions the title at the right of the axis.
+- `"center"`&mdash;Positions the title at the center of the axis.
+
+Basic usage of the `position` option in the Chart value axis title configuration.
 ```jsx
 import { Chart, ChartValueAxis, ChartValueAxisItem } from '@progress/kendo-react-charts';
 

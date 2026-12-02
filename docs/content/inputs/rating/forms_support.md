@@ -12,7 +12,7 @@ The Rating component can be easily integrated with our [KendoReact Form]({% slug
 
 The form enables you to validate the rating and prevent the submission of forms which are in an invalid state.
 
-### Support for KendoReact Form
+## Support for KendoReact Form
 
 The KendoReact Form component [integrates with all KendoReact components](https://www.telerik.com/kendo-react-ui/components/form/custom-components/).
 

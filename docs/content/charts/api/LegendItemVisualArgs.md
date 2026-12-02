@@ -7,7 +7,7 @@ slug: api_charts_legenditemvisualargs
 ---
 
 # LegendItemVisualArgs
-The context for the legend item visual function.
+Represents the context for the legend item `visual` function.
 
 
 <table class="api-table api-table-properties">
@@ -20,6 +20,42 @@ The context for the legend item visual function.
 </tr>
 </thead>
 <tbody class="api-table-body">
+<tr>
+<td class="table-cell-name">
+
+
+#### active
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Indicates if the legend item is active.
+Depends on whether the associated point or series is visible.
+
+
+</td>
+</tr>
 <tr>
 <td class="table-cell-name">
 
@@ -50,7 +86,7 @@ The context for the legend item visual function.
 <td class="table-cell-comment">
 
 
-A function that can be used to get the default visual.
+Specifies a function that gets the default visual.
 
 
 </td>
@@ -85,7 +121,7 @@ any
 <td class="table-cell-comment">
 
 
-The options of the legend item.
+Specifies the options of the legend item.
 
 
 </td>
@@ -120,7 +156,8 @@ any
 <td class="table-cell-comment">
 
 
-The index of the point in the series. Available for the Donut, Pie, and Funnel series.
+Specifies the index of the point in the series.
+Available for the Donut, Pie, and Funnel series.
 
 
 </td>
@@ -155,7 +192,7 @@ The index of the point in the series. Available for the Donut, Pie, and Funnel s
 <td class="table-cell-comment">
 
 
-The instance of the Chart component.
+Specifies the instance of the Chart component.
 
 
 </td>
@@ -190,7 +227,7 @@ any
 <td class="table-cell-comment">
 
 
-The item series.
+Specifies the item series.
 
 
 </td>

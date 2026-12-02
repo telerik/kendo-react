@@ -6,7 +6,7 @@ slug: overview_rating
 position: 0
 ---
 
-# KendoReact Rating Overview
+# Rating Overview
 
 The KendoReact Rating component enables the user to increase, decrease, and select predefined values by clicking it's icons along or using the arrow keys.
 

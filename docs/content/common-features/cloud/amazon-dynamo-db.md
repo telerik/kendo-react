@@ -53,6 +53,7 @@ The following instructions demonstrate how to create a user identity and use tha
         AWS.config.update({
           region: 'us-east-1',
           endpoint: 'dynamodb.us-east-1.amazonaws.com',
+          // Do not ship long-lived keys in browser code; prefer temporary credentials.
           accessKeyId: [the user access key ID],
           secretAccessKey: [the user secret access key]
         });

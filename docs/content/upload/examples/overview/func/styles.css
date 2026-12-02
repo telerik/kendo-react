@@ -1,0 +1,88 @@
+.demo-container {
+    padding: var(--kendo-spacing-12);
+}
+
+.upload-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-4);
+    padding: var(--kendo-spacing-6);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-lg);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: var(--kendo-spacing-4);
+}
+
+.section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--kendo-border-radius-md);
+    background: var(--kendo-color-success);
+    color: var(--kendo-color-on-success);
+    flex-shrink: 0;
+}
+
+.section-header-text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-0.5);
+}
+
+.section-title {
+    font-size: var(--kendo-font-size-lg);
+    font-weight: 600;
+    color: var(--kendo-color-on-app-surface);
+    margin: 0;
+}
+
+.section-subtitle {
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-subtle);
+}
+
+.restrictions-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: var(--kendo-spacing-3);
+    border-top: 1px solid var(--kendo-color-border);
+}
+
+.file-types {
+    display: flex;
+    align-items: center;
+    gap: var(--kendo-spacing-2);
+    flex-wrap: wrap;
+}
+
+.file-type-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--kendo-spacing-1);
+    padding: var(--kendo-spacing-1) var(--kendo-spacing-2);
+    background: var(--kendo-color-base-subtle);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-on-app-surface);
+    font-weight: 500;
+}
+
+.info-detail {
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-subtle);
+}
+
+@media (min-width: 768px) {
+    .demo-container {
+        max-width: 720px;
+        margin-inline: auto;
+    }
+}

@@ -50,7 +50,8 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the `to` labels. Accepts a valid CSS color string, including hex and rgb.
+Sets the background color of the `to` labels.
+Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +86,7 @@ The background color of the `to` labels. Accepts a valid CSS color string, inclu
 <td class="table-cell-comment">
 
 
-The border of the `to` labels.
+Configures the border of the `to` labels.
 
 
 </td>
@@ -120,7 +121,8 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the `to` labels. Accepts a valid CSS color string, including hex and rgb.
+Sets the text color of the `to` labels.
+Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -139,7 +141,7 @@ The text color of the `to` labels. Accepts a valid CSS color string, including h
 <code>
 
 
-(e: any) => string
+(e: [SeriesLabelsContentArgs]({% slug api_charts_serieslabelscontentargs %})) => string
 
 
 </code>
@@ -155,16 +157,8 @@ The text color of the `to` labels. Accepts a valid CSS color string, including h
 <td class="table-cell-comment">
 
 
-The function which returns the Chart series `to` label content. You can split the text into multiple lines by using line feed characters (`"\n"`).
-
-The fields available in the function argument are:
-- `category`&mdash;The category name. Available for the Area, Bar, Column, Bubble, Donut, Line, Pie, and Waterfall series.
-- `dataItem`&mdash;The original data item used to construct the point. If binding to an array, it will be `null`.
-- `percentage`&mdash;The point value represented as a percentage value. Available only for the Donut, Pie, and 100% stacked charts.
-- `series`&mdash;The data series.
-- `value`&mdash;The point value. Can be a number or object containing each bound field.
-- `runningTotal`&mdash;The sum of point values since the last `"runningTotal"` summary point. Available for the Waterfall series.
-- `total`&mdash;The sum of all previous series values. Available for the Waterfall series.
+Sets the function which returns the Chart series `to` label content.
+You can split the text into multiple lines by using line feed characters (`"\n"`).
 
 
 </td>
@@ -199,7 +193,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the `to` labels.
+Sets the font style of the `to` labels.
 
 
 </td>
@@ -234,7 +228,8 @@ string
 <td class="table-cell-comment">
 
 
-The format of the `to` labels. Uses [IntlService format](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format).
+Sets the format of the `to` labels.
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
 
 
 </td>
@@ -269,7 +264,8 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the `to` labels. A numeric value sets all margins.
+Sets the margin of the `to` labels.
+A numeric value sets all margins.
 
 
 </td>
@@ -304,7 +300,8 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the `to` labels. A numeric value sets all paddings.
+Sets the padding of the `to` labels.
+A numeric value sets all paddings.
 
 
 </td>
@@ -339,17 +336,18 @@ The padding of the `to` labels. A numeric value sets all paddings.
 <td class="table-cell-comment">
 
 
-The position of the `to` labels.
+Sets the position of the `to` labels.
 
 The available options are:
+
 - `"center"`&mdash;The label is positioned at the point center.
 - `"insideBase"`&mdash;The label is positioned inside, near the base of the bar.
 - `"insideEnd"`&mdash;The label is positioned inside, near the end of the point.
 - `"outsideEnd"`&mdash;The label is positioned outside, near the end of the point.
-- `"above"`&mdash;The label is positioned at the top of the marker. Applicable for the RangeArea and VerticalRangeArea series.
-- `"below"`&mdash;The label is positioned at the bottom of the marker. Applicable for the RangeArea and VerticalRangeArea series.
-- `"left"`&mdash;The label is positioned to the left of the marker. Applicable for the RangeArea and VerticalRangeArea series.
-- `"right"`&mdash;The label is positioned to the right of the marker. Applicable for the RangeArea and VerticalRangeArea series.
+- `"above"`&mdash;The label is positioned at the top of the marker. Applicable for the `"rangeArea"` and `"verticalRangeArea"` series.
+- `"below"`&mdash;The label is positioned at the bottom of the marker. Applicable for the `"rangeArea"` and `"verticalRangeArea"` series.
+- `"left"`&mdash;The label is positioned to the left of the marker. Applicable for the `"rangeArea"` and `"verticalRangeArea"` series.
+- `"right"`&mdash;The label is positioned to the right of the marker. Applicable for the `"rangeArea"` and `"verticalRangeArea"` series.
 
 
 </td>
@@ -384,7 +382,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the series `to` labels. By default, the Chart series `to` labels are not displayed.
+Determines if the Chart displays the series `to` labels.
+By default, the Chart series `to` labels are not displayed.
 
 
 </td>

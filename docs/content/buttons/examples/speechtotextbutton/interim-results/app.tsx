@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { SpeechToTextButton } from '@progress/kendo-react-buttons';
-import { Checkbox } from '@progress/kendo-react-inputs';
+import { SpeechToTextButton, SpeechToTextErrorEvent, SpeechToTextResultEvent } from '@progress/kendo-react-buttons';
+import { Checkbox, CheckboxChangeEvent } from '@progress/kendo-react-inputs';
 import './styles.css';
 
 const App = () => {
@@ -22,14 +22,14 @@ const App = () => {
         setCurrentInterim('');
     };
 
-    const onError = (event) => {
+    const onError = (event: SpeechToTextErrorEvent) => {
         setIsListening(false);
         setStatusText('Error occurred');
         setCurrentInterim('');
         console.error('Speech recognition error:', event);
     };
 
-    const onResult = (event) => {
+    const onResult = (event: SpeechToTextResultEvent) => {
         const { isFinal, alternatives } = event;
 
         if (alternatives.length > 0) {
@@ -44,7 +44,7 @@ const App = () => {
         }
     };
 
-    const handleInterimChange = (e) => {
+    const handleInterimChange = (e: CheckboxChangeEvent) => {
         setInterimResults(e.value);
         setFinalResults([]);
         setCurrentInterim('');
@@ -57,13 +57,11 @@ const App = () => {
                 <p>Enable interim results to see real-time transcription as you speak</p>
 
                 <div className="toggle-controls">
-                    <label>
-                        <Checkbox
-                            checked={interimResults}
-                            onChange={handleInterimChange}
-                            label="Enable Interim Results"
-                        />
-                    </label>
+                    <Checkbox
+                        checked={interimResults}
+                        onChange={handleInterimChange}
+                        label="Enable Interim Results"
+                    />
                     <p className="toggle-description">
                         {interimResults
                             ? 'Shows partial results in real-time while speaking'

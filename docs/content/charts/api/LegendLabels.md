@@ -7,7 +7,7 @@ slug: api_charts_legendlabels
 ---
 
 # LegendLabels
-The appearance configuration for the legend labels.
+Specifies the appearance configuration for the legend labels.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,9 @@ string
 <td class="table-cell-comment">
 
 
-The color of the legend label text. Accepts a valid [CSS `color`](https://developer.mozilla.org/en-US/docs/Web/CSS/color) configuration string, including hex and rgb.
+Specifies the color of the legend label text.
+Accepts a valid [CSS `color`](https://developer.mozilla.org/en-US/docs/Web/CSS/color)
+configuration string, including hex and rgb.
 
 
 </td>
@@ -85,7 +87,7 @@ The color of the legend label text. Accepts a valid [CSS `color`](https://develo
 <td class="table-cell-comment">
 
 
-A function used to generate the content of each label.
+Specifies a function used to generate the content of each label.
 
 
 </td>
@@ -120,7 +122,9 @@ string
 <td class="table-cell-comment">
 
 
-The font of the legend label text. Accepts a valid [CSS `font`](https://developer.mozilla.org/en-US/docs/Web/CSS/font) configuration string.
+Specifies the font of the legend label text.
+Accepts a valid [CSS `font`](https://developer.mozilla.org/en-US/docs/Web/CSS/font)
+configuration string.
 
 
 </td>
@@ -155,7 +159,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the labels. A numeric value sets all margins.
+Specifies the margin of the labels. A numeric value sets all margins.
 
 
 </td>
@@ -190,7 +194,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the labels. A numeric value sets all paddings.
+Specifies the padding of the labels. A numeric value sets all paddings.
 
 
 </td>

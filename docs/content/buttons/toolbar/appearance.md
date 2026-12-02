@@ -8,50 +8,47 @@ position: 3
 
 # Appearance
 
-The KendoReact Toolbar allows selecting a predefined size and fill mode options that changes its appearance.
+The Toolbar has appearance options for its size and fill mode. Both properties default to `undefined`, so the active Kendo theme determines their rendered appearance.
+
+Apart from the default vision of the Toolbar, these alternative styling options enable you to configure each individual aspect of the appearance of a Toolbar.
 
 -   [Size](#size)
 -   [Fill Mode](#fill-mode)
 
 The following example demonstrates all the available appearance options of the Toolbar in a single, configurable demo.
 
-{% meta height:200 %}
-{% embed_file toolbar/appearance/func/app.tsx preview %}
-{% embed_file toolbar/appearance/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/toolbar/appearance/func/" height="200"></demo>
 
 ## Size
 
-To change the default size of the Toolbar, set its [`size`]({% slug api_buttons_toolbarprops %}#toc-size) property which will change the padding of the Toolbar element. The available size options are:
+The KendoReact Toolbar enables you to configure its padding by using the [`size`](slug:api_buttons_toolbarprops#toc-size) property.
 
--   `small`&mdash;Sets the padding of the component to 4px 4px.
--   `medium` (default)&mdash;Sets the padding of the component to 8px 8px.
--   `large`&mdash;Sets the padding of the component to 10px 10px.
+The [`size`](slug:api_buttons_toolbarprops#toc-size) option supports the following values:
 
-The following example demonstrates how to define the Toolbar size:
+-   `small`
+-   `medium`
+-   `large`
 
-{% meta height:210 %}
-{% embed_file toolbar/size/app.tsx preview %}
-{% embed_file toolbar/size/main.tsx %}
-{% endmeta %}
+The following example demonstrates how to set the size of the Toolbar.
+
+<demo metaUrl="buttons/toolbar/size/" height="210"></demo>
 
 ## Fill Mode
 
-To change the default fill mode of the Toolbar, set its [`fillMode`]({% slug api_buttons_toolbarprops %}#toc-fillMode) property. It accepts the following values:
+The Toolbar allows you to set its fill mode by using the [`fillMode`](slug:api_buttons_toolbarprops#toc-fillMode) property.
 
--   `solid` (default)&mdash;Applies a `background` color and `solid borders`.
--   `flat`&mdash;Sets a `transparent background` and `solid bottom border`.
--   `outline`&mdash;Sets a `transparent background` and `solid borders`.
+The [`fillMode`](slug:api_buttons_toolbarprops#toc-fillMode) option supports the following values:
 
-> The `fillMode` property only affects the appearance of the ToolBar component and does not propagate to the [`ToolBar tools`]({% slug content_toolbar %}). Each ToolBar tool has a dedicated `fillMode` property that can be defined individually.
+-   `solid`
+-   `flat`
+-   `outline`
 
-The following example demonstrates how to define a fill mode only for the ToolBar and including the ToolBar tools.
+> The `fillMode` property only affects the Toolbar and does not propagate to its [tools](slug:content_toolbar). Set the `fillMode` of each tool individually.
 
-{% meta height:800 %}
-{% embed_file toolbar/fill-mode/app.tsx preview %}
-{% embed_file toolbar/fill-mode/main.tsx %}
-{% endmeta %}
+The following example demonstrates how to define the fill mode of the Toolbar, applied to the Toolbar alone or to both the Toolbar and its tools.
+
+<demo metaUrl="buttons/toolbar/fill-mode/" height="800"></demo>
 
 ## Suggested Links
 
--   [API Reference of the ToolbarProps]({% slug api_buttons_toolbarprops %})
+-   [API Reference of the ToolbarProps](slug:api_buttons_toolbarprops)

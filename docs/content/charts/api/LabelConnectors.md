@@ -7,7 +7,7 @@ slug: api_charts_labelconnectors
 ---
 
 # LabelConnectors
-The appearance settings for the label connectors on the Donut and Pie series.
+Specifies the appearance settings for the label connectors on the Donut and Pie series.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the connecting line. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color of the connecting line. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -85,7 +85,7 @@ number
 <td class="table-cell-comment">
 
 
-The distance between the connector line and the main chart.
+Specifies the distance between the connector line and the main chart.
 
 
 </td>
@@ -120,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the connector line in pixels.
+Specifies the width of the connector line in pixels.
 
 
 </td>

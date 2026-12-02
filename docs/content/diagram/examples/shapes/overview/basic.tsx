@@ -1,6 +1,5 @@
 import * as React from 'react';
-import { Diagram, ShapeOptions, ConnectionOptions } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import { Diagram, DiagramWidget, ShapeOptions, ConnectionOptions } from '@progress/kendo-react-diagram';
 
 const shapes: ShapeOptions[] = [
     {

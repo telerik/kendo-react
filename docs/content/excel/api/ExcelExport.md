@@ -84,6 +84,8 @@ The props of the ExcelExport component.
 
 Saves the data to Excel.
 
+When `WorkbookOptions` are passed, the component props&mdash;including `title`, `creator` and `date`&mdash;are not applied.
+
 
 </td>
 </tr>
@@ -182,6 +184,8 @@ An optional parameter. If present, it will be used instead of the columns prop o
 
 
 Returns a promise which will be resolved with the file data URI.
+
+When `WorkbookOptions` are passed, the component props&mdash;including `title`, `creator` and `date`&mdash;are not applied.
 
 
 

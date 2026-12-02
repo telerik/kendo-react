@@ -7,7 +7,7 @@ slug: api_charts_seriesstack
 ---
 
 # SeriesStack
-Configures the Stacked series.
+Specifies the configuration for Stacked series.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,8 @@ string
 <td class="table-cell-comment">
 
 
-The optional stack group name. The `group` option is supported for the Bar and Column series.
+Specifies the optional stack group name.
+Use this option for the Bar and Column series.
 
 
 </td>
@@ -85,7 +86,7 @@ The optional stack group name. The `group` option is supported for the Bar and C
 <td class="table-cell-comment">
 
 
-The type of stack to plot.
+Specifies the type of stack to plot.
 
 The supported types are:
 * `"normal"`&mdash;The value of the stack is the sum of all points in the category (or group).

@@ -46,10 +46,12 @@ const onIframeInit = (ev: EditorIFrameInitEvent) => {
     const stylesheets = [
         '../assets/styles/defaultStyle.css',
         '../assets/styles/tablesStyle.css',
+        // Include the RTL stylesheet only for right-to-left direction.
         dir === 'rtl' ? '../assets/styles/rtlStyles.css' : undefined
     ];
 
     stylesheets.forEach(href => {
+        // Skip the undefined RTL entry and iframes that are not yet available.
         if (href && ev.iframe && ev.iframe.contentWindow) {
             const iframeDocument = ev.iframe.contentWindow.document;
             const linkElementWithiFrameStyles =  iframeDocument.createElement('link');
@@ -84,7 +86,7 @@ The following example demonstrates how to apply custom CSS styles to the Editor 
 
 ## Suggested Links
 
--   [React Rich Text Editor](slug://overview_editor)
+-   [React Editor](slug://overview_editor)
 -   [API Reference of the Editor Component]({% slug api_editor_editor %})
 -   [API Reference of the Editor Props]({% slug api_editor_editorprops %})
 -   [Creating Custom Styles]({% slug themebuilder %})

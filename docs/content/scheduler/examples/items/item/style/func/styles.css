@@ -1,0 +1,4 @@
+
+.k-scheduler .event-cancelled .k-event-title {
+    text-decoration: line-through;
+}

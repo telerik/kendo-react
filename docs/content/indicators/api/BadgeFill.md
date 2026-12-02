@@ -11,6 +11,7 @@ Specifies the appearance fill style of the Badge.
 
 The possible values are:
 * `solid` (Default)
+* `tint`
 * `outline`
 
-`type` BadgeFill = "solid" | "outline";
+`type` BadgeFill = "solid" | "tint" | "outline";

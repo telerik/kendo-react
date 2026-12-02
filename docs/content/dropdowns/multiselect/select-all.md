@@ -4,8 +4,6 @@ description: 'Enable a built-in Select all option in the KendoReact MultiSelect 
 components: ['multiselect']
 slug: select_all_multiselect
 position: 6
-tag: new
-release_tag: Q3 2026
 ---
 
 # Select All

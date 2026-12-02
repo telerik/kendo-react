@@ -6,7 +6,7 @@ slug: overview_numerictextbox
 position: 1
 ---
 
-# KendoReact NumericTextBox Overview
+# NumericTextBox Overview
 
 The KendoReact NumericTextBox lets the user edit and submit specific numeric values by typing or by using the spin buttons.
 

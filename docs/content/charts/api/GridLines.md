@@ -7,7 +7,9 @@ slug: api_charts_gridlines
 ---
 
 # GridLines
-The appearance configuration for the major and minor axis grid lines (see the [basic usage example](https://www.telerik.com/kendo-react-ui/components/charts/api/chartaxisdefaults)).
+Specifies the appearance configuration for the major and minor axis grid lines.
+
+See the [Default Axis Configuration](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#default-axis-configuration) example.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +52,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the grid lines. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color of the grid lines. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -85,7 +87,7 @@ The color of the grid lines. Accepts a valid CSS color string, including hex and
 <td class="table-cell-comment">
 
 
-The dash type of the grid lines.
+Specifies the dash type of the grid lines.
 
 
 </td>
@@ -120,7 +122,7 @@ number
 <td class="table-cell-comment">
 
 
-The number of lines to skip at the beginning.
+Specifies the number of lines to skip at the beginning.
 
 
 </td>
@@ -155,7 +157,7 @@ number
 <td class="table-cell-comment">
 
 
-The tick-rendering step. Renders every n<sup>th</sup> line, where `n` is the step.
+Specifies the tick-rendering step. Renders every n<sup>th</sup> line, where `n` is the step.
 
 
 </td>
@@ -190,7 +192,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the lines. By default, only the major axis grid lines are visible.
+Determines whether to display the lines.
+By default, only the major axis grid lines are visible.
 
 
 </td>
@@ -225,7 +228,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the lines in pixels.
+Specifies the width of the lines in pixels.
 
 
 </td>

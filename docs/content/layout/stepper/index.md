@@ -7,7 +7,7 @@ position: 1
 tier: free
 ---
 
-# KendoReact Stepper Overview
+# Stepper Overview
 
 The KendoReact Stepper component enables the user to create a sequence of logical steps that visualizes progress.
 

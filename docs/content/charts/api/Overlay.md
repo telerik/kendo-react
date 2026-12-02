@@ -7,7 +7,7 @@ slug: api_charts_overlay
 ---
 
 # Overlay
-The appearance settings for the overlay of the series elements.
+Specifies the appearance settings for the overlay of the series elements.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ The appearance settings for the overlay of the series elements.
 <td class="table-cell-comment">
 
 
-The gradient of the Chart series.
+Specifies the gradient of the Chart series.
 
 The supported values are:
 * `"glass"`&mdash;Applicable for the Bar, Column, and Candlestick series.

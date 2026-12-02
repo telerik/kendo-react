@@ -66,6 +66,7 @@ const App = () => {
 
     const onCheckChange = (event) => {
         setCheck(
+            // singleMode checks only the clicked item, not its children or parents.
             handleTreeViewCheckChange(event, check, items, { singleMode: true })
         );
     };

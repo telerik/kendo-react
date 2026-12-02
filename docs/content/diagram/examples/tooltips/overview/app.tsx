@@ -1,14 +1,18 @@
 import * as React from 'react';
 import {
     Diagram,
+    DiagramWidget,
     DiagramConnectionTooltip,
     DiagramShapeTooltip,
     ShapeDefaults,
     ConnectionDefaults,
     DiagramLayout,
-    DiagramEditable
+    DiagramEditable,
+    Group,
+    TextBlock,
+    Image,
+    Process
 } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget, Group, TextBlock, Image, Process } from '@progress/kendo-diagram-common';
 import { EmployeeDataItem, shapesData, connectionsData } from './data';
 import './styles.css';
 

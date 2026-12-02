@@ -22,7 +22,7 @@ KendoReact covers the full spectrum of UI needs for business applications, avail
 -   **Data components** — [Grid](slug:overview_grid), [TreeList](slug:overview_treelist), [ListView](slug:overview_listview), [PivotGrid](slug:overview_pivotgrid)
 -   **Data visualization** — [Charts](slug:overview_charts) (70+ types), [Gauges](slug:overview_radialgauge_gauges), [Barcodes](slug:overview_barcode_barcodes), [Diagrams](slug:overview_diagram)
 -   **Scheduling & planning** — [Scheduler](slug:overview_scheduler), [Gantt](slug:overview_gantt)
--   **Editors & inputs** — [Rich Text Editor](slug:overview_editor), [Date Pickers](slug:overview_datepicker), [Dropdowns](slug:overview_dropdownlist), [Form](slug:overview_form)
+-   **Editors & inputs** — [Editor](slug:overview_editor), [Date Pickers](slug:overview_datepicker), [Dropdowns](slug:overview_dropdownlist), [Form](slug:overview_form)
 -   **Layout & navigation** — [Dialog](slug:overview_dialog), [Drawer](slug:overview_drawer), [Tooltip](slug:overview_tooltip), [Notification](slug:overview_notification)
 -   **Productivity** — [PDF processing](slug:overview_pdfgenerator), [Excel export](slug:overview_excelexport), [Upload](slug:overview_upload)
 
@@ -68,10 +68,11 @@ KendoReact is built on the [Progress Design System](https://www.telerik.com/desi
 
 | Theme         | Based On                       |
 | ------------- | ------------------------------ |
-| **Default**   | Kendo UI Default design system |
+| **Meridian**  | Kendo UI Meridian design system|
 | **Material**  | Google Material Design         |
 | **Bootstrap** | Bootstrap v4                   |
 | **Fluent**    | Microsoft Fluent Design System |
+| **Default**   | Kendo UI Default design system |
 
 Every theme is a starting point, not a constraint. You can customize colors, typography, spacing, border radius, and more through the visual [ThemeBuilder](https://themebuilderapp.telerik.com) tool — no CSS expertise required. Export your customized theme as a CSS or Sass file and drop it straight into your project.
 

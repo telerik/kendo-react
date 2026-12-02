@@ -36,7 +36,7 @@ This typically occurs on initial load and after a zoom/center change.
 <code>
 
 
-[Map]({% slug api_map_map %})
+[MapHandle]({% slug api_map_maphandle %})
 
 
 </code>

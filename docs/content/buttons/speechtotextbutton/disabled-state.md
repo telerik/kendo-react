@@ -1,25 +1,21 @@
 ---
 title: Disabled State
-description: 'Learn about the different states of the KendoReact SpeechToTextButton component.'
-components: ["speechtotextbutton"]
+description: 'Learn how to disable the KendoReact SpeechToTextButton to prevent user interaction with the control in React applications.'
+components: ['speechtotextbutton']
 slug: states_speechtotextbutton
-position: 6
+position: 7
 ---
 
 # SpeechToTextButton Disabled State
 
-The KendoReact SpeechToTextButton can operate in enabled (default) or disabled state. Switch between the states to enhance the user experience and provide visual feedback. For example, you might disable the button while longer audio is being processed or when the network is unavailable.
+The KendoReact SpeechToTextButton is enabled by default. Set its [`disabled`](slug:api_buttons_speechtotextbuttonprops#toc-disabled) prop to `true` to prevent users from interacting with it. Setting `disabled` does not stop a speech-recognition session that is already active.
 
-Set the [`disabled`](slug://api_buttons_speechtotextbuttonprops#toc-disabled) prop to disable the SpeechToTextButton:
+The following example demonstrates how to toggle the disabled state of the SpeechToTextButton by using a checkbox.
 
-{% meta height:200 %}
-{% embed_file speechtotextbutton/disabled-state/app.tsx preview %}
-{% embed_file speechtotextbutton/disabled-state/main.tsx %}
-{% embed_file speechtotextbutton/disabled-state/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/speechtotextbutton/disabled-state/" height="230"></demo>
 
-## See Also
+## Suggested Links
 
--   [SpeechToTextButton Appearance](slug://appearance_speechtotextbutton)
--   [SpeechToTextButton Icons](slug://icons_speechtotextbutton)
--   [SpeechToTextButton API Reference](slug://api_buttons_speechtotextbuttonprops)
+-   [API Reference of the SpeechToTextButton](slug:api_buttons_speechtotextbuttonprops)
+-   [Appearance](slug:appearance_speechtotextbutton)
+-   [Icon Options](slug:icons_speechtotextbutton)

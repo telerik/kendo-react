@@ -50,12 +50,8 @@ Represents the Sankey title options.
 <td class="table-cell-comment">
 
 
-The alignment of the title.
-
-The available options are:
-- `"center"`&mdash;The text is aligned to the middle.
-- `"left"`&mdash;The text is aligned to the left.
-- `"right"`&mdash;The text is aligned to the right.
+Specifies the alignment of the title.
+Use `center` for middle alignment, `left` for left alignment, and `right` for right alignment.
 
 
 </td>
@@ -90,7 +86,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the title. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the title. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -125,7 +121,7 @@ The background color of the title. Accepts a valid CSS color string, including h
 <td class="table-cell-comment">
 
 
-The border of the series.
+Specifies the border of the title.
 
 
 </td>
@@ -160,7 +156,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the title. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the title. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -195,7 +191,9 @@ string
 <td class="table-cell-comment">
 
 
-The accessible description of the Chart. The description is announced by screen readers when the Chart is focused.("\n").
+Specifies the accessible description of the Chart.
+
+Screen readers announce the description when the Chart is focused.
 
 
 </td>
@@ -230,7 +228,7 @@ string
 <td class="table-cell-comment">
 
 
-The font of the title.
+Specifies the font of the title.
 
 
 </td>
@@ -265,7 +263,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the title. A numeric value sets all margins.
+Specifies the margin of the title. A numeric value sets all margins.
 
 
 </td>
@@ -300,7 +298,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the title. A numeric value sets all margins.
+Specifies the padding of the title. A numeric value sets all margins.
 
 
 </td>
@@ -335,11 +333,8 @@ The padding of the title. A numeric value sets all margins.
 <td class="table-cell-comment">
 
 
-The position of the title.
-
-The available options are:
-- `"bottom"`&mdash;The title is positioned on the bottom.
-- `"top"`&mdash;The title is positioned on the top.
+Specifies the position of the title.
+Use `bottom` to place the title at the bottom or `top` to place it at the top.
 
 
 </td>
@@ -374,7 +369,8 @@ string
 <td class="table-cell-comment">
 
 
-The text of the chart title. You can also set the text directly for a title with default options. You can split the text into multiple lines by using the line feed characters ("\n").
+Specifies the text of the chart title. You can also set the text directly for a title with default options.
+Use line feed characters ("\n") to split the text into multiple lines.
 
 
 </td>
@@ -409,7 +405,7 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the title. By default, the title is displayed.
+Determines whether the Chart displays the title. By default, the title is displayed.
 
 
 </td>

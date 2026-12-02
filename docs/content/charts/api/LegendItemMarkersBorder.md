@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the border line. Accepts a valid CSS color string, including HEX and RGB.
+Specifies the color of the border line. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -85,7 +85,7 @@ The color of the border line. Accepts a valid CSS color string, including HEX an
 <td class="table-cell-comment">
 
 
-The dash type of the border line.
+Specifies the dash type of the border line.
 
 
 </td>
@@ -114,23 +114,13 @@ number
 <td class="table-cell-default">
 
 
-<code>
-
-
-1
-
-
-</code>
 
 
 </td>
 <td class="table-cell-comment">
 
 
-The opacity of the border. By default the border is opaque.
-
-
-
+Specifies the border opacity.
 
 
 </td>

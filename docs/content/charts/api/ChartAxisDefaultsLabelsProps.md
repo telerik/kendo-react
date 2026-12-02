@@ -34,7 +34,7 @@ Represents the props of the KendoReact ChartAxisDefaultsLabels component.
 <code>
 
 
-(e: any) => string
+(e: [AxisLabelContentArgs]({% slug api_charts_axislabelcontentargs %})) => string
 
 
 </code>
@@ -50,14 +50,8 @@ Represents the props of the KendoReact ChartAxisDefaultsLabels component.
 <td class="table-cell-comment">
 
 
-The function which returns the label content. The text can be split into multiple lines by using the line feed characters (`"\n"`).
-
-The available fields in the function argument are:
-
-- `value`&mdash;The category value.
-- `dataItem`&mdash;The data item if a field i specified. If the category does not have a corresponding item in the data, an empty object is passed.
-- `format`&mdash;The default format of the label.
-- `culture`&mdash;The default culture (if set) of the label.
+Specifies the function which returns the label content.
+Use line feed characters (`"\n"`) to split the text into multiple lines.
 
 
 </td>
@@ -92,7 +86,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the labels.
+Specifies the font style of the labels.
 
 
 </td>
@@ -127,7 +121,10 @@ string
 <td class="table-cell-comment">
 
 
-The format for displaying the labels. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) method of IntlService. Contains one placeholder (`"{0}"`) which represents the category value.
+Specifies the format for displaying the labels.
+
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
+Contains one placeholder (`"{0}"`) which represents the category value.
 
 
 </td>
@@ -162,7 +159,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the labels. A numeric value sets all margins.
+Specifies the margin of the labels. A numeric value sets all margins.
 
 
 </td>
@@ -197,7 +194,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart mirrors the axis labels and ticks. If the labels are normally on the left side of the axis, the mirroring of the axis renders them to the right.
+Determines whether the Chart mirrors the axis labels and ticks.
+When enabled, labels that are normally on the left side of the axis render on the right.
 
 
 </td>
@@ -232,7 +230,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the labels. A numeric value sets all paddings.
+Specifies the padding of the labels. A numeric value sets all paddings.
 
 
 </td>
@@ -267,7 +265,8 @@ number | "auto" | [LabelRotation]({% slug api_charts_labelrotation %})
 <td class="table-cell-comment">
 
 
-The rotation angle of the labels ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#toc-limiting-the-number-of-labels)). By default, the labels are not rotated. If the axis is horizontal, can be set to `"auto"`. In this case, the labels are rotated only if the slot size is not sufficient for the entire labels.
+Specifies the rotation angle of the labels. By default, the labels are not rotated.
+For horizontal axes, set to `"auto"` to rotate labels only when the slot size is insufficient for the entire labels.
 
 
 </td>
@@ -302,7 +301,7 @@ number
 <td class="table-cell-comment">
 
 
-The number of labels to skip. By default, no labels are skipped.
+Specifies the number of labels to skip. By default, no labels are skipped.
 
 
 </td>
@@ -337,7 +336,7 @@ number
 <td class="table-cell-comment">
 
 
-The label-rendering step&mdash;renders every n<sup>th</sup> label. By default, every label is rendered.
+Specifies the label-rendering step&mdash;renders every n<sup>th</sup> label. By default, every label is rendered.
 
 
 </td>
@@ -372,7 +371,7 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the axis labels. By default, the axis labels are visible.
+Determines whether the Chart displays the axis labels. By default, the axis labels are visible.
 
 
 </td>
@@ -391,7 +390,7 @@ If set to `true`, the Chart displays the axis labels. By default, the axis label
 <code>
 
 
-(e: [AxisLabelVisualArgs]({% slug api_charts_axislabelvisualargs %})) => Element
+(e: [AxisLabelVisualArgs]({% slug api_charts_axislabelvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -407,18 +406,7 @@ If set to `true`, the Chart displays the axis labels. By default, the axis label
 <td class="table-cell-comment">
 
 
-A function that for creating a custom visual for the labels.
-
-The available argument fields are:
-- `createVisual`&mdash;A function for getting the default visual.
-- `culture`&mdash;The default culture (if set) of the label.
-- `dataItem`&mdash;The data item if a field has been specified.
-- `format`&mdash;The default format of the label.
-- `options`&mdash;The label options.
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `sender`&mdash;The Chart instance (can be `undefined`).
-- `text`&mdash;The label text.
-- `value`&mdash;The category value.
+Specifies a function for creating a custom visual for the labels.
 
 
 </td>

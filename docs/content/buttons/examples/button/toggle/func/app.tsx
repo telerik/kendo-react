@@ -1,35 +1,39 @@
 import * as React from 'react';
+
 import { Button } from '@progress/kendo-react-buttons';
 
-const ButtonContainer = () => {
-    const [isDarkMode, setIsDarkMode] = React.useState<boolean>(false);
+import './styles.css';
 
+const App = () => {
     return (
-        <div>
+        <div className="example">
             <div>
-                <Button
-                    togglable={true}
-                    selected={isDarkMode}
-                    onClick={() => setIsDarkMode(!isDarkMode)}
-                    themeColor={isDarkMode ? 'inverse' : 'base'}
-                >
-                    {isDarkMode ? 'Inverse Mode Enabled' : 'Base Mode Enabled'}
+                <p>Default Toggleable Button</p>
+                <Button togglable={true} themeColor="primary">
+                    Petrol
+                </Button>
+                <Button togglable={true}>Diesel</Button>
+            </div>
+            <div>
+                <p>Flat Toggleable Button</p>
+                <Button togglable={true} fillMode="flat" themeColor="primary">
+                    Petrol
+                </Button>
+                <Button togglable={true} fillMode="flat">
+                    Diesel
                 </Button>
             </div>
-            <div
-                style={{
-                    marginTop: '30px',
-                    padding: '20px',
-                    backgroundColor: isDarkMode ? '#333' : '#f9f9f9',
-                    color: isDarkMode ? '#fff' : '#000',
-                    borderRadius: '8px',
-                    transition: 'all 0.3s ease'
-                }}
-            >
-                <p>This is a preview of the {isDarkMode ? 'inverse' : 'base'} mode.</p>
+            <div>
+                <p>Outline Toggleable Button</p>
+                <Button togglable={true} fillMode="outline" themeColor="primary">
+                    Petrol
+                </Button>
+                <Button togglable={true} fillMode="outline">
+                    Diesel
+                </Button>
             </div>
         </div>
     );
 };
 
-export default ButtonContainer;
+export default App;

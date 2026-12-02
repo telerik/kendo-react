@@ -79,6 +79,7 @@ const App = () => {
 
     const gridRef = React.useRef<GridHandle>(null);
     const previousCopiedItems = React.useRef<any[]>([]);
+    const previousCopiedText = React.useRef('');
 
     const onSelectionChange = (event: GridSelectionChangeEvent) => {
         setSelect(event.select);
@@ -89,7 +90,8 @@ const App = () => {
             event,
             data,
             selectedState: select,
-            previousCopiedItems: previousCopiedItems.current
+            previousCopiedItems: previousCopiedItems.current,
+            previousCopiedText: previousCopiedText.current
         });
         const { clipboardData, copiedItems, pastedItems } = gridClipboardData;
 
@@ -98,6 +100,7 @@ const App = () => {
         if (event.type !== ClipboardActionType.paste) {
             setCopiedItems(copiedItems);
             previousCopiedItems.current = copiedItems;
+            previousCopiedText.current = clipboardData;
         } else {
             const currentPastedItems = pastedItems?.slice() || [];
 

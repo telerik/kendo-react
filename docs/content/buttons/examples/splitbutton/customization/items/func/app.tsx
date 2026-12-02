@@ -6,15 +6,11 @@ interface Item {
     text: string;
 }
 
-const itemRender = (props: any) => {
-    return <em>{`action #${props.itemIndex}: ${props.item.text}`}</em>;
-};
+const itemRender = ({ item, itemIndex }: { item: Item; itemIndex: number }) => (
+    <em>{`action #${itemIndex}: ${item.text}`}</em>
+);
 const items: Item[] = [{ text: 'Save as' }, { text: 'Upload to drive' }];
 const App = () => {
-    return (
-        <div>
-            <SplitButton itemRender={itemRender} items={items} text="Save" />
-        </div>
-    );
+    return <SplitButton itemRender={itemRender} items={items} text="Save" />;
 };
 export default App;

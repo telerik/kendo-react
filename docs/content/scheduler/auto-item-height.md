@@ -28,6 +28,7 @@ const AutoHeightViewItem = (props) => {
         <SchedulerViewItem
             {...props}
             style={{
+                // Keep the positioning styles the view passes to the item.
                 ...props.style,
                 height: 'auto'
             }}

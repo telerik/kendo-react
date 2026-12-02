@@ -66,6 +66,96 @@ Specifies if new connections can be added using the shape's connectors.
 
 </td>
 </tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### drag?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+true
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies if the shapes or connections can be dragged.
+
+
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### remove?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+true
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies if the shapes or connections can be removed.
+
+
+
+
+
+</td>
+</tr>
 </tbody>
 </table>
 

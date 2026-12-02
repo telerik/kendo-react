@@ -12,10 +12,7 @@
 }
 
 .event-log-panel {
-    /* Bridged to docs-builder's site-wide dark mode (see apps/docs/main.tsx's
-   `dark-mode-changed` handler) — the fallbacks below are today's light-mode hexes, so
-   nothing changes when running standalone or in docs-builder's light mode. Dark values
-   confirmed against the "Event Log" dark spec, Figma node 15245:43630. */
+    /* Light-mode fallbacks also keep standalone demos independent of docs-builder tokens. */
     --color-text-paragraph: var(--text-secondary, #383f55);
     --color-text-label: var(--text-label, #536071);
     --color-text-code: var(--text-code, var(--text-primary, #000000));
@@ -29,10 +26,20 @@
     height: 240px;
     font-family: Metric, Helvetica, Arial, sans-serif;
     overflow: hidden;
-    margin-top: 16px;
+    margin: var(--demo-panel-margin, 16px 0 0);
     flex-shrink: 0;
-    margin-inline: -54px;
-    margin-bottom: -76px;
+}
+
+html.cfg-dark .event-log-panel {
+    --color-text-paragraph: #bcbcd5;
+    --color-text-label: #bcbcd5;
+    --color-text-code: #ffffff;
+    --color-bg: #151950;
+    --color-border: rgba(113, 166, 255, 0.54);
+    --bg-primary: #20256c;
+    --theme-selector-border: rgba(113, 166, 255, 0.32);
+    --border-accent: #71a6ff;
+    --demo-icon-button-hover-bg: #20256c;
 }
 
 .event-log-header {

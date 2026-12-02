@@ -85,7 +85,7 @@ number
 <td class="table-cell-comment">
 
 
-The line opacity. By default, the line is opaque (`opacity = 1`).
+The line opacity. By default, the line is opaque (`opacity: 1`).
 
 
 </td>

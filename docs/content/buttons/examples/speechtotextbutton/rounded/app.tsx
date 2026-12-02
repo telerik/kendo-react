@@ -12,7 +12,7 @@ const App = () => {
                     <SpeechToTextButton rounded="small" />
                 </div>
                 <div>
-                    <span>Medium (default)</span>
+                    <span>Medium</span>
                     <SpeechToTextButton rounded="medium" />
                 </div>
                 <div>

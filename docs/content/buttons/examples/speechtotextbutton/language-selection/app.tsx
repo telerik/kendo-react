@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { SpeechToTextButton, SpeechToTextErrorEvent, SpeechToTextResultEvent } from '@progress/kendo-react-buttons';
 import { DropDownList, DropDownListChangeEvent } from '@progress/kendo-react-dropdowns';
+import { Label } from '@progress/kendo-react-labels';
 import './styles.css';
 
 const languageOptions = [
@@ -40,7 +41,6 @@ const App = () => {
 
     const onResult = (event: SpeechToTextResultEvent) => {
         const { isFinal, alternatives } = event;
-        console.log('Speech Result:', isFinal, event.alternatives[0].transcript);
 
         if (isFinal && alternatives.length > 0) {
             setRecognizedText(alternatives[0].transcript);
@@ -53,15 +53,13 @@ const App = () => {
         setStatusText('Ready to listen');
     };
 
-    // console.log(recognizedText);
-
     return (
         <div className="example-container">
             <div className="language-config-demo">
                 <p>Select a language and start speaking to see recognition in different languages</p>
 
                 <div className="language-selector">
-                    <label htmlFor="language-select">Recognition Language:</label>
+                    <Label editorId="language-select">Recognition Language:</Label>
                     <DropDownList
                         id="language-select"
                         data={languageOptions}

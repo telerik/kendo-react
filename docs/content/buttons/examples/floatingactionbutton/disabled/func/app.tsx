@@ -1,39 +1,18 @@
 import * as React from 'react';
-import { FloatingActionButton } from '@progress/kendo-react-buttons';
+import { Button, FloatingActionButton } from '@progress/kendo-react-buttons';
+import { bellIcon } from '@progress/kendo-svg-icons';
 import './styles.css';
-import { Label } from '@progress/kendo-react-labels';
-import { Switch, SwitchChangeEvent } from '@progress/kendo-react-inputs';
-
-import { plusIcon } from '@progress/kendo-svg-icons';
 
 const App = () => {
-  const [isDisabled, setIsDisabled] = React.useState<boolean>(false);
+    const [disabled, setDisabled] = React.useState<boolean>(true);
 
-  const handleSwitchChange = (event: SwitchChangeEvent) => {
-    setIsDisabled(event.value);
-  };
-  return (
-    <div>
-      <Label>
-        Disabled&nbsp;&nbsp;
-        <Switch checked={isDisabled} onChange={handleSwitchChange} />
-      </Label>
-      <br />
-      <br />
-      <span>
-        <FloatingActionButton
-          svgIcon={plusIcon}
-          className="static-fab"
-          disabled={isDisabled}
-        />
-        <FloatingActionButton
-          svgIcon={plusIcon}
-          className="static-fab"
-          disabled={isDisabled}
-        />
-      </span>
-    </div>
-  );
+    return (
+        <>
+            <Button onClick={() => setDisabled(!disabled)}>{disabled ? 'Enable' : 'Disable'}</Button>
+            <br />
+            <FloatingActionButton svgIcon={bellIcon} className="static-fab" disabled={disabled} />
+        </>
+    );
 };
 
 export default App;

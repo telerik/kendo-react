@@ -11,17 +11,17 @@ const App = () => {
         <div>
             <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" />
             <div>
-                <Button type="button" themeColor={'primary'} startIcon={<SvgIcon icon={plusIcon} />}>
+                <Button type="button" themeColor={'primary'} prefix={<SvgIcon icon={plusIcon} />}>
                     Add to cart
                 </Button>
-                <Button type="button" themeColor={'success'} endIcon={<SvgIcon icon={chevronRightIcon} />}>
+                <Button type="button" themeColor={'success'} suffix={<SvgIcon icon={chevronRightIcon} />}>
                     Go to checkout
                 </Button>
                 <Button
                     type="button"
                     themeColor={'inverse'}
-                    startIcon={<SvgIcon icon={logoutIcon} />}
-                    endIcon={<SvgIcon icon={userIcon} />}
+                    prefix={<SvgIcon icon={logoutIcon} />}
+                    suffix={<SvgIcon icon={userIcon} />}
                 >
                     Log Out
                 </Button>

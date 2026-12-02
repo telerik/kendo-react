@@ -6,7 +6,7 @@ slug: overview_qrcode_barcodes
 position: 1
 ---
 
-# KendoReact QR Code Overview
+# QR Code Overview
 
 The KendoReact QR Code supports the popular Quick Response codes with a variety of settings.
 

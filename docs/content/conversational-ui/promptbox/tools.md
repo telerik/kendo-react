@@ -51,6 +51,7 @@ To allow users to attach multiple files, set the [`multiple`](slug:api_conversat
 To restrict the minimum and maximum file size for attachments, set the [`restrictions`](slug:api_conversational-ui_promptboxuploadbuttonprops#restrictions) property of the [`PromptBoxUploadButton`](slug:api_conversational-ui_PromptBoxUploadButton) to an object containing the `minFileSize` and `maxFileSize` properties.
 
 ```jsx
+// Sizes are in bytes, in this example the minimum is 1 KB and the maximum is 1 MB.
 <PromptBox uploadButtonConfig={{ restrictions: { minFileSize: 1024, maxFileSize: 1048576 } }} />
 ```
 
@@ -65,6 +66,7 @@ This property accepts an array of strings representing the allowed file types or
 ```jsx
 <PromptBox
     uploadButtonConfig={{
+        // accept filters the file dialog; allowedExtensions validates the chosen files.
         accept: '.png,.jpg,.jpeg',
         restrictions: { allowedExtensions: ['.png', '.jpg', '.jpeg'] }
     }}

@@ -1,7 +1,7 @@
 ---
 title: Rendering Modes
 description: 'Set the rendering mode of the KendoReact Barcodes components in React projects.'
-components: ["barcode"]
+components: ['barcode', 'qrcode']
 slug: rendering_barcodes
 position: 5
 ---
@@ -10,12 +10,9 @@ position: 5
 
 The Barcodes support two modes for rendering&mdash;Canvas (bitmap) and SVG (vector graphics).
 
-By default, the Barcodes uses SVG rendering. You can select a rendering mode by setting the [`BarcodeProps.renderAs`]({% slug api_barcodes_barcodeprops %}#toc-renderas) and [`QRCodeProps.renderAs`]({% slug api_barcodes_qrcodeprops %}#toc-renderas) props.
+By default, the Barcode and QR Code components use SVG rendering. You can select a rendering mode by setting the [`BarcodeProps.renderAs`](slug:api_barcodes_barcodeprops#toc-renderas) and [`QRCodeProps.renderAs`](slug:api_barcodes_qrcodeprops#toc-renderas) props.
 
-{% meta height:300 %}
-{% embed_file rendering-modes/func/app.tsx preview %}
-{% embed_file rendering-modes/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="barcodes/rendering-modes/func/" height="300"></demo>
 
 ## When to Use SVG
 
@@ -30,7 +27,7 @@ Using vector graphics ensures that:
 
 When performance is critical, for example, when rendering large pages, it is recommended to use the Canvas rendering mode.
 
-The browser does not have to maintain a live DOM tree for the Chart, which results in:
+The browser does not have to maintain a live SVG DOM tree for the Barcode and QR Code components, which results in:
 
 -   Quicker screen updates.
 -   Lower memory usage.
@@ -42,5 +39,5 @@ On the downside, rendering to a fixed resolution bitmap results in:
 
 ## Suggested Links
 
--   [API Reference of the `Barcode`]({% slug api_barcodes_barcode %})
--   [API Reference of the `QRCode`]({% slug api_barcodes_qrcode %})
+-   [API Reference of the `Barcode`](slug:api_barcodes_barcode)
+-   [API Reference of the `QRCode`](slug:api_barcodes_qrcode)

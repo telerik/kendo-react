@@ -32,7 +32,6 @@ Optionally, you can directly send the example through the [Support Ticket System
 ## Available Library-Integration Demos
 
 -   [GraphQL]({% slug graphql_integration %})
--   [Material UI]({% slug materialui_integration %})
 -   [NextJS]({% slug nextjs_integration %})
 -   [React Final Form]({% slug final_form_forms %})
 -   [Redux Form]({% slug reduxform_integration %})

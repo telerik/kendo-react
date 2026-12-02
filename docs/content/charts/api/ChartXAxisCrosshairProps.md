@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the crosshair. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color of the crosshair. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +85,7 @@ number
 <td class="table-cell-comment">
 
 
-The opacity of the crosshair. By default, the crosshair is opaque.
+Specifies the opacity of the crosshair. By default, the crosshair is opaque.
 
 
 </td>
@@ -104,7 +104,7 @@ The opacity of the crosshair. By default, the crosshair is opaque.
 <code>
 
 
-XAxisCrosshairTooltip
+[XAxisCrosshairTooltip]({% slug api_charts_xaxiscrosshairtooltip %})
 
 
 </code>
@@ -120,7 +120,8 @@ XAxisCrosshairTooltip
 <td class="table-cell-comment">
 
 
-The options of the crosshair tooltip. The crosshair tooltip is displayed when the [`xAxis.crosshair.tooltip.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxiscrosshairtooltipprops#toc-visible) option is set to `true`.
+Specifies the options of the crosshair tooltip.
+The crosshair tooltip is displayed when the [`xAxis.crosshair.tooltip.visible`]({% slug api_charts_xaxiscrosshairtooltip %}#visible) option is set to `true`.
 
 
 </td>
@@ -155,7 +156,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the X-axis crosshair of the Scatter Chart. By default, the X-axis crosshair of the Scatter Chart is not visible.
+Determines whether the Chart displays the X-axis crosshair of the Scatter Chart.
+By default, the X-axis crosshair of the Scatter Chart is not visible.
 
 
 </td>
@@ -190,7 +192,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the crosshair in pixels.
+Specifies the width of the crosshair in pixels.
 
 
 </td>

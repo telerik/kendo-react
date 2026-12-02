@@ -7,7 +7,7 @@ slug: api_charts_seriespointtype
 ---
 
 # SeriesPointType
-A series point.
+Represents a series point in the Chart.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ string | number | Date
 <td class="table-cell-comment">
 
 
-The point category value. Available only for the Categorical points (Bar, Line, and other).
+Specifies the category value of the point. Available for Categorical points such as Bar and Line series.
 
 
 </td>
@@ -85,7 +85,147 @@ any
 <td class="table-cell-comment">
 
 
-The point `dataItem`.
+Specifies the `dataItem` associated with the point.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### index?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Defines the index of the point in the series. Available for Categorical and Funnel charts.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### marker?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+SeriesPointMarker
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the marker associated with the point, if any. Available only for Line and ScatterLine series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### max?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the maximum value for the series. Available for the Heatmap series points.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### min?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the minimum value for the series. Available for the Heatmap series points.
 
 
 </td>
@@ -120,7 +260,7 @@ any
 <td class="table-cell-comment">
 
 
-The point options.
+Specifies the options for the point.
 
 
 </td>
@@ -155,7 +295,7 @@ number
 <td class="table-cell-comment">
 
 
-The point value represented as a percentage value. Available only for the Donut, Pie, and 100% Stacked chart points.
+Specifies the value of the point as a percentage. Available for Donut, Pie, and 100% Stacked Chart points.
 
 
 </td>
@@ -190,7 +330,7 @@ number
 <td class="table-cell-comment">
 
 
-The sum of point values since the last `"runningTotal"` summary point. Available for the Waterfall series points.
+Defines the sum of point values since the last `"runningTotal"` summary point. Available for the Waterfall series points.
 
 
 </td>
@@ -225,7 +365,7 @@ number
 <td class="table-cell-comment">
 
 
-The sum of all previous series values. Available for the Waterfall series points.
+Specifies the sum of all previous series values. Available for the Waterfall series points.
 
 
 </td>
@@ -260,7 +400,7 @@ any
 <td class="table-cell-comment">
 
 
-The point value.
+Represents the value of the point.
 
 
 </td>
@@ -295,7 +435,7 @@ Element
 <td class="table-cell-comment">
 
 
-The Drawing element used to draw the point.
+Provides the Drawing element used to draw the point.
 
 
 </td>

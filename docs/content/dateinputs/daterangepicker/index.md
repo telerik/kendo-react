@@ -6,7 +6,7 @@ slug: overview_daterangepicker
 position: 1
 ---
 
-# KendoReact DateRangePicker Overview
+# DateRangePicker Overview
 
 The KendoReact DateRangePicker combines the KendoReact DateInput and MultiViewCalendar components and enables the user to enter or pick a date-range value.
 

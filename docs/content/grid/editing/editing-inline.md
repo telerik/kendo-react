@@ -150,6 +150,7 @@ The following example demonstrates how to implement the inline editing.
 
     ```jsx
     const add = (dataItem: Product) => {
+        // Mark the item as saved so the command cell switches to Edit and Remove.
         dataItem.new = false;
         insertItem(dataItem);
         setEdit((edit) => ({ ...edit, [dataItem.ProductID]: false }));
@@ -175,6 +176,7 @@ The following example demonstrates how to implement the inline editing.
         const originalItem = getItems().find((p) => p.ProductID === dataItem.ProductID);
 
         if (originalItem) {
+            // Restore the original item to drop the unsaved edits.
             const newData = data.map((item) => (item.ProductID === originalItem.ProductID ? originalItem : item));
             setData(newData);
             setEdit((edit) => ({ ...edit, [dataItem.ProductID]: false }));

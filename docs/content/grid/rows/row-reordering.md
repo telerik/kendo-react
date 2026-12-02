@@ -49,6 +49,7 @@ const handleRowReorder = (event: GridRowReorderEvent) => {
 };
 
 const calculateIndexToAdd = (dragIndex: number, dropIndex: number, dropPosition: GridReorderDropPosition) => {
+    // Account for the index shift after the dragged item is removed from the array.
     const isDropPosition = dropPosition === 'after';
 
     if (dragIndex > dropIndex) {
@@ -78,7 +79,7 @@ The following example demonstrates an approach that utilizes the [HTML Drag and 
 ## Suggested Links
 
 -   [Multi-row Reordering](slug:multi_row_selection_grid#multi-row-reordering)
--   [Detail Rows Reordering](slug:detailrow_grid#detail-rows-reordering)
+-   [Detail Rows Reordering](slug:detailrow_grid#detail-rows-and-row-reordering)
 -   [API of the HTML Drag and Drop Functionality](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
 -   [API Reference of the Grid]({% slug api_grid_gridprops %})
 -   [API Index of the Grid]({% slug api_grid %})

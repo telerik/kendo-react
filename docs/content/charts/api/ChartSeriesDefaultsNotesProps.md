@@ -34,7 +34,7 @@ Represents the props of the KendoReact ChartSeriesDefaultsNotes component ([see 
 <code>
 
 
-SeriesDefaultsNotesIcon
+[SeriesDefaultsNotesIcon]({% slug api_charts_seriesdefaultsnotesicon %})
 
 
 </code>
@@ -50,7 +50,7 @@ SeriesDefaultsNotesIcon
 <td class="table-cell-comment">
 
 
-The icon of the notes.
+Specifies the icon of the notes.
 
 
 </td>
@@ -69,7 +69,7 @@ The icon of the notes.
 <code>
 
 
-SeriesDefaultsNotesLabel
+[SeriesDefaultsNotesLabel]({% slug api_charts_seriesdefaultsnoteslabel %})
 
 
 </code>
@@ -85,7 +85,7 @@ SeriesDefaultsNotesLabel
 <td class="table-cell-comment">
 
 
-The label of the notes.
+Specifies the label of the notes.
 
 
 </td>
@@ -120,7 +120,7 @@ The label of the notes.
 <td class="table-cell-comment">
 
 
-The line of the notes.
+Specifies the line of the notes.
 
 
 </td>
@@ -139,7 +139,7 @@ The line of the notes.
 <code>
 
 
-(e: [SeriesNoteVisualArgs]({% slug api_charts_seriesnotevisualargs %})) => Element
+(e: [SeriesNoteVisualArgs]({% slug api_charts_seriesnotevisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -155,18 +155,7 @@ The line of the notes.
 <td class="table-cell-comment">
 
 
-A function for creating a custom visual for the notes.
-
-The available argument fields are:
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines the note target rect.
-- `options`&mdash;The note options.
-- `createVisual`&mdash;A function for getting the default visual.
-- `category`&mdash;The category of the note point.
-- `dataItem`&mdash;The `dataItem` of the note point.
-- `value`&mdash;The value of the note point.
-- `sender`&mdash;The Chart instance.
-- `series`&mdash;The series of the note point.
-- `text`&mdash;The note text.
+Specifies a function for creating a custom visual for the notes.
 
 
 </td>

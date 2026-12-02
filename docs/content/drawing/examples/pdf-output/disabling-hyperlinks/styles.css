@@ -1,0 +1,51 @@
+.demo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--kendo-spacing-4);
+    padding: var(--kendo-spacing-12);
+    background-color: var(--kendo-color-surface-alt);
+}
+
+.manifest-card {
+    max-width: 420px;
+    padding: var(--kendo-spacing-5);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-md);
+    background-color: var(--kendo-color-app-surface);
+}
+
+.manifest-tag {
+    display: inline-block;
+    padding: var(--kendo-spacing-1) var(--kendo-spacing-2);
+    margin-bottom: var(--kendo-spacing-2);
+    border-radius: var(--kendo-border-radius-md);
+    background-color: var(--kendo-color-primary-subtle);
+    color: var(--kendo-color-primary-on-subtle);
+    font-size: var(--kendo-font-size);
+    font-weight: 600;
+}
+
+.manifest-title {
+    margin: 0 0 var(--kendo-spacing-3);
+    font-size: var(--kendo-font-size-lg);
+    color: var(--kendo-color-on-app-surface);
+}
+
+.manifest-body {
+    margin: 0 0 var(--kendo-spacing-3);
+    font-size: var(--kendo-font-size);
+    line-height: 1.5;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.manifest-body a {
+    color: var(--kendo-color-primary);
+}
+
+.manifest-note {
+    margin: 0;
+    font-size: var(--kendo-font-size);
+    font-style: italic;
+    color: var(--kendo-color-subtle);
+}

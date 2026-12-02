@@ -27,7 +27,7 @@ To style KendoReact components with Tailwind CSS, first enable the unstyled mode
 
 The following example demonstrates a form built with [KendoReact unstyled components](slug:overview_unstyled) and styled using [Tailwind CSS](https://tailwindcss.com/docs/installation). The full source code is available in [this GitHub repository](https://github.com/telerik/kendo-react/tree/master/examples/kendo-unstyled-tailwind-v4).
 
-<iframe src="https://telerik.github.io/kendo-react/kendo-unstyled-tailwind-v4/"  width="100%" height="880px" style="border: 1px solid rgba(0, 0, 0, 0.12);"></iframe>
+<iframe src="https://telerik.github.io/kendo-react/kendo-unstyled-tailwind-v4/" title="KendoReact Unstyled Mode with Tailwind CSS example" width="100%" height="880px" style="border: 1px solid rgba(0, 0, 0, 0.12);"></iframe>
 
 ## Suggested Links
 

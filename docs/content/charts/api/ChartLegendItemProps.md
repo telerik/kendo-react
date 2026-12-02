@@ -50,7 +50,7 @@ Represents the props of the KendoReact ChartLegendItem component.
 <td class="table-cell-comment">
 
 
-Sets the configuration of the legend items of type `area`.
+Specifies the configuration of the legend items of type `area`.
 By default, all series except line and scatter use this legend type.
 
 
@@ -86,7 +86,7 @@ string
 <td class="table-cell-comment">
 
 
-The cursor style of the legend item.
+Specifies the cursor style of the legend item.
 
 
 </td>
@@ -121,7 +121,7 @@ The cursor style of the legend item.
 <td class="table-cell-comment">
 
 
-The highlight configuration of the legend item.
+Specifies the highlight configuration of the legend item.
 
 
 </td>
@@ -156,7 +156,7 @@ The highlight configuration of the legend item.
 <td class="table-cell-comment">
 
 
-Sets the configuration of the legend items of type `line`.
+Specifies the configuration of the legend items of type `line`.
 This is the default legend item type for all line and scatter series.
 
 
@@ -192,7 +192,7 @@ This is the default legend item type for all line and scatter series.
 <td class="table-cell-comment">
 
 
-The markers configuration of the legend item.
+Specifies the markers configuration of the legend item.
 Defaults to the series options.
 
 
@@ -228,7 +228,7 @@ Defaults to the series options.
 <td class="table-cell-comment">
 
 
-Sets the type of the legend item.
+Specifies the type of the legend item.
 The default value is based on the series type.
 
 
@@ -248,7 +248,7 @@ The default value is based on the series type.
 <code>
 
 
-(e: [LegendItemVisualArgs]({% slug api_charts_legenditemvisualargs %})) => Element
+(e: [LegendItemVisualArgs]({% slug api_charts_legenditemvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -264,13 +264,7 @@ The default value is based on the series type.
 <td class="table-cell-comment">
 
 
-A function for creating a custom visual for the legend items.
-
-The available argument fields are:
-- `options`&mdash;The item options.
-- `createVisual`&mdash;A function for getting the default visual.
-- `series`&mdash;The item series.
-- `pointIndex`&mdash;The index of the point in the series. Available for the Pie, Donut, and Funnel series.
+Specifies a function for creating a custom visual for the legend items.
 
 
 </td>

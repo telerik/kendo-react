@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the pane. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the pane. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the pane. Accepts a valid CSS color string, including he
 <td class="table-cell-comment">
 
 
-The border of the pane.
+Specifies the border of the pane.
 
 
 </td>
@@ -120,7 +120,8 @@ boolean
 <td class="table-cell-comment">
 
 
-Specifies whether the Charts in the pane have to be clipped. By default, all Charts except the Radar and Polar Charts are clipped.
+Specifies whether the Charts in the pane have to be clipped.
+By default, all Charts except the Radar and Polar Charts are clipped.
 
 
 </td>
@@ -155,7 +156,7 @@ number
 <td class="table-cell-comment">
 
 
-The height of the pane in pixels.
+Specifies the height of the pane in pixels.
 
 
 </td>
@@ -190,42 +191,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the pane. A numeric value sets all margins.
-
-
-</td>
-</tr>
-<tr>
-<td class="table-cell-name">
-
-
-#### name?
-
-
-</td>
-<td type class="table-cell-type">
-
-
-<code>
-
-
-string
-
-
-</code>
-
-
-</td>
-<td class="table-cell-default">
-
-
-
-
-</td>
-<td class="table-cell-comment">
-
-
-The unique name of the pane.
+Specifies the margin of the pane. A numeric value sets all margins.
 
 
 </td>
@@ -260,7 +226,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the pane. A numeric value sets all paddings.
+Specifies the padding of the pane. A numeric value sets all paddings.
 
 
 </td>
@@ -279,7 +245,7 @@ The padding of the pane. A numeric value sets all paddings.
 <code>
 
 
-[PaneDefaultsTitle]({% slug api_charts_panedefaultstitle %})
+[PanesTitle]({% slug api_charts_panestitle %})
 
 
 </code>
@@ -295,7 +261,8 @@ The padding of the pane. A numeric value sets all paddings.
 <td class="table-cell-comment">
 
 
-The title configuration of the pane. To display the title, set the [`panes.title.text`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartpanetitleprops#toc-text) option.
+Specifies the title configuration of the pane.
+To display the title, set the [`panes.title.text`]({% slug api_charts_panes_title %}#text) option.
 
 
 </td>

@@ -50,14 +50,11 @@ Represents the props of the KendoReact ChartSubtitle component ([see example](ht
 <td class="table-cell-comment">
 
 
-The alignment of the subtitle.
+Specifies the alignment of the subtitle.
 
 By default, the subtitle has the same alignment as the title.
 
-The available options are:
-- `"center"`&mdash;The text is aligned to the middle.
-- `"left"`&mdash;The text is aligned to the left.
-- `"right"`&mdash;The text is aligned to the right.
+Use `center` for middle alignment, `left` for left alignment, and `right` for right alignment.
 
 
 </td>
@@ -92,7 +89,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the subtitle. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the subtitle. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -127,7 +124,7 @@ The background color of the subtitle. Accepts a valid CSS color string, includin
 <td class="table-cell-comment">
 
 
-The border of the subtitle.
+Specifies the border of the subtitle.
 
 
 </td>
@@ -162,7 +159,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the subtitle. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the subtitle. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -197,7 +194,7 @@ string
 <td class="table-cell-comment">
 
 
-The font of the subtitle.
+Specifies the font of the subtitle.
 
 
 </td>
@@ -232,7 +229,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the subtitle. A numeric value sets all margins.
+Specifies the margin of the subtitle. A numeric value sets all margins.
 
 
 </td>
@@ -267,7 +264,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the subtitle. A numeric value sets all margins.
+Specifies the padding of the subtitle. A numeric value sets all paddings.
 
 
 </td>
@@ -302,13 +299,11 @@ The padding of the subtitle. A numeric value sets all margins.
 <td class="table-cell-comment">
 
 
-The position of the subtitle.
+Specifies the position of the subtitle.
 
 By default, the subtitle is placed in the same position as the title.
 
-The available options are:
-- `"bottom"`&mdash;The title is positioned on the bottom.
-- `"top"`&mdash;The title is positioned on the top.
+Use `bottom` to place the subtitle at the bottom or `top` to place it at the top.
 
 
 </td>
@@ -343,9 +338,9 @@ string
 <td class="table-cell-comment">
 
 
-The text of the chart subtitle. You can also set the text directly for a title with default options.
+Specifies the text of the chart subtitle. You can also set the text directly for a title with default options.
 
-You can split the text into multiple lines by using the line feed characters ("\n").
+Use line feed characters ("\n") to split the text into multiple lines.
 
 
 </td>
@@ -380,7 +375,7 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the subtitle. By default, the subtitle is displayed.
+Determines whether the Chart displays the subtitle. By default, the subtitle is displayed.
 
 
 </td>

@@ -70,7 +70,7 @@ The `TreeList` implements the keyboard navigation specification for a `TreeList 
 
 
 
-{% meta height:680 %}
+{% meta height:560 %}
 {% embed_file keyboard-navigation/func/app.tsx preview %}
 {% embed_file keyboard-navigation/func/main.tsx %}
 {% endmeta %}

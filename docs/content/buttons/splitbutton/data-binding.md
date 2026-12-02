@@ -1,46 +1,41 @@
 ---
 title: Data Binding
-description: 'Bind the KendoReact SplitButton to data in React projects.'
-components: ["splitbutton"]
+description: 'Bind the KendoReact SplitButton to arrays of strings or objects, or declare child items, and set the popup item text and icons.'
+components: ['splitbutton']
 slug: binding_splitbutton
-position: 5
+position: 2
 ---
 
-# Data Binding
+# SplitButton Data Binding
 
-The SplitButton enables you to bind it to [array of strings](#toc-arrays-of-strings), [an array of objects](#toc-arrays-of-objects), or [`SplitButtonItem` child components](#toc-child-components).
+The SplitButton enables you to bind its popup to an array of strings or an array of objects through the [`items`](slug:api_buttons_splitbuttonprops#toc-items) prop. Alternatively, you can populate the popup with [`SplitButtonItem`](slug:api_buttons_splitbuttonitemprops) child components.
 
-## Arrays of Strings
+## Arrays of Primitive Data
 
 The following example demonstrates how to bind the SplitButton to an array of strings.
 
-{% meta height:170 %}
-{% embed_file splitbutton/data-binding/strings/func/app.tsx preview %}
-{% embed_file splitbutton/data-binding/strings/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/splitbutton/data-binding/strings/func/" height="170"></demo>
 
-## Arrays of Objects
+## Arrays of Complex Data
 
-When the SplitButton is bound to an array of objects, the component extracts the text value from the data items and, in this way, sets the text of the items in the popup. If the text field in the data objects is named `text`, the component gets its value automatically. However, if the name of the property in the data source is different&mdash;for example, `actionText`&mdash;you have to set it to the [`textField`]({% slug api_buttons_splitbuttonprops %}#toc-textfield) property of the SplitButton.
+For object data, the SplitButton displays the `text` field of each item by default.  To use another field, set [`textField`](slug:api_buttons_splitbuttonprops#toc-textfield) to the name of the field. The configured `textField` takes precedence over `text`.
 
-For a list of all fields the items model uses, refer to the article on the [`ButtonItem`]({% slug api_buttons_buttonitem %}) configuration.
+Data items can also set `disabled`, `icon`, `svgIcon`, `iconClass`, `imageUrl`, and `render`. For the complete list of item fields, see [`ButtonItem`](slug:api_buttons_buttonitem).
 
-{% meta height:210 %}
-{% embed_file splitbutton/data-binding/objects/func/app.tsx preview %}
-{% embed_file splitbutton/data-binding/objects/func/main.tsx %}
-{% endmeta %}
+> To customize the popup item content, see [Item Templates](slug:customization_splitbutton#item-templates).
+
+The following example demonstrates how to bind the SplitButton to an array of objects with custom `textField`.
+
+<demo metaUrl="buttons/splitbutton/data-binding/objects/func/" height="210"></demo>
 
 ## Child Components
 
-The following example demonstrates how to use [`SplitButtonItem`]({% slug api_buttons_splitbuttonitemprops %}) child components to populate the popup items.
+The following example demonstrates how to use `SplitButtonItem` child components to populate the popup items instead of an `items` array.
 
-{% meta height:210 %}
-{% embed_file splitbutton/data-binding/child/func/app.tsx preview %}
-{% embed_file splitbutton/data-binding/child/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/splitbutton/data-binding/child/func/" height="210"></demo>
 
 ## Suggested Links
 
--   [API Reference of the SplitButton]({% slug api_buttons_splitbuttonprops %})
--   [API Reference of the SplitButtonItem]({% slug api_buttons_splitbuttonitemprops %})
--   [API Reference of the ButtonItem Model]({% slug api_buttons_buttonitem %})
+-   [API Reference of the SplitButton](slug:api_buttons_splitbuttonprops)
+-   [API Reference of the SplitButtonItem](slug:api_buttons_splitbuttonitemprops)
+-   [API Reference of the ButtonItem Model](slug:api_buttons_buttonitem)

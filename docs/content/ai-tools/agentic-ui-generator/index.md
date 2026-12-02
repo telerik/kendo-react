@@ -4,8 +4,6 @@ page_title: KendoReact AI Tools Overview
 description: Discover the KendoReact MCP server tools and learn how the Agentic UI Generator helps you build production-ready UIs faster.
 slug: ai_tools_overview
 position: 0
-tag: updated
-release_tag: Q3 2026
 ---
 
 # KendoReact AI Tools Overview
@@ -120,7 +118,7 @@ It is useful for toolbars, navigation menus, cards, and any new section where ic
 Use the Accessibility Assistant to apply WCAG 2.2 Level AA guidance during implementation, not after it. It helps with ARIA usage, keyboard navigation, semantic markup, and color contrast validation for text and UI controls.
 It is especially useful for interactive templates, complex component flows, and final semantic checks before release.
 
-<img alt="Icon Assistant" src="../images/accessibility-assistant.png" style="width: 50%"/>
+<img alt="Accessibility Assistant" src="../images/accessibility-assistant.png" style="width: 50%"/>
 
 ### Upgrade Assistant
 
@@ -159,10 +157,10 @@ The KendoReact MCP server and its tools are offered as a single experience throu
 <tr>
 <td><strong>Subscription License</strong>
 </td>
-<td><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M20.285 2l-11.285 11.567-5.286-5.011-3.714 3.716 9 8.728 15-15.285z" stroke="white" stroke-width="2"/></svg></td>
+<td><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M20.285 2l-11.285 11.567-5.286-5.011-3.714 3.716 9 8.728 15-15.285z" stroke="white" stroke-width="2"/></svg></td>
 </tr><tr>
 <td><strong>Trial License</strong></td>
-<td><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M20.285 2l-11.285 11.567-5.286-5.011-3.714 3.716 9 8.728 15-15.285z" stroke="white" stroke-width="2"/></svg></td>
+<td><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M20.285 2l-11.285 11.567-5.286-5.011-3.714 3.716 9 8.728 15-15.285z" stroke="white" stroke-width="2"/></svg></td>
 </tr>
 <tr>
 <td><strong>Perpetual License</strong></td>
@@ -172,7 +170,7 @@ The KendoReact MCP server and its tools are offered as a single experience throu
 </tbody>
 </table>
 
-<p style="font-size: 18px; font-style: italic; color: #666; margin-top: 12px; line-height: 1.5;">
+<p style="font-size: 18px; font-style: italic; margin-top: 12px; line-height: 1.5;">
 <em>
 *  All AI tools are available with a <a href="https://www.telerik.com/mcp-servers-react/thank-you">30-day AI Tools trial</a> or <a href="https://www.telerik.com/try/kendo-react-ui">a KendoReact trial</a>.
 </em> <br/>

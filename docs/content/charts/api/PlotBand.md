@@ -7,7 +7,9 @@ slug: api_charts_plotband
 ---
 
 # PlotBand
-A plot band ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/plot-bands)).
+A plot band.
+
+See the [Plot Bands example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/plot-bands).
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +52,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the plot band.
+Specifies the color of the plot band.
 
 
 </td>
@@ -85,7 +87,7 @@ number | Date
 <td class="table-cell-comment">
 
 
-The start position of the plot band in axis units.
+Specifies the start position of the plot band in axis units.
 
 
 </td>
@@ -120,7 +122,7 @@ The start position of the plot band in axis units.
 <td class="table-cell-comment">
 
 
-The label configuration of the plot band.
+Specifies the label configuration of the plot band.
 
 To display a label, set the text option.
 
@@ -159,7 +161,7 @@ number
 <td class="table-cell-comment">
 
 
-The opacity of the plot band.
+Specifies the opacity of the plot band.
 
 
 </td>
@@ -194,7 +196,7 @@ number | Date
 <td class="table-cell-comment">
 
 
-The end position of the plot band in axis units.
+Specifies the end position of the plot band in axis units.
 
 
 </td>

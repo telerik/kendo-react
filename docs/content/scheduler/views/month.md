@@ -1,8 +1,10 @@
 ---
 title: Month
 description: 'Display events in the KendoReact Scheduler Month view.'
-components: ["scheduler"]
+components: ['scheduler']
 slug: month_view_scheduler
+tag: updated
+release_tag: Q4 2026
 ---
 
 # Month View
@@ -13,21 +15,32 @@ The **Month** view displays a high-level schedule overview organized by weeks.
 
 The following example demonstrates how to set common properties of the **Month** view of the Scheduler. For the full list of configuration options, refer to the API reference of the [`MonthView`]({% slug api_scheduler_monthviewprops %}) properties.
 
-{% meta height:780 %}
-{% embed_file views/month/configuration/func/app.tsx preview %}
-{% embed_file views/month/configuration/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="scheduler/views/month/configuration/func/" height="750"></demo>
+
+## Viewing Hidden Events
+
+Set [`itemsPerSlot`](slug:api_scheduler_monthviewprops#itemsPerSlot) to limit visible events per day. The **more** button opens a popover with the remaining events.
+
+With editing enabled, double-click an event in the popover to open its editor. Select the date header to open the **Day** view, if available.
+
+The following configuration shows two events per day and includes the **Day** view.
+
+```tsx
+import { Scheduler, MonthView, DayView } from '@progress/kendo-react-scheduler';
+
+<Scheduler data={data} defaultView="month">
+    <MonthView itemsPerSlot={2} />
+    <DayView />
+</Scheduler>;
+```
 
 ## Grouping by Resource
 
 You can configure the **Month** view to display events that are grouped by a resource.
 
-The following example demonstrates how to group events by multiple resources in both horizontal and vertical orientations.
+The following example demonstrates creating events through quick create or the full editor, as well as editing and deleting them with local data.
 
-{% meta height:800 %}
-{% embed_file views/month/grouping/func/app.tsx preview %}
-{% embed_file views/month/grouping/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="scheduler/views/month/grouping/func/" height="900"></demo>
 
 ## Setting the First Weekday
 

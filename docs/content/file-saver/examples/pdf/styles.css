@@ -1,0 +1,62 @@
+.demo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.demo-container .info-banner {
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background-color: var(--kendo-color-info-subtle);
+    color: var(--kendo-color-info-on-subtle);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: 0.875rem;
+}
+
+.demo-container .invoice-preview {
+    width: 100%;
+    max-width: 320px;
+    padding: 1rem;
+    background-color: var(--kendo-color-surface-alt);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: 0.875rem;
+}
+
+.demo-container .invoice-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.demo-container .invoice-customer {
+    margin: 0.5rem 0 0.75rem;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.demo-container .invoice-items {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.demo-container .invoice-items td {
+    padding: 0.25rem 0;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.demo-container .invoice-items td:last-child {
+    text-align: right;
+}
+
+.demo-container .invoice-total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--kendo-color-border);
+    font-weight: 600;
+    color: var(--kendo-color-on-app-surface);
+}

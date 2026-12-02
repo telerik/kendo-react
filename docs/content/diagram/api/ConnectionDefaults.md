@@ -35,7 +35,7 @@ These settings apply to connections unless overridden by individual connection o
 <code>
 
 
-AccessibilityOptions
+[AccessibilityOptions]({% slug api_diagram_accessibilityoptions %})
 
 
 </code>

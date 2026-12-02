@@ -7,8 +7,13 @@ slug: api_charts_notelabelposition
 ---
 
 # NoteLabelPosition
-The position of a note label.
+Specifies the position of a note label.
 
+The possible values are:
+- `"inside"`&mdash;Positions the note label inside the axis.
+- `"outside"`&mdash;Positions the note label outside the axis.
+
+Basic usage of the `position` option in the Chart value axis notes label configuration.
 ```jsx
 import {
  Chart,

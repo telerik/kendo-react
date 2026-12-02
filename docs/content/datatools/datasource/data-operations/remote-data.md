@@ -51,6 +51,10 @@ const result = useRemoteDataSource({
 });
 ```
 
+For object-form `create`, `update`, and `delete` transports, the data item is sent in the JSON request body, not in the URL query string by default. Values supplied through `transport.create.data`, `transport.update.data`, or `transport.delete.data` are merged into the body and, by default, added to the query string. A `parameterMap` callback receives the request data and can explicitly return the query parameters instead; avoid returning sensitive fields from this callback.
+
+Earlier versions also added every field of the data item to the query string by default. If you cannot upgrade yet, set `parameterMap: () => ({})` on each affected object-form transport to keep record fields out of the URL.
+
 ### Dynamic URL Configuration
 
 You can dynamically generate URLs based on the data item for update and delete operations:
@@ -66,6 +70,43 @@ const result = useRemoteDataSource({
         delete: {
             url: (dataItem) => `https://api.example.com/products/${dataItem.id}`,
             method: 'DELETE'
+        }
+    }
+});
+```
+
+### Custom Requests and Headers
+
+The object form of the `transport` configuration sends only the `Content-Type` header, and it does not provide an option for other request headers. To send custom headers, such as an `Authorization` header, set the `read`, `create`, `update`, or `delete` operation to a function and make the request yourself.
+
+The following example demonstrates how to send a bearer token with the read and update requests. The `read` function receives the current `filter`, `skip`, `take`, `sort`, and `group` state when the corresponding server-side operations are enabled, and it must return a promise that resolves to the array of data items.
+
+```jsx
+const result = useRemoteDataSource({
+    transport: {
+        read: async () => {
+            const response = await fetch('https://api.example.com/products', {
+                headers: { Authorization: `Bearer ${token}` }
+            });
+
+            return response.json();
+        },
+        update: async ({ data }) => {
+            const response = await fetch(`https://api.example.com/products/${data.ProductID}`, {
+                method: 'PUT',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Authorization: `Bearer ${token}`
+                },
+                body: JSON.stringify(data)
+            });
+
+            return response.json();
+        }
+    },
+    schema: {
+        model: {
+            id: 'ProductID'
         }
     }
 });

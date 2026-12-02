@@ -50,7 +50,8 @@ Represents the props of the KendoReact ChartNavigatorCategoryAxis component.
 <td class="table-cell-comment">
 
 
-The time-interval steps when `baseUnit` is set either to `"fit"` or `"auto"`. The axis will try to divide the active period into the smallest possible units that yield `maxDateGroups` or less discrete intervals.
+Sets the time-interval steps when [`baseUnit`](#baseunit) is set to `"fit"` or `"auto"`.
+The axis tries to divide the active period into the smallest possible units that yield [`maxDateGroups`](#maxdategroups) or less discrete intervals.
 
 
 </td>
@@ -85,7 +86,8 @@ any
 <td class="table-cell-comment">
 
 
-The category index or the date (for date category axis) at which the first value axis crosses this axis. The category indices or the date (for date category axis) at which the value axes cross the category axis (when set as an array). To denote the far end of the axis, set an index greater than or equal to the number of categories.
+Sets the category index or date at which the first value axis crosses this axis.
+Use an array to set the category indices or dates at which the value axes cross the category axis. To denote the far end of the axis, set an index greater than or equal to the number of categories.
 
 
 </td>
@@ -120,7 +122,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the axis.
+Sets the background color of the axis.
 
 
 </td>
@@ -155,22 +157,10 @@ The background color of the axis.
 <td class="table-cell-comment">
 
 
-The base time interval for the date axis ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#toc-selecting-time-intervals)). The default base unit is automatically determined by the minimum difference between subsequent categories.
-
-The supported values are:
-- `"fit"`
-- `"milliseconds"`
-- `"seconds"`
-- `"minutes"`
-- `"hours"`
-- `"days"`
-- `"weeks"`
-- `"months"`
-- `"years"`
-
-Setting `baseUnit` to `"fit"` sets such a base unit and [`categoryAxis.baseUnitStep`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-baseunitstep) that the total number of categories does not exceed [`categoryAxis.maxDateGroups`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-maxdategroups).
-
-Series data is aggregated for the specified base unit by using the [`series.aggregate`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-aggregate) function.
+Sets the base time interval for the date axis.
+The default base unit is automatically determined by the minimum difference between subsequent categories.
+Use `"fit"` to set a base unit and [`baseUnitStep`](#baseunitstep) so the total number of categories does not exceed [`maxDateGroups`](#maxdategroups).
+Series data is aggregated for the specified base unit by using the [`series.aggregate`]({% slug api_charts_series %}#aggregate) function.
 
 
 </td>
@@ -205,7 +195,8 @@ number | "auto"
 <td class="table-cell-comment">
 
 
-The step (interval) between the categories in base units ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#toc-selecting-time-intervals)). Setting it to `"auto"` sets the step to such a value that the total number of categories does not exceed [`categoryAxis.maxDateGroups`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-maxdategroups). The option is ignored if [`categoryAxis.baseUnit`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-baseunit) is set to `"fit"`.
+Sets the step (interval) between categories in base units.
+Use `"auto"` to set the step so the total number of categories does not exceed [`maxDateGroups`](#maxdategroups). This option is ignored if [`baseUnit`](#baseunit) is set to `"fit"`.
 
 
 </td>
@@ -240,7 +231,8 @@ any[]
 <td class="table-cell-comment">
 
 
-The category names. The Chart creates a category for every item of the array.
+Sets the category names.
+The Chart creates a category for every item of the array.
 
 
 </td>
@@ -275,7 +267,8 @@ string
 <td class="table-cell-comment">
 
 
-The color to apply to all axis elements. Accepts a valid CSS color string, including hex and rgb. Can be overridden by [`categoryAxis.labels.color`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxislabelsprops#toc-color) and [`categoryAxis.line.color`](https://www.telerik.com/kendo-react-ui/components/charts/api/axisline#toc-color).
+Sets the color to apply to all axis elements.
+Accepts a valid CSS color string, including HEX and RGB and can be overridden by [`labels.color`](#labels) and [`line.color`](#line).
 
 
 </td>
@@ -294,7 +287,7 @@ The color to apply to all axis elements. Accepts a valid CSS color string, inclu
 <code>
 
 
-CategoryAxisCrosshair
+[CategoryAxisCrosshair]({% slug api_charts_categoryaxiscrosshair %})
 
 
 </code>
@@ -310,7 +303,43 @@ CategoryAxisCrosshair
 <td class="table-cell-comment">
 
 
-The configuration options of the crosshair. The crosshair is displayed when the [`categoryAxis.crosshair.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxiscrosshairprops#toc-visible) option is set to `true`.
+Configures the crosshair options.
+The crosshair is displayed when the [`categoryAxis.crosshair.visible`]({% slug api_charts_categoryaxiscrosshair %}#visible) option is set to `true`.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### highlight?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+CategoryAxisHighlight
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Configures the highlight options of the category axis.
 
 
 </td>
@@ -345,7 +374,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart positions categories and series points on major ticks. This removes the empty space before and after the series. The default value is `false` except for `"area"`, `"verticalArea"`, `"rangeArea"`, and `"verticalRangeArea"`. The option is ignored if the [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) option is set to `"bar"`, `"column"`, `"boxPlot"`, `"ohlc"`, `"candlestick"`, or `"waterfall"`.
+Determines if the Chart positions categories and series points on major ticks.
+This removes the empty space before and after the series. The default value is `false` except for `"area"`, `"verticalArea"`, `"rangeArea"`, and `"verticalRangeArea"`. This option is ignored if series `type` is set to `"bar"`, `"column"`, `"boxPlot"`, `"ohlc"`, `"candlestick"`, or `"waterfall"`.
 
 
 </td>
@@ -364,7 +394,7 @@ If set to `true`, the Chart positions categories and series points on major tick
 <code>
 
 
-CategoryAxisLabels
+[CategoryAxisLabels]({% slug api_charts_categoryaxislabels %})
 
 
 </code>
@@ -380,7 +410,7 @@ CategoryAxisLabels
 <td class="table-cell-comment">
 
 
-The configuration of the axis labels.
+Configures the axis labels.
 
 
 </td>
@@ -415,7 +445,8 @@ The configuration of the axis labels.
 <td class="table-cell-comment">
 
 
-The configuration of the axis lines. Also affects the major and minor ticks, but not the grid lines.
+Configures the axis lines.
+Also affects the major and minor ticks, but not the grid lines.
 
 
 </td>
@@ -450,7 +481,8 @@ The configuration of the axis lines. Also affects the major and minor ticks, but
 <td class="table-cell-comment">
 
 
-The configuration of the major grid lines. These are the lines that are an extension of the major ticks through the body of the Chart.
+Configures the major grid lines.
+These are the lines that are an extension of the major ticks through the body of the Chart.
 
 
 </td>
@@ -485,7 +517,7 @@ The configuration of the major grid lines. These are the lines that are an exten
 <td class="table-cell-comment">
 
 
-The configuration of the category axis major ticks.
+Configures the category axis major ticks.
 
 
 </td>
@@ -520,7 +552,8 @@ any
 <td class="table-cell-comment">
 
 
-The last date displayed on a date category axis or the index of the last category displayed on a category axis ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/styling#toc-limiting-the-displayed-range)). By default, the max value is the same as the last category. This is often used in combination with the [`categoryAxis.min`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-min) and [`categoryAxis.roundToBaseUnit`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-roundtobaseunit) options to set up a fixed date range.
+Sets the last date displayed on a date category axis or the index of the last category displayed on a category axis.
+By default, the max value is the same as the last category. This is often used in combination with [`min`](#min) and [`roundToBaseUnit`](#roundtobaseunit) to set up a fixed date range.
 
 
 </td>
@@ -555,7 +588,7 @@ number
 <td class="table-cell-comment">
 
 
-The maximum number of groups (categories) to display when [`categoryAxis.baseUnit`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-baseunit) is set to `"fit"` or [`categoryAxis.baseUnitStep`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-baseunitstep) is set to `"auto"`([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#toc-selecting-time-intervals)).
+Sets the maximum number of groups (categories) to display when [`baseUnit`](#baseunit) is set to `"fit"` or [`baseUnitStep`](#baseunitstep) is set to `"auto"`.
 
 
 </td>
@@ -590,7 +623,8 @@ number
 <td class="table-cell-comment">
 
 
-The maximum number of ticks and labels to display. Applicabable for date category axis ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#toc-limiting-the-number-of-labels)).
+Sets the maximum number of ticks and labels to display.
+Applicable for date category axis.
 
 
 </td>
@@ -625,7 +659,8 @@ any
 <td class="table-cell-comment">
 
 
-The first date which is displayed on a date category axis or the index of the first category which is displayed on a category axis ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/styling#toc-limiting-the-displayed-range)). By default, the min value is the same as the first category. This is often used in combination with the [`categoryAxis.max`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-max) and [`categoryAxis.roundToBaseUnit`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops#toc-roundtobaseunit) options to set up a fixed date range.
+Sets the first date displayed on a date category axis or the index of the first category displayed on a category axis.
+By default, the min value is the same as the first category. This is often used in combination with [`max`](#max) and [`roundToBaseUnit`](#roundtobaseunit) to set up a fixed date range.
 
 
 </td>
@@ -660,7 +695,8 @@ The first date which is displayed on a date category axis or the index of the fi
 <td class="table-cell-comment">
 
 
-The configuration of the minor grid lines. These are the lines that are an extension of the minor ticks through the body of the Chart.
+Configures the minor grid lines.
+These are the lines that are an extension of the minor ticks through the body of the Chart.
 
 
 </td>
@@ -695,7 +731,7 @@ The configuration of the minor grid lines. These are the lines that are an exten
 <td class="table-cell-comment">
 
 
-The configuration of the category axis minor ticks.
+Configures the category axis minor ticks.
 
 
 </td>
@@ -730,7 +766,8 @@ string
 <td class="table-cell-comment">
 
 
-The unique axis name. Used to associate a series with a category axis, which utilizes the [`series.categoryAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-categoryaxis) option.
+Sets the unique category axis name.
+To associate a series with a category axis, set the [`series.categoryAxis`]({% slug api_charts_seriesitem %}#categoryaxis) option to the name of the axis.
 
 
 </td>
@@ -749,7 +786,7 @@ The unique axis name. Used to associate a series with a category axis, which uti
 <code>
 
 
-CategoryAxisNotes
+[CategoryAxisNotes]({% slug api_charts_categoryaxisnotes %})
 
 
 </code>
@@ -765,7 +802,7 @@ CategoryAxisNotes
 <td class="table-cell-comment">
 
 
-The configuration of the category axis notes.
+Configures the category axis notes.
 
 
 </td>
@@ -800,7 +837,8 @@ string
 <td class="table-cell-comment">
 
 
-The name of the pane in which the category axis has to be rendered. If not set, the axis will be rendered in the first (default) pane.
+Sets the name of the pane in which the category axis has to be rendered.
+If not set, the axis will be rendered in the first (default) pane.
 
 
 </td>
@@ -835,7 +873,7 @@ The name of the pane in which the category axis has to be rendered. If not set, 
 <td class="table-cell-comment">
 
 
-The plot bands of the category axis.
+Sets the plot bands of the category axis.
 
 
 </td>
@@ -870,7 +908,7 @@ The plot bands of the category axis.
 <td class="table-cell-comment">
 
 
-The configuration of the date axis date range labels.
+Configures the date axis date range labels.
 
 
 </td>
@@ -905,7 +943,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the category axis direction is reversed. By default, categories are listed from left to right and from bottom to top.
+Determines if the category axis direction is reversed.
+By default, categories are listed from left to right and from bottom to top.
 
 
 </td>
@@ -940,7 +979,7 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart rounds the first and last date to the nearest base unit.
+Determines if the Chart rounds the first and last date to the nearest base unit.
 
 
 </td>
@@ -959,7 +998,7 @@ If set to `true`, the Chart rounds the first and last date to the nearest base u
 <code>
 
 
-CategoryAxisSelect
+[CategoryAxisSelect]({% slug api_charts_categoryaxisselect %})
 
 
 </code>
@@ -975,7 +1014,8 @@ CategoryAxisSelect
 <td class="table-cell-comment">
 
 
-The selected axis range ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/selection)). If set, the axis selection is enabled. The range is index-based, starting from zero. Categories with indexes in the range (`select.from`, `select.to`) will be selected. That is, the last category in the range will not be included in the selection. If the categories are dates, the range has to be also specified with date values. Selection is only supported if the axis is horizontal.v
+Configures the selected axis range.
+Setting this option enables axis selection and the range is index-based, starting from zero. Categories with indexes in the range (`select.from`, `select.to`) will be selected, but the last category in the range will not be included in the selection. If the categories are dates, specify the range with date values. Selection is only supported if the axis is horizontal.
 
 
 </td>
@@ -1010,7 +1050,8 @@ number
 <td class="table-cell-comment">
 
 
-The angle (degrees) of the first category on the axis. Angles increase clockwise with zero to the left. Negative values are acceptable.
+Sets the angle (degrees) of the first category on the axis.
+Angles increase clockwise with zero to the left and negative values are acceptable.
 
 
 </td>
@@ -1029,7 +1070,7 @@ The angle (degrees) of the first category on the axis. Angles increase clockwise
 <code>
 
 
-CategoryAxisTitle
+[CategoryAxisTitle]({% slug api_charts_categoryaxistitle %})
 
 
 </code>
@@ -1045,7 +1086,8 @@ CategoryAxisTitle
 <td class="table-cell-comment">
 
 
-The title configuration of the category axis. To display the title, set the [`categoryAxis.title.text`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxistitleprops#toc-text) option.
+Configures the title of the category axis.
+To display the title, set the [`categoryAxis.title.text`]({% slug api_charts_categoryaxistitle %}#text) option.
 
 
 </td>
@@ -1080,11 +1122,8 @@ The title configuration of the category axis. To display the title, set the [`ca
 <td class="table-cell-comment">
 
 
-The category axis type.
-
-The supported values are:
-- `"category"`&mdash;Discrete category axis.
-- `"date"`&mdash;Specialized axis for displaying chronological data.
+Sets the category axis type.
+Use `"category"` for a discrete category axis or `"date"` for a specialized axis for displaying chronological data.
 
 
 </td>
@@ -1119,7 +1158,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the category axis. By default, the category axis is visible.
+Determines if the Chart displays the category axis.
+By default, the category axis is visible.
 
 
 </td>
@@ -1154,7 +1194,7 @@ If set to `true`, the Chart displays the category axis. By default, the category
 <td class="table-cell-comment">
 
 
-The week start day when the `baseUnit` is set to `"weeks"`.
+Sets the week start day when the `baseUnit` is set to `"weeks"`.
 
 
 </td>

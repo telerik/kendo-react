@@ -50,18 +50,24 @@ any
 <td class="table-cell-comment">
 
 
-The aggregate function for the date series ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#toc-aggregating-data)). The function is used when a category (year, month, or other) contains two or more points. The Chart displays the return value of the function instead of the individual points.
+Specifies the aggregate function for the date series.
+Apply this function when a category (year, month, or other) contains two or more points.
+The Chart displays the return value of the function instead of the individual points.
+This option is supported for Categorical Chart axis only.
 
-The supported values are:
-- `"avg"`&mdash;The average of all values for the date period.
-- `"count"`&mdash;The number of values for the date period.
-- `"max"`&mdash;The highest value for the date period.
-- `"min"`&mdash;The lowest value for the date period.
-- `"sum"`&mdash;The sum of all values for the date period. Defaults to `0` if no data points are defined.
-- `"sumOrNull"`&mdash;The sum of all values for the date period. Defaults to `null` if no data points are defined.
-- `"first"`&mdash;The first value.
-- function (values, series, dataItems, category)&mdash;A user-defined aggregate function. Returns a single value or a data item.
-- object (compound aggregate)&mdash;Applicable to the Candlestick, Box Plot, and OHLC series. Specifies the aggregate for each data item field.
+Aggregate functions support the following values:
+- `"avg"`&mdash;Calculates the average of all values for the date period.
+- `"count"`&mdash;Counts the number of values for the date period.
+- `"max"`&mdash;Finds the highest value for the date period.
+- `"min"`&mdash;Finds the lowest value for the date period.
+- `"sum"`&mdash;Sums all values for the date period. Uses `0` when no data points are defined.
+- `"sumOrNull"`&mdash;Sums all values for the date period. Uses `null` when no data points are
+defined.
+- `"first"`&mdash;Uses the first value.
+- function (values, series, dataItems, category)&mdash;A user-defined aggregate function that returns a single
+value or a data item.
+- object (compound aggregate)&mdash;Applies to the Candlestick, Box Plot, and OHLC series.
+Sets the aggregate for each data item field.
 
 
 </td>
@@ -96,7 +102,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to true, the Chart automatically scales down to fit the content area. Applicable for the Pie and Donut series.
+Determines whether the Chart automatically scales down to fit the content area.
+Applicable for the Pie and Donut series.
 
 
 </td>
@@ -131,7 +138,9 @@ string
 <td class="table-cell-comment">
 
 
-The name of the value axis. The axis option is supported for Scatter plots. For more information on Scatter plots, refer to [`xAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops) and [`yAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartyaxisitemprops).
+Specifies the name of the value axis.
+This option is supported for Scatter plots. For more information on Scatter plots, refer to
+[`xAxis`]({% slug api_charts_xaxis %}) and [`yAxis`]({% slug api_charts_yaxis %}).
 
 
 </td>
@@ -166,7 +175,9 @@ The name of the value axis. The axis option is supported for Scatter plots. For 
 <td class="table-cell-comment">
 
 
-The border of the Chart series. The border option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"donut"`, `"pie"`, `"bubble"`, `"boxPlot"`, `"candlestick"`, or `"ohlc"`.
+Specifies the border of the Chart series.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to
+`"bar"`, `"column"`, `"donut"`, `"pie"`, `"bubble"`, `"boxPlot"`, `"candlestick"`, or `"ohlc"`.
 
 
 </td>
@@ -201,7 +212,8 @@ string
 <td class="table-cell-comment">
 
 
-The name of the category axis that will be used for the series. If no [`categoryAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitemprops) is specified, the first axis is used.
+Specifies the name of the category axis that the series uses.
+If you do not specify a [`categoryAxis`]({% slug api_charts_categoryaxis %}), the Chart uses the first axis.
 
 
 </td>
@@ -236,7 +248,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the category name or date. If the category is a date, the points are rendered in chronological order.
+Specifies the data item field which contains the category name or date.
+When the category is a date, renders the points in chronological order.
 
 
 </td>
@@ -271,7 +284,8 @@ string
 <td class="table-cell-comment">
 
 
-The data field that contains the `close` value. The `closeField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"candlestick"` or `"ohlc"`.
+Specifies the data field that contains the `close` value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"candlestick"` or `"ohlc"`.
 
 
 </td>
@@ -306,11 +320,9 @@ any
 <td class="table-cell-comment">
 
 
-The series base color.
+Specifies the series base color.
 
-The supported values are:
-- CSS color string, including hex and rgb.
-- function (point)&mdash;A user-defined function that is evaluated for each point. Returning `undefined` assumes the default series color.
+Accepts CSS color string (including HEX and RGB) and function (point). The function, which is user-defined and evaluated for each point, assumes the default series color when it returns `undefined`.
 
 
 </td>
@@ -345,7 +357,10 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series color. The `colorField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"rangeBar"`, `"rangeColumn"`, `"bubble"`, `"donut"`, `"pie"`, `"candlestick"`, `"ohlc"`, or `"waterfall"`.
+Specifies the data item field which contains the series color.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type)
+is set to `"bar"`, `"column"`, `"rangeBar"`, `"rangeColumn"`, `"bubble"`, `"donut"`, `"pie"`, `"candlestick"`,
+`"ohlc"`, or `"waterfall"`.
 
 
 </td>
@@ -380,7 +395,9 @@ The data item field which contains the series color. The `colorField` option is 
 <td class="table-cell-comment">
 
 
-The label connectors options. The connectors option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"donut"` or `"pie"` and [`series.labels.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartserieslabelsprops#toc-visible) is set to `true`.
+Specifies the label connectors options.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"donut"` or `"pie"` and
+[`series.labels.visible`]({% slug api_charts_serieslabels %}#visible) is set to `true`.
 
 
 </td>
@@ -415,7 +432,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the current value. The `currentField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bullet"` or `"verticalBullet"`.
+Specifies the data item field which contains the current value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bullet"` or `"verticalBullet"`.
 
 
 </td>
@@ -450,16 +468,8 @@ The data item field which contains the current value. The `currentField` option 
 <td class="table-cell-comment">
 
 
-The dash type of line Chart. The `dashType` option is considered only if the [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) option is set to `"line"`.
-
-The following dash types are supported:
-- `"dash"`&mdash;A line consisting of dashes.
-- `"dashDot"`&mdash;A line consisting of a repeating pattern of dash-dot.
-- `"dot"`&mdash;A line consisting of dots.
-- `"longDash"`&mdash;A line consisting of a repeating pattern of long-dash.
-- `"longDashDot"`&mdash;A line consisting of a repeating pattern of long-dash-dot.
-- `"longDashDotDot"`&mdash;A line consisting of a repeating pattern of long-dash-dot-dot.
-- `"solid"`&mdash;A solid line.
+Specifies the dash type of line Chart.
+Use this option only when the [`series.type`]({% slug api_charts_series %}#type) option is set to `"line"`.
 
 
 </td>
@@ -494,14 +504,20 @@ any[]
 <td class="table-cell-comment">
 
 
-The array of data items which represent the series data.
+Specifies the array of data items which represent the series data.
 
 You can set it to:
-- Array of objects. Each point is bound to the field specified through the [`series.field`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-field) option.
-- Array of numbers. Supported when the [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) option is set to `"area"`, `"bar"`, `"column"`, `"donut"`, `"pie"`, `"line"`, or `"waterfall"`.
-- Array of arrays of numbers. Supported when the [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) option is set to `"bubble"`, `"scatter"`, `"scatterLine"`, `"ohlc"`, `"polar"`, `"rangeBar"`, or `"rangeArea"`.
+- Array of objects. Each point is bound to the field specified through the [`series.field`]({% slug api_charts_series %}#field) option.
+- Array of numbers. Supported when the [`series.type`]({% slug api_charts_series %}#type) option is set to `"area"`, `"bar"`, `"column"`, `"donut"`, `"pie"`, `"line"`, or `"waterfall"`.
+- Array of arrays of numbers. Supported when the [`series.type`]({% slug api_charts_series %}#type) option is set to `"bubble"`, `"scatter"`, `"scatterLine"`, `"ohlc"`, `"polar"`, `"rangeBar"`, or `"rangeArea"`.
 
-The Bubble series need arrays of three values&mdash;X value, Y value, and Size value&mdash;for example, `[1, 1, 10]`. The Scatter and ScatterLine series need arrays of two values&mdash;X value and Y value. The OHLC and Candlestick series need arrays of four values&mdash;open, high, low, and close. The RangeBar and RangeArea series need arrays of two values&mdash;the from and to value.
+Bubble series need arrays of three values&mdash;X value, Y value, and Size value&mdash;for example, `[1, 1, 10]`.
+
+Scatter and ScatterLine series need arrays of two values&mdash;X value and Y value.
+
+OHLC and Candlestick series need arrays of four values&mdash;open, high, low, and close.
+
+RangeBar and RangeArea series need arrays of two values&mdash;the from and to value.
 
 
 </td>
@@ -536,7 +552,8 @@ string
 <td class="table-cell-comment">
 
 
-The series color when the open value is greater than the close value. The `downColor` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"candlestick"`.
+Specifies the series color when the open value is greater than the close value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"candlestick"`.
 
 
 </td>
@@ -571,7 +588,8 @@ string
 <td class="table-cell-comment">
 
 
-The data field which contains the color that is applied when the `open` value is greater than the `close` value. The `downColorField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"candlestick"`.
+Specifies the data field which contains the color that applies when the `open` value is greater than the `close` value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"candlestick"`.
 
 
 </td>
@@ -606,7 +624,8 @@ string
 <td class="table-cell-comment">
 
 
-The data field which contains the value to use to [drill down](https://www.telerik.com/kendo-react-ui/components/charts/drill-down) into detailed data for the point.
+Specifies the data field which contains the value to use to drill down into detailed data for the point.
+See [Drill Down](https://www.telerik.com/kendo-react-ui/components/charts/drill-down) example.
 
 
 </td>
@@ -625,7 +644,7 @@ The data field which contains the value to use to [drill down](https://www.teler
 <code>
 
 
-(props: any) => ReactElement&lt;any&gt;
+(props: [DrilldownSeriesFactoryProps]({% slug api_charts_drilldownseriesfactoryprops %})) => ReactElement&lt;any&gt;
 
 
 </code>
@@ -676,7 +695,10 @@ boolean
 <td class="table-cell-comment">
 
 
-The `dynamicHeight` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"funnel"` or `"pyramid"`. When set to `false`, all segments become with the same height. Otherwise, the height of each segment is based on its value.
+Determines whether the segments have the same height.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"funnel"` or `"pyramid"`.
+Setting it to `false` makes all segments have the same height.
+Setting it to `true` bases the height of each segment on its value.
 
 
 </td>
@@ -711,7 +733,10 @@ boolean
 <td class="table-cell-comment">
 
 
-The `dynamicSlope` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"funnel"`. When set to `true`, the ratio of the bases of each segment is calculated based on the ratio of `currentDataItem.value`/`nextDataItem.value`. The last element is always created like a rectangle since there is no following element.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"funnel"`.
+Setting it to `true` makes the ratio of the bases of each segment calculate based on the ratio of
+`currentDataItem.value`/`nextDataItem.value`.
+Charts always create the last element as a rectangle since there is no following element.
 
 
 </td>
@@ -730,7 +755,7 @@ The `dynamicSlope` option is supported when [`series.type`](https://www.telerik.
 <code>
 
 
-SeriesErrorBars
+[SeriesErrorBars]({% slug api_charts_serieserrorbars %})
 
 
 </code>
@@ -746,7 +771,9 @@ SeriesErrorBars
 <td class="table-cell-comment">
 
 
-The error bars of the Chart series. The `errorBars` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"line"`, `"area"`, `"scatter"`, `"scatterLine"`, or `"bubble"`.
+Specifies the error bars of the Chart series.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"line"`, `"area"`,
+`"scatter"`, `"scatterLine"`, or `"bubble"`.
 
 
 </td>
@@ -781,7 +808,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the [`series.errorBars`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-errorbars) high value ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-categorical-charts)). The `errorHighField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"line"`, or `"area"`.
+Specifies the data item field which contains the [`series.errorBars`]({% slug api_charts_series %}#errorbars) high value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"line"`, or `"area"`.
 
 
 </td>
@@ -816,7 +844,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the [`series.errorBars`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-errorbars) low value ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-categorical-charts)). The `errorLowField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"line"`, or `"area"`.
+Specifies the data item field which contains the [`series.errorBars`]({% slug api_charts_series %}#errorbars) low value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"line"`, or `"area"`.
 
 
 </td>
@@ -851,7 +880,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains a Boolean value indicating whether the sector is exploded. The `explodeField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"donut"` or `"pie"`.
+Specifies the data item field which contains a Boolean value indicating whether the sector is exploded.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"donut"` or `"pie"`.
 
 
 </td>
@@ -870,7 +900,7 @@ The data item field which contains a Boolean value indicating whether the sector
 <code>
 
 
-SeriesExtremes
+[SeriesExtremes]({% slug api_charts_seriesextremes %})
 
 
 </code>
@@ -886,7 +916,8 @@ SeriesExtremes
 <td class="table-cell-comment">
 
 
-The configuration of the Chart series extremes. Applies to extreme outliers. For more information, refer to [`series.outliers`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-outliers).
+Specifies the configuration of the Chart series extremes. Applies to extreme outliers.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -921,7 +952,7 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series value.
+Specifies the data item field which contains the series value.
 
 
 </td>
@@ -956,9 +987,9 @@ string
 <td class="table-cell-comment">
 
 
-The name of the parent series of the trendline.
+Specifies the name of the parent series of the trendline.
 
-The `for` option is supported  when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to
 "`linearTrendline`", "`exponentialTrendline`", "`logarithmicTrendline`", "`powerTrendline`", "`polynomialTrendline`" or "`movingAverageTrendline`".
 
 
@@ -994,7 +1025,7 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series from value.
+Specifies the data item field which contains the series from value.
 
 
 </td>
@@ -1029,7 +1060,10 @@ number
 <td class="table-cell-comment">
 
 
-The distance between the categories expressed as a percentage of the bar width. See the related spacing setting. The `gap` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"candlestick"`, `"ohlc"`, `"radarColumn"`, or `"waterfall"`.
+Specifies the distance between the categories expressed as a percentage of the bar width.
+See the related spacing setting.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"candlestick"`, `"ohlc"`,
+`"radarColumn"`, or `"waterfall"`.
 
 
 </td>
@@ -1064,7 +1098,8 @@ string
 <td class="table-cell-comment">
 
 
-The data field which contains the high value. The `highField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"candlestick"` or `"ohlc"`.
+Specifies the data field which contains the high value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"candlestick"` or `"ohlc"`.
 
 
 </td>
@@ -1083,7 +1118,7 @@ The data field which contains the high value. The `highField` option is supporte
 <code>
 
 
-SeriesHighlight
+[SeriesHighlight]({% slug api_charts_serieshighlight %})
 
 
 </code>
@@ -1099,7 +1134,7 @@ SeriesHighlight
 <td class="table-cell-comment">
 
 
-The configuration of the Chart series highlight.
+Specifies the configuration of the Chart series highlight.
 
 
 </td>
@@ -1134,7 +1169,8 @@ number
 <td class="table-cell-comment">
 
 
-The diameter of the donut hole in pixels. The `holeSize` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"donut"`.
+Specifies the diameter of the donut hole in pixels.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"donut"`.
 
 
 </td>
@@ -1153,7 +1189,7 @@ The diameter of the donut hole in pixels. The `holeSize` option is supported whe
 <code>
 
 
-SeriesLabels
+[SeriesLabels]({% slug api_charts_serieslabels %})
 
 
 </code>
@@ -1169,7 +1205,8 @@ SeriesLabels
 <td class="table-cell-comment">
 
 
-The configuration of the Chart series label. The Chart displays the series labels when the [`series.labels.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartserieslabelsprops#toc-visible) option is set to `true`.
+Specifies the configuration of the Chart series label.
+Displays the series labels when the [`series.labels.visible`]({% slug api_charts_serieslabels %}#visible) option is set to `true`.
 
 
 </td>
@@ -1204,8 +1241,8 @@ The configuration of the Chart series label. The Chart displays the series label
 <td class="table-cell-comment">
 
 
-The configuration of the Chart legend item.
-By default, the Legend item type and markers are inherited from the series.
+Specifies the configuration of the Chart legend item.
+Inherits the Legend item type and markers from the series by default.
 
 
 </td>
@@ -1240,7 +1277,9 @@ By default, the Legend item type and markers are inherited from the series.
 <td class="table-cell-comment">
 
 
-The Chart line configuration options. The line option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"area"`, `"candlestick"`, `"ohlc"`, or `"waterfall"`.
+Specifies the Chart line configuration options.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"area"`, `"candlestick"`, `"ohlc"`, or
+`"waterfall"`.
 
 
 </td>
@@ -1275,7 +1314,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series lower value.
+Specifies the data item field which contains the series lower value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -1310,7 +1350,8 @@ string
 <td class="table-cell-comment">
 
 
-The data field containing the low value. The `lowField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"candlestick"` or `"ohlc"`.
+Specifies the data field containing the low value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"candlestick"` or `"ohlc"`.
 
 
 </td>
@@ -1345,7 +1386,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin around each donut series (ring). A numeric value sets all margins.
+Specifies the margin around each donut series (ring). A numeric value sets all margins.
 
 
 </td>
@@ -1364,7 +1405,7 @@ The margin around each donut series (ring). A numeric value sets all margins.
 <code>
 
 
-SeriesMarkers
+[SeriesMarkers]({% slug api_charts_seriesmarkers %})
 
 
 </code>
@@ -1380,7 +1421,10 @@ SeriesMarkers
 <td class="table-cell-comment">
 
 
-The configuration of the Chart series marker. The Chart displays the series markers when the [`series.markers.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesmarkersprops#toc-visible) option is set to `true`. The markers option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"area"`, `"rangeArea"`, `"line"`, `"scatter"`, `"scatterLine"`, `"radarLine"`, `"radarArea"`, `"polarLine"`, `"polarScatter"`, or `"polarArea"`.
+Specifies the configuration of the Chart series marker.
+Displays the series labels when the [`series.markers.visible`]({% slug api_charts_seriesmarkers %}#visible) option is set to `true`.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"area"`, `"rangeArea"`, `"line"`, `"scatter"`, `"scatterLine"`,
+`"radarLine"`, `"radarArea"`, `"polarLine"`, `"polarScatter"`, or `"polarArea"`.
 
 
 </td>
@@ -1415,7 +1459,44 @@ number
 <td class="table-cell-comment">
 
 
-The maximum size of the Chart bubble series marker.
+Specifies the maximum size of the Chart bubble series marker.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### mean?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+SeriesMedian
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the configuration of the mean value indicator (line) for Box Plot series.
+This option is not supported by other series types.
+See [Box Plot Series](https://www.telerik.com/kendo-react-ui/components/charts/series-types/box-plot) example.
 
 
 </td>
@@ -1450,7 +1531,45 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series mean value.
+Specifies the data item field which contains the series mean value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### median?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+SeriesMedian
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the configuration of the median value indicator (line) for Box Plot series.
+This option is not supported by other series types.
+See [Box Plot Series](https://www.telerik.com/kendo-react-ui/components/charts/series-types/box-plot) example.
 
 
 </td>
@@ -1485,7 +1604,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series median value.
+Specifies the data item field which contains the series median value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -1520,7 +1640,7 @@ number
 <td class="table-cell-comment">
 
 
-The minimum size of the Chart bubble series marker.
+Specifies the minimum size of the Chart bubble series marker.
 
 
 </td>
@@ -1555,12 +1675,14 @@ The minimum size of the Chart bubble series marker.
 <td class="table-cell-comment">
 
 
-The behavior for handling missing values. The `missingValues` option is available when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"area"`, `"rangeArea"`, `"line"`, `"scatterLine"`, `"radarLine"`, `"radarArea"`, `"polarLine"`, or `"polarArea"`.
+Specifies the behavior for handling missing values.
+This option is available when [`series.type`]({% slug api_charts_series %}#type) is set to `"area"`, `"rangeArea"`, `"line"`, `"scatterLine"`,
+`"radarLine"`, `"radarArea"`, `"polarLine"`, or `"polarArea"`.
 
-The supported values are:
+Supports the following values:
 - `"gap"`&mdash;The plot stops before the missing point and continues after it.
-- `"interpolate"`&mdash;The value is interpolated from neighboring points. Represents the default value for all series except for the `"area"` and stacked series. Area and stacked series default to `"zero"`.
-- `"zero"`&mdash;The value is assumed to be zero.
+- `"interpolate"`&mdash;Interpolates the value from neighboring points. Represents the default value for all series except for the `"area"` and stacked series. Area and stacked series default to `"zero"`.
+- `"zero"`&mdash;Assumes the value to be zero.
 
 
 </td>
@@ -1595,7 +1717,7 @@ string
 <td class="table-cell-comment">
 
 
-The name of the Chart series which is visible in the legend.
+Specifies the name of the Chart series which is visible in the legend.
 
 
 </td>
@@ -1630,7 +1752,9 @@ number
 <td class="table-cell-comment">
 
 
-Specifies the top-base/bottom-base ratio of the whole Funnel Chart. If the `neckRatio` is set to `3`, it means the top base is three times smaller than the bottom base. The `neckRatio` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"funnel"` and `dynamicSlope` is set to `false`.
+Specifies the top-base/bottom-base ratio of the whole Funnel Chart. If the `neckRatio` is set to `3`,
+it means the top base is three times smaller than the bottom base.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"funnel"` and `dynamicSlope` is set to `false`.
 
 
 </td>
@@ -1665,7 +1789,8 @@ string
 <td class="table-cell-comment">
 
 
-The color to use for the Bar, Column, or Waterfall series with negative values. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color to use for the Bar, Column, or Waterfall series with negative values.
+Accepts valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -1700,7 +1825,7 @@ The color to use for the Bar, Column, or Waterfall series with negative values. 
 <td class="table-cell-comment">
 
 
-The options for displaying the Chart negative bubble values.
+Specifies the options for displaying the Chart negative bubble values.
 
 
 </td>
@@ -1719,7 +1844,7 @@ The options for displaying the Chart negative bubble values.
 <code>
 
 
-SeriesNotes
+[SeriesNotes]({% slug api_charts_seriesnotes %})
 
 
 </code>
@@ -1735,7 +1860,7 @@ SeriesNotes
 <td class="table-cell-comment">
 
 
-The configuration of the series notes.
+Specifies the configuration of the series notes.
 
 
 </td>
@@ -1770,7 +1895,7 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series note text ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/notes#toc-series-notes)).
+Specifies the data item field which contains the series note text.
 
 
 </td>
@@ -1805,7 +1930,7 @@ number
 <td class="table-cell-comment">
 
 
-The opacity of the series. By default, the series are opaque.
+Specifies the opacity of the series. Series are opaque by default.
 
 
 </td>
@@ -1840,7 +1965,8 @@ string
 <td class="table-cell-comment">
 
 
-The data field which contains the open value. The `openField` option is available when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"candlestick"` or `"ohlc"`.
+Specifies the data field which contains the open value.
+This option is available when [`series.type`]({% slug api_charts_series %}#type) is set to `"candlestick"` or `"ohlc"`.
 
 
 </td>
@@ -1859,7 +1985,7 @@ The data field which contains the open value. The `openField` option is availabl
 <code>
 
 
-SeriesOutliers
+[SeriesOutliers]({% slug api_charts_seriesoutliers %})
 
 
 </code>
@@ -1875,7 +2001,8 @@ SeriesOutliers
 <td class="table-cell-comment">
 
 
-The configuration of the Chart series outliers. Applies to mild outliers. For more information, refer to [`series.extremes`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-extremes).
+Specifies the configuration of the Chart series outliers. Applies to mild outliers.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -1910,7 +2037,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series outliers value.
+Specifies the data item field which contains the series outliers value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -1945,7 +2073,7 @@ The data item field which contains the series outliers value.
 <td class="table-cell-comment">
 
 
-The overlay options of the Chart series.
+Specifies the overlay options of the Chart series.
 
 
 </td>
@@ -1980,7 +2108,8 @@ number
 <td class="table-cell-comment">
 
 
-The padding around the Chart (equal on all sides). The padding option is available when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"donut"` or `"pie"`.
+Specifies the padding around the Chart (equal on all sides).
+This option is available when [`series.type`]({% slug api_charts_series %}#type) is set to `"donut"` or `"pie"`.
 
 
 </td>
@@ -2015,7 +2144,7 @@ The padding around the Chart (equal on all sides). The padding option is availab
 <td class="table-cell-comment">
 
 
-The configuration options of the series pattern.
+Specifies the configuration options of the series pattern.
 
 
 </td>
@@ -2050,8 +2179,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series pattern.
-The `patternField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"pie"`, `"donut"`, `"funnel"`, `"heatmap"`, or `"pyramid"`.
+Specifies the data item field which contains the series pattern.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"pie"`, `"donut"`, `"funnel"`, `"heatmap"`, or `"pyramid"`.
 
 
 </td>
@@ -2086,7 +2215,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series `q1` value.
+Specifies the data item field which contains the series `q1` value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -2121,7 +2251,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series `q3` value.
+Specifies the data item field which contains the series `q3` value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -2156,7 +2287,8 @@ number
 <td class="table-cell-comment">
 
 
-The space in pixels between the different segments of the Funnel or Pyramid Chart. The `segmentSpacing` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"funnel"` or `"pyramid"`.
+Specifies the space in pixels between the different segments of the Funnel or Pyramid Chart.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"funnel"` or `"pyramid"`.
 
 
 </td>
@@ -2191,7 +2323,8 @@ number
 <td class="table-cell-comment">
 
 
-The radius of the Chart Donut series in pixels. If not set, the available space is split evenly between the series.
+Specifies the radius of the Chart Donut series in pixels. When not set, Charts split the available space evenly
+between the series.
 
 
 </td>
@@ -2226,7 +2359,7 @@ string
 <td class="table-cell-comment">
 
 
-The data field which contains the bubble size value.
+Specifies the data field which contains the bubble size value.
 
 
 </td>
@@ -2261,7 +2394,10 @@ number
 <td class="table-cell-comment">
 
 
-The distance between series points within a category. Expressed as a percentage of the bar width. See the related `gap` setting. The spacing option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"candlestick"`, `"ohlc"`, or `"radarColumn"`.
+Specifies the distance between series points within a category expressed as a percentage of the bar width.
+See the related `gap` setting.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"candlestick"`, `"ohlc"`, or
+`"radarColumn"`.
 
 
 </td>
@@ -2296,9 +2432,12 @@ string | boolean | [SeriesStack]({% slug api_charts_seriesstack %})
 <td class="table-cell-comment">
 
 
-A Boolean value which indicates if the series have to be stacked. A string value is interpreted as [`series.stack.group`](https://www.telerik.com/kendo-react-ui/components/charts/api/seriesstack#toc-group).
+Determines whether the series stacks.
+Interprets a string value as [`series.stack.group`]({% slug api_charts_seriesstack %}#group).
 
-The `stack` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"line"`, `"area"`, `"verticalLine"`, `"verticalArea"`, `"radarLine"`, `"radarArea"`, and `"radarColumn"`. If not overridden, the stack settings of the first series are inherited as a default value by the rest of the series.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"line"`, `"area"`,
+`"verticalLine"`, `"verticalArea"`, `"radarLine"`, `"radarArea"`, and `"radarColumn"`.
+If not overridden, inherits the stack settings of the first series as a default value for the rest of the series.
 
 
 </td>
@@ -2333,7 +2472,8 @@ number
 <td class="table-cell-comment">
 
 
-The start angle (in degrees) of the first Donut or Pie segment. Angles increase clockwise with zero to the left. Negative values are acceptable.
+Specifies the start angle (in degrees) of the first Donut or Pie segment.
+Increases clockwise with zero to the left. You can use negative values.
 
 
 </td>
@@ -2368,14 +2508,9 @@ The start angle (in degrees) of the first Donut or Pie segment. Angles increase 
 <td class="table-cell-comment">
 
 
-The `style` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"line"`, `"scatterLine"`, `"radarLine"`, or `"polarLine"`.
-
-The supported values are:
-- `"normal"` (default)&mdash;The values are connected with a straight line.
-- `"step"`&mdash;The values are connected with a right-angled line.
-Only available when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"line"`.
-- `"smooth"`&mdash;The values are connected with a smooth line.
-Not supported for stacked area series with missing values.
+Specifies the style options for the series.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to
+`"line"`, `"scatterLine"`, `"radarLine"`, or `"polarLine"`.
 
 
 </td>
@@ -2410,11 +2545,13 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the summary type for the Waterfall series. The value (if any) of a data item marked as a summary point will be discarded.
+Specifies the data item field which contains the summary type for the Waterfall series.
+Discards the value (if any) of a data item marked as a summary point.
 
-Summary columns are optional and can be one of two types:
-- `"runningTotal"`&mdash;Displays the sum of all items since the last `"runningTotal"` point.
-- `"total"`&mdash;Displays the sum of all previous items.
+Summary columns are optional and take one of two types:
+
+`"runningTotal"`&mdash;Displays the sum of all items since the last `"runningTotal"` point.
+`"total"`&mdash;Displays the sum of all previous items.
 
 
 </td>
@@ -2449,7 +2586,8 @@ Summary columns are optional and can be one of two types:
 <td class="table-cell-comment">
 
 
-The configuration options of the target. The `target` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bullet"` or `"verticalBullet"`.
+Specifies the configuration options of the target.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bullet"` or `"verticalBullet"`.
 
 
 </td>
@@ -2484,7 +2622,7 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series to value.
+Specifies the data item field which contains the series to value.
 
 
 </td>
@@ -2503,7 +2641,7 @@ The data item field which contains the series to value.
 <code>
 
 
-SeriesTooltip
+[SeriesTooltip]({% slug api_charts_seriestooltip %})
 
 
 </code>
@@ -2519,7 +2657,7 @@ SeriesTooltip
 <td class="table-cell-comment">
 
 
-The configuration options of the Chart series tooltip.
+Specifies the configuration options of the Chart series tooltip.
 
 
 </td>
@@ -2554,9 +2692,9 @@ The configuration options of the Chart series tooltip.
 <td class="table-cell-comment">
 
 
-The configuration options of the series trendlines.
+Specifies the trendline configuration options.
 
-The `trendline` option is supported  when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to
 "`linearTrendline`", "`exponentialTrendline`", "`logarithmicTrendline`", "`powerTrendline`", "`polynomialTrendline`" or "`movingAverageTrendline`".
 
 
@@ -2592,47 +2730,7 @@ The `trendline` option is supported  when [`series.type`](https://www.telerik.co
 <td class="table-cell-comment">
 
 
-The type of the series.
-
-The supported values are:
-- `area`
-- `bar`
-- `boxPlot`
-- `bubble`
-- `bullet`
-- `candlestick`
-- `column`
-- `donut`
-- `exponentialTrendline`
-- `funnel`
-- `pyramid`
-- `heatmap`
-- `horizontalWaterfall`
-- `line`
-- `linearTrendline`
-- `logarithmicTrendline`
-- `movingAverageTrendline`
-- `ohlc`
-- `pie`
-- `polarArea`
-- `polarLine`
-- `polarScatter`
-- `polynomialTrendline`
-- `powerTrendline`
-- `radarArea`
-- `radarColumn`
-- `radarLine`
-- `rangeArea`
-- `rangeBar`
-- `rangeColumn`
-- `scatter`
-- `scatterLine`
-- `verticalArea`
-- `verticalBoxPlot`
-- `verticalBullet`
-- `verticalLine`
-- `verticalRangeArea`
-- `waterfall`
+Specifies the type of the series.
 
 
 </td>
@@ -2667,7 +2765,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the series upper value.
+Specifies the data item field which contains the series upper value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -2702,7 +2801,7 @@ boolean
 <td class="table-cell-comment">
 
 
-Sets the visible property of a Chart series.
+Specifies the visible property of a Chart series.
 
 
 </td>
@@ -2737,7 +2836,8 @@ boolean
 <td class="table-cell-comment">
 
 
-A value which indicates whether to show the point category (for Funnel, Pyramid, Donut, and Pie series) or the series name (for other available series types) in the legend.
+Determines whether to show the point category (for Funnel, Pyramid, Donut, and Pie series)
+or the series name (for other available series types) in the legend.
 
 
 </td>
@@ -2772,7 +2872,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which indicates whether to show the point category name in the legend. The `visibleInLegendField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"funnel"`, `"pyramid"`, `"donut"`, or `"pie"`.
+Specifies the data item field which indicates whether to show the point category name in the legend.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"funnel"`, `"pyramid"`, `"donut"`, or `"pie"`.
 
 
 </td>
@@ -2791,7 +2892,7 @@ The data item field which indicates whether to show the point category name in t
 <code>
 
 
-(e: [SeriesVisualArgs]({% slug api_charts_seriesvisualargs %})) => Element
+(e: [SeriesVisualArgs]({% slug api_charts_seriesvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -2807,28 +2908,44 @@ The data item field which indicates whether to show the point category name in t
 <td class="table-cell-comment">
 
 
-A function that can be used to create a custom visual for the points. Applicable for the Bar, Column, Pie, Donut, Funnel, Pyramid, Range Bar, Range Column, and Waterfall series.
+Specifies a function that creates a custom visual for the points. Applicable for the Bar, Column,
+Pie, Donut, Funnel, Pyramid, Range Bar, Range Column, Line, ScatterLine, and Waterfall series.
 
-The available argument fields are:
 
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `options`&mdash;The point options.
-- `createVisual`&mdash;A function that can be used to get the default visual.
-- `category`&mdash;The point category.
-- `dataItem`&mdash;The point `dataItem`.
-- `value`&mdash;The point value.
-- `stackValue`&mdash;The cumulative point value on the stack. Available only for the stackable series.
-- `sender`&mdash;The Chart instance.
-- `series`&mdash;The point series.
-- `percentage`&mdash;The point value represented as a percentage value. Available only for the Donut, Pie, and 100% Stacked Charts.
-- `runningTotal`&mdash;The sum of point values since the last `"runningTotal"` summary point. Available for the Waterfall series.
-- `total`&mdash;The sum of all previous series values. Available for the Waterfall series.
-- `radius`&mdash;The segment radius. Available for the Donut and Pie series.
-- `innerRadius`&mdash;The segment inner radius. Available for the Donut series.
-- `startAngle`&mdash;The segment start angle. Available for the Donut and Pie series.
-- `endAngle`&mdash;The segment end angle. Available for the Donut and Pie series.
-- `center`&mdash;The segment center point. Available for the Donut and Pie series.
-- `points`&mdash;The segment points. Available for the Funnel and Pyramid series.
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### whiskers?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+SeriesWhiskers
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the configuration of the whiskers for the Chart series.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"boxPlot"`.
 
 
 </td>
@@ -2863,7 +2980,9 @@ number
 <td class="table-cell-comment">
 
 
-The line width. The `width` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"line"`, `"scatterLine"`, `"radarLine"`, or `"polarLine"`.
+Specifies the line width.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"line"`, `"scatterLine"`, `"radarLine"`, or
+`"polarLine"`.
 
 
 </td>
@@ -2898,7 +3017,9 @@ string
 <td class="table-cell-comment">
 
 
-The name of the X axis. The [`xAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops) option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bubble"`, `"scatter"`, `"scatterLine"`, or `"polar"` series. For the Polar series, the [`xAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops) range is expressed in degrees.
+Specifies the name of the X axis.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bubble"`, `"scatter"`, `"scatterLine"`, or `"polar"` series.
+For the Polar series, Charts express the [`xAxis`]({% slug api_charts_xaxis %}) range in degrees.
 
 
 </td>
@@ -2933,7 +3054,11 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the [`series.errorBars`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-errorbars) xAxis high value ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-scatter-charts)). The `xErrorHighField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"scatter"`, `"scatterLine"`, or `"bubble"`.
+Specifies the data item field which contains the [`series.errorBars`]({% slug api_charts_series %}#errorbars) xAxis high value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"scatter"`, `"scatterLine"`, or
+`"bubble"`.
+
+See [Error Bars](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-scatter-charts) example.
 
 
 </td>
@@ -2968,7 +3093,11 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the [`series.errorBars`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-errorbars) xAxis low value ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-scatter-charts)). The `xErrorLowField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"scatter"`, `"scatterLine"`, or `"bubble"`.
+Specifies the data item field which contains the [`series.errorBars`]({% slug api_charts_series %}#errorbars) xAxis low value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"scatter"`, `"scatterLine"`, or
+`"bubble"`.
+
+See [Error Bars](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-scatter-charts) example.
 
 
 </td>
@@ -3003,7 +3132,9 @@ string
 <td class="table-cell-comment">
 
 
-The data item field containing the x value. The `xField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bubble"`, `"scatter"`, `"scatterLine"`, or `"polar"` series.
+Specifies the data item field containing the x value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bubble"`, `"scatter"`, `"scatterLine"`, or
+`"polar"` series.
 
 
 </td>
@@ -3038,7 +3169,8 @@ string
 <td class="table-cell-comment">
 
 
-The name of the Y axis to use. Available for the Bubble, Scatter, Scatter Line, and Polar series.
+Specifies the name of the Y axis to use.
+Available for the Bubble, Scatter, Scatter Line, and Polar series.
 
 
 </td>
@@ -3073,7 +3205,9 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the [`series.errorBars`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-errorbars) yAxis high value ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-scatter-charts)). The `yErrorHighField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"scatter"`, `"scatterLine"`, or `"bubble"`.
+Specifies the data item field which contains the [`series.errorBars`]({% slug api_charts_series %}#errorbars) yAxis high value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"scatter"`, `"scatterLine"`, or
+`"bubble"`.
 
 
 </td>
@@ -3108,7 +3242,9 @@ string
 <td class="table-cell-comment">
 
 
-The data item field which contains the [`series.errorBars`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-errorbars) yAxis low value ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-scatter-charts)). The `yErrorLowField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"scatter"`, `"scatterLine"`, or `"bubble"`.
+Specifies the data item field which contains the [`series.errorBars`]({% slug api_charts_series %}#errorbars) yAxis low value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"scatter"`, `"scatterLine"`, or
+`"bubble"`.
 
 
 </td>
@@ -3143,7 +3279,8 @@ string
 <td class="table-cell-comment">
 
 
-The data item field containing the y value. The `yField` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bubble"`, `"scatter"`, or `"scatterLine"`.
+Specifies the data item field containing the y value.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bubble"`, `"scatter"`, or `"scatterLine"`.
 
 
 </td>
@@ -3178,7 +3315,10 @@ number
 <td class="table-cell-comment">
 
 
-An optional Z-index that can be used to change the default stacking order of series. The series with the highest Z-index are placed on top. Series with no Z-index use the default stacking order based on the series type. For example, Line series will be on top with the Bar and Area following after.
+Specifies an optional Z-index that changes the default stacking order of series.
+Series with the highest Z-index appear on top.
+Series with no Z-index use the default stacking order based on the series type.
+For example, Line series appear on top with the Bar and Area following after.
 
 
 </td>

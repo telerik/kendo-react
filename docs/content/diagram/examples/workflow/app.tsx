@@ -1,9 +1,39 @@
 import * as React from 'react';
-import { Diagram, ShapeDefaults, ConnectionDefaults } from '@progress/kendo-react-diagram';
+import {
+    Diagram,
+    ShapeDefaults,
+    ConnectionDefaults,
+    DiagramWidget,
+    CapType,
+    Point,
+    Shape,
+    ShapeConnector
+} from '@progress/kendo-react-diagram';
 import { shapes, connections } from './data';
-import { Diagram as DiagramWidget, MarkerType } from '@progress/kendo-diagram-common';
+
+const CONNECTOR_GAP = 3;
+
+const gapConnector = (name: 'top' | 'right' | 'bottom' | 'left'): ShapeConnector => ({
+    name,
+    position: (shape: Shape) => {
+        const edge = shape.getPosition(name);
+        const center = shape.getPosition('center');
+        const dx = edge.x - center.x;
+        const dy = edge.y - center.y;
+        const length = Math.hypot(dx, dy) || 1;
+
+        return edge.plus(new Point((dx / length) * CONNECTOR_GAP, (dy / length) * CONNECTOR_GAP));
+    }
+});
 
 const shapeDefaults: ShapeDefaults = {
+    connectors: [
+        gapConnector('top'),
+        gapConnector('right'),
+        gapConnector('bottom'),
+        gapConnector('left'),
+        { name: 'auto' }
+    ],
     stroke: { color: '#000', width: 1 },
     cornerRadius: 8,
     content: { fontSize: 16, fontWeight: '600', color: '#212529' },
@@ -11,13 +41,7 @@ const shapeDefaults: ShapeDefaults = {
 };
 
 const connectionDefaults: ConnectionDefaults = {
-    endCap: {
-        type: MarkerType.ArrowEnd,
-        path: 'M 0 0 L 8 7 L 0 14',
-        anchor: { x: 8, y: 7 },
-        fill: null,
-        stroke: { color: '#4E4E4E', lineCap: 'round', lineJoin: 'round', width: 2 }
-    },
+    endCap: CapType.LineArrow,
     stroke: { color: '#4E4E4E', width: 2 },
     content: { color: '#212529', fontSize: 16 },
     tooltip: { visible: true, cssClass: 'custom-tooltip' }

@@ -6,7 +6,7 @@ import { Avatar } from '@progress/kendo-react-layout';
 import { SvgIcon } from '@progress/kendo-react-common';
 import { checkIcon } from '@progress/kendo-svg-icons';
 
-const positions: BadgePosition[] = ['inside', 'edge', 'outside'];
+const positions: BadgePosition[] = ['inline', 'inside', 'edge', 'outside'];
 
 const App = () => {
     const [position, setPosition] = React.useState<BadgePosition>('edge');

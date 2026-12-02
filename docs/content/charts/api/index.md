@@ -39,10 +39,31 @@ position: 1
         <a href="{% slug api_charts_autobaseunitsteps %}">AutoBaseUnitSteps</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_axisdefaults %}">AxisDefaults</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_axisdefaultscrosshair %}">AxisDefaultsCrosshair</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_axisdefaultscrosshairtooltip %}">AxisDefaultsCrosshairTooltip</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_axisdefaultslabels %}">AxisDefaultsLabels</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_axisdefaultstitle %}">AxisDefaultsTitle</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_axislabelcontentargs %}">AxisLabelContentArgs</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_axislabelvisualargs %}">AxisLabelVisualArgs</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_axisline %}">AxisLine</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_axisnotecontentargs %}">AxisNoteContentArgs</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_axisnotevisualargs %}">AxisNoteVisualArgs</a>
@@ -63,7 +84,34 @@ position: 1
         <a href="{% slug api_charts_bullettargetline %}">BulletTargetLine</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_categoryaxis %}">CategoryAxis</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_categoryaxiscrosshair %}">CategoryAxisCrosshair</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_categoryaxiscrosshairtooltip %}">CategoryAxisCrosshairTooltip</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_categoryaxislabels %}">CategoryAxisLabels</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_categoryaxisnotes %}">CategoryAxisNotes</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_categoryaxisnotesicon %}">CategoryAxisNotesIcon</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_categoryaxisnoteslabel %}">CategoryAxisNotesLabel</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_categoryaxisrangelabels %}">CategoryAxisRangeLabels</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_categoryaxisselect %}">CategoryAxisSelect</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_categoryaxistitle %}">CategoryAxisTitle</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_chartareaprops %}">ChartAreaProps</a>
@@ -130,6 +178,9 @@ position: 1
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_chartdrilldownstep %}">ChartDrilldownStep</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_chartingarea %}">ChartingArea</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_chartlegendinactiveitemsprops %}">ChartLegendInactiveItemsProps</a>
@@ -474,6 +525,12 @@ position: 1
         <a href="{% slug api_charts_labelrotation %}">LabelRotation</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_legend %}">Legend</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_legendinactiveitems %}">LegendInactiveItems</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_legenditem %}">LegendItem</a>
     </li>
     <li class="api-item">
@@ -501,6 +558,9 @@ position: 1
         <a href="{% slug api_charts_legendlabelscontentargs %}">LegendLabelsContentArgs</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_legendtitle %}">LegendTitle</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_margin %}">Margin</a>
     </li>
     <li class="api-item">
@@ -513,7 +573,16 @@ position: 1
         <a href="{% slug api_charts_mousewheelzoom %}">MousewheelZoom</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_navigator %}">Navigator</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_navigatorhint %}">NavigatorHint</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_navigatorhintcontentargs %}">NavigatorHintContentArgs</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_navigatorselect %}">NavigatorSelect</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_negativebubblevalues %}">NegativeBubbleValues</a>
@@ -528,10 +597,19 @@ position: 1
         <a href="{% slug api_charts_padding %}">Padding</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_pane %}">Pane</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_panedefaults %}">PaneDefaults</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_panedefaultstitle %}">PaneDefaultsTitle</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_panestitle %}">PanesTitle</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_plotarea %}">PlotArea</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_plotband %}">PlotBand</a>
@@ -615,19 +693,88 @@ position: 1
         <a href="{% slug api_charts_sankeytooltip %}">SankeyTooltip</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_series %}">Series</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesdefaults %}">SeriesDefaults</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesdefaultslabels %}">SeriesDefaultsLabels</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesdefaultslabelsfrom %}">SeriesDefaultsLabelsFrom</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesdefaultslabelsto %}">SeriesDefaultsLabelsTo</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesdefaultsnotes %}">SeriesDefaultsNotes</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesdefaultsnotesicon %}">SeriesDefaultsNotesIcon</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesdefaultsnoteslabel %}">SeriesDefaultsNotesLabel</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesdefaultstooltip %}">SeriesDefaultsTooltip</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_serieserrorbars %}">SeriesErrorBars</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesextremes %}">SeriesExtremes</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_serieshighlight %}">SeriesHighlight</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_serieslabels %}">SeriesLabels</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_serieslabelscontentargs %}">SeriesLabelsContentArgs</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_serieslabelsfrom %}">SeriesLabelsFrom</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_serieslabelsto %}">SeriesLabelsTo</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_serieslabelsvisualargs %}">SeriesLabelsVisualArgs</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_seriesline %}">SeriesLine</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_seriesmarkers %}">SeriesMarkers</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesnotecontentargs %}">SeriesNoteContentArgs</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesnotes %}">SeriesNotes</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesnotesicon %}">SeriesNotesIcon</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesnoteslabel %}">SeriesNotesLabel</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_seriesnotevisualargs %}">SeriesNoteVisualArgs</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriesoutliers %}">SeriesOutliers</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_seriespointtype %}">SeriesPointType</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_seriesstack %}">SeriesStack</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_seriestooltip %}">SeriesTooltip</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_seriestrendline %}">SeriesTrendline</a>
@@ -645,7 +792,16 @@ position: 1
         <a href="{% slug api_charts_stockchartprops %}">StockChartProps</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_subtitle %}">Subtitle</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_title %}">Title</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_titlevisualargs %}">TitleVisualArgs</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_tooltip %}">Tooltip</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_tooltipborder %}">TooltipBorder</a>
@@ -660,7 +816,82 @@ position: 1
         <a href="{% slug api_charts_trendlineforecast %}">TrendlineForecast</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_charts_valueaxis %}">ValueAxis</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_valueaxiscrosshair %}">ValueAxisCrosshair</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_valueaxiscrosshairtooltip %}">ValueAxisCrosshairTooltip</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_valueaxislabels %}">ValueAxisLabels</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_valueaxisnotes %}">ValueAxisNotes</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_valueaxisnotesicon %}">ValueAxisNotesIcon</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_valueaxisnoteslabel %}">ValueAxisNotesLabel</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_valueaxistitle %}">ValueAxisTitle</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_charts_verticalstripespattern %}">VerticalStripesPattern</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_xaxis %}">XAxis</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_xaxiscrosshair %}">XAxisCrosshair</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_xaxiscrosshairtooltip %}">XAxisCrosshairTooltip</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_xaxislabels %}">XAxisLabels</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_xaxisnotes %}">XAxisNotes</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_xaxisnotesicon %}">XAxisNotesIcon</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_xaxisnoteslabel %}">XAxisNotesLabel</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_xaxistitle %}">XAxisTitle</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_yaxis %}">YAxis</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_yaxiscrosshair %}">YAxisCrosshair</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_yaxiscrosshairtooltip %}">YAxisCrosshairTooltip</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_yaxislabels %}">YAxisLabels</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_yaxisnotes %}">YAxisNotes</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_yaxisnotesicon %}">YAxisNotesIcon</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_yaxisnoteslabel %}">YAxisNotesLabel</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_yaxistitle %}">YAxisTitle</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_zoomable %}">Zoomable</a>
     </li>
   </ul>
 </div>
@@ -811,6 +1042,9 @@ position: 1
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_noteposition %}">NotePosition</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_charts_serieslabelsalignment %}">SeriesLabelsAlignment</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_serieslabelsposition %}">SeriesLabelsPosition</a>
@@ -1201,9 +1435,6 @@ position: 1
     </li>
     <li class="api-item">
         <a href="{% slug api_charts_findpanebyname %}">findPaneByName</a>
-    </li>
-    <li class="api-item">
-        <a href="{% slug api_charts_todomevent %}">toDomEvent</a>
     </li>
   </ul>
 </div>

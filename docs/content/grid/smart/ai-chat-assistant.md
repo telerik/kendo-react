@@ -51,7 +51,9 @@ To implement an AI Chat Assistant for your Grid, follow the steps below:
         return (
             <Grid
                 ...
+                // handleAIResponse needs the Grid instance to apply AI commands.
                 ref={gridRef}
+                // Bind the Grid to gridState so AI-applied changes take effect.
                 {...gridState}
                 onSortChange={(e) => setGridState((prev) => ({ ...prev, sort: e.sort }))}
                 onFilterChange={(e) => setGridState((prev) => ({ ...prev, filter: e.filter }))}

@@ -1,7 +1,5 @@
 import * as React from 'react';
-import { Diagram } from '@progress/kendo-react-diagram';
-import { ConnectionOptions, ShapeOptions } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import { Diagram, DiagramWidget, ConnectionOptions, ShapeOptions } from '@progress/kendo-react-diagram';
 import { WorkflowService, WorkflowData } from './workflow.service';
 
 const service = new WorkflowService();

@@ -18,18 +18,18 @@ const App = () => {
                     {
                         type: 'segmented',
                         name: 'size',
-                        options: sizeOptions(['default', 'small', 'medium', 'large']),
+                        options: sizeOptions(['default', 'xs', 'small', 'medium', 'large']),
                         defaultValue: 'default'
                     }
                 ]
             },
             {
-                label: 'Border Radius',
+                label: 'Roundness',
                 controls: [
                     {
                         type: 'segmented',
                         name: 'rounded',
-                        options: roundedOptions(['default', 'small', 'medium', 'large', 'full']),
+                        options: roundedOptions(['default', 'small', 'medium', 'large', 'full', 'none']),
                         defaultValue: 'default'
                     }
                 ]
@@ -40,7 +40,7 @@ const App = () => {
                     {
                         type: 'segmented',
                         name: 'fillMode',
-                        options: fillModeOptions(['default', 'solid', 'outline', 'flat', 'link']),
+                        options: fillModeOptions(['default', 'solid', 'flat', 'outline', 'clear', 'link']),
                         defaultValue: 'default'
                     }
                 ]

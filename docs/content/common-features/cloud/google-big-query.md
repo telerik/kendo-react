@@ -108,6 +108,7 @@ For more information on how to create new DataSets and tables, refer to the arti
           .then(function (response) {
             let gridData = [];
             response.result.rows.forEach(function(element) {
+              // Cells are positional: the indexes follow the column order of the query.
               let productid = element.f[0].v;
               let productname = element.f[1].v;
               let unitsinstock = element.f[6].v;

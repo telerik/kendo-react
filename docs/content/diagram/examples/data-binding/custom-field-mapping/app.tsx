@@ -1,12 +1,12 @@
 import * as React from 'react';
 import {
     Diagram,
+    DiagramWidget,
     ShapeModelFields,
     ConnectionModelFields,
     ConnectionDefaults,
     ShapeDefaults
 } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
 import { logisticsNodes, logisticsFlows } from './data';
 
 const shapeModelFields: ShapeModelFields = {

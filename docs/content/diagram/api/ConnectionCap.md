@@ -242,8 +242,14 @@ string
 The end/start cap type used in connections.
 The supported values are:
 - "none": no cap
-- "ArrowEnd" / "ArrowStart": a filled arrow
+- "Arrow": a filled arrow
+- "TriangleArrow": a filled triangle arrow
+- "LineArrow": an open line arrow
 - "FilledCircle": a filled circle
+- "FilledDiamond": a filled diamond
+
+Legacy aliases kept for backward compatibility:
+- "ArrowStart" / "ArrowEnd"
 
 
 </td>

@@ -1,0 +1,32 @@
+.demo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.demo-container .preview {
+    width: 100%;
+    max-width: 320px;
+}
+
+.demo-container .info-banner {
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background-color: var(--kendo-color-info-subtle);
+    color: var(--kendo-color-info-on-subtle);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: 0.875rem;
+}
+
+.demo-container .demo-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.demo-container .saved-hint {
+    color: var(--kendo-color-success);
+    font-size: 0.875rem;
+}

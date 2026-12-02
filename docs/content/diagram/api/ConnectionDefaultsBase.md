@@ -34,7 +34,7 @@ Defines the base defaults of the connections. Whenever a connection is created, 
 <code>
 
 
-AccessibilityOptions
+[AccessibilityOptions]({% slug api_diagram_accessibilityoptions %})
 
 
 </code>

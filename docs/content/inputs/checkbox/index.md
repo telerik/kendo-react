@@ -6,7 +6,7 @@ slug: overview_checkbox
 position: 1
 ---
 
-# KendoReact Checkbox Overview
+# Checkbox Overview
 
 The KendoReact Checkbox lets the user toggle between checked, unchecked and the optional indeterminate states.
 

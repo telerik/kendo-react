@@ -1,9 +1,11 @@
 ---
 title: Recurring Events
 description: 'Get started with the KendoReact Scheduler component and learn how to visualize recurring events.'
-components: ["scheduler"]
+components: ['scheduler']
 slug: recurring_events_scheduler
 position: 110
+tag: updated
+release_tag: Q4 2026
 ---
 
 # Recurring Events
@@ -18,13 +20,30 @@ To configure recurring behavior for a Scheduler event, use any of the following 
 -   [Setting recurrence exceptions](#toc-setting-recurrence-exceptions)
 -   [Configuring the recurrence ID](#toc-configuring-the-recurrence-id)
 
-The following example demonstrates how to set a recurrence rule and a recurrence exception.
+The following example demonstrates an editable daily series with a rescheduled occurrence. The Wednesday check-in is moved to a different time while the other occurrences keep the original schedule.
 
-{% meta height:780 %}
-{% embed_file recurring/overview/overview/func/app.tsx preview %}
-{% embed_file recurring/overview/overview/func/main.tsx %}
-{% embed_file recurring/overview/overview/func/data.ts %}
-{% endmeta %}
+<demo metaUrl="scheduler/recurring/overview/overview/func/" height="750"></demo>
+
+## Creating and Editing Recurrence
+
+You can create, update, or remove an event's recurrence in a separate dialog while [editing](slug:editing_scheduler). Changes take effect when you save the event editor.
+
+When you edit a single occurrence, the Scheduler saves it as an exception that stays linked to its series. For example, moving the Wednesday check-in does not change the schedule for the other check-ins or turn Wednesday's event into a standalone event.
+
+The **Edit** and **Delete** menus in the [details popover](slug:editing_scheduler#toc-previewing-events) let you choose the scope, even for an occurrence you've already edited:
+
+-   **Edit this event** or **Delete this event** applies only to the selected occurrence.
+-   **Edit the series** or **Delete the series** applies to the entire series.
+
+The single-occurrence editor does not show recurrence controls. To change the recurrence rule, choose **Edit the series**.
+
+### Changing a Series with Custom Events
+
+You can keep individually edited occurrences, reset their changes, or cancel a series update or recurrence removal.
+
+Deleting a series lets you keep custom events as standalone events or delete them. You can edit or delete the kept events independently. Custom events kept when removing recurrence also become standalone events.
+
+To change the summary, [customize the recurrence summary](slug:overview_customization_form_editor_scheduler#toc-customizing-the-recurrence-summary).
 
 ## Using Recurrence Rules
 
@@ -63,6 +82,7 @@ The [`recurrenceExceptions`]({% slug api_scheduler_schedulermodelfields %}#toc-r
             start: new Date("2019-09-04T08:00:00.000Z"),
             end: new Date("2019-09-04T08:30:00.000Z"),
             recurrenceRule: "FREQ=DAILY",
+            // The event does not occur on this date.
             recurrenceExceptions: [new Date('2019-09-24T08:00:00.000Z')]
         }
     ]
@@ -70,19 +90,19 @@ The [`recurrenceExceptions`]({% slug api_scheduler_schedulermodelfields %}#toc-r
 
 ## Configuring the Recurrence ID
 
-The [`recurrenceId`]({% slug api_scheduler_schedulermodelfields %}#toc-recurrenceid) field indicates if the `DataItem` is related to an already expanded recurring event.
+The [`recurrenceId`]({% slug api_scheduler_schedulermodelfields %}#toc-recurrenceid) field indicates that a `DataItem` is an occurrence of an already expanded recurring event. Use it when the recurring events are expanded outside the Scheduler—for example, on the server or by a third-party library—so that the Scheduler skips its built-in expansion and renders the occurrences as-is.
 
-If server-side expansion of the events occurs, the Scheduler will receive the event occurrences as multiple data items rather than a single `DataItem` with a `recurrenceRule`. To enable the Scheduler to detect that an recurring event was expanded, set the `recurrenceId` field to the expanded occurrences.
+> This is an escape hatch for specific scenarios. When possible, prefer binding a single event with a `recurrenceRule` and letting the Scheduler expand it.
 
-> In order for the editing to work correctly, you have to provide the original, non-expanded recurring event. The Scheduler will detect that this item was expanded and will not render it.
+To enable the Scheduler to detect expanded recurring events:
+
+-   Set the `recurrenceId` field on each occurrence to the `id` of the original recurring event.
+-   Set the `recurrenceRule` field on each occurrence to the same value as the original recurring event. Omit the field for recurrence exceptions.
+-   Include the original, non-expanded event in the data set.
 
 The following example simulates a server-side expansion of events by providing all of the occurrences together with the original recurring event.
 
-{% meta height:780 %}
-{% embed_file recurring/overview/id/func/app.tsx preview %}
-{% embed_file recurring/overview/id/func/main.tsx %}
-{% embed_file recurring/overview/id/func/server-data.ts %}
-{% endmeta %}
+<demo metaUrl="scheduler/recurring/overview/id/func/" height="780"></demo>
 
 ## Suggested Links
 

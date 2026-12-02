@@ -7,7 +7,7 @@ slug: api_charts_dragaction
 ---
 
 # DragAction
-Configures the drag behavior during the pan and zoom operations.
+Specifies the drag behavior during the pan and zoom operations.
 
 
 <table class="api-table api-table-properties">
@@ -85,7 +85,7 @@ Specifies a keyboard key that has to be pressed to activate the gesture.
 <td class="table-cell-comment">
 
 
-Specifies an axis that will not be panned or zoomed.
+Specifies an axis that should not be panned or zoomed.
 
 
 </td>

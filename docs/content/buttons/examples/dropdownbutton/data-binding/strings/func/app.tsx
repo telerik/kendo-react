@@ -2,36 +2,8 @@ import * as React from 'react';
 
 import { DropDownButton } from '@progress/kendo-react-buttons';
 
-interface Item {
-    actionName: string;
-    disabled?: boolean;
-}
-
-const items: Item[] = [
-    {
-        actionName: 'Undo'
-    },
-    {
-        actionName: 'Redo',
-        disabled: true
-    },
-    {
-        actionName: 'Cut'
-    },
-    {
-        actionName: 'Copy'
-    },
-    {
-        actionName: 'Paste'
-    }
-];
-
+const items: string[] = ['My Profile', 'Friend Requests', 'Account Settings', 'Support', 'Log Out'];
 const App = () => {
-    return (
-        <div>
-            <DropDownButton textField="actionName" items={items} text="Edit" />
-        </div>
-    );
+    return <DropDownButton items={items} text="User Settings" />;
 };
-
 export default App;

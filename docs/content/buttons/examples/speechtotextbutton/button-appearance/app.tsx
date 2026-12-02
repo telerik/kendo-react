@@ -1,5 +1,10 @@
-import React, { useState } from 'react';
-import { SpeechToTextButton, SpeechToTextButtonProps } from '@progress/kendo-react-buttons';
+import * as React from 'react';
+import {
+    SpeechToTextButton,
+    type SpeechToTextButtonProps,
+    type SpeechToTextErrorEvent,
+    type SpeechToTextResultEvent
+} from '@progress/kendo-react-buttons';
 import {
     useConfigurator,
     sizeOptions,
@@ -19,7 +24,18 @@ const App = () => {
                     {
                         type: 'segmented',
                         name: 'size',
-                        options: sizeOptions(['small', 'medium', 'large']),
+                        options: sizeOptions(['xs', 'small', 'medium', 'large']),
+                        defaultValue: 'medium'
+                    }
+                ]
+            },
+            {
+                label: 'Roundness',
+                controls: [
+                    {
+                        type: 'segmented',
+                        name: 'rounded',
+                        options: roundedOptions(['small', 'medium', 'large', 'full', 'none']),
                         defaultValue: 'medium'
                     }
                 ]
@@ -30,19 +46,8 @@ const App = () => {
                     {
                         type: 'segmented',
                         name: 'fillMode',
-                        options: fillModeOptions(['solid', 'outline', 'flat', 'link']),
+                        options: fillModeOptions(['solid', 'outline', 'flat', 'link', 'clear']),
                         defaultValue: 'solid'
-                    }
-                ]
-            },
-            {
-                label: 'Border Radius',
-                controls: [
-                    {
-                        type: 'segmented',
-                        name: 'rounded',
-                        options: roundedOptions(['small', 'medium', 'large', 'full']),
-                        defaultValue: 'medium'
                     }
                 ]
             },
@@ -60,7 +65,8 @@ const App = () => {
                             'info',
                             'success',
                             'warning',
-                            'error'
+                            'error',
+                            'inverse'
                         ]),
                         defaultValue: 'primary'
                     }
@@ -74,8 +80,8 @@ const App = () => {
         themeColor: SpeechToTextButtonProps['themeColor'];
     };
 
-    const [statusMessage, setStatusMessage] = useState('');
-    const [statusClass, setStatusClass] = useState('');
+    const [statusMessage, setStatusMessage] = React.useState('');
+    const [statusClass, setStatusClass] = React.useState('');
 
     const onStart = () => {
         setStatusMessage('Speech recognition started - speak now!');
@@ -88,13 +94,13 @@ const App = () => {
         setTimeout(() => setStatusMessage(''), 3000);
     };
 
-    const onError = (event) => {
-        setStatusMessage(`Error: ${event.error}`);
+    const onError = (event: SpeechToTextErrorEvent) => {
+        setStatusMessage(`Error: ${event.errorMessage}`);
         setStatusClass('error');
         setTimeout(() => setStatusMessage(''), 5000);
     };
 
-    const onResult = (event) => {
+    const onResult = (event: SpeechToTextResultEvent) => {
         const { isFinal, alternatives } = event;
         if (isFinal && alternatives.length > 0) {
             setStatusMessage(`Recognized: "${alternatives[0].transcript}"`);

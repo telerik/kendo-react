@@ -6,7 +6,7 @@ slug: overview_datasource
 position: 10
 ---
 
-# KendoReact DataSource Overview
+# DataSource Overview
 
 The KendoReact DataSource hooks provide powerful data management capabilities for your React applications. They handle common data operations like sorting, filtering, grouping, and paging while maintaining the data state.
 

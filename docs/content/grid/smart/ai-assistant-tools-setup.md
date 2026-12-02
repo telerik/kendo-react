@@ -36,7 +36,7 @@ Choose an integration approach based on how much control you need over the AI co
 
 > tip Each integration approach requires a backend AI service to process natural language prompts and return structured Grid commands. For guidance on implementing your backend service, see the [AI Service Setup](slug:ai_service_setup) article.
 
-### Automatic Integration
+## Automatic Integration
 
 The automatic approach is the simplest way to integrate AI functionality with your Grid. The AI Assistant toolbar tool handles all communication with your AI service internally through HTTP requests.
 
@@ -54,7 +54,7 @@ The following example demonstrates the automatic integration approach, where the
 
 > tip For comprehensive information about implementing your AI service including detailed request/response formats and server-side implementation, see [AI Service Setup](slug:ai_service_setup).
 
-### Controlled Integration
+## Controlled Integration
 
 In the controlled approach, you maintain full control over the AI assistant's state and behavior while leveraging built-in AI service communication. This allows you to validate AI suggestions and apply custom business logic before executing operations.
 
@@ -80,7 +80,7 @@ When using `requestUrl`, you can also customize the settings of the internally s
 
 > The `requestOptions` property is only applicable when you have defined a `requestUrl`. When implementing manual integration, you handle the HTTP request configuration directly in your custom implementation.
 
-### Manual Integration
+## Manual Integration
 
 For complete control over the AI interaction, you can manually handle all AI service communication through the [`onPromptRequest`](slug:api_grid_gridaipromptprops#onPromptRequest) event. This approach gives you complete control over how requests are sent and responses are processed, making it suitable for complex scenarios or proprietary AI systems.
 

@@ -81,7 +81,7 @@ Use the [Kendo UI Productivity Tools extension for VS Code](slug:vscodewizard_in
     - **Product tier** - KendoReact Free (50+ components) or KendoReact Premium (120+ components)
     - **Framework** - Vite, Next.js, or Astro
     - **Programming language** - JavaScript or TypeScript
-    - **Theme** - Default, Bootstrap, Material, Fluent, or Meridian
+    - **Theme** - Meridian, Bootstrap, Material, Fluent, or Default
     - **Styling** - CSS or Sass
 
 1. Click **Create Project**, then install dependencies and run:
@@ -103,14 +103,14 @@ If you want to add any KendoReact component to an existing project, follow the s
 1. Add the required package and preferred [Kendo theme](https://www.telerik.com/design-system/docs/themes/get-started/introduction/):
 
     ```sh
-    npm i @progress/kendo-react-dateinputs @progress/kendo-theme-default
+    npm i @progress/kendo-react-dateinputs @progress/kendo-theme-meridian
     ```
 
 1. Import the component and the theme styles in your page:
 
     ```tsx
     import { Calendar } from '@progress/kendo-react-dateinputs';
-    import '@progress/kendo-theme-default/dist/all.css';
+    import '@progress/kendo-theme-meridian/dist/all.css';
     ```
 
 ## Next Steps

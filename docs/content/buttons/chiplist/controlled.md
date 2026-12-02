@@ -1,40 +1,33 @@
 ---
 title: Controlled Mode
-description: 'Control the value and data state of the KendoReact ChipList component'
-components: ["chiplist"]
+description: 'Control the selected Chips and the rendered data of the KendoReact ChipList by using the value, defaultValue, and onChange props.'
+components: ['chiplist']
 slug: controlledmode_chiplist
 position: 3
 ---
 
-# Controlled Mode
+# ChipList Controlled Mode
 
-The ChipList provides the options to control is value as well as its data state, or alternatively, have them in an uncontrolled state.
+The ChipList can manage its selection and data internally, or your application can control either state. Use `defaultValue` and `defaultData` to provide initial state when the component manages it.
 
-## Control the Value
+## Controlling the Value
 
-If you want to set the initial value in uncontrolled mode, set the [`defaultValue`]({% slug api_buttons_chiplistprops %}#toc-defaultValue) property.
+To set the initial selection while the ChipList manages it, set the [`defaultValue`](slug:api_buttons_chiplistprops#toc-defaultValue) prop to the desired chip value.
 
-On the other hand, to control the value of the ChipList, use the [`value`]({% slug api_buttons_chiplistprops %}#toc-value) prop and the [`onChange`]({% slug api_buttons_chiplistprops %}#toc-onChange) event. These props are demonstrated in the following example.
+To control the selection, pass the selected chip value or values through [`value`](slug:api_buttons_chiplistprops#toc-value) and update it in the [`onChange`](slug:api_buttons_chiplistprops#toc-onChange) handler. Set [`selection`](slug:api_buttons_chiplistprops#toc-selection) to `single` or `multiple` to enable selection. The event's `value` contains the new selection, which you must store and pass back to the ChipList so the rendered selection stays in sync.
 
-{% meta height:130 %}
-{% embed_file chiplist/controlled/controlled-value/app.tsx preview %}
-{% embed_file chiplist/controlled/controlled-value/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/chiplist/controlled/controlled-value/" height="200"></demo>
 
-## Control the Data State
+## Controlling the Data State
 
-If you want to set the data in uncontrolled mode, set the [`defaultData`]({% slug api_buttons_chiplistprops %}#toc-defaultData) property.
+To let the ChipList manage its items, set the initial data with [`defaultData`](slug:api_buttons_chiplistprops#toc-defaultdata). To control the data state:
 
-On the other hand, to manage the data state of the ChipList, follow the steps below:
+-   Store the current items in a state variable and pass them to [`data`](slug:api_buttons_chiplistprops#toc-data).
+-   Handle [`onDataChange`](slug:api_buttons_chiplistprops#toc-ondatachange) and update that state with `event.value`. This keeps the rendered items in sync with your state, so a removed Chip does not reappear on the next render.
 
--   Store your data in a state variable and pass it to the [`data`]({% slug api_buttons_chiplistprops %}#toc-data) property.
--   Set the new value coming from the [`onDataChange`]({% slug api_buttons_chiplistprops %}#toc-onDataChange) event to the state variable that is passed to the data prop.
-
-{% meta height:130 %}
-{% embed_file chiplist/controlled/controlled-data/app.tsx preview %}
-{% embed_file chiplist/controlled/controlled-data/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/chiplist/controlled/controlled-data/" height="130"></demo>
 
 ## Suggested Links
 
--   [API Reference of the ChipList]({% slug api_buttons_chiplistprops %})
+-   [ChipList Selection Mode](slug:selectionmode_chiplist)
+-   [API Reference of the ChipList](slug:api_buttons_chiplistprops)

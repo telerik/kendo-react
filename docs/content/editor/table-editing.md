@@ -79,5 +79,5 @@ The following example demonstrates the table and cell properties tools in action
 
 ## Suggested Links
 
--   [React Rich Text Editor](slug://overview_editor)
+-   [React Editor](slug://overview_editor)
 -   [API Reference of the Editor]({% slug api_editor_editor %})

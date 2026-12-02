@@ -6,7 +6,7 @@ slug: overview_datepicker
 position: 0
 ---
 
-# KendoReact DatePicker Overview
+# DatePicker Overview
 
 The KendoReact DatePicker component offers a highly customizable interface for the user to enter and pick dates supporting different locales.
 

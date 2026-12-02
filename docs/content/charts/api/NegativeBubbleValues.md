@@ -7,7 +7,7 @@ slug: api_charts_negativebubblevalues
 ---
 
 # NegativeBubbleValues
-The appearance settings for the negative values in the Bubble series.
+Specifies the appearance settings for the negative values in the Bubble series.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the negative bubble Chart values.
+Specifies the color of the negative bubble Chart values.
 
 
 </td>
@@ -85,7 +85,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the negative bubbles. By default, the negative bubbles are not displayed.
+Determines whether the Chart displays the negative bubbles.
+By default, the negative bubbles are not displayed.
 
 
 </td>

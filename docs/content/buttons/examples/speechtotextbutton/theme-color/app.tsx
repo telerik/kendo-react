@@ -1,8 +1,18 @@
 import React from 'react';
-import { SpeechToTextButton } from '@progress/kendo-react-buttons';
+import { SpeechToTextButton, type SpeechToTextResultEvent } from '@progress/kendo-react-buttons';
 import './styles.css';
 
-const themeColors = ['base', 'primary', 'secondary', 'tertiary', 'info', 'success', 'warning', 'error', 'inverse'];
+const themeColors = [
+    'base',
+    'primary',
+    'secondary',
+    'tertiary',
+    'info',
+    'success',
+    'warning',
+    'error',
+    'inverse'
+] as const;
 const App = () => {
     const onStart = () => {
         console.log('Speech recognition started');
@@ -12,7 +22,7 @@ const App = () => {
         console.log('Speech recognition ended');
     };
 
-    const onResult = (event) => {
+    const onResult = (event: SpeechToTextResultEvent) => {
         console.log('Speech recognition result:', event);
         const { isFinal, alternatives } = event;
 
@@ -31,7 +41,7 @@ const App = () => {
         <div className="example-container">
             <h4>Theme Color Options</h4>
             <div className="themecolor-examples">
-                {themeColors.map((color: any) => (
+                {themeColors.map((color) => (
                     <div key={color}>
                         <span>{color.charAt(0).toUpperCase() + color.slice(1)}</span>
                         <SpeechToTextButton themeColor={color} onStart={onStart} onEnd={onEnd} onResult={onResult} />

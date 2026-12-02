@@ -34,7 +34,7 @@ Represents the props of the KendoReact ChartSeriesNotes component.
 <code>
 
 
-SeriesNotesIcon
+[SeriesNotesIcon]({% slug api_charts_seriesnotesicon %})
 
 
 </code>
@@ -50,7 +50,7 @@ SeriesNotesIcon
 <td class="table-cell-comment">
 
 
-The icon of the notes.
+Specifies the icon of the notes.
 
 
 </td>
@@ -69,7 +69,7 @@ The icon of the notes.
 <code>
 
 
-SeriesNotesLabel
+[SeriesNotesLabel]({% slug api_charts_seriesnoteslabel %})
 
 
 </code>
@@ -85,7 +85,7 @@ SeriesNotesLabel
 <td class="table-cell-comment">
 
 
-The label of the notes.
+Specifies the label of the notes.
 
 
 </td>
@@ -120,7 +120,7 @@ The label of the notes.
 <td class="table-cell-comment">
 
 
-The line of the series notes.
+Specifies the line of the series notes.
 
 
 </td>
@@ -155,13 +155,7 @@ The line of the series notes.
 <td class="table-cell-comment">
 
 
-The position of the series note.
-
-The available options are:
-- `"top"`&mdash;The note is positioned on the top.
-- `"bottom"`&mdash;The note is positioned on the bottom.
-- `"left"`&mdash;The note is positioned on the left.
-- `"right"`&mdash;The note is positioned on the right.
+Specifies the position of the series note.
 
 
 </td>
@@ -180,7 +174,7 @@ The available options are:
 <code>
 
 
-(e: [SeriesNoteVisualArgs]({% slug api_charts_seriesnotevisualargs %})) => Element
+(e: [SeriesNoteVisualArgs]({% slug api_charts_seriesnotevisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -196,18 +190,7 @@ The available options are:
 <td class="table-cell-comment">
 
 
-A function for creating a custom visual for the notes.
-
-The available argument fields are:
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines the note target rect.
-- `options`&mdash;The note options.
-- `createVisual`&mdash;A function that can be used to get the default visual.
-- `category`&mdash;The category of the note point.
-- `dataItem`&mdash;The `dataItem` of the note point.
-- `value`&mdash;The value of the note point.
-- `sender`&mdash;The Chart instance.
-- `series`&mdash;The series of the note point.
-- `text`&mdash;The note text.
+Specifies a function for creating a custom visual for the notes.
 
 
 </td>

@@ -3,10 +3,11 @@
 	width: 692px;
 	height: 480px;
 	margin: 0 auto;
-	background: url('https://demos.telerik.com/kendo-react-ui/assets/tooltips/world-map.jpg') no-repeat 0 0;
+	background-repeat: no-repeat;
+	background-position: 0 0;
 }
 
-#agglomerations > a {
+#agglomerations > span {
 	cursor: pointer;
 	position: absolute;
 	display: block;
@@ -20,7 +21,7 @@
 	z-index: 10;
 }
 
-#agglomerations > a:hover {
+#agglomerations > span:hover {
 	box-shadow: 0 0 0 15px rgba(0, 0, 0, 0.5);
 }
 

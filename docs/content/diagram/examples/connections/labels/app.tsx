@@ -1,12 +1,6 @@
 import * as React from 'react';
-import { Diagram, ShapeDefaults, ConnectionDefaults } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import { Diagram, ConnectionDefaults, DiagramWidget } from '@progress/kendo-react-diagram';
 import { shapes, connections } from './data';
-
-const shapeDefaults: ShapeDefaults = {
-    width: 80,
-    height: 50
-};
 
 const connectionDefaults: ConnectionDefaults = {
     stroke: { width: 2 },

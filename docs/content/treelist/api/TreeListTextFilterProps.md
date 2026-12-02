@@ -132,41 +132,6 @@ The collection of `FilterDescriptor` objects that is passed by the TreeList comp
 <td class="table-cell-name">
 
 
-#### min?
-
-
-</td>
-<td type class="table-cell-type">
-
-
-<code>
-
-
-number
-
-
-</code>
-
-
-</td>
-<td class="table-cell-default">
-
-
-
-
-</td>
-<td class="table-cell-comment">
-
-
-@ hidden
-
-
-</td>
-</tr>
-<tr>
-<td class="table-cell-name">
-
-
 #### onFilterChange?
 
 

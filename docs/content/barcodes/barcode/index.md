@@ -6,7 +6,7 @@ slug: overview_barcode_barcodes
 position: 1
 ---
 
-# KendoReact Barcode Overview
+# Barcode Overview
 
 The KendoReact Barcode renders a variety of one-dimensional (1D) industry barcodes.
 

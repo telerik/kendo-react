@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+}
+
+.keyboard-demo {
+    min-height: 350px;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.keyboard-hint {
+    margin: 0 0 16px;
+    color: var(--kendo-color-subtle);
+    font-size: var(--kendo-font-size-sm);
+}
+
+.keyboard-hint kbd {
+    display: inline-block;
+    padding: 2px 6px;
+    font-family: monospace;
+    font-size: var(--kendo-font-size-sm);
+    line-height: 1.4;
+    color: var(--kendo-color-on-app-surface);
+    background-color: var(--kendo-color-surface-alt);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-sm);
+}

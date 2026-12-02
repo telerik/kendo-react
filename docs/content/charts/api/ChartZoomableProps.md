@@ -50,7 +50,7 @@ boolean | [MousewheelZoom]({% slug api_charts_mousewheelzoom %})
 <td class="table-cell-comment">
 
 
-Specifies if the Chart can be zoomed by using the mousewheel.
+Determines whether the Chart can be zoomed by using the mousewheel.
 
 
 </td>
@@ -85,7 +85,7 @@ boolean | [DragAction]({% slug api_charts_dragaction %})
 <td class="table-cell-comment">
 
 
-Specifies if the Chart can be zoomed by using selection.
+Determines whether the Chart can be zoomed by using selection.
 
 
 </td>

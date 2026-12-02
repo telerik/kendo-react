@@ -7,7 +7,7 @@ slug: api_charts_plotbandlabelvisualargs
 ---
 
 # PlotBandLabelVisualArgs
-The context for the function of the plot bands label visual.
+Represents the context for the `visual` function of the plot bands label.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ The context for the function of the plot bands label visual.
 <td class="table-cell-comment">
 
 
-A function that can be used to get the default visual.
+Specifies a function that gets the default visual.
 
 
 </td>
@@ -85,7 +85,7 @@ any
 <td class="table-cell-comment">
 
 
-The label options.
+Specifies the options of the label.
 
 
 </td>
@@ -120,7 +120,7 @@ Rect
 <td class="table-cell-comment">
 
 
-The rectangle that defines the normal position of the visual.
+Specifies the rectangle that defines the normal position of the visual.
 
 
 </td>
@@ -155,7 +155,7 @@ The rectangle that defines the normal position of the visual.
 <td class="table-cell-comment">
 
 
-The instance of the Chart component.
+Specifies the instance of the Chart component.
 
 
 </td>
@@ -190,7 +190,7 @@ string
 <td class="table-cell-comment">
 
 
-The label text.
+Specifies the text of the label.
 
 
 </td>

@@ -1,22 +1,29 @@
 ---
 title: Action Buttons
 description: 'Render action buttons and customize their content in the KendoReact Dialog.'
-components: ["dialog"]
+components: ['dialog']
 slug: actionbuttons_dialog
 position: 3
 ---
 
 # Action Buttons
 
-The Dialog provides options for rendering action buttons and customizing their content.
+The KendoReact Dialog supports displaying action buttons beneath its content. Action buttons let users confirm, cancel, or choose between the outcomes of the Dialog.
 
-To specify action buttons in the Dialog, use the `DialogActionsBar` element. You can customize the layout of the buttons by using the [`layout`]({% slug api_dialogs_dialogactionsbarprops %}#toc-layout) property of the `DialogActionsBar` component.
+To define action buttons in the Dialog, place the buttons inside a `DialogActionsBar` element as a direct child of the Dialog and handle their click actions in your application. The Dialog renders the `DialogActionsBar` below the content area.
 
-{% meta height:450 %}
-{% embed_file dialog/action-buttons/func/app.tsx preview %}
-{% embed_file dialog/action-buttons/func/main.tsx %}
-{% endmeta %}
+To arrange the defined buttons, set the [`layout`](slug:api_dialogs_dialogactionsbarprops#layout) property of the `DialogActionsBar`:
+
+-   `start`&mdash;Aligns the buttons to the start of the Dialog.
+-   `center`&mdash;Centers the buttons.
+-   `end`&mdash;Aligns the buttons to the end of the Dialog.
+-   `stretched`&mdash;Stretches the buttons to fill the width of the Dialog. This is the default value.
+
+The following example lets you change the layout of the buttons declared inside the `DialogActionsBar`.
+
+<demo metaUrl="dialogs/dialog/action-buttons/func/" height="450"></demo>
 
 ## Suggested Links
 
--   [API Reference of the Dialog]({% slug api_dialogs_dialog %})
+-   [API Reference of the Dialog](slug:api_dialogs_dialog)
+-   [API Reference of the DialogActionsBar](slug:api_dialogs_dialogactionsbarprops)

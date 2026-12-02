@@ -107,6 +107,7 @@ The edit mode of the TreeList rows is based on the value of the [`editField`]({%
         const enterEdit = (dataItem: any) => {
             setState({
                 ...state,
+                // Keep a copy of the original item so cancel can restore it.
                 inEdit: [...state.inEdit, extendDataItem(dataItem, subItemsField)]
             });
         };
@@ -127,6 +128,7 @@ The edit mode of the TreeList rows is based on the value of the [`editField`]({%
 
     ```tsx-no-run
         const save = (dataItem: any) => {
+            // Drop the temporary editing fields before saving.
             const { isNew, inEdit, ...itemToSave } = dataItem;
             setState({
                 ...state,
@@ -140,6 +142,7 @@ The edit mode of the TreeList rows is based on the value of the [`editField`]({%
         const cancel = (editedItem: any) => {
             const { inEdit, data } = state;
             if (editedItem.isNew) {
+                // A new item has no original to restore, so remove it.
                 return remove(editedItem);
             }
 
@@ -170,6 +173,7 @@ The edit mode of the TreeList rows is based on the value of the [`editField`]({%
             setState({
                 ...state,
                 inEdit: [...state.inEdit, newRecord],
+                // Expand the parent so the new child row is visible.
                 expanded: [...state.expanded, dataItem.id],
                 data: modifySubItems(
                     state.data,

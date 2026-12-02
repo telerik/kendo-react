@@ -3,7 +3,7 @@ title: Opening and Closing
 description: "Customize the opening and closing behavior of the KendoReact Menu in React projects."
 components: ["menu"]
 slug: opening_closing_menu
-position: 5
+position: 7
 ---
 
 # Opening and Closing

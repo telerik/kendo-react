@@ -1,53 +1,47 @@
 ---
 title: Adaptive Rendering
 description: 'Enable adaptive rendering for the KendoReact Toolbar in React projects.'
-components: ["toolbar"]
+components: ['toolbar']
 slug: adaptive_rendering_toolbar
 position: 4
 ---
 
 # Adaptive Rendering
 
-The Toolbar provides options for enabling adaptive rendering for its tools. This functionality allows the component to adapt to the screen size by adjusting the rendering of the overflowing tools.
+The Toolbar provides options for enabling adaptive rendering for its tools. This functionality allows the component to adapt to the available width when the tools do not fit, through its [`overflow`](slug:api_buttons_toolbarprops#toc-overflow) property. The supported values are `none`, `scroll`, and `section`. The default, `none`, leaves all tools in the Toolbar without overflow handling.
 
-By default, the ToolBar allows you to choose from three different overflow modes for smaller screen sizes:
+To enable adaptive overflow, select one of these modes:
 
--   [Scroll Mode](#toc-scroll-mode)
--   [Section Mode](#toc-section-mode)
+-   [Scroll Mode](#scroll-mode)
+-   [Section Mode](#section-mode)
 
 ## Scroll Mode
 
-The Toolbar allows you to scroll through its tools when they cannot fit in the component boundaries. It provides a rich API for customizing the scroll logic and the Toolbar appearance based on your preference.
+The Toolbar keeps its tools available through horizontal scrolling when they do not fit in the available width.
 
-To enable the scroll overflow mode, set the [`overflow`]({% slug api_buttons_toolbarprops %}#toc-overflow) property of the Toolbar to `scroll`.
+To enable scroll mode, set the [`overflow`](slug:api_buttons_toolbarprops#toc-overflow) property to `scroll`.
 
-The Toolbar further enables you to configure the following options:
+In scroll mode, you can configure these options:
 
--   `scrollButtons`&mdash;Determines the visibility behavior of the scroll buttons in the tab list. The default value is `auto`.
--   `scrollButtonsPosition`&mdash;Allows customizing the position of the scroll buttons. The default value is `split`.
--   `buttonScrollSpeed`&mdash;Sets the toolbar tools scroll speed in pixels when clicking the scroll buttons. The default value is `100px`.
--   `prevButton`&mdash;Allows specifying a custom component for the `previous` scroll button.
--   `nextButton`&mdash;Allows specifying a custom component for the `next` scroll button.
+-   [`scrollButtons`](slug:api_buttons_toolbarprops#toc-scrollButtons)&mdash;Determines when the Toolbar displays scroll buttons. The default value is `auto`.
+-   [`scrollButtonsPosition`](slug:api_buttons_toolbarprops#toc-scrollButtonsPosition)&mdash;Allows customizing the position of the scroll buttons. The default value is `split`.
+-   [`buttonScrollSpeed`](slug:api_buttons_toolbarprops#toc-buttonScrollSpeed)&mdash;Sets how many pixels the Toolbar scrolls when users click a scroll button. The default value is `100` pixels.
+-   [`prevButton`](slug:api_buttons_toolbarprops#toc-prevButton)&mdash;Allows specifying a custom component for the previous scroll button. To remove it, use a component that returns `null`.
+-   [`nextButton`](slug:api_buttons_toolbarprops#toc-nextButton)&mdash;Allows specifying a custom component for the next scroll button. To remove it, use a component that returns `null`.
 
-The following example demonstrates how to make the ToolBar tools scrollable.
+The following example demonstrates how to make the Toolbar tools scrollable.
 
-{% meta height:350 %}
-{% embed_file toolbar/overflow-scroll/app.tsx preview %}
-{% embed_file toolbar/overflow-scroll/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/toolbar/overflow-scroll/" height="350"></demo>
 
 ## Section Mode
 
-The Toolbar enables you to hide the tools that do not fit its boundaries in an overflow section. To enable the section overflow mode, set the [`overflow`]({% slug api_buttons_toolbarprops %}#toc-overflow) property of the Toolbar to `section`.
+The Toolbar moves tools that do not fit its available width into an overflow section. To enable section mode, set the [`overflow`](slug:api_buttons_toolbarprops#toc-overflow) property to `section`.
 
-The following example demonstrates how to render overflowing ToolBar tools in a popup using their initial components and layout.
+The following example demonstrates how to render overflowing Toolbar tools in a popup using their initial components and layout.
 
-{% meta height:400 %}
-{% embed_file toolbar/overflow-section/app.tsx preview %}
-{% embed_file toolbar/overflow-section/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/toolbar/overflow-section/" height="400"></demo>
 
 ## Suggested Links
 
--   [API Reference of the ToolBar]({% slug api_buttons_toolbarprops %})
--   [Creating Custom Styles]({% slug themebuilder %})
+-   [API Reference of the Toolbar](slug:api_buttons_toolbarprops)
+-   [Creating Custom Styles](slug:themebuilder)

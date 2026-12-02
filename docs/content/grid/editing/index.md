@@ -136,6 +136,7 @@ The KendoReact Grid provides a [`dataIndex`](slug:api_grid_griditemchangeevent#d
 ```jsx
 const itemChange = (event: GridItemChangeEvent) => {
     if (event.field) {
+        // Replace the item at dataIndex instead of searching the whole array.
         setData((data) =>
             data.with(event.dataIndex, { ...event.dataItem, [event.field!]: event.value })
         );

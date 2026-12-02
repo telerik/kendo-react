@@ -6,7 +6,9 @@ slug: slots_gantt
 position: 7
 ---
 
-# Custom Slot Width
+# Slots Customization
+
+## Custom Slot Width
 
 The KendoReact Gantt component can have customized slot width. To achieve that, set the `slotWidth` to the new slot width value in pixels.
 
@@ -17,7 +19,7 @@ The following example demonstrates how to configure the `slotWidth` property to 
 {% embed_file slots/width/func/main.tsx %}
 {% endmeta %}
 
-# Custom Slot Duration in DayView
+## Custom Slot Duration in DayView
 
 The KendoReact Gantt allows slot duration customization in DayView. To set the new time, set the `slotDuration` to the time interval in minutes.
 

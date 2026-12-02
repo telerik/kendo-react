@@ -70,6 +70,7 @@ If, however, the application requirements are different and `selection` should h
 ```jsx
 <SchedulerEditItem
     {...props}
+    // Disable the default selection on click.
     onClickAction={null}
     onDoubleClick={(event) => [
         {

@@ -29,7 +29,7 @@ For an online accessible OLAP service for testing purposes, use `https://demos.t
 
 > If you are not planning to access the cube from different domains, skip this step.
 
-To allow cross-domain requests to the OLAP service, enable the CORS behavior of your server. For more information on Cross-Origin Resource Sharing (CORS), refer to [this link](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
+To allow cross-domain requests to the OLAP service, enable the CORS behavior of your server. For more information on Cross-Origin Resource Sharing (CORS), refer to the [MDN guide to CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
 
 The following sections demonstrate how to enable CORS on an [Internet Information Services (IIS)](http://www.iis.net/) server. Cross-domain access requires you to configure the HTTP Response Headers and the `OPTIONS` method server response.
 

@@ -20,7 +20,7 @@ export const shapes: ShapeOptions[] = [
             name: 'Sarah Johnson',
             role: 'Senior Developer',
             department: 'Engineering',
-            image: './assets/diagram/jane.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/jane.png',
             backgroundColor: '#e3f2fd',
             strokeColor: '#1976d2'
         }

@@ -26,7 +26,7 @@ The following example demonstrates multi-column headers using nested `GridColumn
 {% embed_file multi-column-headers/func/main.tsx %}
 {% endmeta %}
 
-# Expand/Collapse Multi-Column Headers
+## Expand/Collapse Multi-Column Headers
 
 Expanding and collapsing column headers can be achieved by using a custom header cell that dynamically renders its children based on a state variable. In the example below, the [`cells`]({% slug api_grid_gridcolumnprops %}#toc-cells) prop of the Column is used to pass a custom [`headerCell`]({% slug api_grid_gridcellssettings %}#toc-headercell) that manages the state of the header column. The child columns are dynamically expanding and collapsing based on the state of the header cell.
 

@@ -10,7 +10,7 @@ position: 20
 
 This article demonstrates how to integrate Tailwind CSS with the Kendo UI Themes, showcasing the seamless use of utility classes alongside KendoReact components for a consistent and customizable design system.
 
-<iframe src="https://telerik.github.io/kendo-react/kendo-react-tailwind/"  width="100%" height="720px" style="border: 1px solid rgba(0, 0, 0, 0.12);"></iframe>
+<iframe src="https://telerik.github.io/kendo-react/kendo-react-tailwind/" title="KendoReact integration with Tailwind CSS example" width="100%" height="720px" style="border: 1px solid rgba(0, 0, 0, 0.12);"></iframe>
 
 The source code of the application is located in [this GitHub repository](https://github.com/telerik/kendo-react/tree/master/examples/kendo-react-tailwind).
 

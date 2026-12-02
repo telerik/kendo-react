@@ -6,7 +6,7 @@ slug: overview_bottomnavigation
 position: 1
 ---
 
-# KendoReact BottomNavigation Overview
+# BottomNavigation Overview
 
 The KendoReact BottomNavigation allows movement among primary destinations in an application. The main purpose of the component is to offer a navigation element where each option is represented by an icon and optional text.
 

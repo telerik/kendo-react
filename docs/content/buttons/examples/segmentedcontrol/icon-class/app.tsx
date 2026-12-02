@@ -9,7 +9,7 @@ const App = () => {
     return (
         <div>
             <p style={{ marginBottom: '8px' }}>
-                Select an item to see the <code>iconClassName</code> applied to the active icon.
+                Select an item to see the selected icon styling from <code>iconClassName</code>.
             </p>
             <SegmentedControl
                 value={selectedValue}

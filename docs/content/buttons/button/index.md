@@ -6,7 +6,7 @@ slug: overview_button
 position: 1
 ---
 
-# KendoReact Button Overview
+# Button Overview
 
 The KendoReact Button provides a clickable UI functionality, and you can configure it to perform any action or trigger an event.
 

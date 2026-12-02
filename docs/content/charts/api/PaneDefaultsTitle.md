@@ -7,7 +7,7 @@ slug: api_charts_panedefaultstitle
 ---
 
 # PaneDefaultsTitle
-The configuration options of the default pane title.
+Represents the options for default pane title.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the title. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the title. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the title. Accepts a valid CSS color string, including h
 <td class="table-cell-comment">
 
 
-The border of the title.
+Specifies the border of the title.
 
 
 </td>
@@ -120,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the title. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the title. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -155,7 +155,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the title.
+Specifies the font style of the title.
 
 
 </td>
@@ -190,7 +190,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the title. A numeric value sets all margins.
+Specifies the margin of the title. A numeric value sets all margins.
 
 
 </td>
@@ -225,12 +225,9 @@ The margin of the title. A numeric value sets all margins.
 <td class="table-cell-comment">
 
 
-The position of the title.
+Specifies the position of the title.
 
-The supported values are:
-- `"left"`&mdash;The axis title is positioned on the left (applicable to the horizontal axis).
-- `"right"`&mdash;The axis title is positioned on the right (applicable to the horizontal axis).
-- `"center"`&mdash;The axis title is positioned in the center.
+You can set the positioning to `left` for left positioning, `right` for right positioning (both applicable to the horizontal axis), or `center` for positioning in the center.
 
 
 </td>
@@ -265,7 +262,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the pane title. By default, the pane title is visible.
+Determines whether the Chart displays the pane title.
+When set to `true`, the title is visible. By default, the pane title is visible.
 
 
 </td>
@@ -300,15 +298,7 @@ If set to `true`, the Chart displays the pane title. By default, the pane title 
 <td class="table-cell-comment">
 
 
-A function that can be used to create a custom visual for the title.
-
-The available argument fields are:
-
-- `text`&mdash;The label text.
-- `rect`&mdash;The [geometry Rect](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `sender`&mdash;The Chart instance (might be `undefined`).
-- `options`&mdash;The label options.
-- `createVisual`&mdash;A function that can be used to get the default visual.
+Specifies a function that can be used to create a custom visual for the title.
 
 
 </td>

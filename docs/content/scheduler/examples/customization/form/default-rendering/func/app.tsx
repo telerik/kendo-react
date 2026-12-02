@@ -20,6 +20,7 @@ const App = () => {
     return (
         <Scheduler
             editable={true}
+            eventOverview={false}
             defaultDate={displayDate}
             data={data}
             onDataChange={handleDataChange}

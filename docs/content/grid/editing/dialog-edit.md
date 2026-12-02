@@ -59,6 +59,7 @@ const handleItemChange = (event: GridItemChangeEvent) => {
     });
 
     setData(newData);
+    // Clear the edit descriptor to close the edit Dialog.
     setEdit({});
 };
 
@@ -90,6 +91,7 @@ const nameValidator = (value: string) => {
         return 'Name must be at least 3 characters long';
     }
 
+    // Return an empty string when the value is valid.
     return '';
 };
 <Grid>

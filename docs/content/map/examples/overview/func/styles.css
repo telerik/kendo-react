@@ -1,0 +1,187 @@
+.real-estate-app {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    container-type: inline-size;
+}
+
+.overview-map {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.overview-map .k-map {
+    height: 520px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+@container (max-width: 900px) {
+    .listings-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@container (max-width: 520px) {
+    .listings-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.property-card {
+    background-color: var(--kendo-color-surface-alt, #fff);
+    border: 1px solid var(--kendo-color-border, rgba(0, 0, 0, 0.08));
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: box-shadow 0.2s ease;
+}
+
+.property-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+}
+
+.property-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1;
+}
+
+.property-image {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.property-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.property-meta {
+    justify-content: space-between;
+}
+
+.property-meta > div {
+    gap: 8px;
+}
+
+.property-footer {
+    border-top: 1px solid var(--kendo-color-border, rgba(0, 0, 0, 0.08));
+    padding-top: 12px;
+    gap: var(--kendo-gap-sm, 0.5rem);
+}
+
+.property-footer > div {
+    gap: var(--kendo-gap-xs, 0.25rem);
+}
+
+.property-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.seller-avatar {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.k-tooltip-wrapper {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.k-tooltip-wrapper .k-tooltip.k-map-tooltip {
+    background-color: var(--kendo-color-surface-alt, #fff);
+    color: var(--kendo-color-on-app-surface, #272727);
+    border: 1px solid var(--kendo-color-border, rgba(0, 0, 0, 0.08));
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.k-tooltip-wrapper .k-callout {
+    display: none;
+}
+
+.k-tooltip-wrapper .k-tooltip.k-map-tooltip .k-tooltip-content {
+    padding: 0;
+}
+
+.marker-tooltip {
+    width: 220px;
+}
+
+.tooltip-image {
+    position: relative;
+    width: 100%;
+    height: 130px;
+    overflow: hidden;
+}
+
+.tooltip-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tooltip-body {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.tooltip-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--kendo-color-on-app-surface, #272727);
+}
+
+.tooltip-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--kendo-color-on-app-surface, #272727);
+}
+
+.tooltip-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--kendo-color-subtle, #666);
+    margin-top: 2px;
+}
+
+.tooltip-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.tooltip-meta-item img {
+    opacity: 0.6;
+}
+
+.tooltip-meta-sep {
+    color: var(--kendo-color-border, rgba(0, 0, 0, 0.15));
+}

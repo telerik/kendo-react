@@ -6,7 +6,7 @@ slug: overview_pager
 position: 0
 ---
 
-# KendoReact Pager Overview
+# Pager Overview
 
 The KendoReact Pager provides options for splitting content into pages.
 

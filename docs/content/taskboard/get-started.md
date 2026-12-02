@@ -14,51 +14,56 @@ This guide provides essential information about using the KendoReact TaskBoard p
 
 After completing this guide, you will be able to reproduce the following example.
 
-{% meta height:880 %}
-{% embed_file get-started/func/app.tsx preview %}
-{% embed_file get-started/func/main.tsx %}
-{% embed_file get-started/func/column.tsx %}
-{% embed_file get-started/func/card.tsx %}
-{% embed_file get-started/func/cards.ts %}
-{% endmeta %}
+<demo metaUrl="taskboard/get-started/func/" height="880"></demo>
 
 ## Before You Begin
 
 To follow the steps in this guide, you need to have a React project set up. If you don't have one, you can create a new React application using Vite by running the following command in your terminal:
 
 ```sh
-npm create vite@latest my-app -- --template react
+npm create vite@latest my-app -- --template react-ts
 ```
 
-This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**](slug://getting_started).
+This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**](https://www.telerik.com/kendo-react-ui/components/getting-started).
 
-> tip You can speed up the development of your KendoReact application with the [Kendo UI Template Wizard for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=KendoUI.kendotemplatewizard).
+> tip You can accelerate your TaskBoard journey with the [KendoReact Agentic UI Generator](https://www.telerik.com/kendo-react-ui/components/ai-tools/agentic-ui-generator/getting-started) and the [Component Assistant prompts](https://www.telerik.com/kendo-react-ui/components/ai-tools/agentic-ui-generator/prompt-library#component-assistant).
 
 ## Install the Component
 
-To install the TaskBoard package, run the following command in the root folder of your React project:
+The KendoReact TaskBoard package is distributed via [npm](https://www.npmjs.com/package/@progress/kendo-react-taskboard) and can be installed using the npm package manager.
+
+To install the TaskBoard package along with its [dependencies](#kendoreact-taskboard-dependencies) and Kendo theme, run the following command in the root folder of your React project:
 
 ```sh
-npm i @progress/kendo-react-taskboard
+npm i @progress/kendo-react-taskboard @progress/kendo-theme-meridian
 ```
 
-## Importing the Component
+Import the CSS file from the package in `src/App.tsx`. Add this import before your existing `App.css` import:
+
+```jsx
+import '@progress/kendo-theme-meridian/dist/all.css';
+```
+
+> tip Are you looking for guidance around how to create visually appealing and consistent user interfaces with Telerik UI components? Check out the [Progress Design System](https://www.telerik.com/design-system/docs/).
+
+## Use the Component
 
 After installing the package, import the TaskBoard component in the React App.
 
-In the `src/App.js` file of your React project, import the `TaskBoard` component from the TaskBoard package.
+Copy `cards.ts`, `card.tsx`, and `column.tsx` from the demo above into your project's `src` folder. These files supply the data and custom rendering used by the example. In `src/App.tsx`, import the TaskBoard and these supporting files:
 
-```jsx-no-run
-// ES2015 module syntax
-import { TaskBoard } from '@progress/kendo-react-taskboard';
+```tsx
+import * as React from 'react';
+import {
+    TaskBoard,
+    type TaskBoardChangeEvent,
+    type TaskBoardColumnModel,
+    type TaskBoardTaskModel
+} from '@progress/kendo-react-taskboard';
+import { Column } from './column';
+import { Card } from './card';
+import { cards } from './cards';
 ```
-
-```jsx-no-run
-// CommonJS format
-const { TaskBoard } = require('@progress/kendo-react-taskboard');
-```
-
-## Using the Component
 
 1. Define the taskboard columns and tasks:
 
@@ -97,55 +102,50 @@ const { TaskBoard } = require('@progress/kendo-react-taskboard');
        }];
     ```
 
-1. Add the component's markup to the `src/App.js` file in your project and set the tools. Optionally, configure the height of the TaskBoard component.
+1. In `src/App.tsx`, create the `App` component with state for the tasks and columns, and handle changes:
 
-    ```jsx-no-run
-       <TaskBoard
-          columnData={columns}
-          taskData={tasks}
-          priorities={priorities}
-          onChange={onChangeHandler}
-          column={Column}
-          card={Card}
-          style={{ height: '700px' }}
-          tabIndex={0}
-       />
-    ```
+    ```tsx
+    const App = () => {
+        const [taskData, setTaskData] = React.useState<TaskBoardTaskModel[]>(tasks);
+        const [columnsData, setColumnsData] = React.useState<TaskBoardColumnModel[]>(columns);
 
-1. To style the TaskBoard, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of the [three beautiful themes]({% slug themesandstyles %}) for KendoReact.
+        const onChangeHandler = (event: TaskBoardChangeEvent) => {
+            if (event.type === 'column') {
+                setColumnsData(event.data as TaskBoardColumnModel[]);
+            } else {
+                if (event.item && event.item.id === undefined) {
+                    event.item.id = event.data.length + 1;
+                }
+                setTaskData(event.data as TaskBoardTaskModel[]);
+            }
+        };
 
-    3.1. Install the Default theme package.
+        return (
+            <TaskBoard
+                columnData={columnsData}
+                taskData={taskData}
+                priorities={priorities}
+                onChange={onChangeHandler}
+                column={Column}
+                card={Card}
+                style={{ height: '700px' }}
+                tabIndex={0}
+            />
+        );
+    };
 
-    ```sh
-    npm i @progress/kendo-theme-default
-    ```
-
-    3.2. Import the CSS file from the package in `src/App.js`. Add this import before your existing `App.css` import.
-
-    ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
+    export default App;
     ```
 
 1. Build and run the application by typing the following command in the root folder of your project:
 
     ```sh
-    npm start
+    npm run dev
     ```
 
-1. Navigate to <http://localhost:3000> to see the KendoReact TaskBoard component on the page.
+1. Navigate to <http://localhost:5173> to see the KendoReact TaskBoard component on the page.
 
-## Activating Your License Key
-
-**Important**: The KendoReact TaskBoard is a premium component that requires a license key file to be installed in your project. This applies to both trial and commercial usage:
-
--   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
--   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
-
-Without a valid license key file, the component will display licensing warnings and watermarks.
-
-Follow the instructions on the KendoReact [My License page]({% slug my_license %}) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
-
-## Dependencies
+## KendoReact TaskBoard Dependencies
 
 The TaskBoard package requires you to install the following [peer dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/) in your application:
 
@@ -155,7 +155,6 @@ The TaskBoard package requires you to install the following [peer dependencies](
 | react-dom                        | Contains the React renderer for the web.                                                                                                                                    |
 | @progress/kendo-licensing        | Contains the internal infrastructure related to licensing.                                                                                                                  |
 | @progress/kendo-data-query       | Applies sorting, filtering, grouping, and aggregate data operations.                                                                                                        |
-| @progress/kendo-drawing          | Contains the KendoReact Drawing components                                                                                                                                  |
 | @progress/kendo-react-buttons    | Contains the KendoReact Buttons components                                                                                                                                  |
 | @progress/kendo-react-dialogs    | Contains the KendoReact Dialogs components.                                                                                                                                 |
 | @progress/kendo-react-dropdowns  | Contains the KendoReact Dropdowns components.                                                                                                                               |
@@ -167,10 +166,21 @@ The TaskBoard package requires you to install the following [peer dependencies](
 | @progress/kendo-react-layout     | Contains the KendoReact Layout components.                                                                                                                                  |
 | @progress/kendo-react-popup      | Contains positioning logic for the Popover component                                                                                                                        |
 | @progress/kendo-svg-icons        | Contains the KendoReact SVG icons.                                                                                                                                          |
+| @progress/kendo-react-common | Contains common utilities for the KendoReact UI components. |
 
-## Suggested Links
+## Activating Your License Key
 
--   [API Reference of the TaskBoard]({% slug api_taskboard %})
+**Important**: The KendoReact TaskBoard is a premium component that requires a license key file to be installed in your project:
+
+-   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
+-   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
+
+Without a valid license key file, the component will display licensing warnings and watermarks.
+
+Follow the instructions on the KendoReact [My License page](slug:my_license) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
+
+## Next Steps
+
 -   [Globalization]({% slug globalization_taskboard %})
 -   [Editing]({% slug editing_taskboard %})
 -   [Filtering]({% slug filtering_taskboard %})
@@ -178,8 +188,13 @@ The TaskBoard package requires you to install the following [peer dependencies](
 
 ## Learning Resources
 
--   [Getting Started with KendoReact]({% slug getting_started %})
--   [Virtual Classroom (Training Courses for Registered Users)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
+-   [Getting Started with KendoReact](slug:getting_started)
+-   [React TaskBoard Overview](slug:overview_taskboard)
+-   [API Reference of the KendoReact TaskBoard](slug:api_taskboard)
+-   [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+-   [Video Courses](slug:virtualclass)
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)
 -   [Explore the Finance Portfolio Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/finance-application/)
 -   [Explore the Coffee Warehouse Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/react-coffee-warehouse-dashboard/)
--   [Explore the Github Issues Grid Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/issues-grid/)
+-   [Explore the GitHub Issues Grid Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/issues-grid/)

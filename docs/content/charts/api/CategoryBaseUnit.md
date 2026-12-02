@@ -7,8 +7,15 @@ slug: api_charts_categorybaseunit
 ---
 
 # CategoryBaseUnit
-The `baseUnit` type of the category axis.
+Specifies the `baseUnit` type of the category axis.
 
+The possible values are:
+- `"milliseconds", "seconds", "minutes", "hours", "days", "weeks", "months", "years"`&mdash;Sets a fixed base time interval for the axis labels.
+- `"auto"`&mdash;Automatically determines the base unit by the minimum difference between subsequent categories.
+- `"fit"`&mdash;Adjusts the `categoryAxis.baseUnitStep` and base unit so that the number of categories does not exceed `categoryAxis.maxDateGroups`, and uses the `series.aggregate` function to aggregate data based on the selected base unit.
+
+
+Basic usage of the `baseUnit` option in the Chart category axis configuration.
 ```jsx
 import {
  Chart,

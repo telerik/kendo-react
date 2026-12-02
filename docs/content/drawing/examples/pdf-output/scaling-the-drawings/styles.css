@@ -1,0 +1,75 @@
+.scaling-demo {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-6);
+    padding: var(--kendo-spacing-12);
+}
+
+.scaling-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--kendo-spacing-3);
+}
+
+.sla-document {
+    max-width: 40rem;
+    padding: var(--kendo-spacing-8);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-lg);
+    background-color: var(--kendo-color-surface);
+    color: var(--kendo-color-on-app-surface);
+}
+
+.sla-document h1 {
+    margin-block: 0 var(--kendo-spacing-1);
+    font-size: var(--kendo-font-size-xl);
+}
+
+.sla-document h2 {
+    margin-block: var(--kendo-spacing-6) var(--kendo-spacing-2);
+    font-size: var(--kendo-font-size-lg);
+}
+
+.sla-document p {
+    margin: 0;
+    font-size: var(--kendo-font-size-md);
+    line-height: var(--kendo-line-height-lg);
+}
+
+.sla-meta {
+    color: var(--kendo-color-subtle);
+}
+
+.sla-document table {
+    width: 100%;
+    margin-top: var(--kendo-spacing-2);
+    border-collapse: collapse;
+    font-size: var(--kendo-font-size-md);
+}
+
+.sla-document th,
+.sla-document td {
+    padding: var(--kendo-spacing-2);
+    border: 1px solid var(--kendo-color-border);
+    text-align: left;
+}
+
+.sla-document th {
+    background-color: var(--kendo-color-surface-alt);
+}
+
+@media (max-width: 480px) {
+    .scaling-demo {
+        padding: var(--kendo-spacing-6);
+    }
+
+    .sla-document {
+        padding: var(--kendo-spacing-4);
+    }
+
+    .sla-document table {
+        display: block;
+        overflow-x: auto;
+    }
+}

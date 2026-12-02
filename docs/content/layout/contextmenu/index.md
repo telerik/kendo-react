@@ -6,7 +6,7 @@ slug: overview_contextmenu
 position: 1
 ---
 
-# KendoReact ContextMenu Overview
+# ContextMenu Overview
 
 The ContextMenu provides a clean and user-friendly menu that displays a contextual popup with data in a traditional menu-like structure. It lets you invoke commands while preserving screen real estate.
 

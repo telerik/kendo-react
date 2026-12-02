@@ -1,6 +1,5 @@
 import * as React from 'react';
-import { Diagram } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import { Diagram, DiagramWidget } from '@progress/kendo-react-diagram';
 import { Button } from '@progress/kendo-react-buttons';
 
 type ProcessStep = {

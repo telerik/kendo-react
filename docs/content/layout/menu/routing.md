@@ -3,7 +3,7 @@ title: Routing
 description: "Use the KendoReact Menu with the React router."
 components: ["menu"]
 slug: routing_menu
-position: 6
+position: 8
 ---
 
 # Routing

@@ -1,0 +1,26 @@
+.segmented-events {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.segmented-events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.segmented-events-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 14px;
+}
+
+.segmented-events-time {
+    min-width: 90px;
+    justify-content: center;
+    padding: 6px 10px;
+    font-size: 14px;
+}

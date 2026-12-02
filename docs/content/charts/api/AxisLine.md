@@ -7,7 +7,10 @@ slug: api_charts_axisline
 ---
 
 # AxisLine
-The appearance settings for the axis lines. Affects the major and minor axis ticks, but not the grid lines (see the [basic usage example](https://www.telerik.com/kendo-react-ui/components/charts/api/chartaxisdefaults)).
+Specifies the appearance settings for the axis lines.
+Affects the major and minor axis ticks, but not the grid lines.
+
+See the [Default Axis Configuration](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#default-axis-configuration) example.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +53,9 @@ string
 <td class="table-cell-comment">
 
 
-The color of the lines. Accepts a valid CSS color string, including hex and rgb. Setting the `color` option affects the major and minor axis ticks, but not the grid lines.
+Specifies the color of the lines.
+Accepts a valid CSS color string, including hex and rgb.
+The `color` option affects the major and minor axis ticks, but not the grid lines.
 
 
 </td>
@@ -85,7 +90,7 @@ The color of the lines. Accepts a valid CSS color string, including hex and rgb.
 <td class="table-cell-comment">
 
 
-The dash type of the line.
+Specifies the dash type of the line.
 
 
 </td>
@@ -120,7 +125,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the axis lines. By default, the axis lines are visible.
+Determines whether to display the axis lines.
+By default, the axis lines are visible.
 
 
 </td>
@@ -155,7 +161,8 @@ number
 <td class="table-cell-comment">
 
 
-The width of the line in pixels. Affects the major and minor axis ticks, but not the grid lines.
+Specifies the width of the line in pixels.
+Affects the major and minor axis ticks, but not the grid lines.
 
 
 </td>

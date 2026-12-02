@@ -6,7 +6,7 @@ slug: overview_actionsheet
 position: 0
 ---
 
-# KendoReact ActionSheet Overview
+# ActionSheet Overview
 
 The ActionSheet component allows you to display a predefined set of options in a modal view. It is commonly used to present choices related to an action that the user initiates.
 

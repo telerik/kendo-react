@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the axis.
+Specifies the background color of the axis.
 
 
 </td>
@@ -120,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The color to apply to all axis elements. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color to apply to all axis elements. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -139,7 +139,7 @@ The color to apply to all axis elements. Accepts a valid CSS color string, inclu
 <code>
 
 
-AxisDefaultsCrosshair
+[AxisDefaultsCrosshair]({% slug api_charts_axisdefaultscrosshair %})
 
 
 </code>
@@ -155,7 +155,9 @@ AxisDefaultsCrosshair
 <td class="table-cell-comment">
 
 
-The crosshair configuration options. The crosshair is displayed when the [`axisDefaults.crosshair.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartaxisdefaultscrosshairprops#toc-visible) option is set to `true`.
+Specifies the crosshair configuration options.
+
+To display the crosshair, set the [`axisDefaults.crosshair.visible`]({% slug api_charts_axisdefaultscrosshair %}#visible) option to `true`.
 
 
 </td>
@@ -174,7 +176,7 @@ The crosshair configuration options. The crosshair is displayed when the [`axisD
 <code>
 
 
-AxisDefaultsLabels
+[AxisDefaultsLabels]({% slug api_charts_axisdefaultslabels %})
 
 
 </code>
@@ -190,7 +192,7 @@ AxisDefaultsLabels
 <td class="table-cell-comment">
 
 
-The configuration of the axis labels.
+Specifies the configuration of the axis labels.
 
 
 </td>
@@ -225,7 +227,7 @@ The configuration of the axis labels.
 <td class="table-cell-comment">
 
 
-The configuration of the axis lines. Also affects the major and minor ticks, but not the grid lines.
+Specifies the configuration of the axis lines. Also affects the major and minor ticks, but not the grid lines.
 
 
 </td>
@@ -260,7 +262,8 @@ The configuration of the axis lines. Also affects the major and minor ticks, but
 <td class="table-cell-comment">
 
 
-The configuration of the major grid lines. These are the lines that are an extension of the major ticks through the body of the Chart.
+Specifies the configuration of the major grid lines.
+These are the lines that are an extension of the major ticks through the body of the Chart.
 
 
 </td>
@@ -295,7 +298,7 @@ The configuration of the major grid lines. These are the lines that are an exten
 <td class="table-cell-comment">
 
 
-The configuration of the axis major ticks.
+Specifies the configuration of the axis major ticks.
 
 
 </td>
@@ -330,7 +333,8 @@ The configuration of the axis major ticks.
 <td class="table-cell-comment">
 
 
-The configuration of the minor grid lines. These are the lines that are an extension of the minor ticks through the body of the Chart.
+Specifies the configuration of the minor grid lines.
+These are the lines that are an extension of the minor ticks through the body of the Chart.
 
 
 </td>
@@ -365,7 +369,7 @@ The configuration of the minor grid lines. These are the lines that are an exten
 <td class="table-cell-comment">
 
 
-The configuration of the axis minor ticks.
+Specifies the configuration of the axis minor ticks.
 
 
 </td>
@@ -400,7 +404,9 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart prevents the axis range from snapping to zero. Setting it to `false`, forces the axis range to snap to zero.
+Determines whether the Chart prevents the axis range from snapping to zero.
+When set to `true`, the Chart prevents the axis range from snapping to zero.
+Setting it to `false`, forces the axis range to snap to zero.
 
 
 </td>
@@ -435,7 +441,8 @@ string
 <td class="table-cell-comment">
 
 
-The name of the pane in which the axis has to be rendered. If not set, the axis will be rendered in the first (default) pane.
+Specifies the name of the pane in which the axis has to be rendered.
+If not set, the axis will be rendered in the first (default) pane.
 
 
 </td>
@@ -470,7 +477,7 @@ The name of the pane in which the axis has to be rendered. If not set, the axis 
 <td class="table-cell-comment">
 
 
-The plot bands of the axis.
+Specifies the plot bands of the axis.
 
 
 </td>
@@ -505,7 +512,9 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the axis direction is reversed. By default, categories are listed from left to right and from bottom to top.
+Determines whether the axis direction is reversed.
+When set to `true`, the axis direction is reversed. By default, categories are listed from left to
+right and from bottom to top.
 
 
 </td>
@@ -540,7 +549,8 @@ number
 <td class="table-cell-comment">
 
 
-The angle (degrees) of the first category on the axis. Angles increase clockwise with zero to the left. Negative values are acceptable.
+Specifies the angle (degrees) of the first category on the axis.
+Angles increase clockwise with zero to the left. Negative values are acceptable.
 
 
 </td>
@@ -559,7 +569,7 @@ The angle (degrees) of the first category on the axis. Angles increase clockwise
 <code>
 
 
-AxisDefaultsTitle
+[AxisDefaultsTitle]({% slug api_charts_axisdefaultstitle %})
 
 
 </code>
@@ -575,7 +585,8 @@ AxisDefaultsTitle
 <td class="table-cell-comment">
 
 
-The title configuration of the axis. To display the title, set the [`axisDefaults.title.text`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartaxisdefaultstitleprops#toc-text) option.
+Specifies the title configuration of the axis.
+To display the title, set the [`axisDefaults.title.text`]({% slug api_charts_axisdefaultstitle %}#text) option.
 
 
 </td>
@@ -610,7 +621,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the axis. By default, the axis is visible.
+Determines whether the Chart displays the axis.
+When set to `true`, the Chart displays the axis. By default, the axis is visible.
 
 
 </td>

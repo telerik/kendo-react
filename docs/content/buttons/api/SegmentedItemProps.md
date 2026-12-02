@@ -59,6 +59,86 @@ Represents the `dir` HTML attribute of the item button, controlling text directi
 <td class="table-cell-name">
 
 
+#### endIcon?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets the font icon rendered after the item text when `itemTemplate` is not provided.
+
+```tsx
+<SegmentedControl items={[{ value: 'details', text: 'Details', endIcon: 'chevron-right' }]} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### endSvgIcon?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+SVGIcon
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets the SVG icon rendered after the item text when `itemTemplate` is not provided.
+
+```tsx
+<SegmentedControl items={[{ value: 'details', text: 'Details', endSvgIcon: chevronRightIcon }]} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### iconClassName?
 
 

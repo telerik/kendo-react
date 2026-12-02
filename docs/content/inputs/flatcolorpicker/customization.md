@@ -18,7 +18,7 @@ The following example demonstrates how to hide the FlatColorPicker header conten
 {% embed_file flatcolorpicker/customization/header/func/main.tsx %}
 {% endmeta %}
 
-# FlatColorPicker Footer Customization
+## FlatColorPicker Footer Customization
 
 To hide the FlatColorPicker footer, set the [`showButtons`]({% slug api_inputs_flatcolorpickerprops %}#toc-showButtons) property to `false`.
 

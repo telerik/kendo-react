@@ -1,6 +1,6 @@
 ---
 title: Credentials and Additional Data
-description: 'Instruct the KendoReact Upload whether to send or not credentials for cross-site requests in React projects.'
+description: 'Configure credentials, headers, and additional data for KendoReact Upload requests.'
 components: ["upload"]
 slug: credentials_upload
 position: 4
@@ -8,11 +8,11 @@ position: 4
 
 # Credentials and Additional Data
 
-During file upload or removal, you can control whether or not to send cookies and headers for cross-site requests, or additional data.
+During file upload or removal, you can configure whether to send credentials with cross-origin requests, add custom headers, or send additional data.
 
 ## Attaching Credentials to Requests
 
-You can control whether or not the request will use credentials by setting the [`withCredentials`]({% slug api_upload_uploadprops %}#toc-withcredentials) option. By default, `withCredentials` is set to `true`.
+To send credentials with cross-origin upload and remove requests, set the [`withCredentials`]({% slug api_upload_uploadprops %}#toc-withcredentials) option to `true`. By default, cross-origin requests are sent without credentials. Same-origin requests include browser-managed credentials, such as cookies, by default; `withCredentials` does not affect them.
 
 {% meta height:280 %}
 {% embed_file credentials/func/app.tsx preview %}

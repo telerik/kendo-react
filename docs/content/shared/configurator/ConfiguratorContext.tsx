@@ -58,8 +58,12 @@ export interface CheckboxControl {
 export interface SegmentedControl {
     type: 'segmented';
     name: string;
+    /** Sub-label shown above the control, under the section heading. */
+    label?: string;
     options: { label?: string; icon?: React.ReactNode; value: string }[];
     defaultValue: string;
+    /** Stretches the control to the panel width and gives every option an equal share. */
+    fullWidth?: boolean;
 }
 
 export interface SliderControl {
@@ -155,7 +159,7 @@ const ConfiguratorContext = createContext<ConfiguratorContextValue>({
 export const ConfiguratorProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
     const [sections, setSectionsState] = useState<ConfigSection[]>([]);
     const [values, setValues] = useState<Record<string, any>>({});
-    const [open, setOpenState] = useState(false);
+    const [open, setOpenState] = useState(true);
     const hasConfiguratorRef = useRef(false);
     const [hasConfigurator, setHasConfigurator] = useState(false);
 

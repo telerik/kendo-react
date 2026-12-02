@@ -1,76 +1,72 @@
 ---
 title: Positioning
-description: 'Learn how to position the KendoReact FloatingActionButton in a relation to web page or React components.'
-components: ["floatingactionbutton"]
+description: 'Learn how to position the KendoReact FloatingActionButton relative to the viewport or a positioned ancestor.'
+components: ['floatingactionbutton']
 slug: positioning_floatingactionbutton
 position: 4
 ---
 
-# Positioning
+# FloatingActionButton Positioning
 
-The FloatingActionButton component provides options for positioning in relation to the page or React Component.
-The position can be either fixed with regard to the browser viewport, or absolute with regard to a relative container.
-
-## Alignment
-
-The FloatingActionButton allows you to set horizontal and vertical alignment in relation to the container.
-
-The available [align]({% slug api_buttons_floatingactionbuttonprops %}#toc-align) keys are:
-
--   `horizontal`&mdash; Defines the possible horizontal alignment of the Floating Action Button..
-    -   `start`&mdash;Uses the start point of the container.
-    -   `center`&mdash;Uses the center point of the container.
-    -   `end`(Default)&mdash;Uses the end point of the container
--   `vertical`&mdash; Defines the possible vertical alignment of the Floating Action Button..
-    -   `top`&mdash;Uses the top point of the container.
-    -   `middle`&mdash;Uses the middle point of the container.
-    -   `bottom`(Default)&mdash;Uses the bottom point of the container.
-
-> Centering the Floating Action Button in both horizontal and vertical dimension is not a typical use case. Still, it is possible to achieve such a layout with appropriate offsets. Setting horizontal: "center" and vertical: "middle" at the same time is not supported.
-
-{% meta height:500 %}
-{% embed_file floatingactionbutton/position/align/func/app.tsx preview %}
-{% embed_file floatingactionbutton/position/align/func/main.tsx %}
-{% endmeta %}
-
-## Align Offset
-
-The FloatingActionButton allows you to specify an offset with regard to its current position set by the [align]({% slug api_buttons_floatingactionbuttonprops %}#toc-align) property.
-To specify the offset, use the [alignOffset]({% slug api_buttons_floatingactionbuttonprops %}#toc-alignOffset) property.
-
-Normally, the floating button is positioned next to the boundaries of its container with a default offset of `16px`.
-
-If the button is in a corner, positive offsets will move the button horizontally or vertically further from this corner. For example, if the button is aligned at top-left, positive offsets can move it down or right. If the button is aligned at bottom-right, positive offsets will move it up or left.
-
-Floating buttons in the middle of the container's boundary have a slightly different behavior. Positive offsets will move those buttons closer to a corner or closer to the center of the container. For example, if the button is aligned at bottom-center, a positive x offset will move it right, and a positive y offset will move it up.
-
-Negative offsets can move floating buttons in the opposite direction. For example, they can be used to force a button to overflow the boundaries of its container.
-
-The available [alignOffset]({% slug api_buttons_floatingactionbuttonprops %}#toc-alignOffset) keys are:
-
--   `x`&mdash; Defines the horizontal offset of the FloatingActionButton.
--   `y`&mdash; Defines the vertical offset of the FloatingActionButton.
-
-{% meta height:200 %}
-{% embed_file floatingactionbutton/position/align-offset/func/app.tsx preview %}
-{% embed_file floatingactionbutton/position/align-offset/func/main.tsx %}
-{% endmeta %}
+The FloatingActionButton component provides options for positioning in relation to the browser viewport or a CSS containing block. The [`positionMode`](slug:api_buttons_floatingactionbuttonprops#toc-positionMode) property defines the positioning context, while the [`align`](slug:api_buttons_floatingactionbuttonprops#toc-align) and [`alignOffset`](slug:api_buttons_floatingactionbuttonprops#toc-alignOffset) properties place the button and fine-tune its distance from the edges.
 
 ## Position Mode
 
-To specify the type of positioning used for the FloatingActionButton, use the [`positionMode`]({% slug api_buttons_floatingactionbuttonprops %}#toc-positionMode) property.
+The FloatingActionButton can be positioned in one of two ways, depending on [`positionMode`](slug:api_buttons_floatingactionbuttonprops#toc-positionMode):
 
-The FloatingActionButton provides the following options for setting the position mode:
+-   `fixed` (Default)&mdash;Positions the FloatingActionButton relative to the viewport. It stays in the same place when the page scrolls.
+-   `absolute`&mdash;Positions the FloatingActionButton relative to the nearest positioned ancestor. If no positioned ancestor exists, the browser uses the page's initial containing block, and the button moves with page scrolling.
 
--   `fixed`(Default)&mdash;Positions the FloatingActionButton relative to the viewport. It always stays in the same place even if the page is scrolled.
--   `absolute`&mdash;Positions the FloatingActionButton relative to the nearest positioned ancestor. If an absolutely positioned element has no positioned ancestors, it uses the document body, and moves along with page scrolling.
+To position the FloatingActionButton relative to a specific area in `absolute` mode, render it inside that area and set a CSS position value, such as `relative`, on the area. The nearest positioned ancestor defines the containing block.
 
-{% meta height:770 %}
-{% embed_file floatingactionbutton/position/position-mode/func/app.tsx preview %}
-{% embed_file floatingactionbutton/position/position-mode/func/main.tsx %}
-{% endmeta %}
+
+The following demo lets you compare fixed and absolute positioning while the page scrolls.
+
+<demo metaUrl="buttons/floatingactionbutton/position/position-mode/func/" height="770"></demo>
+
+## Alignment
+
+Use [`align`](slug:api_buttons_floatingactionbuttonprops#toc-align) to set the FloatingActionButton's horizontal and vertical position within the active positioning context.
+
+The `horizontal` setting defines the possible horizontal alignment of the FloatingActionButton and provides the following options:
+
+-   `start`&mdash;Uses the start point of the container.
+-   `center`&mdash;Uses the center point of the container.
+-   `end` (Default)&mdash;Uses the end point of the container.
+
+The `vertical` setting defines the possible horizontal alignment of the FloatingActionButton and provides the following options:
+
+-   `top`&mdash;Uses the top point of the container.
+-   `middle`&mdash;Uses the middle point of the container.
+-   `bottom` (Default)&mdash;Uses the bottom point of the container.
+
+> Centering the FloatingActionButton in both dimensions is not a typical use case. Still, you can adjust a centered position with [offsets](slug:positioning_floatingactionbutton#toc-offset). Setting `horizontal: 'center'` and `vertical: 'middle'` at the same time is not supported.
+
+The following demo displays the supported horizontal and vertical alignment points.
+
+<demo metaUrl="buttons/floatingactionbutton/position/align/func/" height="500"></demo>
+
+## Offset
+
+The FloatingActionButton allows you to use [`alignOffset`](slug:api_buttons_floatingactionbuttonprops#toc-alignOffset) to adjust the position set by [`align`](slug:api_buttons_floatingactionbuttonprops#toc-align).
+
+The available offset keys are:
+
+-   `x`&mdash;Sets the horizontal offset.
+-   `y`&mdash;Sets the vertical offset.
+
+For edge alignments, the default offset places the button 16 pixels from the container boundary. When an axis uses `center` or `middle`, an omitted offset places the button at 50% on that axis. A supplied value moves the button from the center.
+
+For corner alignments, positive offsets move the button inward from its edges. At bottom-center, positive `x` moves the button right, and positive `y` moves it up. Negative offsets reverse those directions and can move the button beyond the container boundary.
+
+
+The following demo lets you change the horizontal and vertical offsets in pixels.
+
+<demo metaUrl="buttons/floatingactionbutton/position/align-offset/func/" height="200"></demo>
 
 ## Suggested Links
 
--   [API Reference of the FloatingActionButton]({% slug api_buttons_floatingactionbutton %})
--   [API Reference of the FloatingActionButtonProps]({% slug api_buttons_floatingactionbuttonprops %})
+-   [FloatingActionButton Overview](slug:overview_floatingactionbutton)
+-   [Appearance](slug:appearance_floatingactionbutton)
+-   [API Reference of the FloatingActionButton](slug:api_buttons_floatingactionbuttonprops)
+-   [FloatingActionButton Component API](slug:api_buttons_floatingactionbutton)

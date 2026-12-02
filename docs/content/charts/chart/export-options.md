@@ -1,9 +1,9 @@
 ---
 title: Export Options
 description: 'Export the KendoReact Chart component to PDF or image an React project.'
-components: ["chart"]
+components: ['chart']
 slug: export_chart_charts
-position: 6
+position: 7
 ---
 
 # Export Options

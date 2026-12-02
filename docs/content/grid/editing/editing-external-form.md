@@ -121,6 +121,7 @@ The following example utilizes the KendoReact [Dialog]({% slug overview_dialog %
             }
             return item;
         });
+        // Append the item when no existing row has the same ProductID.
         if (newItem) {
             newData.push(newDataItem);
         }

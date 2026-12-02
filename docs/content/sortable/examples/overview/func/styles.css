@@ -1,0 +1,131 @@
+.kanban-board {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--kendo-spacing-3);
+    padding: var(--kendo-spacing-1);
+    font-family: var(--kendo-font-family);
+}
+
+.kanban-column {
+    flex: 1 1 220px;
+    min-width: 220px;
+    max-width: 260px;
+    background-color: var(--kendo-color-base-subtle);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-lg);
+    padding: var(--kendo-spacing-2);
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.kanban-column.drag-over {
+    background-color: var(--kendo-color-primary-subtle);
+    border-color: var(--kendo-color-primary);
+}
+
+.column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--kendo-spacing-2);
+    padding: var(--kendo-spacing-1) var(--kendo-spacing-1) 0;
+}
+
+.column-title {
+    font-size: var(--kendo-font-size-sm);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--kendo-color-subtle-text);
+}
+
+.column-count {
+    font-size: var(--kendo-font-size-sm);
+    font-weight: 600;
+    background-color: var(--kendo-color-base-emphasis);
+    color: var(--kendo-color-subtle-text);
+    border-radius: var(--kendo-border-radius-full);
+    padding: 1px 7px;
+    min-width: 18px;
+    text-align: center;
+}
+
+.task-card {
+    background-color: var(--kendo-color-surface);
+    border: 1px solid var(--kendo-color-border);
+    border-left: 3px solid transparent;
+    border-radius: var(--kendo-border-radius-md);
+    padding: var(--kendo-spacing-2) var(--kendo-spacing-2) var(--kendo-spacing-2) 9px;
+    margin-bottom: var(--kendo-spacing-1);
+    cursor: grab;
+    outline: none;
+    box-shadow: var(--kendo-elevation-1);
+    transition: box-shadow 0.12s ease;
+}
+
+.task-card:hover {
+    box-shadow: var(--kendo-elevation-2);
+}
+
+.task-card.active {
+    box-shadow: var(--kendo-elevation-4);
+    opacity: 0.97;
+    z-index: 10;
+    cursor: grabbing;
+}
+
+.task-card.pri-high   { border-left-color: var(--kendo-color-error); }
+.task-card.pri-medium { border-left-color: var(--kendo-color-warning); }
+.task-card.pri-low    { border-left-color: var(--kendo-color-success); }
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-1);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--kendo-spacing-1);
+}
+
+.task-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: var(--kendo-border-radius-sm);
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.tag-Dev      { background-color: var(--kendo-color-info-subtle);    color: var(--kendo-color-on-info-subtle); }
+.tag-Design   { background-color: var(--kendo-color-error-subtle);   color: var(--kendo-color-on-error-subtle); }
+.tag-Marketing{ background-color: var(--kendo-color-warning-subtle); color: var(--kendo-color-on-warning-subtle); }
+.tag-QA       { background-color: var(--kendo-color-success-subtle); color: var(--kendo-color-on-success-subtle); }
+.tag-Research { background-color: var(--kendo-color-tertiary-subtle); color: var(--kendo-color-on-tertiary-subtle); }
+.tag-DevOps   { background-color: var(--kendo-color-success-subtle); color: var(--kendo-color-on-success-subtle); }
+.tag-Finance  { background-color: var(--kendo-color-info-subtle);    color: var(--kendo-color-on-info-subtle); }
+
+.task-title {
+    font-size: var(--kendo-font-size-md);
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--kendo-color-on-surface);
+    margin: 0;
+}
+
+.avatar {
+    width: 26px;
+    height: 26px;
+    border-radius: var(--kendo-border-radius-full);
+    object-fit: cover;
+    border: 1.5px solid var(--kendo-color-surface);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+    display: block;
+}

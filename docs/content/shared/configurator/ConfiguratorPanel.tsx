@@ -214,6 +214,7 @@ const SwitchField: React.FC<{ control: any; value: boolean; onChange: (v: boolea
             <div
                 className={`cfg-switch-track ${value ? 'cfg-switch-track-on' : ''}`}
                 role="switch"
+                aria-label={control.label}
                 aria-checked={value}
                 tabIndex={0}
                 onClick={() => onChange(!value)}
@@ -276,8 +277,15 @@ const SegmentedField: React.FC<{ control: any; value: string; onChange: (v: stri
     };
 
     return (
-        <div className="cfg-field">
-            <div className="cfg-segmented" ref={containerRef} onMouseLeave={() => setTooltip(null)}>
+        <div className={`cfg-field${control.label ? ' cfg-field-labeled' : ''}`}>
+            {control.label && <div className="cfg-field-label">{control.label}</div>}
+            <div
+                className={`cfg-segmented${control.fullWidth ? ' cfg-segmented-full' : ''}`}
+                ref={containerRef}
+                role={control.label ? 'group' : undefined}
+                aria-label={control.label}
+                onMouseLeave={() => setTooltip(null)}
+            >
                 <div className="cfg-segmented-thumb" style={thumbStyle} />
                 {control.options.map((opt: any) => (
                     <button
@@ -285,6 +293,7 @@ const SegmentedField: React.FC<{ control: any; value: string; onChange: (v: stri
                         className={`cfg-segmented-item ${value === opt.value ? 'cfg-segmented-item-active' : ''}`}
                         onClick={() => onChange(opt.value)}
                         aria-label={opt.label || opt.value}
+                        aria-pressed={value === opt.value}
                         onMouseEnter={(e) => showTooltip(e, opt.label || opt.value)}
                         onFocus={(e) => showTooltip(e, opt.label || opt.value)}
                         onBlur={() => setTooltip(null)}

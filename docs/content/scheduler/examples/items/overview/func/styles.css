@@ -1,0 +1,27 @@
+.k-scheduler .event-design.k-event {
+    background-color: color-mix(in srgb, #00765D 18%, var(--kendo-color-app-surface));
+    color: var(--kendo-color-on-app-surface);
+    border: 0;
+    box-shadow: inset 3px 0 0 0 #00765D;
+}
+
+.k-scheduler .event-retrospective.k-event {
+    background-color: color-mix(in srgb, #5B4BC4 18%, var(--kendo-color-app-surface));
+    color: var(--kendo-color-on-app-surface);
+    border: 0;
+    box-shadow: inset 3px 0 0 0 #5B4BC4;
+}
+
+.k-scheduler .event-planning.k-event {
+    background-color: color-mix(in srgb, #D33F00 18%, var(--kendo-color-app-surface));
+    color: var(--kendo-color-on-app-surface);
+    border: 0;
+    box-shadow: inset 3px 0 0 0 #D33F00;
+}
+
+.k-scheduler .event-offsite.k-event {
+    background-color: color-mix(in srgb, #8735B2 18%, var(--kendo-color-app-surface));
+    color: var(--kendo-color-on-app-surface);
+    border: 0;
+    box-shadow: inset 3px 0 0 0 #8735B2;
+}

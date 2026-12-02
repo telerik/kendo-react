@@ -33,6 +33,7 @@ const SortableItemUI = (props) => {
 
     return (
         <div
+            // The Sortable needs these three on the root element to track and position the item.
             {...attributes}
             ref={forwardRef}
             style={{

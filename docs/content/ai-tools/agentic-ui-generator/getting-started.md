@@ -4,8 +4,6 @@ page_title: Getting Started with the KendoReact Agentic UI Generator
 description: Learn how to use the Agentic UI Generator that integrates with your IDE for complete UI generation, styling, and responsive design.
 slug: agentic_ui_generator_getting_started
 position: 10
-tag: updated
-release_tag: Q3 2026
 ---
 
 # Getting Started with the Agentic UI Generator

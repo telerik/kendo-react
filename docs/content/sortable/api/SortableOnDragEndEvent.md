@@ -139,7 +139,7 @@ The previous index of the dragged item.
 <code>
 
 
-[Sortable]({% slug api_sortable_sortable %})
+[SortableHandle]({% slug api_sortable_sortablehandle %})
 
 
 </code>

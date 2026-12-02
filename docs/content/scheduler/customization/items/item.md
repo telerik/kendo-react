@@ -1,7 +1,7 @@
 ---
 title: Item
 description: 'Overview of the SchedulerItem component. Provide visual customization by extending the SchedulerItem component'
-components: ["scheduler"]
+components: ['scheduler']
 slug: item_items_scheduler
 position: 1
 ---
@@ -16,7 +16,7 @@ To expend the default `SchedulerItem`, set the [item]({% slug api_scheduler_sche
 
 To customize the styles of the `SchedulerItem`, we recommend using either [style]({% slug api_scheduler_scheduleritemprops %}#toc-style) or [className]({% slug api_scheduler_scheduleritemprops %}#toc-classname) properties.
 
-The following examples demonstrates customizing the `background` to a gradient one, based on the items [orientation]({% slug api_scheduler_scheduleritemprops %}#toc-vertical).
+The following example demonstrates customizing the items by using both the `style` and the `className` properties. The `style` applies the colors, border, and font weight of the item based on a custom `status` field, while the `className` is used to cross out the title of the cancelled item.
 
 {% meta height:780 %}
 {% embed_file items/item/style/func/app.tsx preview %}

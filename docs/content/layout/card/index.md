@@ -6,7 +6,7 @@ slug: overview_card
 position: 1
 ---
 
-# KendoReact Card Overview
+# Card Overview
 
 The Card component represents any type of content and all kind of actions about a single subject.
 
@@ -37,7 +37,6 @@ The following example demonstrates the Card in action.
 ## Key Features
 
 -   [Orientation]({% slug orientation_card %})&mdash;You can arrange the content of the Card vertically or horizontally.
--   [Types]({% slug types_card %})&mdash;The predefined types provide a convenient way to change the appearance of the Card.
 -   [Actions]({% slug actions_card %})&mdash;The Card allows you to render custom action buttons and to customize their orientation and layout.
 -   [Cards Layouts]({% slug layouts_card %})&mdash;You can arrange the Cards in three built-in layouts: list, group and deck.
 

@@ -29,7 +29,7 @@ The following example demonstrates how to display the title at the bottom of the
 {% embed_file chart/title/position/func/main.tsx %}
 {% endmeta %}
 
-# Subtitle
+## Subtitle
 
 The Chart supports configuring an additional subtitle via the [`ChartSubtitle`]({% slug api_charts_chartsubtitle %}) configuration component.
 

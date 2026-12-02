@@ -122,6 +122,7 @@ const App = () => {
     };
 
     const onItemDragEnd = (event) => {
+        // dragover events only fire during a real drag, so this separates it from a click.
         isDragDropRef.current = dragOverCntRef.current > 0;
         dragOverCntRef.current = 0;
         dragClueRef.current.hide();
@@ -137,6 +138,7 @@ const App = () => {
                 resolveData(eventAnalyzer.destinationMeta.treeViewGuid)
             );
 
+            // The item can move between trees, so update both the source and the target.
             if (resolveDataKey(event.target.guid) === 'tree') {
                 setTreeData(sourceData);
             } else {
@@ -152,6 +154,7 @@ const App = () => {
     };
 
     const onItemClick = (event) => {
+        // Ignore the click that follows a drag so the item is not toggled.
         if (!isDragDropRef.current) {
             const newItem = { ...event.item, selected: !event.item.selected };
 

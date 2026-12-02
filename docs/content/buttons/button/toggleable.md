@@ -1,22 +1,30 @@
 ---
 title: Toggleable Button
-description: 'Use the KendoReact Button component in a React project.'
-components: ["button"]
+description: 'Configure a KendoReact Button to toggle between selected and unselected states, and manage its selection with React component state.'
+components: ['button']
 slug: toggleable_button
-position: 5
+position: 4
 ---
 
 # Toggleable Button
 
-The Button enables you to indicate whether it is active or inactive. A toggleable button is useful when users need to switch between two states, such as enabling or disabling a feature, turning settings on or off, or activating modes in an application.
+A toggleable Button lets users switch between selected and unselected states. To make a Button toggleable, set the [`togglable`](slug:api_buttons_buttonprops#toc-togglable) prop to `true`. The prop defaults to `false`.
 
-To make a Button toggleable, update the default `false` configuration of the [`togglable`]({% slug api_buttons_buttonprops %}#toc-togglable) property and set it to `true`.
+The [`selected`](slug:api_buttons_buttonprops#toc-selected) prop sets the selected state. To control it from component state, update the value in the `onClick` handler:
 
-{% meta height:280 %}
-{% embed_file button/toggle/func/app.tsx preview %}
-{% embed_file button/toggle/func/main.tsx %}
-{% endmeta %}
+```jsx
+<Button togglable={true} selected={selected} onClick={() => setSelected(!selected)}>
+    Toggle
+</Button>
+```
+
+The following example demonstrates toggleable Buttons in different fill modes.
+
+<demo metaUrl="buttons/button/toggle/func/" height="300"></demo>
 
 ## Suggested Links
 
--   [API Reference of the Button]({% slug api_buttons_buttonprops %})
+-   [API Reference of the Button](slug:api_buttons_buttonprops)
+-   [Disabled Button](slug:disabled_button)
+-   [Icon Options](slug:icons_button)
+-   [Appearance](slug:appearance_button)

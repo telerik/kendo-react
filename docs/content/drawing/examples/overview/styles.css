@@ -1,0 +1,20 @@
+.demo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--kendo-spacing-4);
+    padding: var(--kendo-spacing-12);
+    background-color: var(--kendo-color-surface-alt);
+}
+
+.ticket-viewport {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--kendo-spacing-3);
+}

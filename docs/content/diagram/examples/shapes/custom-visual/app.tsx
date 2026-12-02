@@ -1,7 +1,15 @@
 import * as React from 'react';
-import { Diagram, ShapeDefaults } from '@progress/kendo-react-diagram';
+import {
+    Diagram,
+    DiagramWidget,
+    ShapeDefaults,
+    Group,
+    TextBlock,
+    Image,
+    Rectangle,
+    Path
+} from '@progress/kendo-react-diagram';
 import { ShapeDataItem, shapes } from './data';
-import { Group, TextBlock, Image, Rectangle, Path, Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
 
 interface ShapeVisualData {
     dataItem: { dataItem: ShapeDataItem };
@@ -95,7 +103,12 @@ const visualTemplate = (options: ShapeVisualData): Group => {
     return g;
 };
 
-const shapeDefaults: ShapeDefaults = { visual: visualTemplate };
+const shapeDefaults: ShapeDefaults = {
+    visual: visualTemplate,
+    resize: {
+        scaleContent: true
+    }
+};
 
 const App = () => {
     const diagramRef = React.useRef<DiagramWidget>(null);

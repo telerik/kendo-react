@@ -6,7 +6,7 @@ slug: overview_buttongroup
 position: 1
 ---
 
-# KendoReact ButtonGroup Overview
+# ButtonGroup Overview
 
 With the ButtonGroup component, you can group related buttons together.
 

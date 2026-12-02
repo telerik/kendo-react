@@ -1,0 +1,67 @@
+.demo-container {
+    padding: var(--kendo-spacing-12);
+    max-width: 680px;
+    margin-inline: auto;
+}
+
+.upload-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block-end: var(--kendo-spacing-5);
+    border-bottom: 1px solid var(--kendo-color-border);
+    margin-block-end: var(--kendo-spacing-6);
+}
+
+.upload-title {
+    margin: 0;
+    font-size: var(--kendo-font-size-xl);
+    color: var(--kendo-color-on-app-surface);
+}
+
+.upload-summary {
+    font-size: var(--kendo-font-size-md);
+    font-weight: 600;
+    color: var(--kendo-color-primary);
+}
+
+.file-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-6);
+}
+
+.file-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-2);
+}
+
+.file-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.file-name {
+    font-size: var(--kendo-font-size-md);
+    font-weight: 500;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.file-detail {
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-subtle);
+}
+
+@media (max-width: 767px) {
+    .demo-container {
+        padding: var(--kendo-spacing-6);
+    }
+
+    .upload-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--kendo-spacing-2);
+    }
+}

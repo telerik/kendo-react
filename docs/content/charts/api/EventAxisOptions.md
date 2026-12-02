@@ -7,7 +7,7 @@ slug: api_charts_eventaxisoptions
 ---
 
 # EventAxisOptions
-The axis options for the Chart events.
+The axis options for Chart events.
 
 
 <table class="api-table api-table-properties">

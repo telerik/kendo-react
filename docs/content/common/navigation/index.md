@@ -40,6 +40,7 @@ const navigation = React.useMemo(
         keyboardEvents: {
             keydown: {
                 ArrowRight: (target, nav, ev) => {
+                    // Prevent the arrow key from scrolling the page.
                     ev.preventDefault();
                     nav.focusNext(target);
                 },

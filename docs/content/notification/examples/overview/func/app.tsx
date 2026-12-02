@@ -1,119 +1,130 @@
-import * as React from 'react'
+import * as React from 'react';
 
 import { Notification, NotificationGroup } from '@progress/kendo-react-notification';
-import { Fade } from '@progress/kendo-react-animation';
-import { Button } from '@progress/kendo-react-buttons';
+import { Slide } from '@progress/kendo-react-animation';
+import { SvgIcon } from '@progress/kendo-react-common';
+import { checkCircleIcon, exclamationCircleIcon, infoCircleIcon, warningTriangleIcon } from '@progress/kendo-svg-icons';
 
 import './styles.css';
 
-interface State {
-    success: boolean,
-    error: boolean,
-    warning: boolean,
-    info: boolean,
-    none: boolean
+type NotificationStyle = 'success' | 'error' | 'info' | 'warning' | 'none';
+
+interface ActivityItem {
+    label: string;
+    description: string;
+    notificationType: NotificationStyle;
+    notificationMessage: string;
+    icon: SVGIcon;
+    themeColor: 'success' | 'error' | 'info' | 'warning';
 }
+
+interface ActiveNotification {
+    id: number;
+    type: NotificationStyle;
+    message: string;
+}
+
+const activities: ActivityItem[] = [
+    {
+        label: 'Order #1042 shipped',
+        description: 'Express delivery — arrives May 14',
+        notificationType: 'success',
+        notificationMessage: 'Order #1042 has been shipped via express delivery.',
+        icon: checkCircleIcon,
+        themeColor: 'success'
+    },
+    {
+        label: 'Payment declined',
+        description: 'Visa ending in 4821 — insufficient funds',
+        notificationType: 'error',
+        notificationMessage: 'Payment for order #1087 was declined. Please update your card.',
+        icon: exclamationCircleIcon,
+        themeColor: 'error'
+    },
+    {
+        label: 'Scheduled maintenance',
+        description: 'Database migration tonight at 2:00 AM',
+        notificationType: 'info',
+        notificationMessage: 'System maintenance is scheduled tonight from 2:00 AM to 4:00 AM.',
+        icon: infoCircleIcon,
+        themeColor: 'info'
+    },
+    {
+        label: 'Storage almost full',
+        description: 'Warehouse B — 94% capacity reached',
+        notificationType: 'warning',
+        notificationMessage: 'Warehouse B has reached 94% capacity. Consider redistribution.',
+        icon: warningTriangleIcon,
+        themeColor: 'warning'
+    }
+];
 
 const App = () => {
-    const [state, setState] = React.useState<State>({ success: false, error: false, warning: false, info: false, none: false });
+    const [notifications, setNotifications] = React.useState<ActiveNotification[]>([]);
+    const idRef = React.useRef(0);
+    const initializedRef = React.useRef(false);
 
-    const onToggle = (flag: string) => setState({ ...state, [flag]: !state[flag] });
+    const removeNotification = React.useCallback((id: number) => {
+        setNotifications((prev) => prev.filter((n) => n.id !== id));
+    }, []);
 
-    const { success, error, warning, info, none } = state;
+    const triggerNotification = React.useCallback((item: ActivityItem) => {
+        const id = ++idRef.current;
+
+        setNotifications((prev) => [...prev, { id, type: item.notificationType, message: item.notificationMessage }]);
+    }, []);
+
+    React.useEffect(() => {
+        if (initializedRef.current) {
+            return;
+        }
+
+        initializedRef.current = true;
+        triggerNotification(activities[0]);
+    }, [triggerNotification]);
 
     return (
-    <React.Fragment>
-      <Button
-        type="button"
-        onClick={() => onToggle('success')}
-      >
-        {(success ? 'hide ' : 'show ') + 'Success'}
-      </Button>
-      &nbsp;
-      <Button
-        type="button"
-        onClick={() => onToggle('error')}
-      >
-        {(error ? 'hide ' : 'show ') + 'Error'}
-      </Button>
-      &nbsp;
-      <Button
-        type="button"
-        onClick={() => onToggle('warning')}
-      >
-        {(warning ? 'hide ' : 'show ') + 'Warning'}
-      </Button>
-      &nbsp;
-      <Button
-        type="button"
-        onClick={() => onToggle('info')}
-      >
-        {(info ? 'hide ' : 'show ') + 'Info'}
-      </Button>
-      &nbsp;
-      <Button
-        type="button"
-        onClick={() => onToggle('none')}
-      >
-        {(none ? 'hide ' : 'show ') + 'Unstyled'}
-      </Button>
-      <NotificationGroup
-        style={{
-          right: 0,
-          bottom: 0,
-          alignItems: 'flex-start',
-          flexWrap: 'wrap-reverse'
-        }}
-      >
-        <Fade>
-          {success && <Notification
-            type={{ style: 'success', icon: true }}
-            closable={true}
-            onClose={() => setState({ ...state, success: false })}
-          >
-            <span>Your data has been saved.</span>
-          </Notification>}
-        </Fade>
-        <Fade>
-          {error && <Notification
-            type={{ style: 'error', icon: true }}
-            closable={true}
-            onClose={() => setState({ ...state, error: false })}
-          >
-            <span>Oops! Something went wrong ...</span>
-          </Notification>}
-        </Fade>
-        <Fade>
-          {warning && <Notification
-            type={{ style: 'warning', icon: true }}
-            closable={true}
-            onClose={() => setState({ ...state, warning: false })}
-          >
-            <span>Your password will expire in 2 days!</span>
-          </Notification>}
-        </Fade>
-        <Fade>
-          {info && <Notification
-            type={{ style: 'info', icon: true }}
-            closable={true}
-            onClose={() => setState({ ...state, info: false })}
-          >
-            <span>You have 1 new message!</span>
-          </Notification>}
-        </Fade>
-        <Fade>
-          {none && <Notification
-            type={{ style: 'none', icon: false }}
-            closable={true}
-            onClose={() => setState({ ...state, none: false })}
-            style={{ overflow: 'visible' }}
-          >
-            <span>Hanna Moos likes your status.</span>
-          </Notification>}
-        </Fade>
-      </NotificationGroup>
-    </React.Fragment>
+        <div className="demo-container">
+            <div className="activity-panel">
+                <div className="activity-header">
+                    <span className="activity-title">Recent Activity</span>
+                    <span className="activity-subtitle">Click an event to trigger its notification.</span>
+                </div>
+
+                <div className="activity-list">
+                    {activities.map((item) => (
+                        <button
+                            key={item.label}
+                            type="button"
+                            className="activity-item"
+                            onClick={() => triggerNotification(item)}
+                        >
+                            <SvgIcon icon={item.icon} themeColor={item.themeColor} size="medium" />
+                            <div className="activity-text">
+                                <span className="activity-label">{item.label}</span>
+                                <span className="activity-description">{item.description}</span>
+                            </div>
+                        </button>
+                    ))}
+                </div>
+            </div>
+
+            <NotificationGroup style={{ top: 0, left: 0, alignItems: 'flex-end' }}>
+                <Slide direction="down">
+                    {notifications.map((n) => (
+                        <Notification
+                            key={n.id}
+                            type={{ style: n.type, icon: true }}
+                            closable={true}
+                            onClose={() => removeNotification(n.id)}
+                        >
+                            <span>{n.message}</span>
+                        </Notification>
+                    ))}
+                </Slide>
+            </NotificationGroup>
+        </div>
     );
-}
+};
 
 export default App;

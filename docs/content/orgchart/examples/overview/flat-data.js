@@ -1,41 +1,74 @@
+const baseUrl = import.meta.env.VITE_REACT_DEMOS_BASE_URL || '';
+const avatar = (id) => `${baseUrl}assets/orgchart/team/${id}.png`;
+
 export const flatdata = [
     {
         id: 1,
-        name: 'Gevin Bell',
-        title: 'CEO',
-        avatar:
-      'https://demos.telerik.com/kendo-ui/content/web/treelist/people/1.jpg'
+        name: 'Amelia Hartman',
+        title: 'Chief Executive Officer',
+        department: 'Executive',
+        deptKey: 'executive',
+        location: 'San Francisco, US',
+        avatar: avatar(1)
     },
     {
         id: 2,
-        name: 'Clevey Thrustfield',
-        title: 'COO',
+        name: 'Marcus Chen',
+        title: 'VP of Engineering',
+        department: 'Engineering',
+        deptKey: 'engineering',
+        location: 'Austin, US',
         parentId: 1,
-        avatar:
-      'https://demos.telerik.com/kendo-ui/content/web/treelist/people/2.jpg'
+        avatar: avatar(2)
     },
     {
         id: 3,
-        name: 'Carol Baker',
-        title: 'CFO',
+        name: 'Sofia Alvarez',
+        title: 'VP of Product',
+        department: 'Product',
+        deptKey: 'product',
+        location: 'Remote',
         parentId: 1,
-        avatar:
-      'https://demos.telerik.com/kendo-ui/content/web/treelist/people/3.jpg'
+        avatar: avatar(3)
     },
     {
         id: 4,
-        name: 'Steven North',
-        title: 'Senior Manager',
-        parentId: 3,
-        avatar:
-      'https://demos.telerik.com/kendo-ui/content/web/treelist/people/6.jpg'
+        name: 'David Okafor',
+        title: 'VP of Marketing',
+        department: 'Marketing',
+        deptKey: 'marketing',
+        location: 'London, UK',
+        parentId: 1,
+        avatar: avatar(4)
     },
     {
         id: 5,
-        name: 'Michelle Hudson',
-        title: 'Operations Manager',
+        name: 'Priya Nair',
+        title: 'Engineering Manager',
+        department: 'Engineering',
+        deptKey: 'engineering',
+        location: 'Bangalore, IN',
         parentId: 2,
-        avatar:
-      'https://demos.telerik.com/kendo-ui/content/web/treelist/people/7.jpg'
+        avatar: avatar(5)
+    },
+    {
+        id: 6,
+        name: 'Liam Walsh',
+        title: 'QA Lead',
+        department: 'Quality',
+        deptKey: 'quality',
+        location: 'Dublin, IE',
+        parentId: 2,
+        avatar: avatar(6)
+    },
+    {
+        id: 7,
+        name: 'Elena Rossi',
+        title: 'Senior Product Manager',
+        department: 'Product',
+        deptKey: 'product',
+        location: 'Milan, IT',
+        parentId: 3,
+        avatar: avatar(7)
     }
 ];

@@ -5,8 +5,6 @@ description: Common issues and solutions when using the KendoReact MCP Server fo
 slug: ai_tools_troubleshooting
 position: 45
 components: ['general']
-tag: updated
-release_tag: Q3 2026
 ---
 
 # Troubleshooting

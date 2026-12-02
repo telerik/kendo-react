@@ -150,6 +150,7 @@ Adding the handler to handle the `close` click and the `edit` click, as well as 
                     ref={ref}
                     {...props}
                     onFocus={handleFocus}
+                    // Control formItem so the Edit button can open the form.
                     formItem={formItem}
                     onFormItemChange={handleFormItemChange}
                 />

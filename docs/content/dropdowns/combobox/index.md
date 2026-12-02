@@ -6,7 +6,7 @@ slug: overview_combobox
 position: 1
 ---
 
-# KendoReact ComboBox Overview
+# ComboBox Overview
 
 The KendoReact ComboBox is a form component that lets you choose a single predefined value from a list and is a richer version of the `<select>` element and supports filtering, virtualization, and entering of custom values.
 

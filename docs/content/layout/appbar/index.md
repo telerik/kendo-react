@@ -6,7 +6,7 @@ slug: overview_appbar
 position: 1
 ---
 
-# KendoReact AppBar Overview
+# AppBar Overview
 
 The AppBar provides information and actions related to the current application screen. It is typically used to show page titles, brand identity and can contain navigation items.
 

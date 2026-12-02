@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 import { FloatingActionButton } from '@progress/kendo-react-buttons';
-import { shareIcon, userIcon } from '@progress/kendo-svg-icons';
+import { calendarIcon, envelopeIcon, fileTxtIcon, shareIcon } from '@progress/kendo-svg-icons';
 import { SVGIcon } from '@progress/kendo-react-common';
 
 interface Item {
@@ -11,17 +11,13 @@ interface Item {
 }
 
 const items: Item[] = [
-    { svgIcon: userIcon, text: 'Adam' },
-    { svgIcon: userIcon, text: 'Ellie', disabled: true },
-    { svgIcon: userIcon, text: 'Paul' }
+    { svgIcon: envelopeIcon, text: 'Email', disabled: true },
+    { svgIcon: calendarIcon, text: 'Event' },
+    { svgIcon: fileTxtIcon, text: 'Note' }
 ];
 
 const App = () => {
-    return (
-        <div className="example">
-            <FloatingActionButton svgIcon={shareIcon} items={items} />
-        </div>
-    );
+    return <FloatingActionButton svgIcon={shareIcon} text="Share" items={items} />;
 };
 
 export default App;

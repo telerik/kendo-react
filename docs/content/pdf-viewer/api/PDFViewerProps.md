@@ -1,13 +1,13 @@
 ---
 title: PDFViewerProps
-description: "Learn how to build custom functionality when working with the React PDF Viewer by Kendo UI with the help of the PDFViewerProps."
+description: "Learn how to build custom functionality when working with the React PDFViewer by Kendo UI with the help of the PDFViewerProps."
 api_reference: true
 type: inner_api
 slug: api_pdf-viewer_pdfviewerprops
 ---
 
 # PDFViewerProps
-The props of the KendoReact [PDF Viewer](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewer) component.
+The props of the KendoReact [PDFViewer](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewer) component.
 
 
 <table class="api-table api-table-properties">
@@ -680,7 +680,7 @@ React.CSSProperties
 <td class="table-cell-comment">
 
 
-Sets the additional styles for the PDF Viewer component.
+Sets the additional styles for the PDFViewer component.
 
 ```jsx
 <PDFViewer style={{ height: '500px' }} />

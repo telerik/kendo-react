@@ -14,7 +14,7 @@ You can edit the data of the KendoReact components by using an external [Redux F
 
 The following example demonstrates how to bind the Grid and the Form to a Redux store and handle the data validation. To access all demo files, refer to the tree pane of the file. To download the project, refer to [this GitHub repository](https://github.com/telerik/kendo-react-redux-form).
 
-<iframe src="https://stackblitz.com/github/telerik/kendo-react-redux-form?embed=1&file=index.js&hideNavigation=1&view=preview" frameborder="0" width="100%" height="800"></iframe>
+<iframe src="https://stackblitz.com/github/telerik/kendo-react-redux-form?embed=1&file=index.js&hideNavigation=1&view=preview" title="KendoReact Grid and Redux Form integration example" frameborder="0" width="100%" height="800"></iframe>
 
 ## Suggested Links
 

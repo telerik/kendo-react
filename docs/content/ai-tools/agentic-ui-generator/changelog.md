@@ -11,6 +11,12 @@ components: ['general']
 
 Learn about the latest changes, improvements, and bug fixes in the KendoReact AI Tools. The updates are structured in chronological order with the newest ones appearing first.
 
+## October, 2026 Changelog
+
+### Highlights
+
+-   Enhanced the Layout Assistant to provide shorter, more focused responses with less repetitive content, while retaining the information needed to select and apply CSS utility classes from the Progress Design System.
+
 ## August, 2026 Changelog
 
 ### Highlights

@@ -1,7 +1,6 @@
 import * as React from 'react';
-import { Diagram } from '@progress/kendo-react-diagram';
+import { Diagram, DiagramWidget } from '@progress/kendo-react-diagram';
 import { shapes, connections } from './data';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
 
 const App = () => {
     const diagramRef = React.useRef<DiagramWidget>(null);

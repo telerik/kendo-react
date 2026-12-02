@@ -40,6 +40,6 @@ The following example demonstrates how to implement a custom Editor schema.
 
 ## Suggested Links
 
--   [React Rich Text Editor](slug://overview_editor)
+-   [React Editor](slug://overview_editor)
 -   [API Reference of the Editor]({% slug api_editor_editor %})
 -   [ProseMirror Document Schema](http://prosemirror.net/docs/ref/#model.Document_Schema)

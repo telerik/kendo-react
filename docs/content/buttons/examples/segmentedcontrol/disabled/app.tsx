@@ -1,19 +1,16 @@
 import * as React from 'react';
 import { SegmentedControl } from '@progress/kendo-react-buttons';
-import { alignLeftIcon, alignCenterIcon, alignRightIcon, alignJustifyIcon } from '@progress/kendo-svg-icons';
+
+const items = [
+    { value: 'first', text: 'First' },
+    { value: 'disabled', text: 'Disabled', disabled: true },
+    { value: 'last', text: 'Last' }
+];
 
 const App = () => {
-    return (
-        <SegmentedControl
-            defaultValue="left"
-            items={[
-                { value: 'left', text: 'Left', svgIcon: alignLeftIcon },
-                { value: 'center', text: 'Center', svgIcon: alignCenterIcon },
-                { value: 'right', text: 'Right', svgIcon: alignRightIcon },
-                { value: 'justify', text: 'Justify', svgIcon: alignJustifyIcon, disabled: true }
-            ]}
-        />
-    );
+    const [value, setValue] = React.useState('first');
+
+    return <SegmentedControl value={value} onChange={setValue} items={items} />;
 };
 
 export default App;

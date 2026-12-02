@@ -1,0 +1,26 @@
+.di-stack {
+    display: grid;
+    gap: 24px;
+}
+
+.di-stack h2 {
+    margin: 0 0 12px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.di-hint {
+    margin: 0;
+    font-size: 13px;
+    color: var(--kendo-color-subtle, #5c6670);
+}
+
+.di-conversation {
+    column-count: 2;
+    column-gap: 32px;
+    margin: 12px 0 0;
+}
+
+.di-conversation li {
+    margin-bottom: 6px;
+}

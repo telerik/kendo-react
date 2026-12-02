@@ -1,3 +1,99 @@
+.demo-container {
+    padding: var(--kendo-spacing-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-4);
+}
+
+.activity-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-4);
+}
+
+.activity-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-1);
+}
+
+.activity-title {
+    font-size: var(--kendo-font-size-lg);
+    font-weight: 600;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.activity-subtitle {
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-subtle);
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-2);
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: var(--kendo-spacing-3);
+    padding: var(--kendo-spacing-3) var(--kendo-spacing-4);
+    background: var(--kendo-color-surface-alt);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-md);
+    cursor: pointer;
+    transition: background 0.15s ease;
+    text-align: start;
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+}
+
+.activity-item:hover {
+    background: var(--kendo-color-base-hover);
+}
+
+.activity-item:active {
+    background: var(--kendo-color-base-active);
+}
+
+.activity-text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-0\.5);
+    min-width: 0;
+}
+
+.activity-label {
+    font-size: var(--kendo-font-size-md);
+    font-weight: 600;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.activity-description {
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-subtle);
+}
+
 .k-notification-container {
     margin: 6px;
+}
+
+@media (min-width: 768px) {
+    .demo-container {
+        padding: var(--kendo-spacing-12);
+    }
+
+    .activity-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .demo-container {
+        max-width: 900px;
+        margin-inline: auto;
+    }
 }

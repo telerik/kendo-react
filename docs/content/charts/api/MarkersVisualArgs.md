@@ -7,7 +7,7 @@ slug: api_charts_markersvisualargs
 ---
 
 # MarkersVisualArgs
-The context for the markers visual function.
+Represents the context for the markers `visual` function.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ any
 <td class="table-cell-comment">
 
 
-The point category.
+Specifies the category of the point.
 
 
 </td>
@@ -85,7 +85,7 @@ The point category.
 <td class="table-cell-comment">
 
 
-A function that can be used to get the default visual.
+Specifies a function that gets the default visual.
 
 
 </td>
@@ -120,7 +120,7 @@ any
 <td class="table-cell-comment">
 
 
-The point data item.
+Specifies the data item associated with the point.
 
 
 </td>
@@ -155,7 +155,7 @@ any
 <td class="table-cell-comment">
 
 
-The marker options.
+Specifies the options of the marker.
 
 
 </td>
@@ -190,7 +190,7 @@ Rect
 <td class="table-cell-comment">
 
 
-The rectangle that defines the normal position of the visual.
+Specifies the rectangle that defines the normal position of the visual.
 
 
 </td>
@@ -225,7 +225,7 @@ The rectangle that defines the normal position of the visual.
 <td class="table-cell-comment">
 
 
-The instance of the Chart component.
+Specifies the instance of the Chart component.
 
 
 </td>
@@ -260,7 +260,7 @@ any
 <td class="table-cell-comment">
 
 
-The point series.
+Specifies the point series.
 
 
 </td>
@@ -295,7 +295,7 @@ any
 <td class="table-cell-comment">
 
 
-The point value.
+Specifies the value of the point.
 
 
 </td>

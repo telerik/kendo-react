@@ -7,7 +7,7 @@ slug: api_charts_chartaxistype
 ---
 
 # ChartAxisType
-An interface for the Chart axes API.
+Represents a Chart axis instance.
 
 
 
@@ -66,7 +66,7 @@ Returns the axis range.
 <td>
 
 
-- The axis range.
+The axis range.
 
 
 </td>
@@ -95,7 +95,9 @@ Returns the axis range.
 <td>
 
 
-Returns a slot that is based on the specified `from` and `to` values ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/plot-bands#toc-custom-plot-bands)).
+Returns a slot that is based on the specified `from` and `to` values.
+
+See [Custom Plot Bands](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/plot-bands#toc-custom-plot-bands) example.
 
 
 
@@ -138,7 +140,7 @@ string | number | Date
 <td>
 
 
-The slot start value.
+The start value of the slot.
 
 
 </td>
@@ -167,7 +169,7 @@ string | number | Date
 <td>
 
 
-The end slot value. If not specified, the `from` value is used.
+The end value of the slot. If not specified, the `from` value is used.
 
 
 </td>
@@ -196,7 +198,7 @@ boolean
 <td>
 
 
-The parameters for the exported image.
+Indicates whether the slot is limited to the current range. By default, the range is limited.
 
 
 </td>
@@ -233,8 +235,7 @@ Rect | Arc
 <td>
 
 
-- Indicates whether the slot is limited to the current range.
-By default, the range is limited.
+The slot rectangle or arc geometry.
 
 
 </td>
@@ -343,7 +344,7 @@ string | number | Date
 <td>
 
 
-- The value that corresponds to the point.
+The value that corresponds to the point.
 
 
 </td>
@@ -408,7 +409,7 @@ Returns the axis range which is determined by the minimum and maximum point valu
 <td>
 
 
-- The value range.
+The value range.
 
 
 </td>

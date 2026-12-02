@@ -17,7 +17,7 @@ The ExternalDropZone component is a drag and drop tool. To link the external Dro
 {% embed_file external_drop_zone/func/main.tsx %}
 {% endmeta %}
 
-# Customization
+## Customization
 
 The ExternalDropZone can be customized using the [`customHint`]({% slug api_upload_externaldropzoneprops %}#toc-customHint) and [`customNote`]({% slug api_upload_externaldropzoneprops %}#toc-customNote) properties.
 

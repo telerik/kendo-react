@@ -6,7 +6,7 @@ slug: overview_calendar
 position: 1
 ---
 
-# KendoReact Calendar Overview
+# Calendar Overview
 
 The KendoReact Calendar is a form component that represents a graphical Gregorian calendar and supports the selection of and navigation between dates and date ranges for scheduling appointments.
 

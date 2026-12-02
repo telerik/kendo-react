@@ -7,7 +7,7 @@ slug: api_charts_highlightvisualargs
 ---
 
 # HighlightVisualArgs
-The context for the point highlight visual function.
+Represents the context for the point highlight `visual` function.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ any
 <td class="table-cell-comment">
 
 
-The point category.
+Specifies the category of the point.
 
 
 </td>
@@ -85,7 +85,7 @@ The point category.
 <td class="table-cell-comment">
 
 
-A function that can be used to get the default visual.
+Specifies a function that gets the default visual element.
 
 
 </td>
@@ -120,7 +120,7 @@ any
 <td class="table-cell-comment">
 
 
-The data item of the point.
+Provides the data item associated with the point.
 
 
 </td>
@@ -155,7 +155,7 @@ any
 <td class="table-cell-comment">
 
 
-The point options.
+Defines the options for the point.
 
 
 </td>
@@ -190,7 +190,7 @@ number
 <td class="table-cell-comment">
 
 
-The point value represented as a percentage value. Available only for the Donut, Pie, and 100% stacked series.
+Represents the value of the point as a percentage. Available only for the Donut, Pie, and 100% Stacked series.
 
 
 </td>
@@ -225,7 +225,7 @@ Rect
 <td class="table-cell-comment">
 
 
-The rectangle that defines the normal position of the visual.
+Specifies the rectangle that defines the normal position of the visual.
 
 
 </td>
@@ -260,7 +260,7 @@ number
 <td class="table-cell-comment">
 
 
-The sum of point values since the last `runningTotal` summary point. Available for the Waterfall series.
+Specifies the sum of point values since the last `runningTotal` summary point. Available for the Waterfall series.
 
 
 </td>
@@ -295,7 +295,7 @@ The sum of point values since the last `runningTotal` summary point. Available f
 <td class="table-cell-comment">
 
 
-The instance of the Chart component.
+Specifies the instance of the Chart component.
 
 
 </td>
@@ -330,7 +330,7 @@ any
 <td class="table-cell-comment">
 
 
-The series of the point.
+Specifies the series to which the point belongs.
 
 
 </td>
@@ -365,7 +365,8 @@ number
 <td class="table-cell-comment">
 
 
-The sum of all previous series values. Available for the Waterfall series.
+Specifies the sum of all previous series values.
+Available for the Waterfall series.
 
 
 </td>
@@ -400,7 +401,7 @@ any
 <td class="table-cell-comment">
 
 
-The value of the point.
+Represents the value of the point.
 
 
 </td>

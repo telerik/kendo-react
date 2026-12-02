@@ -50,7 +50,8 @@ string
 <td class="table-cell-comment">
 
 
-The color of the crosshair. Accepts a valid CSS color string, including hex and rgb.
+Sets the color of the crosshair.
+Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +86,8 @@ number
 <td class="table-cell-comment">
 
 
-The opacity of the crosshair. By default, the crosshair is opaque.
+Sets the opacity of the crosshair.
+By default, the crosshair is opaque.
 
 
 </td>
@@ -104,7 +106,7 @@ The opacity of the crosshair. By default, the crosshair is opaque.
 <code>
 
 
-ValueAxisCrosshairTooltip
+[ValueAxisCrosshairTooltip]({% slug api_charts_valueaxiscrosshairtooltip %})
 
 
 </code>
@@ -120,7 +122,8 @@ ValueAxisCrosshairTooltip
 <td class="table-cell-comment">
 
 
-The options of the crosshair tooltip. The crosshair tooltip is displayed when the [`valueAxis.crosshair.tooltip.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartvalueaxiscrosshairtooltipprops#toc-visible) option is set to `true`.
+Configures the crosshair tooltip options.
+The crosshair tooltip is displayed when the [`valueAxis.crosshair.tooltip.visible`]({% slug api_charts_valueaxiscrosshairtooltip %}#visible) option is set to `true`.
 
 
 </td>
@@ -155,7 +158,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the value axis crosshair. By default, the value axis crosshair is not visible.
+Determines if the Chart displays the value axis crosshair.
+By default, the value axis crosshair is not visible.
 
 
 </td>
@@ -190,7 +194,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the crosshair in pixels.
+Sets the width of the crosshair in pixels.
 
 
 </td>

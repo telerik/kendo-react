@@ -1,9 +1,9 @@
 ---
 title: Appearance
 description: 'Add styling options to the KendoReact Chart in React projects.'
-components: ["chart"]
+components: ['chart']
 slug: appearance_chart_charts
-position: 10
+position: 11
 ---
 
 # Appearance
@@ -19,7 +19,7 @@ By default, the Chart is 400px high and as wide as its container. To set the dim
 {% embed_file styling/dimensions/func/main.tsx %}
 {% endmeta %}
 
-# Using Series Color from Themes v4
+## Using Series Color from Themes v4
 
 The 5.0 release of the Kendo Themes features an updated color palette for the chart series.
 

@@ -1,22 +1,26 @@
 ---
 title: Data Binding
-description: 'Bind your data in KendoReact ChipList.'
-components: ["chiplist"]
+description: 'Bind the KendoReact ChipList to a collection of data items and map the text and value fields of each item to a Chip.'
+components: ['chiplist']
 slug: databinding_chiplist
-position: 4
+position: 2
 ---
 
-# Data Binding
+# ChipList Data Binding
 
-Allows you to bind your own data.
+The ChipList renders a Chip for each item in the collection you provide. Pass the items through [`data`](slug:api_buttons_chiplistprops#toc-data), or set the initial collection through [`defaultData`](slug:api_buttons_chiplistprops#toc-defaultdata) when the ChipList manages its data internally.
 
-The KendoReact ChipList has [`textField`]({% slug api_buttons_chiplistprops %}#toc-textField) and [`valueField`]({% slug api_buttons_chiplistprops %}#toc-valueField) props which you can set. The default value of the `textField` is equal to `text` and the default value of the `valueField` is set to `value`. This values represent the keys in key-value pairs od the [`data`]({% slug api_buttons_chiplistprops %}#toc-data) or [`defaultData`]({% slug api_buttons_chiplistprops %}#toc-defaultData) object which is given to the ChipList component. You can use different key-value pairs to represent the `text` and `value` pair into your data object. The below example represents the behavior.
+## Item Fields
 
-{% meta height:130 %}
-{% embed_file chiplist/binding/data-binding/func/app.tsx preview %}
-{% embed_file chiplist/binding/data-binding/func/main.tsx %}
-{% endmeta %}
+By default, the ChipList reads the `text` and `value` fields of each item. To use different field names, set [`textField`](slug:api_buttons_chiplistprops#toc-textfield) and [`valueField`](slug:api_buttons_chiplistprops#toc-valuefield) accordingly.
+
+The item value identifies Chips for selection and removal, so it is recommended to use distinct values. This is separate from the ChipList [`value`](slug:api_buttons_chiplistprops#toc-value) and [`defaultValue`](slug:api_buttons_chiplistprops#toc-defaultvalue), which hold the selection when [`selection`](slug:api_buttons_chiplistprops#toc-selection) is `single` or `multiple`.
+
+The following demo uses the default `text` and `value` fields and applies custom rendering to the Chips.
+
+<demo metaUrl="buttons/chiplist/binding/data-binding/func/" height="130"></demo>
 
 ## Suggested Links
 
--   [API Reference of the ChipList]({% slug api_buttons_chiplistprops %})
+-   [Controlled Mode](slug:controlledmode_chiplist)
+-   [API Reference of the ChipList](slug:api_buttons_chiplistprops)

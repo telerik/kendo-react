@@ -1,12 +1,12 @@
 ---
 title: Overview
 description: 'Get an overview of the features the KendoReact ChunkProgressBar delivers and use the component in React projects.'
-components: ["chunkprogressbar"]
+components: ['chunkprogressbar']
 slug: overview_chunkprogressbar
 position: 1
 ---
 
-# KendoReact ChunkProgressBar Overview
+# ChunkProgressBar Overview
 
 The ChunkProgressBar displays and tracks the progress of a task as a predefined number of chunks.
 
@@ -16,9 +16,10 @@ It supports horizontal and vertical orientation, and different directions.
 
 The following example demonstrates the ChunkProgressBar in action.
 
-{% meta height:130 %}
+{% meta height:710 %}
 {% embed_file chunkprogressbar/overview/func/app.tsx preview %}
 {% embed_file chunkprogressbar/overview/func/main.tsx %}
+{% embed_file chunkprogressbar/overview/func/styles.css %}
 {% endmeta %}
 
 > The ChunkProgressBar is part of the [KendoReact ProgressBars]({% slug overview_progressbars %}) component library. The procedures for installing, importing, and using the ProgressBars are identical for all components in the package. To learn how to use the ChunkProgressBar and the rest of the ProgressBars, see the [Getting Started with the KendoReact ProgressBars]({% slug get_started_progressbars %}) guide.

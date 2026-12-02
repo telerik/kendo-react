@@ -6,7 +6,7 @@ slug: overview_dropdownlist
 position: 1
 ---
 
-# KendoReact DropDownList Overview
+# DropDownList Overview
 
 The KendoReact DropDownList is a form component that lets you choose a single predefined value from a list and is a richer version of the `<select>` element and supports filtering, default items, and virtualization.
 

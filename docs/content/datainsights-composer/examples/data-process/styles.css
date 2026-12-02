@@ -1,0 +1,57 @@
+.di-process-demo {
+    display: grid;
+    gap: 20px;
+    width: 100%;
+}
+
+.di-process-panel {
+    display: grid;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--kendo-color-border, #e4e4e7);
+}
+
+.di-process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px 16px;
+}
+
+.di-process-control {
+    display: grid;
+    gap: 4px;
+    min-width: 0;
+}
+
+.di-process-control .k-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12px;
+    color: var(--kendo-color-subtle, #71717a);
+}
+
+.di-process-hint {
+    margin: 0;
+    font-size: 12px;
+    color: var(--kendo-color-subtle, #71717a);
+}
+
+.di-process-section-title {
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--kendo-color-subtle, #71717a);
+}
+
+.di-process-log {
+    margin: 0;
+    padding: 8px;
+    overflow: auto;
+    white-space: pre-wrap;
+    border: 1px solid var(--kendo-color-border, #e4e4e7);
+    border-radius: 4px;
+    font-size: 12px;
+}

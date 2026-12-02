@@ -98,9 +98,9 @@ const App = () => {
 
                                 {/* Native HTML text input (string type) */}
                                 <FieldWrapper>
-                                    <label htmlFor="customerName" className="k-label k-form-label">
+                                    <Label editorId="customerName" className="k-form-label">
                                         Customer Name (string)
-                                    </label>
+                                    </Label>
                                     <div className="k-form-field-wrap">
                                         <input
                                             type="text"
@@ -114,9 +114,9 @@ const App = () => {
 
                                 {/* Native HTML text input (string type) */}
                                 <FieldWrapper>
-                                    <label htmlFor="phone" className="k-label k-form-label">
+                                    <Label editorId="phone" className="k-form-label">
                                         Phone (string)
-                                    </label>
+                                    </Label>
                                     <div className="k-form-field-wrap">
                                         <input
                                             type="text"
@@ -138,9 +138,9 @@ const App = () => {
 
                                 {/* Native HTML select (fixed-choices type) */}
                                 <FieldWrapper>
-                                    <label htmlFor="priority" className="k-label k-form-label">
+                                    <Label editorId="priority" className="k-form-label">
                                         Priority (fixed-choices)
-                                    </label>
+                                    </Label>
                                     <div className="k-form-field-wrap">
                                         <select
                                             id="priority"
@@ -160,9 +160,9 @@ const App = () => {
 
                                 {/* Native HTML number input (number type) */}
                                 <FieldWrapper>
-                                    <label htmlFor="estimatedHours" className="k-label k-form-label">
+                                    <Label editorId="estimatedHours" className="k-form-label">
                                         Estimated Hours (number)
-                                    </label>
+                                    </Label>
                                     <div className="k-form-field-wrap">
                                         <input
                                             type="number"

@@ -6,7 +6,7 @@ slug: overview_colorgradient
 position: 1
 ---
 
-# KendoReact ColorGradient Overview
+# ColorGradient Overview
 
 The KendoReact ColorGradient renders a gradient, a hue and an alpha slider, and inputs to manually enter the desired color.
 

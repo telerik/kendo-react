@@ -7,9 +7,10 @@ slug: api_charts_dateformats
 ---
 
 # DateFormats
-The format that is used to display the labels when they are dates.
+Specifies the format that displays the labels when they are dates.
 
-The Chart selects the appropriate format for the current `baseUnit`. Setting the `format` option of the labels overrides the date formats.
+Selects the appropriate format for the current `baseUnit`.
+Setting the `format` option of the labels overrides the date formats.
 
 
 <table class="api-table api-table-properties">
@@ -52,7 +53,7 @@ string
 <td class="table-cell-comment">
 
 
-The provided format when the axis `baseUnit` is set to `"days"`.
+Specifies the format when the axis `baseUnit` is set to `"days"`.
 
 
 </td>
@@ -87,7 +88,7 @@ string
 <td class="table-cell-comment">
 
 
-The provided format when the axis `baseUnit` is set to `"hours"`.
+Specifies the format when the axis `baseUnit` is set to `"hours"`.
 
 
 </td>
@@ -122,7 +123,7 @@ string
 <td class="table-cell-comment">
 
 
-The provided format when the axis `baseUnit` is set to `"milliseconds"`.
+Specifies the format when the axis `baseUnit` is set to `"milliseconds"`.
 
 
 </td>
@@ -157,7 +158,7 @@ string
 <td class="table-cell-comment">
 
 
-The provided format when the axis `baseUnit` is set to `"minutes"`.
+Specifies the format when the axis `baseUnit` is set to `"minutes"`.
 
 
 </td>
@@ -192,7 +193,7 @@ string
 <td class="table-cell-comment">
 
 
-The provided format when the axis `baseUnit` is set to `"months"`.
+Specifies the format when the axis `baseUnit` is set to `"months"`.
 
 
 </td>
@@ -227,7 +228,7 @@ string
 <td class="table-cell-comment">
 
 
-The provided format when the axis `baseUnit` is set to `"seconds"`.
+Specifies the format when the axis `baseUnit` is set to `"seconds"`.
 
 
 </td>
@@ -262,7 +263,7 @@ string
 <td class="table-cell-comment">
 
 
-The provided format when the axis `baseUnit` is set to `"weeks"`.
+Specifies the format when the axis `baseUnit` is set to `"weeks"`.
 
 
 </td>
@@ -297,7 +298,7 @@ string
 <td class="table-cell-comment">
 
 
-The provided format when the axis `baseUnit` is set to `"years"`.
+Specifies the format when the axis `baseUnit` is set to `"years"`.
 
 
 </td>

@@ -1,52 +1,63 @@
 ---
-title: Icons
-description: 'Learn how to customize the icons of the KendoReact SpeechToTextButton component.'
-components: ["speechtotextbutton"]
+title: Icon Options
+description: 'Replace the default microphone icon of the KendoReact SpeechToTextButton with an SVG icon, font icon, or custom icon class, and change the icon size.'
+components: ['speechtotextbutton']
 slug: icons_speechtotextbutton
-position: 5
+position: 6
 ---
 
-# SpeechToTextButton Icons
+# SpeechToTextButton Icon Options
 
-You can customize the icon appearance of the KendoReact SpeechToTextButton.
+The SpeechToTextButton displays a microphone icon by default and a stop icon while speech recognition is active. You can replace the default icon with an SVG icon, a font icon, or an icon from a CSS class, and change the icon size.
 
-You can leverage the available props to:
+The SpeechToTextButton supports the following icon options:
 
--   [Customize the icon inside the button](#custom-icon)
--   [Change the icon size](#icon-size)
+-   [`svgIcon`](slug:api_buttons_speechtotextbuttonprops#svgIcon)&mdash;Displays an SVG icon. For available icons, refer to the [list of SVG icons](slug:overview_svgicon#toc-svg-icons-list).
+-   [`icon`](slug:api_buttons_speechtotextbuttonprops#icon)&mdash;Displays a font icon from the Kendo UI theme. For available icons, refer to the [list of font icons](https://www.telerik.com/design-system/docs/foundation/iconography/icon-list/).
+-   [`iconClass`](slug:api_buttons_speechtotextbuttonprops#iconClass)&mdash;Displays an icon from a CSS class, such as a [Font Awesome](https://fontawesome.com/) icon.
+-   [`iconSize`](slug:api_buttons_speechtotextbuttonprops#iconSize)&mdash;Sets the size of the SVG icon.
 
-## Custom Icon
+## SVG Icons
 
-You can replace the default microphone icon with a custom SVG icon from the KendoReact icon library or your own custom SVG icon through the [`svgIcon`](slug://api_buttons_speechtotextbuttonprops#svgIcon) property.
+To replace the default microphone icon, set the [`svgIcon`](slug:api_buttons_speechtotextbuttonprops#svgIcon) property property of the SpeechToTextButton to the necessary [`SVGIcon`](slug:api_common_svgicon).
 
-The following example demonstrates how to change the default microphone icon with different SVG icons:
+The following example demonstrates how to replace the default microphone icon with different SVG icons.
 
-{% meta height:150 %}
-{% embed_file speechtotextbutton/custom-icon/app.tsx preview %}
-{% embed_file speechtotextbutton/custom-icon/main.tsx %}
-{% embed_file speechtotextbutton/custom-icon/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/speechtotextbutton/custom-icon/" height="150"></demo>
 
-> When the SpeechToTextButton is active, it will still switch to the stop icon regardless of the custom icon you provide for the inactive state.
+> When the SpeechToTextButton is active, it still switches to the stop icon regardless of the custom icon you provide for the inactive state.
+
+## Font Icons
+
+To display a Font icon inside the SpeechToTextButton:
+
+1. [Load the font icons in your project](https://www.telerik.com/design-system/docs/foundation/iconography/font-icons/#usage) so that the icon renders as expected.
+2. Depending on the font icons library, you can set the:
+    * [`icon`](slug:api_buttons_speechtotextbuttonprops#icon) property to a font icon in the Kendo UI theme.
+        ```tsx
+        <SpeechToTextButton icon="microphone" />
+        ```
+    * [`iconClass`](slug:api_buttons_speechtotextbuttonprops#iconclass) property to a third-party font icon library (such as [FontAwesome](https://fontawesome.com/)).
+        ```tsx
+        <SpeechToTextButton iconClass="fa fa-microphone" />
+        ```
 
 ## Icon Size
 
-The SpeechToTextButton allows you to adjust the size of the icon through the [`iconSize`](slug://api_buttons_speechtotextbuttonprops#iconSize) property. Available options are:
+The [`iconSize`](slug:api_buttons_speechtotextbuttonprops#iconSize) property controls the SVG icon size. The theme controls the default size.
 
--   `small` (default)&mdash;A smaller-sized icon
--   `medium`&mdash;A medium-sized icon
--   `large`&mdash;A larger-sized icon
+The available icon size options are:
 
-The following example demonstrates how to change the icon size of the SpeechToTextButton:
+-   `small`
+-   `medium`
+-   `large`
 
-{% meta height:150 %}
-{% embed_file speechtotextbutton/icon-size/app.tsx preview %}
-{% embed_file speechtotextbutton/icon-size/main.tsx %}
-{% embed_file speechtotextbutton/icon-size/styles.css %}
-{% endmeta %}
+The following example demonstrates how to change the icon size of the SpeechToTextButton.
 
-## See Also
+<demo metaUrl="buttons/speechtotextbutton/icon-size/" height="150"></demo>
 
--   [SpeechToTextButton Appearance](slug://appearance_speechtotextbutton)
--   [SpeechToTextButton API Reference](slug://api_buttons_speechtotextbuttonprops)
--   [Kendo UI SVG Icons](slug://overview_svgicon)
+## Suggested Links
+
+-   [SpeechToTextButton Appearance](slug:appearance_speechtotextbutton)
+-   [API Reference of the SpeechToTextButton](slug:api_buttons_speechtotextbuttonprops)
+-   [Icon Component](slug:overview_icon)

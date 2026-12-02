@@ -14,50 +14,50 @@ This guide provides essential information about using the KendoReact Sortable pa
 
 After completing this guide, you will be able to reproduce the following example.
 
-{% meta height:300 %}
-{% embed_file get-started/func/app.tsx preview %}
-{% embed_file get-started/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="sortable/get-started/func/" height="300"></demo>
 
 ## Before You Begin
 
 To follow the steps in this guide, you need to have a React project set up. If you don't have one, you can create a new React application using Vite by running the following command in your terminal:
 
 ```sh
-npm create vite@latest my-app -- --template react
+npm create vite@latest my-app -- --template react-ts
 ```
 
-This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**](slug://getting_started).
+This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**](https://www.telerik.com/kendo-react-ui/components/getting-started).
 
-> tip You can speed up the development of your KendoReact application with the [Kendo UI Template Wizard for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=KendoUI.kendotemplatewizard).
+> tip You can accelerate your Sortable journey with the [KendoReact Agentic UI Generator](https://www.telerik.com/kendo-react-ui/components/ai-tools/agentic-ui-generator/getting-started) and the [Component Assistant prompts](https://www.telerik.com/kendo-react-ui/components/ai-tools/agentic-ui-generator/prompt-library#component-assistant).
 
 ## Install the Component
 
-To install the Sortable package, run the following command in the root folder of your React project:
+The KendoReact Sortable package is distributed via [npm](https://www.npmjs.com/package/@progress/kendo-react-sortable) and can be installed using the npm package manager.
+
+To install the Sortable package along with its [dependencies](#kendoreact-sortable-dependencies) and Kendo theme, run the following command in the root folder of your React project:
 
 ```sh
-npm i @progress/kendo-react-sortable
+npm i @progress/kendo-react-sortable @progress/kendo-theme-meridian
 ```
 
-## Importing the Component
+Import the CSS file from the package in `src/App.tsx`. Add this import before your existing `App.css` import:
+
+```jsx
+import '@progress/kendo-theme-meridian/dist/all.css';
+```
+
+> tip Are you looking for guidance around how to create visually appealing and consistent user interfaces with Telerik UI components? Check out the [Progress Design System](https://www.telerik.com/design-system/docs/).
+
+## Use the Component
 
 After installing the package, import the Sortable component in the React App.
 
-In the `src/App.js` file of your React project, import the `Sortable` component from the Sortable package.
+In the `src/App.tsx` file of your React project, import the `Sortable` component from the Sortable package.
 
-```jsx-no-run
-// ES2015 module syntax
-import { Sortable } from "@progress/kendo-react-sortable";
+```tsx
+import * as React from 'react';
+import { Sortable, type SortableItemUIProps, type SortableOnDragOverEvent } from '@progress/kendo-react-sortable';
 ```
 
-```jsx-no-run
-// CommonJS format
-const { Sortable } = require('@progress/kendo-react-sortable');
-```
-
-## Using the Component
-
-1. Create a state variable for the sortable items.
+1. Create a state variable for the sortable items inside the `App` component in `src/App.tsx`.
 
     ```jsx
     const [data, setData] = React.useState([
@@ -78,8 +78,8 @@ const { Sortable } = require('@progress/kendo-react-sortable');
 
 1. Create a component that you will use for each of the items in the Sortable.
 
-    ```jsx
-    const SortableItemUI = (props) => {
+    ```tsx
+    const SortableItemUI = (props: SortableItemUIProps) => {
         const { attributes, dataItem, forwardRef, isActive, style } = props;
 
         return (
@@ -92,8 +92,8 @@ const { Sortable } = require('@progress/kendo-react-sortable');
 
 1. Add styles for the item based on its `isActive` status.
 
-    ```jsx
-    const getBaseItemStyle = (isActive) => ({
+    ```tsx
+    const getBaseItemStyle = (isActive: boolean): React.CSSProperties => ({
         height: 70,
         lineHeight: '68px',
         fontSize: '16px',
@@ -109,48 +109,36 @@ const { Sortable } = require('@progress/kendo-react-sortable');
     });
     ```
 
-1. Handle the [onDragOver]({% slug api_sortable_sortableondragoverevent %})) event of the Sortable. Use that event to get the new order of the item after sorting.
+1. Handle the [onDragOver]({% slug api_sortable_sortableondragoverevent %}) event of the Sortable inside `App`. Use that event to get the new order of the item after sorting.
 
-    ```jsx
-    const onDragOver = (event) => {
+    ```tsx
+    const onDragOver = (event: SortableOnDragOverEvent) => {
         setData(event.newState);
     };
     ```
 
-1. To style the Sortable, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of the [three beautiful themes]({% slug themesandstyles %}) for KendoReact.
+1. Return the Sortable markup from `App`, binding the data, custom item component, and drag handler:
 
-    5.1. Install the Default theme package.
-
-    ```sh
-    npm i @progress/kendo-theme-default
-    ```
-
-    5.2. Import the CSS file from the package in `src/App.js`. Add this import before your existing `App.css` import.
-
-    ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
+    ```tsx
+    return (
+        <Sortable
+            idField="id"
+            data={data}
+            itemUI={SortableItemUI}
+            onDragOver={onDragOver}
+        />
+    );
     ```
 
 1. Build and run the application by typing the following command in the root folder of your project:
 
     ```sh
-    npm start
+    npm run dev
     ```
 
-1. Navigate to <http://localhost:3000> to see the KendoReact Sortable component on the page.
+1. Navigate to <http://localhost:5173> to see the KendoReact Sortable component on the page.
 
-## Activating Your License Key
-
-**Important**: The KendoReact Sortable is a premium component that requires a license key file to be installed in your project. This applies to both trial and commercial usage:
-
--   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
--   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
-
-Without a valid license key file, the component will display licensing warnings and watermarks.
-
-Follow the instructions on the KendoReact [My License page]({% slug my_license %}) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
-
-## Dependencies
+## KendoReact Sortable Dependencies
 
 The Sortable package requires you to install the following [peer dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/) in your application:
 
@@ -159,8 +147,21 @@ The Sortable package requires you to install the following [peer dependencies](h
 | react 18.0.0\*            | Contains the functionality necessary to define React components. |
 | react-dom                 | Contains the React renderer for the web.                         |
 | @progress/kendo-licensing | Contains the internal infrastructure related to licensing.       |
+| @progress/kendo-react-common | Contains common utilities for the KendoReact UI components. |
+| @progress/kendo-react-intl | Contains internationalization utilities for the KendoReact UI components. |
 
-## Suggested Links
+## Activating Your License Key
+
+**Important**: The KendoReact Sortable is a premium component that requires a license key file to be installed in your project:
+
+-   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
+-   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
+
+Without a valid license key file, the component will display licensing warnings and watermarks.
+
+Follow the instructions on the KendoReact [My License page](slug:my_license) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
+
+## Next Steps
 
 -   [Items]({% slug items_sortable %})
 -   [Nesting item elements]({% slug nesting_sortable %})
@@ -169,8 +170,13 @@ The Sortable package requires you to install the following [peer dependencies](h
 
 ## Learning Resources
 
--   [Getting Started with KendoReact]({% slug getting_started %})
--   [Virtual Classroom (Introductory Course Available to Trial and Commercial License Holders)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
+-   [Getting Started with KendoReact](slug:getting_started)
+-   [React Sortable Overview](slug:overview_sortable)
+-   [API Reference of the KendoReact Sortable](slug:api_sortable)
+-   [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+-   [Video Courses](slug:virtualclass)
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)
 -   [Explore the Finance Portfolio Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/finance-application/)
 -   [Explore the Coffee Warehouse Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/react-coffee-warehouse-dashboard/)
--   [Explore the Github Issues Grid Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/issues-grid/)
+-   [Explore the GitHub Issues Grid Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/issues-grid/)

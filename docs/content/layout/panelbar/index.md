@@ -6,7 +6,7 @@ slug: overview_panelbar
 position: 1
 ---
 
-# KendoReact PanelBar Overview
+# PanelBar Overview
 
 The KendoReact PanelBar displays hierarchical data as a multi-level, expandable component.
 

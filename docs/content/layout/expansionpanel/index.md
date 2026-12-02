@@ -7,7 +7,7 @@ slug: overview_expansionpanel
 position: 1
 ---
 
-# KendoReact ExpansionPanel Overview
+# ExpansionPanel Overview
 
 The KendoReact ExpansionPanel component allows the user to switch between detail or summary view by expanding or collapsing the content.
 
@@ -26,7 +26,7 @@ The following example demonstrates the ExpansionPanel in action.
 
 ## Key Features
 
--   [Animations]({% slug animations_expansionpanel %})&mdash;You can animate the expand and collapse action of the ExpansionPanel.
+-   [Animations]({% slug animations_expansionpanel %})&mdash;Use the built-in `animation` property to animate the expand and collapse actions of the ExpansionPanel.
 -   [Icons]({% slug icons_expansionpanel %})&mdash;The ExpansionPanel enables you to customize its expand and collapse icon indicators.
 -   [Disabled ExpansionPanel]({% slug disabled_expansionpanel %})&mdash;You can use the configuration options of the ExpansionPanel to disable the whole group of buttons or a single button so that users are not able to interact with it.
 -   [Accessibility]({% slug accessibility_expansionpanel %})&mdash;The ExpansionPanel is accessible for screen readers and supports WAI-ARIA attributes.

@@ -7,7 +7,7 @@ slug: api_charts_mousewheelselect
 ---
 
 # MousewheelSelect
-Configuration of the mousewheel action for selection.
+Specifies the configuration of the mousewheel action for selection.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,9 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the option reverses the mousewheel direction. For `"zoom out"`, the regular direction is down. For `"zoom in"`, the regular direction is up.
+Determines whether to reverse the mousewheel direction.
+The normal direction is down for `"zoom out"`.
+The normal direction is up for `"zoom in"`.
 
 
 </td>
@@ -85,12 +87,8 @@ If set to `true`, the option reverses the mousewheel direction. For `"zoom out"`
 <td class="table-cell-comment">
 
 
-The zoom direction of the selection.
-
-The supported values are:
-* `"both"`&mdash;Zooming expands and contracts the selection on both sides.
-* `"left"`&mdash;Zooming expands and contracts the selection on the left side only.
-* `"right"`&mdash;Zooming expands and contracts the selection on the right side only.
+Specifies the zoom direction of the selection.
+Use `both` to enable zooming to expand and contract the selection on both sides, `left` to allow zooming on the left side only, or `right` to permit zooming on the right side only.
 
 
 </td>

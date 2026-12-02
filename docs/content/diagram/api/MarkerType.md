@@ -7,15 +7,10 @@ slug: api_diagram_markertype
 ---
 
 # MarkerType
+A legacy alias for `CapType`, use `CapType` instead.
 
 
-## Values
 
-### None
 
-### ArrowStart
 
-### FilledCircle
-
-### ArrowEnd
 

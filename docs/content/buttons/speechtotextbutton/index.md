@@ -6,7 +6,7 @@ slug: overview_speechtotextbutton
 position: 1
 ---
 
-# KendoReact SpeechToTextButton Overview
+# SpeechToTextButton Overview
 
 The KendoReact SpeechToTextButton enables you to implement speech recognition functionality within your application. It provides an intuitive interface for users to interact with your application through voice commands and convert speech to text.
 

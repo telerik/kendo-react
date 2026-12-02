@@ -8,11 +8,15 @@ const App = () => {
             <h4>Button Size Options</h4>
             <div className="size-examples">
                 <div>
+                    <span>XS</span>
+                    <SpeechToTextButton size="xs" />
+                </div>
+                <div>
                     <span>Small</span>
                     <SpeechToTextButton size="small" />
                 </div>
                 <div>
-                    <span>Medium (default)</span>
+                    <span>Medium</span>
                     <SpeechToTextButton size="medium" />
                 </div>
                 <div>

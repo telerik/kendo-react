@@ -13,5 +13,6 @@ The possible values are:
 * `edge` (Default)&mdash;The center of the Badge is positioned on the edge of the container element.
 * `outside`&mdash;The Badge is entirely positioned outside the edge of the container element.
 * `inside`&mdash;The Badge is entirely positioned inside the edge of the the container element.
+* `inline`&mdash;The Badge is positioned inline without alignment classes.
 
-`type` BadgePosition = "edge" | "outside" | "inside";
+`type` BadgePosition = "edge" | "outside" | "inside" | "inline";

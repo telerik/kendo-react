@@ -6,7 +6,7 @@ slug: overview_chat
 position: 0
 ---
 
-# KendoReact Chat Overview
+# Chat Overview
 
 The KendoReact Chat component allows users to engage in real-time conversations with other users, chatbots or AI models.
 

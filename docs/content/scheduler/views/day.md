@@ -30,7 +30,7 @@ You can configure the **Day** view to display events that are grouped by a resou
 
 The following example demonstrates how to group events by multiple resources in both horizontal and vertical orientations.
 
-{% meta height:800 %}
+{% meta height:950 %}
 {% embed_file views/day/grouping/func/app.tsx preview %}
 {% embed_file views/day/grouping/func/main.tsx %}
 {% endmeta %}

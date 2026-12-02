@@ -23,63 +23,89 @@ To persist the state of the Grid:
 
 1. Keep the initial skip, take and sort settings inside the `dataState`:
 
-    ```jsx-no-run
+    ```tsx
     const [dataState, setDataState] = React.useState<GridState>({
         data: formattedOrders,
         total: formattedOrders.length,
         filter: { logic: 'and', filters: [] },
-          skip: 0,
-          take: 20,
-          sort: [{ field: 'orderDate', dir: 'desc' }]
-        });
-    ```
-
-1. Define the column configuration and restore the column state from `localStorage`:
-
-    ```jsx-no-run
-    const [columns] = React.useState([
-        { field: 'customerID', width: 200 },
-        { field: 'orderDate', width: 200 },
-        { field: 'shipName', width: 200 },
-        { field: 'freight', width: 200 },
-        { field: 'shippedDate', width: 200 },
-        { field: 'employeeID', width: 200 },
-        { field: 'orderID', width: 200 }
-    ]);
-
-    const [columnsState, setColumnsState] = React.useState(() => {
-        const loadedColumns = localStorage.getItem('gridColumns');
-        return loadedColumns ? JSON.parse(loadedColumns) : null;
+        skip: 0,
+        take: 20,
+        sort: [{ field: 'orderDate', dir: 'desc' }]
     });
     ```
 
-1. Create a `saveStateToLocalStorage` function that retrieves the current state and sets it in the localStorage:
+1. Define column configuration with stable `id` values and an initial column state. The Grid uses the column definitions to render columns and `columnsState` to control their current order, size, visibility, and locked state:
 
-    ```jsx-no-run
-        const saveStateToLocalStorage = () => {
-            const state = {
+    ```tsx
+    const initialColumnsState = [
+        { id: 'customerID', field: 'customerID', width: 200, orderIndex: 0 },
+        { id: 'orderDate', field: 'orderDate', width: 200, orderIndex: 1 },
+        { id: 'shipName', field: 'shipName', width: 200, orderIndex: 2 },
+        { id: 'freight', field: 'freight', width: 200, orderIndex: 3 },
+        { id: 'shippedDate', field: 'shippedDate', width: 200, orderIndex: 4 },
+        { id: 'employeeID', field: 'employeeID', width: 200, orderIndex: 5 },
+        { id: 'orderID', field: 'orderID', width: 200, orderIndex: 6 }
+    ];
+
+    const columns = initialColumnsState.map(({ orderIndex, ...column }) => column);
+    // Copy each entry so state updates never mutate the initial layout.
+    const createInitialColumnsState = () => initialColumnsState.map((column) => ({ ...column }));
+    const [columnsState, setColumnsState] = React.useState(createInitialColumnsState);
+    ```
+
+1. Create a `saveStateToLocalStorage` function that retrieves the current state and sets it in `localStorage`:
+
+    ```tsx
+    const saveStateToLocalStorage = () => {
+        const state = {
             dataState,
-            columns
-            };
-            localStorage.setItem('gridState', JSON.stringify(state));
-         };
-    ```
-
-1. Create a `loadStateFromLocalStorage` function that retrieves the saved state from localStorage and sets the new data to the Grid:
-
-    ```jsx-no-run
-        const loadStateFromLocalStorage = () => {
-            const savedState = localStorage.getItem('gridState');
-        if (savedState) {
-            const { dataState: savedDataState, columns: savedColumns } =
-            JSON.parse(savedState)
-            setDataState(savedDataState);
-            setColumns(savedColumns);
-            }
+            columnsState
         };
+        localStorage.setItem('gridState', JSON.stringify(state));
+    };
     ```
+
+1. Create a `loadStateFromLocalStorage` function that retrieves the saved state from `localStorage` and restores the Grid state:
+
+    ```tsx
+    const loadStateFromLocalStorage = () => {
+        const savedState = localStorage.getItem('gridState');
+        if (savedState) {
+            const { dataState: savedDataState, columnsState: savedColumnsState } =
+                JSON.parse(savedState);
+            setDataState(savedDataState);
+            setColumnsState(savedColumnsState);
+        }
+    };
+    ```
+
+## Reset Column Layout
+
+When the Grid uses controlled `columnsState`, resetting the column definitions does not reset a layout that users changed. Use the column definitions to render `GridColumn` components and `columnsState` to control their current layout. Save the initial `GridColumnState[]` and set it back through the state setter to restore the initial layout. Include `orderIndex` in the initial state to explicitly restore the initial column order.
+
+The following snippet resets the current column layout:
+
+```tsx
+const resetColumnsState = () => {
+    setColumnsState(createInitialColumnsState());
+};
+```
+
+Use the `onColumnsStateChange` event to keep the controlled state synchronized with user-driven column changes:
+
+```tsx
+<Grid
+    columnsState={columnsState}
+    onColumnsStateChange={(event) => setColumnsState(event.columnsState)}
+>
+    {columns.map((column) => (
+        <GridColumn key={column.id} {...column} />
+    ))}
+</Grid>
+```
 
 ## Suggested Links
 
--   [API Reference of the Grid]({% slug api_grid_gridprops %})
--   [API Index of the Grid]({% slug api_grid %})
+- [Grid State Management](slug:state-management_grid)
+- [API Reference of the Grid](slug:api_grid_gridprops)
+- [API Index of the Grid](slug:api_grid)

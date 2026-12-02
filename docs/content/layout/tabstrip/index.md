@@ -6,7 +6,7 @@ slug: overview_tabstrip
 position: 1
 ---
 
-# KendoReact TabStrip Overview
+# TabStrip Overview
 
 The KendoReact TabStrip displays a collection of tabs with associated content which enable the user to switch between different views inside a single component.
 

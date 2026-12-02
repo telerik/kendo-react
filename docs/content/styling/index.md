@@ -20,18 +20,17 @@ Explore the built-in themes available for the KendoReact components on the [Them
 
 ### Swatches
 
-A theme swatch is a color variation of a theme. All [swatches of a given theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/swatches/) use the same fonts, sizes, and layouts. On the other hand, the text colors, background colors and border colors are different. For example, _Default Ocean Blue_ and _Bootstrap Nordic_ are two built-in swatch names.
+A theme swatch is a color variation of a theme. All [swatches of a given theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/swatches/) use the same fonts, sizes, and layouts. On the other hand, the text colors, background colors and border colors are different. For example, _Meridian Main_ and _Bootstrap Nordic_ are two built-in swatch names.
 
 ## Installing a Theme
 
 To install a KendoReact theme, run `npm i @progress/kendo-theme-` followed by one of the theme names:
 
--   [`default`](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/)
+-   [`meridian`](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/)
 -   [`bootstrap`](https://www.telerik.com/design-system/docs/themes/kendo-themes/bootstrap/)
 -   [`material`](https://www.telerik.com/design-system/docs/themes/kendo-themes/material/)
 -   [`fluent`](https://www.telerik.com/design-system/docs/themes/kendo-themes/fluent/)
--   [`classic`](https://www.telerik.com/design-system/docs/themes/kendo-themes/classic/)
--   [`meridian`](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/)
+-   [`default`](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/)
 
 ## Including a Theme
 

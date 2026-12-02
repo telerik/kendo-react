@@ -6,7 +6,7 @@ slug: overview_timeline
 position: 0
 ---
 
-# React Timeline Overview
+# Timeline Overview
 
 The React Timeline component enables you display a collection of events and their data in chronological order.
 

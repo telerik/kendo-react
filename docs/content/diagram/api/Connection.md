@@ -104,7 +104,7 @@ The data item associated with this diagram element.
 <code>
 
 
-PathDefiner[]
+[PathDefiner]({% slug api_diagram_pathdefiner %})[]
 
 
 </code>
@@ -174,7 +174,7 @@ Array of event names that this observable supports.
 <code>
 
 
-any
+"null" | [ConnectionEndpoint]({% slug api_diagram_connectionendpoint %})
 
 
 </code>
@@ -419,7 +419,7 @@ The connector at the target end of the connection.
 <code>
 
 
-any
+"null" | [ConnectionEndpoint]({% slug api_diagram_connectionendpoint %})
 
 
 </code>
@@ -486,7 +486,7 @@ The visual representation (Group) of this diagram element.
 <code>
 
 
-(from: any, to: any, options?: any)
+(from: "null" | [ConnectionEndpoint]({% slug api_diagram_connectionendpoint %}), to: "null" | [ConnectionEndpoint]({% slug api_diagram_connectionendpoint %}), options?: [ConnectionOptionsBase]({% slug api_diagram_connectionoptionsbase %}))
 
 
 </code>
@@ -497,7 +497,7 @@ Creates a new Connection instance.
 <code>
 
 
-any
+"null" | [ConnectionEndpoint]({% slug api_diagram_connectionendpoint %})
 
 
 </code>
@@ -507,7 +507,7 @@ The source endpoint (Shape, Connector, or Point)
 <code>
 
 
-any
+"null" | [ConnectionEndpoint]({% slug api_diagram_connectionendpoint %})
 
 
 </code>
@@ -517,7 +517,7 @@ The target endpoint (Shape, Connector, or Point)
 <code>
 
 
-any
+[ConnectionOptionsBase]({% slug api_diagram_connectionoptionsbase %})
 
 
 </code>
@@ -570,7 +570,7 @@ Gets all the points of this connection. This is the combination of the sourcePoi
 <code>
 
 
-any[]
+[Point]({% slug api_diagram_point %})[]
 
 
 </code>
@@ -642,7 +642,7 @@ event
 <code>
 
 
-EventNames | {[key: string]: Handler}
+[EventNames]({% slug api_diagram_eventnames %}) | {[key: string]: [Handler]({% slug api_diagram_handler %})}
 
 
 </code>
@@ -671,7 +671,7 @@ handlers?
 <code>
 
 
-EventHandlers
+[EventHandlers]({% slug api_diagram_eventhandlers %})
 
 
 </code>
@@ -776,59 +776,12 @@ The Observable instance for method chaining
 <td>
 
 
-Gets or sets the bounds of this connection.
+Gets the current bounds of the connection.
 
 
 
 
 
-
-
-
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-value?
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-A Rect object to set as bounds. If not provided, returns the current bounds.
-
-
-</td>
-</tr>
-</tbody>
-</table>
 </td>
 </tr>
 
@@ -859,7 +812,7 @@ A Rect object to set as bounds. If not provided, returns the current bounds.
 <td>
 
 
-The bounds of the connection
+The current connection bounds.
 
 
 </td>
@@ -868,6 +821,79 @@ The bounds of the connection
 </table>
 </td>
 </tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### bounds
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the bounds of the connection.
+
+
+
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+value
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+[Rect]({% slug api_diagram_rect %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The new connection bounds.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
 </tbody>
 </table>
 
@@ -953,7 +979,72 @@ A new Connection instance that is a copy of this connection
 <td>
 
 
-Gets or sets the content of the connection.
+Gets the current content of the connection.
+
+
+
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+undefined | [ConnectionContent]({% slug api_diagram_connectioncontent %}) | [ConnectionRichTextContent]({% slug api_diagram_connectionrichtextcontent %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The connection content, or `undefined` when no content is configured.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### content
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the content of the connection.
 
 
 
@@ -976,7 +1067,7 @@ Gets or sets the content of the connection.
 <td>
 
 
-content?
+content
 
 
 </td>
@@ -996,7 +1087,7 @@ content?
 <td>
 
 
-The content to set. If not provided, returns the current content.
+The new connection content.
 
 
 </td>
@@ -1033,7 +1124,7 @@ The content to set. If not provided, returns the current content.
 <td>
 
 
-The current content when used as a getter
+The applied connection content.
 
 
 </td>
@@ -1123,7 +1214,7 @@ eventName
 <code>
 
 
-EventNames
+[EventNames]({% slug api_diagram_eventnames %})
 
 
 </code>
@@ -1152,7 +1243,7 @@ handlers
 <code>
 
 
-EventHandlers
+[EventHandlers]({% slug api_diagram_eventhandlers %})
 
 
 </code>
@@ -1262,7 +1353,7 @@ eventNames
 <code>
 
 
-EventNames
+[EventNames]({% slug api_diagram_eventnames %})
 
 
 </code>
@@ -1291,7 +1382,7 @@ handlers
 <code>
 
 
-EventHandlers
+[EventHandlers]({% slug api_diagram_eventhandlers %})
 
 
 </code>
@@ -1367,59 +1458,12 @@ The Observable instance for method chaining
 <td>
 
 
-Gets or sets the collection of intermediate points.
-The 'allPoints()' property will return all the points.
-The 'definers' property returns the definers of the intermediate points.
-The 'sourceDefiner' and 'targetDefiner' return the definers of the endpoints.
+Gets the intermediate points of the connection.
 
 
 
 
 
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-value?
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-Array of Points or point-like objects to set as intermediate points. If not provided, returns the current points.
-
-
-</td>
-</tr>
-</tbody>
-</table>
 </td>
 </tr>
 
@@ -1440,7 +1484,7 @@ Array of Points or point-like objects to set as intermediate points. If not prov
 <code>
 
 
-any[]
+[Point]({% slug api_diagram_point %})[]
 
 
 </code>
@@ -1450,7 +1494,7 @@ any[]
 <td>
 
 
-Array of intermediate points when used as a getter
+The current intermediate points.
 
 
 </td>
@@ -1459,6 +1503,76 @@ Array of intermediate points when used as a getter
 </table>
 </td>
 </tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### points
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the intermediate points of the connection.
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+value
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+[PointLike]({% slug api_diagram_pointlike %})[]
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The points or point-like objects to use as intermediate points.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
 </tbody>
 </table>
 
@@ -1509,7 +1623,7 @@ point
 <code>
 
 
-any
+[Point]({% slug api_diagram_point %})
 
 
 </code>
@@ -1519,7 +1633,7 @@ any
 <td>
 
 
-The new position point with x and y coordinates
+The new element position.
 
 
 </td>
@@ -1569,7 +1683,7 @@ Redraws the connection with new options.
 <td>
 
 
-options
+options?
 
 
 </td>
@@ -1579,7 +1693,7 @@ options
 <code>
 
 
-any
+[ConnectionOptionsBase]({% slug api_diagram_connectionoptionsbase %})
 
 
 </code>
@@ -1679,7 +1793,7 @@ value
 <code>
 
 
-any
+boolean
 
 
 </code>
@@ -1716,7 +1830,7 @@ True to select, false to deselect the connection
 <code>
 
 
-boolean
+undefined | boolean
 
 
 </code>
@@ -1726,7 +1840,7 @@ boolean
 <td>
 
 
-True if the selection state changed, false otherwise
+True if the selection state changed; otherwise undefined.
 
 
 </td>
@@ -1781,7 +1895,7 @@ Returns a serialized connection in JSON format. Consists of the options and the 
 <code>
 
 
-any
+{ dataItem?: string; from?: string | ConnectionEndpointJson; options: [ConnectionOptionsBase]({% slug api_diagram_connectionoptionsbase %}); to?: string | ConnectionEndpointJson; }
 
 
 </code>
@@ -1820,7 +1934,72 @@ Serialized connection object containing options, endpoints, and data
 <td>
 
 
-Gets or sets the source endpoint of the connection.
+Gets the resolved source endpoint of the connection.
+
+
+
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[ConnectionResolvedEndpoint]({% slug api_diagram_connectionresolvedendpoint %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The resolved source endpoint.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### source
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the source endpoint of the connection.
 
 
 
@@ -1843,7 +2022,7 @@ Gets or sets the source endpoint of the connection.
 <td>
 
 
-source?
+source
 
 
 </td>
@@ -1853,7 +2032,7 @@ source?
 <code>
 
 
-any
+"null" | [ConnectionEndpoint]({% slug api_diagram_connectionendpoint %})
 
 
 </code>
@@ -1863,7 +2042,7 @@ any
 <td>
 
 
-The source endpoint (Shape, Connector, or Point) to set. If not provided, returns the current source.
+The source shape, connector, point, or null to detach the endpoint.
 
 
 </td>
@@ -1882,7 +2061,7 @@ undoable?
 <code>
 
 
-any
+boolean
 
 
 </code>
@@ -1892,7 +2071,7 @@ any
 <td>
 
 
-Whether this operation should be undoable
+Whether the operation can be undone.
 
 
 </td>
@@ -1919,7 +2098,7 @@ Whether this operation should be undoable
 <code>
 
 
-[Point]({% slug api_diagram_point %}) | [Connector]({% slug api_diagram_connector %})
+[ConnectionResolvedEndpoint]({% slug api_diagram_connectionresolvedendpoint %})
 
 
 </code>
@@ -1929,7 +2108,7 @@ Whether this operation should be undoable
 <td>
 
 
-The current source when used as a getter
+The resolved source endpoint.
 
 
 </td>
@@ -1958,11 +2137,72 @@ The current source when used as a getter
 <td>
 
 
-Gets or sets the PathDefiner of the sourcePoint.
-The left part of this definer is always null since it defines the source tangent.
+Gets the path definer for the source point.
 
 
 
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[PathDefiner]({% slug api_diagram_pathdefiner %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The source point path definer.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### sourceDefiner
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the path definer for the source point. The left part is cleared because it defines the source tangent.
 
 
 </td>
@@ -1992,7 +2232,7 @@ value
 <code>
 
 
-any
+[PathDefiner]({% slug api_diagram_pathdefiner %})
 
 
 </code>
@@ -2002,7 +2242,7 @@ any
 <td>
 
 
-The PathDefiner to set. If not provided, returns the current source definer.
+The source path definer.
 
 
 </td>
@@ -2012,42 +2252,6 @@ The PathDefiner to set. If not provided, returns the current source definer.
 </td>
 </tr>
 
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-returns">
-<thead class="api-table-returns-head">
-<tr>
-<th class="th-type">Returns</th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td type>
-
-
-<code>
-
-
-PathDefiner
-
-
-</code>
-
-
-</td>
-<td>
-
-
-The source definer when used as a getter
-
-
-</td>
-</tr>
-</tbody>
-</table>
-</td>
-</tr>
 </tbody>
 </table>
 
@@ -2096,7 +2300,7 @@ If the endpoint is floating the location of the endpoint is returned.
 <code>
 
 
-any
+[Point]({% slug api_diagram_point %})
 
 
 </code>
@@ -2135,7 +2339,72 @@ The source point of the connection
 <td>
 
 
-Gets or sets the target endpoint of the connection.
+Gets the resolved target endpoint of the connection.
+
+
+
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[ConnectionResolvedEndpoint]({% slug api_diagram_connectionresolvedendpoint %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The resolved target endpoint.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### target
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the target endpoint of the connection.
 
 
 
@@ -2158,7 +2427,7 @@ Gets or sets the target endpoint of the connection.
 <td>
 
 
-target?
+target
 
 
 </td>
@@ -2168,7 +2437,7 @@ target?
 <code>
 
 
-any
+"null" | [ConnectionEndpoint]({% slug api_diagram_connectionendpoint %})
 
 
 </code>
@@ -2178,7 +2447,7 @@ any
 <td>
 
 
-The target endpoint (Shape, Connector, or Point) to set. If not provided, returns the current target.
+The target shape, connector, point, or null to detach the endpoint.
 
 
 </td>
@@ -2197,7 +2466,7 @@ undoable?
 <code>
 
 
-any
+boolean
 
 
 </code>
@@ -2207,7 +2476,7 @@ any
 <td>
 
 
-Whether this operation should be undoable
+Whether the operation can be undone.
 
 
 </td>
@@ -2234,7 +2503,7 @@ Whether this operation should be undoable
 <code>
 
 
-[Point]({% slug api_diagram_point %}) | [Connector]({% slug api_diagram_connector %})
+[ConnectionResolvedEndpoint]({% slug api_diagram_connectionresolvedendpoint %})
 
 
 </code>
@@ -2244,7 +2513,7 @@ Whether this operation should be undoable
 <td>
 
 
-The current target when used as a getter
+The resolved target endpoint.
 
 
 </td>
@@ -2273,11 +2542,72 @@ The current target when used as a getter
 <td>
 
 
-Gets or sets the PathDefiner of the targetPoint.
-The right part of this definer is always null since it defines the target tangent.
+Gets the path definer for the target point.
 
 
 
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[PathDefiner]({% slug api_diagram_pathdefiner %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The target point path definer.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### targetDefiner
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the path definer for the target point. The right part is cleared because it defines the target tangent.
 
 
 </td>
@@ -2307,7 +2637,7 @@ value
 <code>
 
 
-any
+[PathDefiner]({% slug api_diagram_pathdefiner %})
 
 
 </code>
@@ -2317,7 +2647,7 @@ any
 <td>
 
 
-The PathDefiner to set. If not provided, returns the current target definer.
+The target path definer.
 
 
 </td>
@@ -2327,42 +2657,6 @@ The PathDefiner to set. If not provided, returns the current target definer.
 </td>
 </tr>
 
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-returns">
-<thead class="api-table-returns-head">
-<tr>
-<th class="th-type">Returns</th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td type>
-
-
-<code>
-
-
-PathDefiner
-
-
-</code>
-
-
-</td>
-<td>
-
-
-The target definer when used as a getter
-
-
-</td>
-</tr>
-</tbody>
-</table>
-</td>
-</tr>
 </tbody>
 </table>
 
@@ -2409,7 +2703,7 @@ Gets the Point where the target of the connection resides.
 <code>
 
 
-any
+[Point]({% slug api_diagram_point %})
 
 
 </code>
@@ -2474,7 +2768,7 @@ Converts the connection to a JSON representation for serialization.
 <code>
 
 
-{ from: any; to: any; }
+{ from: ConnectionEndpointJson; to: ConnectionEndpointJson; }
 
 
 </code>
@@ -2539,7 +2833,7 @@ Returns a string representation of the diagram element.
 <code>
 
 
-any
+string
 
 
 </code>
@@ -2549,7 +2843,7 @@ any
 <td>
 
 
-The ID of the element as a string
+The element ID.
 
 
 </td>
@@ -2716,56 +3010,12 @@ True if any handler called preventDefault(), false otherwise
 <td>
 
 
-Gets or sets the connection type (see ConnectionType enumeration).
+Gets the current connection type.
 
 
 
 
 
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-value?
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-[ConnectionType]({% slug api_diagram_connectiontype %})
-
-
-</code>
-
-
-</td>
-<td>
-
-
-A ConnectionType value to set. If not provided, returns the current type.
-
-
-</td>
-</tr>
-</tbody>
-</table>
 </td>
 </tr>
 
@@ -2786,7 +3036,7 @@ A ConnectionType value to set. If not provided, returns the current type.
 <code>
 
 
-any
+[ConnectionType]({% slug api_diagram_connectiontype %})
 
 
 </code>
@@ -2796,7 +3046,7 @@ any
 <td>
 
 
-The connection type
+The current connection type.
 
 
 </td>
@@ -2805,6 +3055,76 @@ The connection type
 </table>
 </td>
 </tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### type
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the connection type.
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+value
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+[ConnectionType]({% slug api_diagram_connectiontype %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The new connection type.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
 </tbody>
 </table>
 
@@ -2887,7 +3207,7 @@ handler?
 <code>
 
 
-EventHandlers
+[EventHandlers]({% slug api_diagram_eventhandlers %})
 
 
 </code>
@@ -2943,76 +3263,6 @@ The Observable instance for method chaining
 </table>
 </td>
 </tr>
-</tbody>
-</table>
-
-<table class="api-table api-table-methods">
-<thead class="api-table-methods-head">
-<tr>
-<th>
-
-
-#### updateModel
-
-
-</th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-Updates the connection's model data and optionally synchronizes changes.
-
-
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-syncChanges?
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-Whether to synchronize changes immediately
-
-
-</td>
-</tr>
-</tbody>
-</table>
-</td>
-</tr>
-
 </tbody>
 </table>
 
@@ -3103,56 +3353,12 @@ The model data to extract options from
 <td>
 
 
-Gets or sets the visibility of the diagram element.
+Gets the visibility of the diagram element.
 
 
 
 
 
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-value?
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-If provided, sets the visibility. If undefined, returns the current visibility.
-
-
-</td>
-</tr>
-</tbody>
-</table>
 </td>
 </tr>
 
@@ -3173,7 +3379,7 @@ If provided, sets the visibility. If undefined, returns the current visibility.
 <code>
 
 
-boolean | void
+boolean
 
 
 </code>
@@ -3183,7 +3389,7 @@ boolean | void
 <td>
 
 
-The current visibility when used as a getter
+`true` when the element is visible; otherwise, `false`.
 
 
 </td>
@@ -3192,6 +3398,76 @@ The current visibility when used as a getter
 </table>
 </td>
 </tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### visible
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the visibility of the diagram element.
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+value
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td>
+
+
+Whether the element should be visible.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
 </tbody>
 </table>
 

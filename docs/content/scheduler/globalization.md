@@ -4,6 +4,8 @@ description: 'Get started with the KendoReact Scheduler which supports globaliza
 components: ['scheduler']
 slug: globalization_scheduler
 position: 500
+tag: updated
+release_tag: Q4 2026
 ---
 
 # Globalization
@@ -35,110 +37,128 @@ Scheduler supports the localization of its messages by utilizing the [KendoReact
 
 The following table lists the built-in message keys and their default values.
 
-| Message Key                                       | Default Value                                                           |
-| :------------------------------------------------ | :---------------------------------------------------------------------- |
-| `scheduler.allEvents`                             | `All events`                                                            |
-| `scheduler.allDay`                                | `all day`                                                               |
-| `scheduler.today`                                 | `Today`                                                                 |
-| `scheduler.dayViewTitle`                          | `Day`                                                                   |
-| `scheduler.timelineViewTitle`                     | `Timeline`                                                              |
-| `scheduler.weekViewTitle`                         | `Week`                                                                  |
-| `scheduler.workWeekViewTitle`                     | `Work Week`                                                             |
-| `scheduler.agendaViewTitle`                       | `Agenda`                                                                |
-| `scheduler.monthViewTitle`                        | `Month`                                                                 |
-| `scheduler.deleteTitle`                           | `Delete`                                                                |
-| `scheduler.nextTitle`                             | `Next`                                                                  |
-| `scheduler.previousTitle`                         | `Previous`                                                              |
-| `scheduler.showFullDay`                           | `Show full day`                                                         |
-| `scheduler.showWorkDay`                           | `Show business hours`                                                   |
-| `scheduler.editOccurrence`                        | `Edit current occurrence`                                               |
-| `scheduler.editSeries`                            | `Edit the series`                                                       |
-| `scheduler.editRecurringConfirmation`             | `Do you want to edit only this event occurrence or the whole series?`   |
-| `scheduler.editRecurringDialogTitle`              | `Edit Recurring Item`                                                   |
-| `scheduler.editSave`                              | `Save`                                                                  |
-| `scheduler.editCancel`                            | `Cancel`                                                                |
-| `scheduler.editorTitle`                           | `Event`                                                                 |
-| `scheduler.editorEventTitle`                      | `Title`                                                                 |
-| `scheduler.editorEventStart`                      | `Start`                                                                 |
-| `scheduler.editorEventStartTimeZone`              | `Start Time Zone`                                                       |
-| `scheduler.editorEventEnd`                        | `End`                                                                   |
-| `scheduler.editorEventEndTimeZone`                | `End Time Zone`                                                         |
-| `scheduler.editorEventAllDay`                     | `All Day`                                                               |
-| `scheduler.editorEventDescription`                | `Description`                                                           |
-| `scheduler.editorEventSeparateTimeZones`          | `End in different Time Zone`                                            |
-| `scheduler.editorEventTimeZone`                   | `Specify Time Zone`                                                     |
-| `scheduler.recurrenceEditorRepeat`                | `Repeats every`                                                         |
-| `scheduler.recurrenceEditorDailyInterval`         | `day(s)`                                                                |
-| `scheduler.recurrenceEditorDailyRepeatEvery`      | `Repeats every`                                                         |
-| `scheduler.recurrenceEditorWeeklyInterval`        | `week(s)`                                                               |
-| `scheduler.recurrenceEditorWeeklyRepeatEvery`     | `Repeats every`                                                         |
-| `scheduler.recurrenceEditorWeeklyRepeatOn`        | `On`                                                                    |
-| `scheduler.recurrenceEditorMonthlyDay`            | `Day`                                                                   |
-| `scheduler.recurrenceEditorMonthlyInterval`       | `month(s)`                                                              |
-| `scheduler.recurrenceEditorMonthlyRepeatEvery`    | `Repeats every`                                                         |
-| `scheduler.recurrenceEditorMonthlyRepeatOn`       | `On`                                                                    |
-| `scheduler.recurrenceEditorYearlyOf`              | `of`                                                                    |
-| `scheduler.recurrenceEditorYearlyRepeatEvery`     | `Repeats every`                                                         |
-| `scheduler.recurrenceEditorYearlyRepeatOn`        | `On`                                                                    |
-| `scheduler.recurrenceEditorYearlyInterval`        | `year(s)`                                                               |
-| `scheduler.recurrenceEditorFrequenciesDaily`      | `Day`                                                                   |
-| `scheduler.recurrenceEditorFrequenciesMonthly`    | `Month`                                                                 |
-| `scheduler.recurrenceEditorFrequenciesNever`      | `Never`                                                                 |
-| `scheduler.recurrenceEditorFrequenciesWeekly`     | `Week`                                                                  |
-| `scheduler.recurrenceEditorFrequenciesYearly`     | `Year`                                                                  |
-| `scheduler.recurrenceEditorOffsetPositionsFirst`  | `First`                                                                 |
-| `scheduler.recurrenceEditorOffsetPositionsSecond` | `Second`                                                                |
-| `scheduler.recurrenceEditorOffsetPositionsThird`  | `Third`                                                                 |
-| `scheduler.recurrenceEditorOffsetPositionsFourth` | `Fourth`                                                                |
-| `scheduler.recurrenceEditorOffsetPositionsLast`   | `Last`                                                                  |
-| `scheduler.recurrenceEditorWeekdaysDay`           | `Day`                                                                   |
-| `scheduler.recurrenceEditorWeekdaysWeekday`       | `Weekday`                                                               |
-| `scheduler.recurrenceEditorWeekdaysWeekendday`    | `Weekend Day`                                                           |
-| `scheduler.recurrenceEditorEndAfter`              | `After`                                                                 |
-| `scheduler.recurrenceEditorEndOccurrence`         | `occurrence(s)`                                                         |
-| `scheduler.recurrenceEditorEndLabel`              | `Ends`                                                                  |
-| `scheduler.recurrenceEditorEndNever`              | `Never`                                                                 |
-| `scheduler.recurrenceEditorEndOn`                 | `On`                                                                    |
-| `scheduler.recurrenceEditorWeeklyRepeatOnDays`    | `Repeat on days`                                                        |
-| `scheduler.recurrenceEditorDialogTitle`           | `Recurrence`                                                            |
-| `scheduler.recurrenceEditorRemoveRecurrence`      | `Remove recurrence`                                                     |
-| `scheduler.editorDelete`                          | `Delete`                                                                |
-| `scheduler.deleteConfirmation`                    | `Are you sure you want to delete this event?`                           |
-| `scheduler.deleteSeriesConfirmation`              | `Are you sure you want to delete this series?`                          |
-| `scheduler.deleteRecurringConfirmation`           | `Do you want to delete only this event occurrence or the whole series?` |
-| `scheduler.deleteOccurrence`                      | `Delete current occurrence`                                             |
-| `scheduler.deleteSeries`                          | `Delete the series`                                                     |
-| `scheduler.deleteDialogTitle`                     | `Delete Event`                                                          |
-| `scheduler.deleteSeriesDialogTitle`               | `Delete Series`                                                         |
-| `scheduler.deleteRecurringDialogTitle`            | `Delete Recurring Item`                                                 |
-| `scheduler.dateTitle`                             | `Date`                                                                  |
-| `scheduler.timeTitle`                             | `Time`                                                                  |
-| `scheduler.eventTitle`                            | `Event`                                                                 |
-| `scheduler.editorValidationRequired`              | `Field is required.`                                                    |
-| `scheduler.editorValidationStart`                 | `Start time must be before End time.`                                   |
-| `scheduler.editorValidationEnd`                   | `End time must be after Start time.`                                    |
-| `scheduler.noEvents`                              | `no events`                                                             |
-| `scheduler.popoverEvents`                         | `Events`                                                                |
-| `scheduler.moreEvents`                            | `more`                                                                  |
-| `scheduler.editorMakeRecurring`                   | `Make recurring`                                                        |
-| `scheduler.editorTimezoneButton`                  | `Time zone`                                                             |
-| `scheduler.editorSetTimezoneTitle`                | `Set Timezone`                                                          |
-| `scheduler.editorResetTimezoneTitle`              | `Reset Timezone`                                                        |
-| `scheduler.editorResetTimezoneAriaLabel`          | `Reset timezone`                                                        |
-| `scheduler.editorStartTimeAriaLabel`              | `Start time`                                                            |
-| `scheduler.editorEndTimeAriaLabel`                | `End time`                                                              |
-| `scheduler.editorDateConnectorFrom`               | `from`                                                                  |
-| `scheduler.editorDateConnectorTo`                 | `to`                                                                    |
-| `scheduler.editorNewEvent`                        | `New event`                                                             |
-| `scheduler.editorEditEvent`                       | `Edit event`                                                            |
-| `scheduler.resetTimezoneDialogTitle`              | `Reset time zone`                                                       |
-| `scheduler.resetTimezoneConfirmation`             | `Do you want to reset the time zone?`                                   |
-| `scheduler.resetTimezoneNo`                       | `No`                                                                    |
-| `scheduler.resetTimezoneYes`                      | `Yes`                                                                   |
-| `scheduler.removeRecurrenceConfirmation`          | `Do you want to remove the recurrence?`                                 |
-| `scheduler.removeRecurrenceNo`                    | `No`                                                                    |
-| `scheduler.removeRecurrenceYes`                   | `Yes`                                                                   |
-| `scheduler.toolbarLabel`                          | `Toolbar`                                                               |
+| Message Key                                          | Default Value                                                                                                                                    |
+| :--------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
+| `scheduler.allEvents`                                | `All events`                                                                                                                                     |
+| `scheduler.allDay`                                   | `all day`                                                                                                                                        |
+| `scheduler.today`                                    | `Today`                                                                                                                                          |
+| `scheduler.dayViewTitle`                             | `Day`                                                                                                                                            |
+| `scheduler.timelineViewTitle`                        | `Timeline`                                                                                                                                       |
+| `scheduler.weekViewTitle`                            | `Week`                                                                                                                                           |
+| `scheduler.workWeekViewTitle`                        | `Work Week`                                                                                                                                      |
+| `scheduler.agendaViewTitle`                          | `Agenda`                                                                                                                                         |
+| `scheduler.monthViewTitle`                           | `Month`                                                                                                                                          |
+| `scheduler.deleteTitle`                              | `Delete`                                                                                                                                         |
+| `scheduler.nextTitle`                                | `Next`                                                                                                                                           |
+| `scheduler.previousTitle`                            | `Previous`                                                                                                                                       |
+| `scheduler.showFullDay`                              | `Show full day`                                                                                                                                  |
+| `scheduler.showWorkDay`                              | `Show business hours`                                                                                                                            |
+| `scheduler.editOccurrence`                           | `Edit this event`                                                                                                                                |
+| `scheduler.editSeries`                               | `Edit the series`                                                                                                                                |
+| `scheduler.editRecurringConfirmation`                | `Do you want to edit only this event occurrence or the whole series?`                                                                            |
+| `scheduler.editRecurringDialogTitle`                 | `Edit recurring event`                                                                                                                           |
+| `scheduler.editSave`                                 | `Save`                                                                                                                                           |
+| `scheduler.editCancel`                               | `Cancel`                                                                                                                                         |
+| `scheduler.editorTitle`                              | `Event`                                                                                                                                          |
+| `scheduler.editorEventTitle`                         | `Event title`                                                                                                                                    |
+| `scheduler.editorEventStart`                         | `Start`                                                                                                                                          |
+| `scheduler.editorEventStartTimeZone`                 | `Start Time Zone`                                                                                                                                |
+| `scheduler.editorEventEnd`                           | `End`                                                                                                                                            |
+| `scheduler.editorEventEndTimeZone`                   | `End Time Zone`                                                                                                                                  |
+| `scheduler.editorEventAllDay`                        | `All Day`                                                                                                                                        |
+| `scheduler.editorEventDescription`                   | `Description`                                                                                                                                    |
+| `scheduler.editorEventSeparateTimeZones`             | `End in different Time Zone`                                                                                                                     |
+| `scheduler.editorEventTimeZone`                      | `Specify Time Zone`                                                                                                                              |
+| `scheduler.recurrenceEditorRepeat`                   | `Repeats every`                                                                                                                                  |
+| `scheduler.recurrenceEditorDailyInterval`            | `day(s)`                                                                                                                                         |
+| `scheduler.recurrenceEditorDailyRepeatEvery`         | `Repeats every`                                                                                                                                  |
+| `scheduler.recurrenceEditorWeeklyInterval`           | `week(s)`                                                                                                                                        |
+| `scheduler.recurrenceEditorWeeklyRepeatEvery`        | `Repeats every`                                                                                                                                  |
+| `scheduler.recurrenceEditorWeeklyRepeatOn`           | `On`                                                                                                                                             |
+| `scheduler.recurrenceEditorMonthlyDay`               | `Day`                                                                                                                                            |
+| `scheduler.recurrenceEditorMonthlyInterval`          | `month(s)`                                                                                                                                       |
+| `scheduler.recurrenceEditorMonthlyRepeatEvery`       | `Repeats every`                                                                                                                                  |
+| `scheduler.recurrenceEditorMonthlyRepeatOn`          | `On`                                                                                                                                             |
+| `scheduler.recurrenceEditorYearlyOf`                 | `of`                                                                                                                                             |
+| `scheduler.recurrenceEditorYearlyRepeatEvery`        | `Repeats every`                                                                                                                                  |
+| `scheduler.recurrenceEditorYearlyRepeatOn`           | `On`                                                                                                                                             |
+| `scheduler.recurrenceEditorYearlyInterval`           | `year(s)`                                                                                                                                        |
+| `scheduler.recurrenceEditorFrequenciesDaily`         | `Day`                                                                                                                                            |
+| `scheduler.recurrenceEditorFrequenciesMonthly`       | `Month`                                                                                                                                          |
+| `scheduler.recurrenceEditorFrequenciesNever`         | `Never`                                                                                                                                          |
+| `scheduler.recurrenceEditorFrequenciesWeekly`        | `Week`                                                                                                                                           |
+| `scheduler.recurrenceEditorFrequenciesYearly`        | `Year`                                                                                                                                           |
+| `scheduler.recurrenceEditorOffsetPositionsFirst`     | `First`                                                                                                                                          |
+| `scheduler.recurrenceEditorOffsetPositionsSecond`    | `Second`                                                                                                                                         |
+| `scheduler.recurrenceEditorOffsetPositionsThird`     | `Third`                                                                                                                                          |
+| `scheduler.recurrenceEditorOffsetPositionsFourth`    | `Fourth`                                                                                                                                         |
+| `scheduler.recurrenceEditorOffsetPositionsLast`      | `Last`                                                                                                                                           |
+| `scheduler.recurrenceEditorWeekdaysDay`              | `Day`                                                                                                                                            |
+| `scheduler.recurrenceEditorWeekdaysWeekday`          | `Weekday`                                                                                                                                        |
+| `scheduler.recurrenceEditorWeekdaysWeekendday`       | `Weekend Day`                                                                                                                                    |
+| `scheduler.recurrenceEditorEndAfter`                 | `After`                                                                                                                                          |
+| `scheduler.recurrenceEditorEndOccurrence`            | `occurrence(s)`                                                                                                                                  |
+| `scheduler.recurrenceEditorEndLabel`                 | `Ends`                                                                                                                                           |
+| `scheduler.recurrenceEditorEndNever`                 | `Never`                                                                                                                                          |
+| `scheduler.recurrenceEditorEndOn`                    | `On`                                                                                                                                             |
+| `scheduler.recurrenceEditorWeeklyRepeatOnDays`       | `Repeat on days`                                                                                                                                 |
+| `scheduler.recurrenceEditorDialogTitle`              | `Recurrence`                                                                                                                                     |
+| `scheduler.recurrenceEditorRemoveRecurrence`         | `Remove recurrence`                                                                                                                              |
+| `scheduler.editorDelete`                             | `Delete`                                                                                                                                         |
+| `scheduler.deleteConfirmation`                       | `Are you sure you want to delete this event?`                                                                                                    |
+| `scheduler.deleteSeriesConfirmation`                 | `Are you sure you want to delete this series?`                                                                                                   |
+| `scheduler.deleteRecurringConfirmation`              | `Do you want to delete only this event occurrence or the whole series?`                                                                          |
+| `scheduler.deleteOccurrence`                         | `Delete this event`                                                                                                                              |
+| `scheduler.deleteSeries`                             | `Delete the series`                                                                                                                              |
+| `scheduler.deleteDialogTitle`                        | `Delete event`                                                                                                                                   |
+| `scheduler.deleteSeriesDialogTitle`                  | `Delete the series`                                                                                                                                  |
+| `scheduler.deleteRecurringDialogTitle`               | `Delete Recurring Item`                                                                                                                          |
+| `scheduler.dateTitle`                                | `Date`                                                                                                                                           |
+| `scheduler.timeTitle`                                | `Time`                                                                                                                                           |
+| `scheduler.eventTitle`                               | `Event`                                                                                                                                          |
+| `scheduler.editorValidationRequired`                 | `Field is required.`                                                                                                                             |
+| `scheduler.editorValidationStart`                    | `Start time must be before End time.`                                                                                                            |
+| `scheduler.editorValidationEnd`                      | `End time must be after Start time.`                                                                                                             |
+| `scheduler.noEvents`                                 | `no events`                                                                                                                                      |
+| `scheduler.popoverEvents`                            | `Events`                                                                                                                                         |
+| `scheduler.moreEvents`                               | `more`                                                                                                                                           |
+| `scheduler.editorMakeRecurring`                      | `Make recurring`                                                                                                                                 |
+| `scheduler.editorEditRecurrence`                     | `Edit recurrence`                                                                                                                                |
+| `scheduler.editorTimezoneButton`                     | `Time zone`                                                                                                                                      |
+| `scheduler.editorSetTimezoneTitle`                   | `Set Timezone`                                                                                                                                   |
+| `scheduler.editorResetTimezoneTitle`                 | `Reset Timezone`                                                                                                                                 |
+| `scheduler.editorResetTimezoneAriaLabel`             | `Reset timezone`                                                                                                                                 |
+| `scheduler.editorStartTimeAriaLabel`                 | `Start time`                                                                                                                                     |
+| `scheduler.editorEndTimeAriaLabel`                   | `End time`                                                                                                                                       |
+| `scheduler.editorDateConnectorFrom`                  | `from`                                                                                                                                           |
+| `scheduler.editorDateConnectorTo`                    | `to`                                                                                                                                             |
+| `scheduler.editorNewEvent`                           | `New event`                                                                                                                                      |
+| `scheduler.editorEditEvent`                          | `Edit event`                                                                                                                                     |
+| `scheduler.resetTimezoneDialogTitle`                 | `Reset time zone`                                                                                                                                |
+| `scheduler.resetTimezoneConfirmation`                | `Do you want to reset the time zone?`                                                                                                            |
+| `scheduler.resetTimezoneNo`                          | `No`                                                                                                                                             |
+| `scheduler.resetTimezoneYes`                         | `Yes`                                                                                                                                            |
+| `scheduler.removeRecurrenceConfirmation`             | `Do you want to remove the recurrence?`                                                                                                          |
+| `scheduler.removeRecurrenceNo`                       | `No`                                                                                                                                             |
+| `scheduler.removeRecurrenceYes`                      | `Yes`                                                                                                                                            |
+| `scheduler.quickCreateSave`                          | `Save`                                                                                                                                           |
+| `scheduler.quickCreateMoreOptions`                   | `More options`                                                                                                                                   |
+| `scheduler.quickCreateCancel`                        | `Cancel`                                                                                                                                         |
+| `scheduler.overviewPopoverEdit`                      | `Edit`                                                                                                                                           |
+| `scheduler.overviewPopoverDelete`                    | `Delete`                                                                                                                                         |
+| `scheduler.recurrenceCustomEventsDialogTitle`        | `Keep or reset custom events?`                                                                                                                   |
+| `scheduler.recurrenceCustomEventsConfirmation`       | `Some events in this series have been edited separately. Choose whether to keep those custom events, or reset them to match the updated series?` |
+| `scheduler.recurrenceCustomEventsKeep`               | `Keep custom events`                                                                                                                             |
+| `scheduler.recurrenceCustomEventsReset`              | `Reset custom events`                                                                                                                            |
+| `scheduler.recurrenceCustomEventsDeleteDialogTitle`  | `Keep or delete custom events?`                                                                                                                  |
+| `scheduler.recurrenceCustomEventsDeleteConfirmation` | `Some events in this series have been edited separately. Choose whether to keep those custom events, or delete them along with the series?`      |
+| `scheduler.recurrenceCustomEventsDelete`             | `Delete custom events`                                                                                                                           |
+| `scheduler.recurrenceCustomEventsCancel`             | `Cancel`                                                                                                                                         |
+| `scheduler.editorDiscardChangesDialogTitle`          | `Discard changes`                                                                                                                                |
+| `scheduler.editorDiscardChangesConfirmation`         | `Are you sure you want to discard the changes?`                                                                                                  |
+| `scheduler.editorDiscardChangesDiscard`              | `Discard`                                                                                                                                        |
+| `scheduler.editorDiscardChangesCancel`               | `Cancel`                                                                                                                                         |
+| `scheduler.toolbarLabel`                             | `Toolbar`                                                                                                                                        |
 
 ## Right-to-Left Support
 

@@ -34,7 +34,7 @@ slug: api_diagram_connector
 <code>
 
 
-any[]
+[Connection]({% slug api_diagram_connection %})[]
 
 
 </code>
@@ -69,7 +69,7 @@ Array of connections attached to this connector.
 <code>
 
 
-any
+[ShapeConnector]({% slug api_diagram_shapeconnector %})
 
 
 </code>
@@ -104,7 +104,7 @@ Configuration options for the connector.
 <code>
 
 
-any
+[Shape]({% slug api_diagram_shape %})
 
 
 </code>
@@ -136,7 +136,7 @@ The shape that owns this connector.
 <code>
 
 
-(shape: any, options: any)
+(shape: [Shape]({% slug api_diagram_shape %}), options?: [ShapeConnector]({% slug api_diagram_shapeconnector %}))
 
 
 </code>
@@ -147,17 +147,17 @@ Creates a new Connector instance.
 <code>
 
 
-any
+[Shape]({% slug api_diagram_shape %})
 
 
 </code>
 The shape that owns this connector
 
-##### options
+##### options?
 <code>
 
 
-any
+[ShapeConnector]({% slug api_diagram_shapeconnector %})
 
 
 </code>
@@ -212,7 +212,7 @@ Applies offset if configured.
 <code>
 
 
-any
+[Point]({% slug api_diagram_point %})
 
 
 </code>
@@ -277,7 +277,7 @@ Converts the connector to a JSON representation for serialization.
 <code>
 
 
-{ connector: any; shapeId: any; }
+{ connector?: string; shapeId: string; }
 
 
 </code>

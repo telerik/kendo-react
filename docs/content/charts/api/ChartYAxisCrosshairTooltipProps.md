@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the tooltip. Accepts a valid CSS color string, including hex and rgb.
+The background color of the tooltip. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -120,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the tooltip. Accepts a valid CSS color string, including hex and rgb.
+The text color of the tooltip. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -190,7 +190,10 @@ string
 <td class="table-cell-comment">
 
 
-The format for displaying the tooltip. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) method of IntlService. Contains one placeholder (`"{0}"`) which represents the value.
+The format for displaying the tooltip.
+Contains one placeholder (`"{0}"`) which represents the value.
+
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
 
 
 </td>
@@ -260,7 +263,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the axis crosshair tooltip. By default, the axis crosshair tooltip is not visible.
+If set to `true`, the Chart displays the axis crosshair tooltip.
+By default, the axis crosshair tooltip is not visible.
 
 
 </td>

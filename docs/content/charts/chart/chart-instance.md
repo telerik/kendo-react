@@ -1,9 +1,9 @@
 ---
 title: Using ChartInstance
 description: 'How the use ChartInstance to programmatically update the Chart elements'
-components: ["chart"]
+components: ['chart']
 slug: chartinstance_charts
-position: 8
+position: 9
 ---
 
 # Chart Instance
@@ -99,6 +99,7 @@ const ChartContainer = () => {
     const onHighlight = React.useCallback(() => {
         if (chartRef.current !== null) {
             const chartInstance = chartRef.current.chartInstance;
+            // chartInstance is undefined until the Chart has rendered.
             if (chartInstance) {
                 chartInstance.toggleHighlight(true, (i: any) => i.category === 'Starbucks');
                 chartInstance.showTooltip((i: any) => i.category === 'Starbucks');

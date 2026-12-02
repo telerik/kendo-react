@@ -46,7 +46,6 @@ const colorMap = {
 const winterMonths: string[] = ['1', '2', '3'];
 
 const MonthChip = (props: ChipProps) => {
-    // Winter!!!!
     return (
         <Chip
             {...props}

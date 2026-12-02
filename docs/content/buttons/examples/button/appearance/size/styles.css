@@ -1,3 +1,9 @@
-.k-button {
-    margin: 5px;
-  }
+.example {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.custom-size.k-button {
+    padding: 10px 20px;
+}

@@ -7,7 +7,9 @@ slug: api_charts_weekstartday
 ---
 
 # WeekStartDay
-Specifies the `weekStartDay` of a [ChartCategoryAxisItem](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxisitem).
+Specifies the `weekStartDay` of a Date category axis.
+
+See the [Displaying Dates](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/axes#displaying-dates) example.
 
 ## Values
 

@@ -7,7 +7,7 @@ slug: api_charts_tooltipborder
 ---
 
 # TooltipBorder
-The border options of the tooltip.
+Represents the tooltip border options.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the border line. Accepts a valid CSS color string, including HEX and RGB.
+Specifies the color of the border line. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -79,23 +79,13 @@ number
 <td class="table-cell-default">
 
 
-<code>
-
-
-1
-
-
-</code>
 
 
 </td>
 <td class="table-cell-comment">
 
 
-The opacity of the border. By default the border is opaque.
-
-
-
+Specifies the border opacity.
 
 
 </td>
@@ -130,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the border line in pixels.
+Specifies the width of the border line in pixels.
 
 
 </td>

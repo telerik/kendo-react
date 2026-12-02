@@ -6,7 +6,7 @@ slug: adornments_numerictextbox
 position: 8
 ---
 
-## Adornments
+# Adornments
 
 The NumericTextBox component provides the option for adding custom items as prefix and suffix adornments.
 

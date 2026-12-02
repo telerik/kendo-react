@@ -1,13 +1,13 @@
 ---
 title: scrollToPage
-description: "Learn how to build custom functionality when working with the React PDF Viewer by Kendo UI with the help of the scrollToPage."
+description: "Learn how to build custom functionality when working with the React PDFViewer by Kendo UI with the help of the scrollToPage."
 api_reference: true
 type: inner_api
 slug: api_pdf-viewer_scrolltopage
 ---
 
 # scrollToPage
-Scrolls the PDF Viewer document to the passed page number.
+Scrolls the PDFViewer document to the passed page number.
 
 ```jsx
 function App() {
@@ -38,7 +38,7 @@ HTMLElement
 
 
 </code>
-The root HTML element of the PDF Viewer component.
+The root HTML element of the PDFViewer component.
 
 ##### pageNumber
 <code>

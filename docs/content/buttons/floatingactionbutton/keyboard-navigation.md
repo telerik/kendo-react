@@ -3,7 +3,7 @@ title: Keyboard Navigation
 description: 'Use the KendoReact FloatingActionButton keyboard navigation in React projects.'
 components: ["floatingactionbutton"]
 slug: keyboard_navigation_floatingactionbutton
-position: 8
+position: 10
 ---
 
 # Keyboard Navigation

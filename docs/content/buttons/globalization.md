@@ -1,16 +1,16 @@
 ---
 title: Globalization
 description: 'Globalize the KendoReact Buttons in React projects by adapting to specific cultures, loading translated messages, or using the RTL support.'
-components: ["button", "buttongroup", "chip", "chiplist", "dropdownbutton", "floatingactionbutton", "speechtotextbutton", "splitbutton", "toolbar"]
+components: ["button", "buttongroup", "chip", "chiplist", "dropdownbutton", "floatingactionbutton", "floatingtoolbar", "speechtotextbutton", "splitbutton", "toolbar"]
 slug: rtl_buttons
 position: 80
 ---
 
 # Globalization
 
-The globalization process combines the translation of component messages with adapting them to specific locales.
+Globalization combines message localization with adaptation to specific cultures.
 
-For more information on how globalization practices are implemented in KendoReact, refer to the [overview article]({% slug overview_globalization %}). For more information on the globalization aspects which are available for each component, refer to the article on [globalization support]({% slug l10nsupport_l10n %}).
+For more information on globalization in KendoReact, see the [overview article](slug:overview_globalization) and the [globalization support article](slug:l10nsupport_l10n).
 
 ## Internationalization
 
@@ -18,24 +18,27 @@ The internationalization process applies specific culture formats to a web appli
 
 For more information, refer to:
 
--   [KendoReact documentation on internationalization]({% slug overview_intl %})
+-   [KendoReact documentation on internationalization](slug:overview_intl)
 -   [kendo-intl (the base Internationalization package on GitHub)](https://github.com/telerik/kendo-intl)
 
 ## Messages
 
-The Buttons do not provide built-in translated messages.
+The FloatingToolbar supports the localization of its messages by utilizing the [KendoReact Internationalization package]({% slug overview_intl %}). The rest of the Buttons do not provide built-in translated messages.
+
+The following table lists the built-in message key and its default value.
+
+| Message Key                       | Default Value        |
+| :-------------------------------- | :------------------- |
+| `floatingToolbar.dragHandleLabel` | `Drag to reposition` |
 
 ## Right-to-Left Support
 
-The following example demonstrates how to utilize the RTL support for the Buttons.
+The following example demonstrates how to use RTL support with the Buttons.
 
-{% meta height:450 %}
-{% embed_file globalization/rtl/func/app.tsx preview %}
-{% embed_file globalization/rtl/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/globalization/rtl/func/" height="450"></demo>
 
 ## Suggested Links
 
--   [Globalization]({% slug overview_globalization %})
--   [Internationalization]({% slug overview_intl %})
--   [Localization]({% slug localization_intl %})
+-   [Globalization](slug:overview_globalization)
+-   [Internationalization](slug:overview_intl)
+-   [Localization](slug:localization_intl)

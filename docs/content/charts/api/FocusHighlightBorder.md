@@ -69,7 +69,7 @@ Specifies the color of the border line. Accepts a valid CSS color string, includ
 <code>
 
 
-DashType
+[DashType]({% slug api_charts_dashtype %})
 
 
 </code>

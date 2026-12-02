@@ -265,6 +265,7 @@ const connections: ConnectionOptions[] = [
 ```
 
 Connection dragging and removing requires the connection to be selectable, which is enabled by default.
+The [Diagram Editor](slug:diagram_editor) provides contextual toolbar controls for connection appearance, route type, caps, and label text.
 
 ## Defining Shape Connector Points
 

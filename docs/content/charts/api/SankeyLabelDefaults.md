@@ -80,7 +80,7 @@ The alignment of the label.
 <code>
 
 
-Border
+[Border]({% slug api_charts_border %})
 
 
 </code>
@@ -285,7 +285,7 @@ The offset applied to the label's position.
 <code>
 
 
-number | Padding
+number | [Padding]({% slug api_charts_padding %})
 
 
 </code>

@@ -12,8 +12,8 @@ The RadioGroup component can be easily integrated with our [KendoReact Form]({% 
 
 The form enables you to validate the radio group and prevent the submission of forms which are in an invalid state.
 
+## Support for KendoReact Form
 
-### Support for KendoReact Form
 The KendoReact Form component [integrates with all KendoReact components](https://www.telerik.com/kendo-react-ui/components/form/custom-components/).
 
 You can display error messages and fully customize the behavior of the rendered component by using the additional properties of the Field component.

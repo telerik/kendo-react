@@ -50,7 +50,7 @@ Represents the props of the KendoReact ChartLegendInactiveItems component.
 <td class="table-cell-comment">
 
 
-The label configuration of the Chart legend.
+Specifies the label configuration of the Chart legend.
 
 
 </td>

@@ -46,6 +46,7 @@ Some scenarios require you to set a timezone to a fixed value. For example, a co
       const date = new Date('2018-10-21T00:00:00');
       const data = [{
           id: 1,
+          // 13:00 UTC is 9am in New York (EDT).
           start: new Date('2018-10-21T13:00:00Z'),
           end: new Date('2018-10-21T13:30:00Z'),
           title: '9am EDT'

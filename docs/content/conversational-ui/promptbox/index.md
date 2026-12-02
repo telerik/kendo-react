@@ -6,7 +6,7 @@ position: 0
 components: ['promptbox']
 ---
 
-# KendoReact PromptBox Overview
+# PromptBox Overview
 
 The KendoReact PromptBox component provides an input interface that enables users to interact with AI language models through a rich text input experience.
 

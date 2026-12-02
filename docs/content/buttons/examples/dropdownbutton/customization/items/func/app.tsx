@@ -34,10 +34,6 @@ const items: Item[] = [
     { text: 'To Word', icon: 'word' }
 ];
 const App = () => {
-    return (
-        <div>
-            <DropDownButton itemRender={itemRender} items={items} svgIcon={exportIcon} text="Export" />
-        </div>
-    );
+    return <DropDownButton itemRender={itemRender} items={items} svgIcon={exportIcon} text="Export" />;
 };
 export default App;

@@ -1,0 +1,19 @@
+.queue-count {
+    display: inline-block;
+    min-width: var(--kendo-spacing-6);
+    padding: 0 var(--kendo-spacing-2);
+    border-radius: var(--kendo-border-radius-full);
+    text-align: center;
+    font-size: var(--kendo-font-size);
+    font-variant-numeric: tabular-nums;
+    color: var(--kendo-color-on-app-surface);
+    background: color-mix(in srgb, var(--kendo-color-on-app-surface) 12%, transparent);
+}
+
+.k-menu-link:has(.queue-count) .k-menu-link-text {
+    flex: 0 1 auto;
+}
+
+.k-menu-link:has(.queue-count) .k-menu-expand-arrow {
+    margin-inline-start: auto;
+}

@@ -25,7 +25,7 @@ The SegmentedControl supports the following keyboard shortcuts:
 | ------------------ | -------------------------------------------------------------- |
 | `Tab`              | Moves focus to the next focusable item in the page.            |
 | `Shift`+`Tab`      | Moves focus to the previous focusable item in the page.        |
-| `Enter` or `Space` | Selects the focused item and triggers the `onChange` callback. |
+| `Enter` or `Space` | Selects the focused item and triggers the [`onChange`](slug:api_buttons_segmentedcontrolprops#toc-onChange) callback. |
 
 ## See Also
 

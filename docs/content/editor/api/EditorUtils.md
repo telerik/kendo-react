@@ -1305,7 +1305,12 @@ the function will extract the images sources from the RTF in base64 format and r
 <td class="table-cell-comment">
 
 
-Removes the invalid HTML.
+Removes editor-specific invalid markup, such as artifacts left over when pasting from MS Word
+(for example `<o:p>`, `<w:sdtPr>`, or `<v:shapes>` tags).
+
+> This method is **not** an XSS sanitizer. It does not remove `script` tags, event-handler
+> attributes, or other active content, and must not be relied on as a security control. Sanitize
+> untrusted HTML with a dedicated library before rendering or persisting it.
 
 
 

@@ -10,7 +10,12 @@ import {
 } from '@progress/kendo-react-form';
 import { Input } from '@progress/kendo-react-inputs';
 import { Error } from '@progress/kendo-react-labels';
-import { Button, SmartPasteButton } from '@progress/kendo-react-buttons';
+import {
+    Button,
+    SmartPasteButton,
+    type SmartPasteClickEvent,
+    type SmartPasteResponse
+} from '@progress/kendo-react-buttons';
 import { arrowRotateCcwIcon } from '@progress/kendo-svg-icons';
 import { Loader } from '@progress/kendo-react-indicators';
 import { ChatSkeleton } from './chatSkeleton';
@@ -60,7 +65,7 @@ const App = () => {
 
     const handleSubmit = (dataItem: { [name: string]: any }) => alert(JSON.stringify(dataItem, null, 2));
 
-    const handleSmartPaste = async (e: any) => {
+    const handleSmartPaste = async (e: SmartPasteClickEvent) => {
         setIsLoading(true);
         setFormErrors({});
 
@@ -74,18 +79,19 @@ const App = () => {
             });
 
             if (response.ok) {
-                const data = await response.json();
+                const data: SmartPasteResponse = await response.json();
                 e.setResponse(data);
 
                 // Check which fields have valid data
+                const fieldValues = data.fieldValues ?? {};
                 const populated: { [key: string]: boolean } = {};
-                if (data.fullName && data.fullName.trim() !== '') {
+                if (fieldValues.fullName && fieldValues.fullName.trim() !== '') {
                     populated.fullName = true;
                 }
-                if (data.city && data.city.trim() !== '') {
+                if (fieldValues.city && fieldValues.city.trim() !== '') {
                     populated.city = true;
                 }
-                if (data.postCode && data.postCode.trim() !== '') {
+                if (fieldValues.postCode && fieldValues.postCode.trim() !== '') {
                     populated.postCode = true;
                 }
                 setPopulatedFields(populated);

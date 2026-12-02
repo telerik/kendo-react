@@ -77,6 +77,7 @@ const App = () => {
 return (
     <Chat
         messages={messages}
+        // Messages from this author id render as the current user's.
         authorId={user.id}
         onSendMessage={addNewMessage}
         placeholder={'Type a message...'}
@@ -86,23 +87,23 @@ return (
 );
 ```
 
-4. To style the Chat, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of the [themes]({% slug themesandstyles %}) for KendoReact.
+4. To style the Chat, install and import the [Meridian theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/), which is one of the [themes]({% slug themesandstyles %}) for KendoReact.
 
-    4.1. Install the Default theme package.
+    4.1. Install the Meridian theme package.
 
     ```sh
-    npm i @progress/kendo-theme-default
+    npm i @progress/kendo-theme-meridian
     ```
 
     4.2. Import the CSS file from the package in `src/App.js`. Add this import before your existing `App.css` import.
 
     ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
+    import '@progress/kendo-theme-meridian/dist/all.css';
     ```
 
 ## Activating Your License Key
 
-**Important**: The KendoReact Chat is a premium component that requires a license key file to be installed in your project. This applies to both trial and commercial usage:
+**Important**: The KendoReact Chat is a premium component that requires a license key file to be installed in your project:
 
 -   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
 -   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file

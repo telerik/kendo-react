@@ -1,0 +1,5 @@
+.report-group {
+    display: flex;
+    align-items: center;
+    gap: var(--kendo-spacing-3);
+}

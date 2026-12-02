@@ -6,26 +6,17 @@ slug: overview_common
 position: 0
 ---
 
-# KendoReact Common Utilities Overview
+# React Common Utilities Overview
 
 The KendoReact Common is a collection of common utilities that can be used with the KendoReact UI components to enhance their performance and functionality in your React apps.
 
 <CtaPanelOverview></CtaPanelOverview>
 
-The following demo shows the components included in the KendoReact Common Utilities package:
+## React Common Utilities Example
 
-{% meta height:150 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="common/overview/func/" height="150"></demo>
 
-## What are the KendoReact Common Utilities?
-
-The Common Utilities are native KendoReact components built specifically for the React ecosystem and distributed via npm.
-
-> [@progress/kendo-react-common](https://www.npmjs.com/package/@progress/kendo-react-common)
-
-### Package Contents
+## Available Components
 
 The package includes a rich selection of utilities that help you create stylish and practical applications.
 
@@ -110,20 +101,32 @@ The following component requires a commercial license.
 
 </Row>
 
-## How Do the KendoReact Common Utilities Work?
+## React Common Utilities Key Features
 
-> The KendoReact Common Utilities provide both [free React common utilities](#free-react-common-utilities) and premium common utilities which require a commercial license key or an active trial license key. If you need to develop apps using the [premium React common utilities](#premium-react-common-utilities) or other premium KendoReact components and features, follow the instructions on the [My License page](slug://my_license) to activate your license.
+The package includes utilities for displaying icons, presenting content, customizing adaptive behavior, and enabling drag and drop.
 
-### React Common Utilities with Other KendoReact Components
+### Icons
 
-You can combine multiple KendoReact components with the React common utilities in the same application:
+The Icon and SvgIcon components display font and SVG icons.
 
--   Use the Draggable component to enable drag-and-drop functionality for [Cards](slug://overview_card) and other KendoReact components, creating a more interactive UI.
--   Add Icons or SvgIcons to your [Buttons](slug://overview_buttons).
--   Use AdaptiveModeContext to configure adaptive rendering for components such as [DatePicker](slug://overview_datepicker), [DropDownList](slug://overview_dropdownlist), [ComboBox](slug://overview_combobox) and many more.
--   Configure Keyboard Navigation for your [ButtonGroup](slug://overview_buttongroup).
+-   [Read more about the Icon component...](slug:overview_icon)
+-   [Read more about the SvgIcon component...](slug:overview_svgicon)
 
-> The Common Utilities package is a dependency for multiple other KendoReact components.
+### Typography
+
+The Typography component presents the content in an application. [Read more about Typography...](slug:overview_typography)
+
+### Adaptive Behavior
+
+The AdaptiveModeContext allows customizing the adaptive behavior of the KendoReact components. [Read more about AdaptiveModeContext...](slug:overview_adaptive_mode)
+
+### Drag and Drop
+
+The Drag & Drop component enables drag-and-drop functionality. [Read more about Drag and Drop...](slug:overview_drag-and-drop)
+
+## Licensing
+
+The KendoReact Common Utilities package provides both [free components](#free-react-common-utilities) and [premium components](#premium-react-common-utilities). The free components can be used without any license or registration, while the premium components require a commercial license key or an active trial license key. The Common Utilities are part of the KendoReact library, which offers a 30-day trial with a full-featured version of the library&mdash;no restrictions! Sign up for a [free trial](https://www.telerik.com/try/kendo-react-ui) of KendoReact.
 
 ## Frequently Asked Questions
 
@@ -137,18 +140,22 @@ You can start using the free components without any license or registration with
 
 If you want to use any of the premium [React common utilities](#premium-react-common-utilities), UI components, or component features, you need a valid commercial license or an active trial license. A [free trial](https://www.telerik.com/try/kendo-react-ui) is available, if you want to try out the premium features before purchase.
 
-### What are the Available Support Options?
+## Support Options
 
-For any questions about the use of KendoReact Common Utilities, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several free support options available](https://www.telerik.com/kendo-react-ui/support):
+For any questions about the use of KendoReact Common Utilities, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
 
+-   KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
 -   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
 -   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap/) provide information on the features in discussion and also those planned for release.
--   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react/issues) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
-**KendoReact license holders and anyone in an active trial** can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+## Learning Resources
 
-Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
-
-## Suggested Links
-
--   [Getting Started with the KendoReact Common Utilities](slug://get_started_common)
+-   [Getting Started with KendoReact](slug:getting_started)
+-   [Getting Started with the KendoReact Common Utilities](slug:get_started_common)
+-   [API Reference of the KendoReact Common Utilities](slug:api_common)
+-   [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+-   [Video Courses](slug:virtualclass)
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

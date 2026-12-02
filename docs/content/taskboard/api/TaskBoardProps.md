@@ -24,6 +24,45 @@ Represents the props of the TaskBoard component
 <td class="table-cell-name">
 
 
+#### ariaLabel?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets the accessible name of the TaskBoard. Defaults to the localized `taskBoard.ariaLabel` message.
+Example:
+```jsx
+<TaskBoard ariaLabel="Project board" />
+```
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### card?
 
 

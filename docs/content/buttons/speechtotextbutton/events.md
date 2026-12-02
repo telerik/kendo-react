@@ -1,7 +1,7 @@
 ---
 title: Events
-description: 'Learn how to handle events in the KendoReact SpeechToTextButton component.'
-components: ["speechtotextbutton"]
+description: 'Handle speech recognition start, result, end, and error events of the KendoReact SpeechToTextButton in React projects.'
+components: ['speechtotextbutton']
 slug: events_speechtotextbutton
 position: 8
 ---
@@ -10,31 +10,22 @@ position: 8
 
 The KendoReact SpeechToTextButton provides a set of events that allow you to respond to user interactions and speech recognition states.
 
+Grant microphone access in the browser to try speech recognition in the following example. The demo logs the events and the recognized text as you interact with the SpeechToTextButton.
+
+<demo metaUrl="buttons/speechtotextbutton/events/" height="500"></demo>
+
 ## Available Events
 
 The SpeechToTextButton fires the following events:
 
--   [`onStart`](slug://api_buttons_speechtotextbuttonprops#onstart)&mdash;Triggered when speech recognition starts.
--   [`onResult`](slug://api_buttons_speechtotextbuttonprops#onresult)&mdash;Triggered when a speech recognition result is available.
--   [`onEnd`](slug://api_buttons_speechtotextbuttonprops#onend)&mdash;Triggered when speech recognition ends.
--   [`onError`](slug://api_buttons_speechtotextbuttonprops#onerror)&mdash;Triggered when an error occurs during speech recognition.
+-   [`onStart`](#onstart)
+-   [`onResult`](#onresult)
+-   [`onEnd`](#onend)
+-   [`onError`](#onerror)
 
-## Basic Usage
+### onStart
 
-The following example demonstrates how to handle the basic events of the SpeechToTextButton:
-
-{% meta height:500 %}
-{% embed_file speechtotextbutton/events/app.tsx preview %}
-{% embed_file speechtotextbutton/events/main.tsx %}
-{% embed_file speechtotextbutton/events/Logger.tsx %}
-{% embed_file speechtotextbutton/events/styles.css %}
-{% endmeta %}
-
-## Event Details
-
-### onStart Event
-
-The `onStart` event is fired when the user clicks the button and the speech recognition process begins.
+The [`onStart`](slug:api_buttons_speechtotextbuttonprops#onstart) event is fired when the user clicks the SpeechToTextButton and the speech recognition process begins.
 
 ```jsx
 const onStart = () => {
@@ -43,16 +34,18 @@ const onStart = () => {
 };
 ```
 
-### onResult Event
+### onResult
 
-The `onResult` event is fired whenever a speech recognition result is available. This event provides the result data from the speech recognition process.
+The [`onResult`](slug:api_buttons_speechtotextbuttonprops#onresult) event fires whenever a speech recognition result is available. It receives a [`SpeechToTextResultEvent`](slug:api_buttons_speechtotextresultevent).
 
 The event object contains:
 
--   `isFinal` (boolean)&mdash;Indicates whether this is a final result or an interim result.
--   `alternatives` (array)&mdash;An array of alternative results, each with:
+-   [`isFinal`](slug:api_buttons_speechtotextresultevent#isfinal) (boolean)&mdash;Indicates whether this is a final result (`true`) or an interim result (`false`).
+-   [`alternatives`](slug:api_buttons_speechtotextresultevent#alternatives) (array)&mdash;An array of alternative results, each with:
     -   `transcript` (string)&mdash;The recognized text.
     -   `confidence` (number)&mdash;A value between 0 and 1 indicating the confidence level of the recognition.
+
+The following snippet shows how to handle final and interim results.
 
 ```jsx
 const onResult = (event: SpeechToTextResultEvent) => {
@@ -74,12 +67,16 @@ const onResult = (event: SpeechToTextResultEvent) => {
 };
 ```
 
-### onEnd Event
+For more advanced usage with multiple alternatives and interim results, see [SpeechToTextButton Configuration Options](slug:speech_configs_speechtotextbutton).
 
-The `onEnd` event is fired when the speech recognition process ends. This can happen when:
+### onEnd
+
+The [`onEnd`](slug:api_buttons_speechtotextbuttonprops#onend) event is fired when the speech recognition process ends. This can happen when:
 
 -   The user clicks the button again to stop listening OR
 -   The speech recognition system stops automatically after detecting silence.
+
+The following snippet logs the end of recognition.
 
 ```jsx
 const onEnd = () => {
@@ -88,11 +85,11 @@ const onEnd = () => {
 };
 ```
 
-### onError Event
+### onError
 
-The `onError` event is fired when an error occurs during the speech recognition process. The event object contains information about the error.
+The [`onError`](slug:api_buttons_speechtotextbuttonprops#onerror) event is fired when an error occurs during the speech recognition process, including when microphone access is denied. It receives a [`SpeechToTextErrorEvent`](slug:api_buttons_speechtotexterrorevent) whose [`errorMessage`](slug:api_buttons_speechtotexterrorevent#errormessage) string contains the error reported by the browser.
 
-Common error types include:
+Common error values include:
 
 -   `no-speech`&mdash;No speech was detected.
 -   `aborted`&mdash;The recognition was aborted by the user or system.
@@ -103,12 +100,14 @@ Common error types include:
 -   `bad-grammar`&mdash;There was an error in the grammar or language model.
 -   `language-not-supported`&mdash;The language specified is not supported.
 
+The following snippet handles specific error values.
+
 ```jsx
 const onError = (event: SpeechToTextErrorEvent) => {
-    console.error('Speech recognition error:', event.error);
+    console.error('Speech recognition error:', event.errorMessage);
 
     // Handle specific error types
-    switch (event.error) {
+    switch (event.errorMessage) {
         case 'not-allowed':
             alert('Please allow microphone access to use speech recognition.');
             break;
@@ -119,12 +118,14 @@ const onError = (event: SpeechToTextErrorEvent) => {
             alert('Network error. Please check your connection.');
             break;
         default:
-            console.error('Speech recognition error:', event.error);
+            console.error('Speech recognition error:', event.errorMessage);
     }
 };
 ```
 
-## See Also
+## Suggested Links
 
--   [SpeechToTextButton API Reference](slug://api_buttons_speechtotextbuttonprops)
--   [SpeechToTextButton Appearance](slug://appearance_speechtotextbutton)
+-   [SpeechToTextButton API Reference](slug:api_buttons_speechtotextbuttonprops)
+-   [SpeechToTextButton Configuration Options](slug:speech_configs_speechtotextbutton)
+-   [SpeechToTextButton Integration](slug:integration_speechtotextbutton)
+-   [SpeechToTextButton Appearance](slug:appearance_speechtotextbutton)

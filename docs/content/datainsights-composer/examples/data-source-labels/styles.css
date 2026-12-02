@@ -1,0 +1,57 @@
+.di-labels-demo {
+    display: grid;
+    gap: 20px;
+}
+
+.di-labels-panel {
+    display: grid;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--kendo-color-border, #e4e4e7);
+}
+
+.di-labels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px 16px;
+}
+
+.di-labels-control {
+    display: grid;
+    gap: 4px;
+    min-width: 0;
+}
+
+.di-labels-control .k-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12px;
+    color: var(--kendo-color-subtle, #71717a);
+}
+
+.di-labels-field-name {
+    font-family: var(--kendo-font-family-monospace, monospace);
+}
+
+.di-labels-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--kendo-color-border, #e4e4e7);
+}
+
+.di-labels-section-title {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--kendo-color-subtle, #71717a);
+}
+
+.di-labels-actions {
+    display: flex;
+    gap: 4px;
+}

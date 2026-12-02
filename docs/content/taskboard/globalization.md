@@ -29,6 +29,7 @@ The following table lists the built-in message keys and their default values.
 
 | Message Key                           | Default Value                                  |
 | :------------------------------------ | :--------------------------------------------- |
+| `taskBoard.ariaLabel`                 | `Task board`                                   |
 | `taskBoard.toolbarAddColumnButton`    | `Add Column`                                   |
 | `taskBoard.toolbarSearchField`        | `Search`                                       |
 | `taskBoard.editColumnButton`          | `Edit column`                                  |

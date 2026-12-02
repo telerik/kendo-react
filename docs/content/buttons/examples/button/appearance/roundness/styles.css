@@ -1,3 +1,9 @@
-.k-button {
-    margin: 5px;
-  }
+.example {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.custom-rounded.k-button {
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+}

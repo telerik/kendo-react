@@ -1,21 +1,21 @@
 ---
 title: Layout Mode
-description: 'Configure the layout mode of the KendoReact SegmentedControl in React projects.'
+description: 'Configure how items are sized within the KendoReact SegmentedControl by using the compact or stretch layout modes.'
 components: ['segmentedcontrol']
 slug: layout_mode_segmentedcontrol
-position: 3
+position: 5
 ---
 
-# Layout Mode
+# SegmentedControl Layout Mode
 
-The SegmentedControl provides the [`layoutMode`](slug:api_buttons_segmentedcontrolprops#layoutMode) property that controls how items are distributed horizontally.
+The SegmentedControl supports two layout modes that control how items are distributed horizontally. To set the layout mode, use the [`layoutMode`](slug:api_buttons_segmentedcontrolprops#toc-layoutmode) property.
 
-The available layout modes are:
+The `layoutMode` option supports the following values:
 
--   `compact`&mdash;Items are sized based on their content. This is the default.
--   `stretch`&mdash;Items stretch to fill the available horizontal space equally.
+-   `compact` (Default)&mdash;Items are sized based on their content.
+-   `stretch`&mdash;Items stretch equally to fill the available horizontal space.
 
-The following demo shows the difference between the `compact` and `stretch` layout modes when rendering the same set of items:
+The following example uses a SegmentedControl to switch between the equal-width (`stretch`) and content-based (`compact`) layout modes of a status filter.
 
 <demo metaUrl="buttons/segmentedcontrol/layout-modes/" height="1050"></demo>
 

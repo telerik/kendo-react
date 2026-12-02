@@ -254,6 +254,63 @@ Receives the `value` of the newly selected item.
 <td class="table-cell-name">
 
 
+#### rounded?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+"small" | "none" | "medium" | "large" | "full"
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+undefined (theme-controlled)
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Configures the `roundness` of the SegmentedControl. The value is mapped through `kendoThemeMaps.roundedMap` to the corresponding `k-rounded-*` CSS class.
+
+The available options are:
+- `none`
+- `small`
+- `medium`
+- `large`
+- `full`
+
+
+
+
+```tsx
+<SegmentedControl rounded="medium" items={items} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### size?
 
 

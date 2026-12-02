@@ -1,13 +1,13 @@
 ---
 title: DownloadEvent
-description: "Learn how to build custom functionality when working with the React PDF Viewer by Kendo UI with the help of the DownloadEvent."
+description: "Learn how to build custom functionality when working with the React PDFViewer by Kendo UI with the help of the DownloadEvent."
 api_reference: true
 type: inner_api
 slug: api_pdf-viewer_downloadevent
 ---
 
 # DownloadEvent
-The KendoReact [PDF Viewer](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewer) DownloadEvent object.
+The KendoReact [PDFViewer](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewer) DownloadEvent object.
 
 
 <table class="api-table api-table-properties">

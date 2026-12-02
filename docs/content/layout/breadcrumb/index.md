@@ -6,7 +6,7 @@ slug: overview_breadcrumb
 position: 1
 ---
 
-# KendoReact Breadcrumb Overview
+# Breadcrumb Overview
 
 The Breadcrumb component allows you to navigate within a folder structure or web page. It provides an easy way to navigate backwards by one or multiple steps. The Breadcrumb is always used in controlled mode.
 

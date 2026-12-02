@@ -1,6 +1,5 @@
 import * as React from 'react';
-import { Diagram, ShapeDefaults, DiagramEditable } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import { Diagram, DiagramWidget, ShapeDefaults, DiagramEditable } from '@progress/kendo-react-diagram';
 import { Button } from '@progress/kendo-react-buttons';
 import { shapes, connections } from './data';
 import './demo-styles.css';

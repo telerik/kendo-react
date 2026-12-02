@@ -31,7 +31,7 @@ You can configure the **Week** and **WorkWeek** views to display events that are
 
 The following example demonstrates how to group events by multiple resources in both horizontal and vertical orientations.
 
-{% meta height:800 %}
+{% meta height:900 %}
 {% embed_file views/week/grouping/func/app.tsx preview %}
 {% embed_file views/week/grouping/func/main.tsx %}
 {% endmeta %}

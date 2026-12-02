@@ -6,7 +6,7 @@ slug: overview_switch
 position: 1
 ---
 
-# KendoReact Switch Overview
+# Switch Overview
 
 The KendoReact Switch lets the user toggle between checked and unchecked states.
 

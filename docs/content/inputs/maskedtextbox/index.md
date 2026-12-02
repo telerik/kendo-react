@@ -6,7 +6,7 @@ slug: overview_maskedtextbox
 position: 1
 ---
 
-# KendoReact MaskedTextBox Overview
+# MaskedTextBox Overview
 
 The KendoReact MaskedTextBox uses a mask to control the input of the user.
 

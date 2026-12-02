@@ -19,6 +19,7 @@ export interface DraggableTabTitleProps {
 export const DraggableTabTitle = (props: Readonly<DraggableTabTitleProps>) => {
     const { title, index, dragState, onReorder } = props;
     const element = React.useRef<HTMLSpanElement>(null);
+    const hint = React.useRef<HTMLSpanElement>(null);
 
     const [isDragging, setIsDragging] = React.useState<boolean>(false);
     const [dropDirection, setDropDirection] = React.useState<DropPosition | null>(null);
@@ -33,20 +34,17 @@ export const DraggableTabTitle = (props: Readonly<DraggableTabTitleProps>) => {
     };
 
     const handleDrag = (event: NormalizedDragEvent) => {
+        if (hint.current) {
+            hint.current.style.left = `${event.clientX}px`;
+            hint.current.style.top = `${event.clientY}px`;
+        }
         event.originalEvent.stopPropagation?.();
     };
 
     const handleDragEnd = () => {
         setIsDragging(false);
         setDropDirection(null);
-        // Reset asynchronously so the tab click handler (firing right after pointerup)
-        // can still detect that a drag just happened.
-        setTimeout(() => {
-            if (dragState.current) {
-                dragState.current.fromIndex = null;
-                dragState.current.didDrag = false;
-            }
-        });
+        dragState.current.fromIndex = null;
     };
 
     const handleDragOver = (event: NormalizedDragEvent) => {
@@ -69,21 +67,18 @@ export const DraggableTabTitle = (props: Readonly<DraggableTabTitleProps>) => {
         setDropDirection(null);
     };
 
-    const handleClickCapture = (event: React.MouseEvent) => {
-        // Suppress the tab selection click that fires at the end of a drag.
-        if (dragState.current.didDrag) {
-            event.stopPropagation();
-            event.preventDefault();
-        }
-    };
-
-    useDraggable(element, {
-        onDragStart: handleDragStart,
-        onDrag: handleDrag,
-        onDragEnd: handleDragEnd
-    });
+    useDraggable(
+        element,
+        {
+            onDragStart: handleDragStart,
+            onDrag: handleDrag,
+            onDragEnd: handleDragEnd
+        },
+        { hint }
+    );
 
     useDroppable(element, {
+        onDragEnter: handleDragOver,
         onDragOver: handleDragOver,
         onDragLeave: handleDragLeave,
         onDrop: handleDrop
@@ -98,7 +93,8 @@ export const DraggableTabTitle = (props: Readonly<DraggableTabTitleProps>) => {
     }
 
     return (
-        <span ref={element} className={classes.join(' ')} onClickCapture={handleClickCapture}>
+        <span ref={element} className={classes.join(' ')}>
+            <span ref={hint} className="tab-drag-hint" aria-hidden="true" />
             <SvgIcon className="reorder-icon" icon={reorderIcon} />
             <span>{title}</span>
         </span>

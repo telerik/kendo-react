@@ -6,7 +6,7 @@ slug: overview_lineargauge_gauges
 position: 1
 ---
 
-# KendoReact LinearGauge Overview
+# LinearGauge Overview
 
 The KendoReact LinearGauge represents values on a linear scale.
 

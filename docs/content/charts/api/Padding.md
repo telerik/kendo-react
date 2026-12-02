@@ -7,7 +7,8 @@ slug: api_charts_padding
 ---
 
 # Padding
-The padding configuration for each side (see the [basic usage example](https://www.telerik.com/kendo-react-ui/components/charts/api/charttitle)).
+Specifies the padding configuration for each side of the element.
+See the [Labels](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/labels) example.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +51,7 @@ number
 <td class="table-cell-comment">
 
 
-The bottom margin in pixels.
+Specifies the bottom margin in pixels.
 
 
 </td>
@@ -85,7 +86,7 @@ number
 <td class="table-cell-comment">
 
 
-The left margin in pixels.
+Specifies the left margin in pixels.
 
 
 </td>
@@ -120,7 +121,7 @@ number
 <td class="table-cell-comment">
 
 
-The right margin in pixels.
+Specifies the right margin in pixels.
 
 
 </td>
@@ -155,7 +156,7 @@ number
 <td class="table-cell-comment">
 
 
-The top margin in pixels.
+Specifies the top margin in pixels.
 
 
 </td>

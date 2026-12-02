@@ -100,9 +100,57 @@ The available options are:
 Controls the scrollbar rendering style.
 
 - `default`&mdash;Uses the native browser scrollbar (default).
-- `proxied`&mdash;Renders a custom overlay scrollbar on top of the content area.
-  The overlay appears on hover or scroll and hides when idle,
+- `proxied`&mdash;Renders a native scrollbar-based overlay on top of the content area,
   eliminating the white-space flash during virtual scrolling jumps.
+
+
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### wheelMultiplier?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+1
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Multiplies the scrolling distance reported by mouse-wheel and trackpad input.
+Applies to the `scrollable` and `virtual` modes with both scrollbar styles.
+
+Must be a positive, finite number. Values that are zero, negative, `NaN`, or `Infinity`
+fall back to the default.
 
 
 

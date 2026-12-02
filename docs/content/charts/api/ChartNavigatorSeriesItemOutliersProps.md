@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the series outliers.
+Sets the background color of the series outliers.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the series outliers.
 <td class="table-cell-comment">
 
 
-The border of the outliers.
+Configures the border of the outliers.
 
 
 </td>
@@ -120,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The rotation angle of the outliers.
+Sets the rotation angle of the outliers.
 
 
 </td>
@@ -155,7 +155,7 @@ number
 <td class="table-cell-comment">
 
 
-The marker size in pixels.
+Sets the marker size in pixels.
 
 
 </td>
@@ -190,13 +190,7 @@ The marker size in pixels.
 <td class="table-cell-comment">
 
 
-The outliers shape.
-
-The supported values are:
-* `"circle"`&mdash;The marker shape is a circle.
-* `"square"`&mdash;The marker shape is a square.
-* `"triangle"`&mdash;The marker shape is a triangle.
-* `"cross"`&mdash;The marker shape is a cross.
+Sets the outliers shape.
 
 
 </td>

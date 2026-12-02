@@ -7,7 +7,7 @@ position: 0
 tier: premium
 ---
 
-# KendoReact Inline AI Prompt Overview
+# Inline AI Prompt Overview
 
 The KendoReact Inline AI Prompt enables you to write prompts and interact with AI-generated content through a flexible popup interface that can be positioned relative to any element in your application.
 

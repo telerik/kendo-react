@@ -15,6 +15,7 @@ import { sampleData } from './gd-sampleChartData';
 import { chartAreaStackedIcon } from '@progress/kendo-svg-icons';
 import { orderBy, SortDescriptor } from '@progress/kendo-data-query';
 import { SelectDescriptor } from '@progress/kendo-react-data-tools';
+import { InfoPopup } from '@docs-shared/info-popup/InfoPopup';
 
 const DATA_ITEM_KEY = 'ID';
 const SELECTED_FIELD = 'selected';
@@ -63,9 +64,7 @@ const App = () => {
 
     return (
         <>
-            <div className="example-config">
-                <strong>Select rows and click the "Generate Chart" button.</strong>
-            </div>
+            <InfoPopup>Select rows and click the "Generate Chart" button.</InfoPopup>
             <div
                 style={{
                     position: 'absolute',

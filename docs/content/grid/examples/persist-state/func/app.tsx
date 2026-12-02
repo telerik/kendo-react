@@ -5,6 +5,7 @@ import {
     GridToolbar,
     GridDataStateChangeEvent,
     GridFilterChangeEvent,
+    GridColumnState,
     GridColumnsStateChangeEvent
 } from '@progress/kendo-react-grid';
 import { Button } from '@progress/kendo-react-buttons';
@@ -18,6 +19,18 @@ interface GridState extends DataResult {
     skip?: number;
     filter?: CompositeFilterDescriptor;
 }
+
+const initialColumnsState: GridColumnState[] = [
+    { id: 'customerID', field: 'customerID', width: 200, orderIndex: 0 },
+    { id: 'orderDate', field: 'orderDate', width: 200, orderIndex: 1 },
+    { id: 'shipName', field: 'shipName', width: 200, orderIndex: 2 },
+    { id: 'freight', field: 'freight', width: 200, orderIndex: 3 },
+    { id: 'shippedDate', field: 'shippedDate', width: 200, orderIndex: 4 },
+    { id: 'employeeID', field: 'employeeID', width: 200, orderIndex: 5 },
+    { id: 'orderID', field: 'orderID', width: 200, orderIndex: 6 }
+];
+
+const createInitialColumnsState = () => initialColumnsState.map((column) => ({ ...column }));
 
 const App = () => {
     const formattedOrders = orders.map((order) => {
@@ -35,22 +48,8 @@ const App = () => {
         sort: [{ field: 'orderDate', dir: 'desc' }]
     });
 
-    const [columns] = React.useState([
-        { field: 'customerID', width: 200 },
-        { field: 'orderDate', width: 200 },
-        { field: 'shipName', width: 200 },
-        { field: 'freight', width: 200 },
-        {
-            field: 'shippedDate',
-            width: 200
-        },
-        { field: 'employeeID', width: 200 },
-        { field: 'orderID', width: 200 }
-    ]);
-    const [columnsState, setColumnsState] = React.useState(() => {
-        const loadedColumns = localStorage.getItem('gridColumns');
-        return loadedColumns ? JSON.parse(loadedColumns) : null;
-    });
+    const columns = initialColumnsState.map(({ orderIndex, ...column }) => column);
+    const [columnsState, setColumnsState] = React.useState(createInitialColumnsState);
 
     const saveStateToLocalStorage = () => {
         const state = {
@@ -71,6 +70,10 @@ const App = () => {
 
     const onColumnsStateChange = (event: GridColumnsStateChangeEvent) => {
         setColumnsState(event.columnsState);
+    };
+
+    const resetColumnsState = () => {
+        setColumnsState(createInitialColumnsState());
     };
 
     const onDataStateChange = (event: GridDataStateChangeEvent) => {
@@ -140,8 +143,8 @@ const App = () => {
                 take={dataState.take}
                 onPageChange={onPageChange}
             >
-                {columns.map((column, index) => {
-                    return <GridColumn key={index} {...column} />;
+                {columns.map((column) => {
+                    return <GridColumn key={column.id} {...column} />;
                 })}
                 <GridToolbar>
                     <Button
@@ -155,6 +158,15 @@ const App = () => {
                     &nbsp;
                     <Button themeColor={'primary'} type="button" onClick={loadStateFromLocalStorage} title="Load Data">
                         Load Data
+                    </Button>
+                    &nbsp;
+                    <Button
+                        themeColor={'primary'}
+                        type="button"
+                        onClick={resetColumnsState}
+                        title="Restore Initial Column Layout"
+                    >
+                        Restore Initial Column Layout
                     </Button>
                 </GridToolbar>
             </Grid>

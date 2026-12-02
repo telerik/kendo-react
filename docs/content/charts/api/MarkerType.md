@@ -11,6 +11,15 @@ Specifies the marker type.
 
 > Note that `"rect"` is an alias for `"square"`.
 
+The possible values are:
+- `"square"`&mdash;Creates a square marker.
+- `"circle"`&mdash;Creates a circle marker.
+- `"triangle"`&mdash;Creates a triangle marker.
+- `"cross"`&mdash;Creates a cross marker.
+- `"rect"`&mdash;Creates a rectangle marker.
+- `"roundedRect"`&mdash;Creates a rounded rectangle marker.
+
+Basic usage of the `type` option in the Chart series markers configuration.
 ```jsx
 import {
  Chart,

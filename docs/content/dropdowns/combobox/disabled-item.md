@@ -8,7 +8,7 @@ position: 75
 
 # Disabled ComboBox Items
 
-Some specific scenarios require the control over the `enabled/disabled` state of the different ComboBox items. Once an item is disabled it cannot be selected as a value for the component but based on the accessibility requirements of your application it could be `focusable` or `not focusable`, when navigating the different items using a keyboard.
+Some specific scenarios require the control over the `enabled/disabled` state of the different ComboBox items. To disable an item, set `disabled: true` in its data item. Once an item is disabled it cannot be selected as a value for the component but based on the accessibility requirements of your application it could be `focusable` or `not focusable`, when navigating the different items using a keyboard.
 
 The [skipDisabledItems]({% slug api_dropdowns_comboboxprops %}#toc-skipdisableditems) property of the `ComboBox` controls how the disabled items will be handled in a keyboard navigation scenarios. In this article you can see how the component behaves in the following scenarios:
 

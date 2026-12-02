@@ -24,6 +24,57 @@ The props of the ExpansionPanel component.
 <td class="table-cell-name">
 
 
+#### animation?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number | boolean
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+true
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Enables the expand and collapse animation of the ExpansionPanel.
+Set a number to specify the animation duration in milliseconds.
+
+
+
+
+```jsx
+<ExpansionPanel animation={200} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### ariaControls?
 
 

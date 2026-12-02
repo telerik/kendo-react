@@ -7,7 +7,7 @@ slug: api_charts_serieslabelsvisualargs
 ---
 
 # SeriesLabelsVisualArgs
-The context for the series label visual function.
+Represents the context for the `visual` function of the series label.
 
 
 <table class="api-table api-table-properties">
@@ -20,6 +20,41 @@ The context for the series label visual function.
 </tr>
 </thead>
 <tbody class="api-table-body">
+<tr>
+<td class="table-cell-name">
+
+
+#### category
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+any
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the category of the point.
+
+
+</td>
+</tr>
 <tr>
 <td class="table-cell-name">
 
@@ -50,7 +85,42 @@ The context for the series label visual function.
 <td class="table-cell-comment">
 
 
-A function that can be used to get the default visual.
+Specifies a function that gets the default visual.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### dataItem
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+any
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the data item associated with the point.
 
 
 </td>
@@ -85,7 +155,43 @@ any
 <td class="table-cell-comment">
 
 
-The options of the label.
+Specifies the options of the label.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### percentage?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the point value represented as a percentage.
+Available only for the Donut, Pie, and 100% stacked charts.
 
 
 </td>
@@ -120,7 +226,43 @@ Rect
 <td class="table-cell-comment">
 
 
-The rectangle that defines the normal position of the visual.
+Specifies the rectangle that defines the normal position of the visual.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### runningTotal?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the sum of point values from the last `"runningTotal"` summary point onwards.
+Available for the Waterfall series.
 
 
 </td>
@@ -155,7 +297,78 @@ The rectangle that defines the normal position of the visual.
 <td class="table-cell-comment">
 
 
-The instance of the Chart component.
+Specifies the instance of the Chart component.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### series
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+any
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the point series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### stackValue?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the cumulative point value on the stack.
+Available only for the stackable series.
 
 
 </td>
@@ -190,7 +403,78 @@ string
 <td class="table-cell-comment">
 
 
-The text of the label.
+Specifies the text of the label.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### total?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the sum of all previous series values.
+Available for the Waterfall series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### value
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+any
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the value of the point.
 
 
 </td>

@@ -1,7 +1,7 @@
 ---
 title: Overview
 description: 'Get an overview of the features the KendoReact Chart delivers and use the component in React projects.'
-components: ["chart"]
+components: ['chart']
 slug: overview_chart_charts
 position: 1
 ---
@@ -23,6 +23,7 @@ The procedures for installing, importing, and using all components from the [Ken
 
 ## Key Features
 
+-   [Configuration]({% slug configuration_chart_charts %})&mdash;You can configure the Chart using options objects or React components.
 -   [Data binding]({% slug databinding_chart_charts %})&mdash;You can bind the Chart's data series and category axis to arrays and datasets of objects.
 -   [Rendering modes]({% slug rendering_chart_charts %})&mdash;You can configure the Chart to render its graphs as Canvas (bitmap) or SVG (vector graphics).
 -   [Export options]({% slug export_chart_charts %})&mdash;The Chart allows end-users to export the graphs as image, PDF, and SVG files.

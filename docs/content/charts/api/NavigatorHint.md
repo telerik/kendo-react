@@ -7,7 +7,7 @@ slug: api_charts_navigatorhint
 ---
 
 # NavigatorHint
-
+Represents the `navigator.hint` options.
 
 
 <table class="api-table api-table-properties">
@@ -34,7 +34,7 @@ slug: api_charts_navigatorhint
 <code>
 
 
-(e: any) => string
+(e: [NavigatorHintContentArgs]({% slug api_charts_navigatorhintcontentargs %})) => string
 
 
 </code>
@@ -50,11 +50,7 @@ slug: api_charts_navigatorhint
 <td class="table-cell-comment">
 
 
-The function that returns the content of the hint.
-
-The available fields in the event argument are:
-- `from`&mdash;The lower boundary of the selected range.
-- `to`&mdash;The upper boundary of the selected range.
+Specifies a function that returns the content of the hint.
 
 
 </td>
@@ -89,7 +85,10 @@ string
 <td class="table-cell-comment">
 
 
-The format of the hint.
+Specifies the format of the hint.
+
+By default, the format is set to `"{0} - {1}"`, where `"{0}"` represents the start value of the selected range, and `"{1}"` represents the end value.
+
 
 
 </td>
@@ -124,7 +123,7 @@ boolean
 <td class="table-cell-comment">
 
 
-The visibility of the hint.
+Specifies the visibility of the hint.
 
 
 </td>

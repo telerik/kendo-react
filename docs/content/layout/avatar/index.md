@@ -6,7 +6,7 @@ slug: overview_avatar
 position: 1
 ---
 
-# KendoReact Avatar Overview
+# Avatar Overview
 
 The Avatar component is typically used to display images, icons, or initials representing people or other entities.
 

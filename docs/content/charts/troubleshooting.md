@@ -16,7 +16,7 @@ This article provides solutions for issues you might encounter while working wit
 
 When I try to use the Chart component, a Hammer.js-related error occurs
 
-The `Chart` component requires Hammer.js to be installed as a [dependency]({% slug getstarted_charts %}#dependencies). The error occurs because Hammer.js is not loaded.
+The `Chart` component requires Hammer.js to be installed as a [dependency]({% slug getstarted_charts %}#kendoreact-charts-dependencies). The error occurs because Hammer.js is not loaded.
 
 **Solution**
 

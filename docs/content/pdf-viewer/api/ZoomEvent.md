@@ -1,13 +1,13 @@
 ---
 title: ZoomEvent
-description: "Learn how to build custom functionality when working with the React PDF Viewer by Kendo UI with the help of the ZoomEvent."
+description: "Learn how to build custom functionality when working with the React PDFViewer by Kendo UI with the help of the ZoomEvent."
 api_reference: true
 type: inner_api
 slug: api_pdf-viewer_zoomevent
 ---
 
 # ZoomEvent
-The KendoReact [PDF Viewer](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewer) ZoomEvent object.
+The KendoReact [PDFViewer](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewer) ZoomEvent object.
 
 
 <table class="api-table api-table-properties">

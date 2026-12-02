@@ -1,12 +1,12 @@
 ---
 title: Overview
 description: 'Use the KendoReact Toolbar component in a React project.'
-components: ["toolbar"]
+components: ['toolbar']
 slug: overview_toolbar
 position: 1
 ---
 
-# KendoReact Toolbar Overview
+# Toolbar Overview
 
 The KendoReact Toolbar represents a graphical element for holding button elements and enables the user to easily structure and access them.
 
@@ -24,7 +24,7 @@ The following example demonstrates the Toolbar in action.
 ## Key Features
 
 -   [Tools]({% slug content_toolbar %})&mdash;You can include various button types in the Toolbar and create a handy selection of tools.
--   [Adaptive Rendering]({% slug adaptive_rendering_toolbar %})&mdash;The ToolBar provides options to hide the tools that do not fit its width in an overflow section or rendering scroll arrows.
+-   [Responsive Toolbar]({% slug responsive_toolbar %})&mdash;Keep tools accessible when they do not fit in the available width by using scroll or section overflow modes.
 -   [Globalization]({% slug rtl_buttons %})&mdash;The built-in globalization support allows you to create apps that are ready to be implemented worldwide.
 -   [Keyboard Navigation]({% slug keyboard_navigation_toolbar %})&mdash;The Toolbar supports various keyboard shortcuts.
 -   [Accessibility]({% slug accessibility_toolbar %})&mdash;The Toolbar is accessible for screen readers and supports WAI-ARIA attributes.

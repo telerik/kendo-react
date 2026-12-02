@@ -34,7 +34,7 @@ Fires immediately before the map is reset. This event is typically used for clea
 <code>
 
 
-[Map]({% slug api_map_map %})
+[MapHandle]({% slug api_map_maphandle %})
 
 
 </code>

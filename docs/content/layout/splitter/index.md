@@ -6,7 +6,7 @@ slug: overview_splitter
 position: 1
 ---
 
-# KendoReact Splitter Overview
+# Splitter Overview
 
 The KendoReact Splitter splits the page into sections and allows the user to control the page layout.
 

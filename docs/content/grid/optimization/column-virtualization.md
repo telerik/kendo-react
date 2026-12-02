@@ -24,7 +24,7 @@ The following example demonstrates column virtualization with 100 columns and 1,
 {% embed_file column-virtualization/func/main.tsx %}
 {% endmeta %}
 
-# Multi-Column Headers
+## Multi-Column Headers
 
 The KendoReact Grid column virtualization supports multi-column headers.
 

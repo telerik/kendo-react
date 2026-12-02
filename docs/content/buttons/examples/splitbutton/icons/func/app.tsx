@@ -14,10 +14,18 @@ const ButtonContainer = () => {
 
     return (
         <div>
+            <link rel="stylesheet" href="https://unpkg.com/@progress/kendo-font-icons@5/dist/index.css" />
             <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" />
             <div className="row example-wrapper">
                 <div className="col-xs-12 col-sm-6 example-col">
-                    <p>KendoReact svg icon</p>
+                    <p>Kendo font icon</p>
+                    <div className="k-hstack k-gap-2">
+                        <SplitButton items={iconItems} icon="save" text="Save" />
+                        <SplitButton items={iconItems} icon="save" ariaLabel="Save" />
+                    </div>
+                </div>
+                <div className="col-xs-12 col-sm-6 example-col">
+                    <p>KendoReact SVG icon</p>
                     <div className="k-hstack k-gap-2">
                         <SplitButton items={iconItems} svgIcon={saveIcon} text="Save" />
                         <SplitButton items={iconItems} svgIcon={saveIcon} />

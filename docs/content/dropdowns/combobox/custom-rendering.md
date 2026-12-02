@@ -27,6 +27,8 @@ The following example demonstrates how to set the `itemRender` prop of the Combo
 {% embed_file combobox/item-render/func/main.tsx %}
 {% endmeta %}
 
+> The `itemRender` function receives the default `li` element as its first argument. This element carries the click handling and the selected, focused, and disabled states of the item. To keep the items selectable, return a clone of the received element with `React.cloneElement(li, li.props, children)` instead of a new `li` element.
+
 ## Values
 
 To customize the element content that holds the selected text, use the [`valueRender`]({% slug api_dropdowns_comboboxprops %}#toc-valuerender) prop.

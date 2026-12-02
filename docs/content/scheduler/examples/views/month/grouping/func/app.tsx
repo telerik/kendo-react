@@ -4,6 +4,7 @@ import { Scheduler, MonthView } from '@progress/kendo-react-scheduler';
 import { Label } from '@progress/kendo-react-labels';
 import { sampleDataWithResources, displayDate } from './sc-events-utc';
 import { RadioButton, RadioButtonChangeEvent } from '@progress/kendo-react-inputs';
+import './styles.css';
 
 type Orientation = 'horizontal' | 'vertical';
 
@@ -35,6 +36,7 @@ const App = () => {
                 />
             </div>
             <Scheduler
+                className={orientation === 'horizontal' ? 'grouped-horizontal' : undefined}
                 data={sampleDataWithResources}
                 defaultDate={displayDate}
                 group={{
@@ -45,8 +47,8 @@ const App = () => {
                     {
                         name: 'Rooms',
                         data: [
-                            { text: 'Meeting Room 101', value: 1 },
-                            { text: 'Meeting Room 201', value: 2, color: 'green' }
+                            { text: 'Meeting Room 101', value: 1, color: '#8735B2' },
+                            { text: 'Meeting Room 201', value: 2, color: '#5B4BC4' }
                         ],
                         field: 'roomId',
                         valueField: 'value',
@@ -56,8 +58,8 @@ const App = () => {
                     {
                         name: 'Persons',
                         data: [
-                            { text: 'Peter', value: 1, color: 'red' },
-                            { text: 'Alex', value: 2 }
+                            { text: 'Peter', value: 1, color: '#EA0055' },
+                            { text: 'Alex', value: 2, color: '#00765D' }
                         ],
                         field: 'personId',
                         valueField: 'value',

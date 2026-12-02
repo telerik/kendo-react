@@ -32,10 +32,11 @@ const tree: TreeViewDataItem[] = [
 ];
 
 const App = () => {
-    const [check, setCheck] = React.useState<string[] | TreeViewCheckDescriptor>([]);
+    const [check, setCheck] = React.useState<string[] | TreeViewCheckDescriptor>({
+        ids: ['0_1']
+    });
     const [expand, setExpand] = React.useState<TreeViewOperationDescriptor>({
-        ids: ['Item2'],
-        idField: 'text'
+        ids: ['0', '1']
     });
     const [select, setSelect] = React.useState<string[]>(['']);
 
@@ -45,10 +46,10 @@ const App = () => {
 
     const onExpandChange = (event: TreeViewExpandChangeEvent) => {
         const ids: string[] = expand.ids ? expand.ids.slice() : [];
-        const index: number = ids.indexOf(event.item.text);
+        const index: number = ids.indexOf(event.itemHierarchicalIndex);
 
-        index === -1 ? ids.push(event.item.text) : ids.splice(index, 1);
-        setExpand({ ids, idField: 'text' });
+        index === -1 ? ids.push(event.itemHierarchicalIndex) : ids.splice(index, 1);
+        setExpand({ ids });
     };
 
     const onCheckChange = (event: TreeViewCheckChangeEvent) => {

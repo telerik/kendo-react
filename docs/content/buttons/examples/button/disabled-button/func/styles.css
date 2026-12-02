@@ -1,3 +1,10 @@
-.k-button {
-    margin: 5px;
-  }
+.example {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.example .k-button {
+    margin-right: 8px;
+}

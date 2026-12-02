@@ -69,7 +69,7 @@ The adorner used for visual feedback during interactions.
 <code>
 
 
-any[]
+[Connector]({% slug api_diagram_connector %})[]
 
 
 </code>
@@ -462,7 +462,7 @@ event
 <code>
 
 
-EventNames | {[key: string]: Handler}
+[EventNames]({% slug api_diagram_eventnames %}) | {[key: string]: [Handler]({% slug api_diagram_handler %})}
 
 
 </code>
@@ -491,7 +491,7 @@ handlers?
 <code>
 
 
-EventHandlers
+[EventHandlers]({% slug api_diagram_eventhandlers %})
 
 
 </code>
@@ -596,7 +596,72 @@ The Observable instance for method chaining
 <td>
 
 
-Gets or sets the bounds of the shape.
+Gets the shape bounds in model coordinates.
+
+
+
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[Rect]({% slug api_diagram_rect %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The shape bounds in model coordinates.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### bounds
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Gets the shape bounds using the specified coordinate representation.
 
 
 
@@ -619,7 +684,7 @@ Gets or sets the bounds of the shape.
 <td>
 
 
-value?
+kind
 
 
 </td>
@@ -629,7 +694,7 @@ value?
 <code>
 
 
-any
+[ShapeBoundsKind]({% slug api_diagram_shapeboundskind %})
 
 
 </code>
@@ -639,7 +704,7 @@ any
 <td>
 
 
-The bounds to set, or a string constant for different bound types ('TRANSFORMED', 'ABSOLUTE', 'ROTATED'). If not provided, returns the current bounds.
+The bounds representation to retrieve.
 
 
 </td>
@@ -666,7 +731,7 @@ The bounds to set, or a string constant for different bound types ('TRANSFORMED'
 <code>
 
 
-any
+[Rect]({% slug api_diagram_rect %})
 
 
 </code>
@@ -676,7 +741,7 @@ any
 <td>
 
 
-The bounds of the shape
+The shape bounds in the specified coordinate representation.
 
 
 </td>
@@ -685,6 +750,76 @@ The bounds of the shape
 </table>
 </td>
 </tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### bounds
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the shape bounds.
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+value
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+[Rect]({% slug api_diagram_rect %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The new shape bounds.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
 </tbody>
 </table>
 
@@ -803,7 +938,7 @@ type?
 <code>
 
 
-any
+"in" | "out"
 
 
 </code>
@@ -840,7 +975,7 @@ The type of connections to retrieve: 'in' for incoming, 'out' for outgoing, or u
 <code>
 
 
-any[]
+[Connection]({% slug api_diagram_connection %})[]
 
 
 </code>
@@ -879,7 +1014,72 @@ Array of connections
 <td>
 
 
-Gets or sets the content of the shape.
+Gets the current content of the shape.
+
+
+
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[ShapeContent]({% slug api_diagram_shapecontent %}) | [ShapeRichTextContent]({% slug api_diagram_shaperichtextcontent %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The current shape content.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### content
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the content of the shape.
 
 
 
@@ -902,7 +1102,7 @@ Gets or sets the content of the shape.
 <td>
 
 
-content?
+content
 
 
 </td>
@@ -922,7 +1122,7 @@ content?
 <td>
 
 
-The content to set. If not provided, returns the current content.
+The new shape content.
 
 
 </td>
@@ -959,7 +1159,7 @@ The content to set. If not provided, returns the current content.
 <td>
 
 
-The current content when used as a getter
+The applied shape content.
 
 
 </td>
@@ -1076,7 +1276,7 @@ eventName
 <code>
 
 
-EventNames
+[EventNames]({% slug api_diagram_eventnames %})
 
 
 </code>
@@ -1105,7 +1305,7 @@ handlers
 <code>
 
 
-EventHandlers
+[EventHandlers]({% slug api_diagram_eventhandlers %})
 
 
 </code>
@@ -1205,7 +1405,7 @@ via a Point in which case the closest connector will be returned.
 <td>
 
 
-nameOrPoint
+nameOrPoint?
 
 
 </td>
@@ -1215,7 +1415,7 @@ nameOrPoint
 <code>
 
 
-any
+string | [Point]({% slug api_diagram_point %})
 
 
 </code>
@@ -1252,7 +1452,7 @@ The name of a Connector or a Point.
 <code>
 
 
-any
+undefined | "null" | [Connector]({% slug api_diagram_connector %})
 
 
 </code>
@@ -1262,7 +1462,7 @@ any
 <td>
 
 
-The connector matching the name or closest to the point
+The matching connector, the closest connector, the first connector when no argument is passed, or null/undefined when none is available
 
 
 </td>
@@ -1324,7 +1524,7 @@ side
 <code>
 
 
-any
+string
 
 
 </code>
@@ -1361,7 +1561,7 @@ The side to get position for (e.g., 'top', 'bottom', 'left', 'right', 'center')
 <code>
 
 
-any
+[Point]({% slug api_diagram_point %})
 
 
 </code>
@@ -1434,7 +1634,7 @@ eventNames
 <code>
 
 
-EventNames
+[EventNames]({% slug api_diagram_eventnames %})
 
 
 </code>
@@ -1463,7 +1663,7 @@ handlers
 <code>
 
 
-EventHandlers
+[EventHandlers]({% slug api_diagram_eventhandlers %})
 
 
 </code>
@@ -1539,56 +1739,12 @@ The Observable instance for method chaining
 <td>
 
 
-Gets or sets the position of the shape.
+Gets the current position of the shape.
 
 
 
 
 
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-point?
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-The position to set. If not provided, returns the current position.
-
-
-</td>
-</tr>
-</tbody>
-</table>
 </td>
 </tr>
 
@@ -1619,7 +1775,7 @@ The position to set. If not provided, returns the current position.
 <td>
 
 
-The current position when used as a getter
+The current shape position.
 
 
 </td>
@@ -1628,6 +1784,76 @@ The current position when used as a getter
 </table>
 </td>
 </tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### position
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the position of the shape.
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+point
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+[PointLike]({% slug api_diagram_pointlike %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The new shape position.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
 </tbody>
 </table>
 
@@ -1668,7 +1894,7 @@ Redraws the shape with new options.
 <td>
 
 
-options
+options?
 
 
 </td>
@@ -1678,7 +1904,7 @@ options
 <code>
 
 
-any
+Partial&lt;[ShapeOptionsBase]({% slug api_diagram_shapeoptionsbase %})&gt;
 
 
 </code>
@@ -1799,6 +2025,71 @@ Updates the visual representation of all connected connections.
 <td>
 
 
+Gets the current rotation of the shape.
+
+
+
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[Rotation]({% slug api_diagram_rotation %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The current rotation transform.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### rotate
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
 Rotates the shape by the specified angle.
 
 
@@ -1822,7 +2113,7 @@ Rotates the shape by the specified angle.
 <td>
 
 
-angle?
+angle
 
 
 </td>
@@ -1832,7 +2123,7 @@ angle?
 <code>
 
 
-any
+number
 
 
 </code>
@@ -1842,7 +2133,7 @@ any
 <td>
 
 
-The rotation angle in degrees. If not provided, returns the current rotation.
+The rotation angle in degrees.
 
 
 </td>
@@ -1861,7 +2152,7 @@ center?
 <code>
 
 
-any
+[Point]({% slug api_diagram_point %})
 
 
 </code>
@@ -1871,7 +2162,7 @@ any
 <td>
 
 
-The center point for rotation. If not provided, uses the shape's center.
+The center point for rotation. Defaults to the shape center.
 
 
 </td>
@@ -1890,7 +2181,7 @@ undoable?
 <code>
 
 
-any
+boolean
 
 
 </code>
@@ -1900,7 +2191,7 @@ any
 <td>
 
 
-Whether the rotation should be undoable. Defaults to true.
+Whether the rotation can be undone. Defaults to `true`.
 
 
 </td>
@@ -1927,7 +2218,7 @@ Whether the rotation should be undoable. Defaults to true.
 <code>
 
 
-any
+[Rotation]({% slug api_diagram_rotation %})
 
 
 </code>
@@ -1937,7 +2228,7 @@ any
 <td>
 
 
-The current rotation when used as a getter
+The rotation transform before the update.
 
 
 </td>
@@ -1989,7 +2280,7 @@ Selects or deselects the shape.
 <td>
 
 
-value
+value?
 
 
 </td>
@@ -1999,7 +2290,7 @@ value
 <code>
 
 
-any
+boolean
 
 
 </code>
@@ -2036,7 +2327,7 @@ Whether to select (true) or deselect (false) the shape. If not provided, default
 <code>
 
 
-boolean
+undefined | boolean
 
 
 </code>
@@ -2046,7 +2337,7 @@ boolean
 <td>
 
 
-True if the selection state changed, false otherwise
+True if the selection state changed; otherwise undefined.
 
 
 </td>
@@ -2101,7 +2392,7 @@ Serializes the diagram element to a JSON object.
 <code>
 
 
-any
+{ dataItem?: string; options: any; }
 
 
 </code>
@@ -2111,7 +2402,7 @@ any
 <td>
 
 
-An object containing the element's options and data item information
+The element options and optional data item identifier.
 
 
 </td>
@@ -2166,7 +2457,7 @@ Converts the shape to a JSON representation for serialization.
 <code>
 
 
-{ shapeId: any; }
+{ shapeId: string; }
 
 
 </code>
@@ -2231,7 +2522,7 @@ Returns a string representation of the diagram element.
 <code>
 
 
-any
+string
 
 
 </code>
@@ -2241,7 +2532,7 @@ any
 <td>
 
 
-The ID of the element as a string
+The element ID.
 
 
 </td>
@@ -2470,7 +2761,7 @@ handler?
 <code>
 
 
-EventHandlers
+[EventHandlers]({% slug api_diagram_eventhandlers %})
 
 
 </code>
@@ -2561,76 +2852,6 @@ Updates the shape's bounds based on its visual representation and handles rotati
 <th>
 
 
-#### updateModel
-
-
-</th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-Updates the shape's model data and optionally synchronizes changes.
-
-
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-syncChanges
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-Whether to synchronize changes immediately
-
-
-</td>
-</tr>
-</tbody>
-</table>
-</td>
-</tr>
-
-</tbody>
-</table>
-
-<table class="api-table api-table-methods">
-<thead class="api-table-methods-head">
-<tr>
-<th>
-
-
 #### updateOptionsFromModel
 
 
@@ -2701,7 +2922,7 @@ field?
 <code>
 
 
-any
+string
 
 
 </code>
@@ -2741,56 +2962,12 @@ Specific field to update, if any
 <td>
 
 
-Gets or sets the visibility of the diagram element.
+Gets the visibility of the diagram element.
 
 
 
 
 
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-value?
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-If provided, sets the visibility. If undefined, returns the current visibility.
-
-
-</td>
-</tr>
-</tbody>
-</table>
 </td>
 </tr>
 
@@ -2811,7 +2988,7 @@ If provided, sets the visibility. If undefined, returns the current visibility.
 <code>
 
 
-boolean | void
+boolean
 
 
 </code>
@@ -2821,7 +2998,7 @@ boolean | void
 <td>
 
 
-The current visibility when used as a getter
+`true` when the element is visible; otherwise, `false`.
 
 
 </td>
@@ -2830,6 +3007,76 @@ The current visibility when used as a getter
 </table>
 </td>
 </tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### visible
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the visibility of the diagram element.
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+value
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td>
+
+
+Whether the element should be visible.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
 </tbody>
 </table>
 

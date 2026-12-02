@@ -47,7 +47,7 @@ A watermark appearing in the `Dark Theme` mode:
 
 A banner with an action button appears on pages that use KendoReact premium components when the license is invalid, expired, or missing:
 
-![KendoReact - Invalid License Banner](./assets/no-license-key-banner.png)
+![KendoReact - Invalid License Banner](./assets/license-banner.png)
 
 - Clicking the action button redirects you to start a trial, purchase, or renew your license, depending on your license status.
 - Clicking the **x** button of the banner closes it until the page is reloaded.

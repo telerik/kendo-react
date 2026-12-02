@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the labels. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the labels. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the labels. Accepts a valid CSS color string, including 
 <td class="table-cell-comment">
 
 
-The border of the labels.
+Specifies the border of the labels.
 
 
 </td>
@@ -120,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the labels. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the labels. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -139,7 +139,7 @@ The text color of the labels. Accepts a valid CSS color string, including hex an
 <code>
 
 
-(e: any) => string
+(e: [AxisLabelContentArgs]({% slug api_charts_axislabelcontentargs %})) => string
 
 
 </code>
@@ -155,14 +155,8 @@ The text color of the labels. Accepts a valid CSS color string, including hex an
 <td class="table-cell-comment">
 
 
-The function which returns the label content. The function argument contains a `value` field. It defines the axis value. You can split the text into multiple lines by using the line feed characters (`"\n"`).
-
-The available fields in the function argument are:
-- `value`&mdash;The category value.
-- `format`&mdash;The default format of the label.
-- `text`&mdash;The default label text.
-- `index`&mdash;The index of the label.
-- `count`&mdash;The total number of rendered labels.
+Specifies a function which returns the label content.
+You can split the text into multiple lines by using the line feed characters (`"\n"`).
 
 
 </td>
@@ -197,7 +191,7 @@ string
 <td class="table-cell-comment">
 
 
-The culture to use when formatting date values. The specified culture must be loaded as demonstrated in the [Internationalization Overview](https://www.telerik.com/kendo-react-ui/components/intl/i18n).
+Specifies the culture to use when formatting date values.
 
 
 </td>
@@ -232,7 +226,12 @@ The culture to use when formatting date values. The specified culture must be lo
 <td class="table-cell-comment">
 
 
-The format for displaying the labels when the X values are dates. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) method of IntlService. Contains one placeholder (`"{0}"`) which represents the category value. The Chart selects the appropriate format for the current [`xAxis.baseUnit`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops#toc-baseunit). Setting the [`categoryAxis.labels.format`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartcategoryaxislabelsprops#toc-format) option overrides the date formats.
+Specifies the format for displaying the labels when the X values are dates.
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
+Contains one placeholder (`"{0}"`) which represents the value.
+
+Charts select the appropriate format for the current [`xAxis.baseUnit`]({% slug api_charts_xaxis %}#baseunit) option.
+Setting the [`xAxis.labels.format`]({% slug api_charts_xaxislabels %}#format) option overrides the date formats.
 
 
 </td>
@@ -267,7 +266,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the labels.
+Specifies the font style of the labels.
 
 
 </td>
@@ -302,7 +301,9 @@ string
 <td class="table-cell-comment">
 
 
-The format for displaying the labels. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) method of IntlService. Contains one placeholder (`"{0}"`) which represents the category value.
+Specifies the format for displaying the labels.
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
+Contains one placeholder (`"{0}"`) which represents the value.
 
 
 </td>
@@ -337,7 +338,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the labels. A numeric value sets all margins.
+Specifies the margin of the labels. A numeric value sets all margins.
 
 
 </td>
@@ -372,7 +373,9 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart mirrors the axis labels and ticks. If the labels are normally on the left side of the axis, the mirroring of the axis renders them to the right.
+Determines whether the Chart mirrors the axis labels and ticks.
+When set to `true`, the Chart mirrors the axis labels and ticks. If the labels are normally on the
+left side of the axis, the mirroring of the axis renders them to the right.
 
 
 </td>
@@ -407,7 +410,42 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the labels. A numeric value sets all paddings.
+Specifies the padding of the labels. A numeric value sets all paddings.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### position?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[AxisLabelsPosition]({% slug api_charts_axislabelsposition %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the position of the axis labels. By default, labels are positioned next to the axis.
 
 
 </td>
@@ -442,7 +480,8 @@ number | "auto" | [LabelRotation]({% slug api_charts_labelrotation %})
 <td class="table-cell-comment">
 
 
-The rotation angle of the labels. By default, the labels are not rotated. Can be set to `"auto"`. In this case, the labels are rotated only if the slot size is not sufficient for the entire labels.
+Specifies the rotation angle of the labels. By default, the labels are not rotated. Can be set to `"auto"`.
+In this case, the labels are rotated only if the slot size is not sufficient for the entire labels.
 
 
 </td>
@@ -477,7 +516,7 @@ number
 <td class="table-cell-comment">
 
 
-The number of labels to skip.
+Specifies the number of labels to skip.
 
 
 </td>
@@ -512,7 +551,7 @@ number
 <td class="table-cell-comment">
 
 
-The label rendering step&mdash;renders every n<sup>th</sup> label. By default, every label is rendered.
+Specifies the label rendering step&mdash;renders every n<sup>th</sup> label. By default, every label is rendered.
 
 
 </td>
@@ -566,7 +605,7 @@ If set to `true`, the Chart displays the X-axis labels. By default, the X-axis l
 <code>
 
 
-(e: [AxisLabelVisualArgs]({% slug api_charts_axislabelvisualargs %})) => Element
+(e: [AxisLabelVisualArgs]({% slug api_charts_axislabelvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -582,17 +621,7 @@ If set to `true`, the Chart displays the X-axis labels. By default, the X-axis l
 <td class="table-cell-comment">
 
 
-A function for creating custom visuals for the labels.
-
-The available argument fields are:
-- `createVisual`&mdash;A function that can be used to get the default visual.
-- `culture`&mdash;The default culture (if set) of the label.
-- `format`&mdash;The default format of the label.
-- `options`&mdash;The label options.
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `sender`&mdash;The Chart instance (might be `undefined`).
-- `text`&mdash;The label text.
-- `value`&mdash;The category value.
+Specifies a function for creating custom visuals for the labels.
 
 
 </td>

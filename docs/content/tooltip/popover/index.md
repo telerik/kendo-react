@@ -1,7 +1,7 @@
 ---
 title: Overview
 description: 'Use the KendoReact Popover component in a React project.'
-components: ["tooltip","popover"]
+components: ['tooltip', 'popover']
 slug: overview_popover
 position: 1
 ---
@@ -16,12 +16,13 @@ The KendoReact Popover component is part of the KendoReact library of React UI c
 
 ## Overview
 
-To observe the Popover in action, click on any date in the Calendar:
+To observe the Popover in action, click on any date in the Calendar. Dates marked with a red dot have scheduled events:
 
-{% meta height:350 %}
+{% meta height:420 %}
 {% embed_file popover/overview/func/app.tsx preview %}
 {% embed_file popover/overview/func/main.tsx %}
-{% embed_file popover/overview/func/events.tsx %}
+{% embed_file popover/overview/func/data.ts %}
+{% embed_file popover/overview/func/styles.css %}
 {% endmeta %}
 
 > The Popover is part of the [KendoReact Tooltips]({% slug overview_tooltips %}) component library. The procedures for installing, importing, and using all components in the library are identical. To learn how to use the Popover and the rest of the components in the package, see the [Getting Started with the KendoReact Tooltips]({% slug getstarted_tooltips %}) guide.

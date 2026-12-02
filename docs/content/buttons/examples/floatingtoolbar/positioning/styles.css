@@ -1,0 +1,113 @@
+.positioning-demo {
+    box-sizing: border-box;
+    padding: 16px;
+}
+
+.positioning-configurator {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+    padding: 10px 16px;
+    box-sizing: border-box;
+    background: var(--kendo-color-surface, #f8f8f8);
+    border: 1px solid var(--kendo-color-border, #e3e3e3);
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+.positioning-config-label {
+    color: var(--kendo-color-subtle, #6f6f6f);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.positioning-configurator .k-radio-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.positioning-configurator .k-radio-list-horizontal {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+}
+
+.positioning-configurator .k-radio-list-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+}
+
+.positioning-configurator .k-radio-label {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.positioning-configurator .k-radio {
+    width: 14px;
+    height: 14px;
+    margin: 0;
+}
+
+.positioning-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+    padding: 24px;
+    box-sizing: border-box;
+    background: var(--kendo-color-surface-alt, #f5f6f7);
+    border: 1px solid var(--kendo-color-border, #e3e3e3);
+    border-radius: 4px;
+}
+
+.positioning-toolbar.k-floating-toolbar {
+    width: max-content;
+}
+
+.positioning-toolbar .k-toolbar {
+    flex-wrap: nowrap;
+}
+
+.positioning-document {
+    width: 100%;
+    max-width: 420px;
+    padding: 16px 20px;
+    box-sizing: border-box;
+    background: var(--kendo-color-app-surface, #fff);
+    border: 1px solid var(--kendo-color-border, #e3e3e3);
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.positioning-document-title {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.positioning-document-text {
+    margin: 0;
+    color: var(--kendo-color-subtle, #6f6f6f);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.positioning-anchor {
+    padding: 1px 2px;
+    color: var(--kendo-color-on-app-surface, #262626);
+    background: var(--kendo-color-primary-subtle, #e1e6f8);
+    outline: 1px dashed var(--kendo-color-primary, #3f51b5);
+    outline-offset: 1px;
+}

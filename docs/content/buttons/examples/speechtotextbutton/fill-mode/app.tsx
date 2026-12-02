@@ -8,7 +8,7 @@ const App = () => {
             <h4>Fill Mode Options</h4>
             <div className="fillmode-examples">
                 <div>
-                    <span>Solid (default)</span>
+                    <span>Solid</span>
                     <SpeechToTextButton fillMode="solid" />
                 </div>
                 <div>
@@ -22,6 +22,10 @@ const App = () => {
                 <div>
                     <span>Link</span>
                     <SpeechToTextButton fillMode="link" />
+                </div>
+                <div>
+                    <span>Clear</span>
+                    <SpeechToTextButton fillMode="clear" />
                 </div>
             </div>
         </div>

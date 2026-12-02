@@ -11,7 +11,7 @@ hideCta: true
 
 # React Grid Overview
 
-The KendoReact Grid is a powerful component for creating responsive, accessible, and customizable applications that require the displaying and management of large datasets.
+The KendoReact Grid is a native React component for displaying and managing tabular data. Its capabilities include local and remote data operations, row and column virtualization, editing, PDF and Excel export, accessibility, and AI-powered tools for natural-language interactions.
 
 > tip **Jumpstart Your Grid** <br/><br/> With the Agentic UI Generator, you can build components and layouts using natural language prompts — directly inside AI-powered IDEs like VS Code and Cursor. Get intelligent assistance with component implementation, styling, layout design, and iconography powered by our documentation and APIs. <br/><br/>[Try the Agentic UI Generator](slug:agentic_ui_generator_getting_started)
 
@@ -23,136 +23,136 @@ The KendoReact Grid is a powerful component for creating responsive, accessible,
 </span>
 </CtaPanelOverview> -->
 
+## React Grid Example
+
 The following example demonstrates the React Grid component and its key features in action.
 
-{% meta height:850 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% embed_file overview/func/custom-cells.tsx %}
-{% embed_file overview/func/style.css %}
-{% endmeta %}
+<demo metaUrl="grid/overview/func/" height="755"></demo>
 
-## Overview
+## React Grid Key Features
 
-The KendoReact Grid is a native React component built specifically for the React ecosystem and distributed via npm.
+Explore the following Grid capabilities and select a guide for implementation details.
 
-> [@progress/kendo-react-grid](https://www.npmjs.com/package/@progress/kendo-react-grid)
+### Data Binding
 
-The KendoReact Grid lets you build business applications that **manage and display large sets of data efficiently**. With it, you can structure and present your data in rows and columns, paired with a user-friendly interface for editing, review, and analysis.
+The Grid supports binding to [streaming data](slug:bindingtostreamingdata_grid) sources and [remote data](slug:bindingtoremotedata_grid) endpoints, enabling you to work with data of any origin and size.
 
-The built-in paging, sorting, and filtering enable you to meet your business requirements for **data navigation and analysis**. For more advanced data analysis, the KendoReact Grid component offers grouping and aggregation to categorize and summarize data.
+### Filtering, Sorting, and Grouping
 
-The grid’s editing capabilities support in-cell and inline editing, allowing your end users to **modify data directly within the data table**. The options to export to PDF or Excel help with **reporting and data sharing**.
+The Grid provides built-in [filtering](slug:filtering_grid), [sorting](slug:sorting_grid), and [grouping](slug:groupingbasics_grid) capabilities that let users analyze and review data records efficiently.
 
-With row and column virtualization, you can render only the visible data. This lets you **optimize performance and boost efficiency and responsiveness** even when users work with large datasets.
+### Exporting
+
+The Grid lets you export its data to [PDF](slug:overview_pdfexport_grid) and [Excel](slug:overview_excel-export_grid) files, so users can share and archive the displayed information outside the application.
+
+### Scrolling and Paging
+
+The Grid supports [virtual and normal scrolling](slug:scrollmodes_grid) and [paging](slug:paging_grid), letting you choose the data visualization approach that best fits your application requirements.
+
+### Editing
+
+The Grid supports [inline](slug:editing_inline_grid) and [in-cell](slug:incellediting_grid) editing modes together with built-in [validation](slug:editing_validation_grid), so users can modify data records directly within the table.
+
+### Prompt-Controlled Grid
+
+The [Prompt-Controlled Grid](slug:smart_grid) lets users perform data operations such as filtering, sorting, and grouping through natural language prompts powered by AI.
+
+### Custom Cells
+
+The Grid lets you render [custom cells](slug:cells_grid) with your own components and templates to display data in a way that matches your application needs.
+
+### Columns and Rows
+
+The Grid provides an extensive collection of column and row configuration options, including:
+
+-   [Locking columns](slug:locked_columns_grid)&mdash;Keeps specific columns visible while the user scrolls horizontally.
+-   [Resizing columns](slug:resizing_columns_grid)&mdash;Lets users resize columns by dragging the edges of the column headers.
+-   [Spanning columns](slug:spanned_columns_grid) and [rows](slug:rowspan_grid)&mdash;Spans cell content over multiple columns or rows.
+-   [Reordering columns](slug:reordering_columns_grid) and [rows](slug:rowreordering_grid)&mdash;Lets users reorder columns and rows by dragging and dropping them.
+-   [Pinning rows](slug:pinning_rows_grid)&mdash;Keeps specific rows visible while the user scrolls vertically.
+-   [Virtualization](slug:virtual_columns_grid)&mdash;Renders only the columns currently in the viewport to improve performance with large datasets.
+-   [Master-detail layout](slug:hierarchy_grid)&mdash;Displays hierarchical data by nesting a detail Grid or template within each row.
+
+### User Interactivity
+
+The Grid supports a wide range of interactive features, including:
+
+-   [Selection](slug:selection_grid)&mdash;Lets users select single or multiple rows and cells.
+-   [Toolbar tools](slug:toolbar_tools_grid)&mdash;Adds predefined or custom actions above the Grid data.
+-   [Selection aggregates](slug:aggregates_selection_grid)&mdash;Displays aggregate values for the currently selected cells or rows.
+-   [Context menu](slug:context_menu_grid) and [column menu](slug:column_menu_grid)&mdash;Provides quick access to common Grid actions.
+-   [Clipboard](slug:clipboard_grid)&mdash;Lets users copy and paste data between the Grid and other applications.
+-   [Keyboard navigation](slug:keyboard_navigation_grid)&mdash;Lets users navigate and operate the Grid entirely through the keyboard.
+
+### Styling
+
+The Grid supports [customizations and default themes](slug:styling_grid) that let you match the component appearance to your application design.
+
+### Accessibility and Globalization
+
+The Grid meets [accessibility](slug:overview_accessibility_grid) standards and provides [globalization](slug:globalization_grid) support, including localization and right-to-left rendering, for building inclusive applications for a global audience.
 
 ## RSC Mode
 
-KendoReact Grid supports React Server Components (RSC), providing a modern approach to rendering and handling data operations on the server-side. The RSC mode of the Grid leverages server-side execution to improve performance, reduce client-side JavaScript, and enhance application scalability.
+The Grid’s RSC mode is built on the [React Server Components (RSC)](https://react.dev/reference/rsc/server-components) architecture and supports server-side and hybrid rendering and operations.
 
-The RSC mode of the Grid is implemented on top of the [React Server Components (or RSC)](https://react.dev/reference/rsc/server-components) architecture and enables server-side and hybrid rendering and operations. Unlike traditional client-side grids, the KendoReact Grid in RSC mode minimizes bundle size by executing data operations on the server while keeping interactivity seamless on the client.
-
-[Read more about the KendoReact Grid server capabilities.](slug:overview_rsc_grid)
-
-## Key Features
-
-The KendoReact Grid provides the following key features. Note that this is not an exhaustive list.
-
--   Data binding
-    -   [Streaming data](slug:bindingtostreamingdata_grid)
-    -   [Remote data](slug:bindingtoremotedata_grid)
--   Data analysis and review
-    -   [Filtering](slug:filtering_grid)
-    -   [Sorting](slug:sorting_grid)
-    -   [Grouping](slug:groupingbasics_grid)
--   Data exporting
-    -   [Exporting to PDF](slug:overview_pdfexport_grid)
-    -   [Exporting to Excel](slug:overview_excel-export_grid)
--   Data visualization
-    -   [Scrolling](slug:scrollmodes_grid)
-    -   [Paging](slug:paging_grid)
--   Data editing
-    -   [Inline](slug:editing_inline_grid) and [in-cell](slug:incellediting_grid) editing
-    -   [Validation](slug:editing_validation_grid)
--   [Prompt-Controlled Grid](slug:smart_grid)
--   [Custom cells](slug:cells_grid)
--   Columns and rows
-    -   [Locking](slug:locked_columns_grid)
-    -   [Resizing](slug:resizing_columns_grid)
-    -   Spanning [columns](slug:spanned_columns_grid) and [rows](slug:rowspan_grid)
-    -   Reordering [columns](slug:reordering_columns_grid) and [rows](slug:rowreordering_grid)
-    -   [Pinning rows](slug:pinning_rows_grid)
-    -   [Virtualization](slug:virtual_columns_grid)
-    -   [Master-detail layout](slug:hierarchy_grid)
--   User interactivity
-    -   [Selection](slug:selection_grid)
-    -   [Toolbar tools](slug:toolbar_tools_grid)
-    -   [Selection aggregates](slug:aggregates_selection_grid)
-    -   [Context](slug:context_menu_grid) and [column](slug:column_menu_grid) menus
-    -   [Clipboard](slug:clipboard_grid)
-    -   [Keyboard navigation](slug:keyboard_navigation_grid)
--   Styling
-    -   [Customizations and default themes](slug:styling_grid)
--   Additional features
-    -   [Accessibility](slug:overview_accessibility_grid)
-    -   [Globalization](slug:globalization_grid)
-
-## Implementation
-
-> Using the KendoReact Grid requires either a commercial license key or an active trial license key. Follow the instructions on the KendoReact [My License page]({% slug my_license %}) to activate your license.
-
-The KendoReact Grid is built natively for React, with no dependencies. It leverages key React concepts such as a component-based architecture, props and state management, and conditional rendering.
-
-Every React Grid is defined as a set of `<GridColumn>`s. You have complete control over your Grid and you can extend or override its default behaviors and appearance via props, templates, and event handlers.
-
-### Choosing Between the Native React Grid and its RSC mode
-
-Choosing between the regular client-side KendoReact Grid and the server-side RSC Grid depends largely on the requirements and goals of your application.
-
-You might find **the Native mode of KendoReact Grid** helpful for:
-
--   Highly interactive applications where most of the user interactions happen after the initial load.
--   Applications where the initial load can be optimized by code splitting and lazy loading.
--   Scenarios where SEO is less critical or handled through other means (for example, pre-rendering).
-
-You might find the [**RSC mode of the Grid**](slug:overview_rsc_grid) helpful for:
-
--   Content-heavy applications where initial content needs to be quickly visible to the user.
--   Improving performance on slower devices and networks by offloading initial rendering to the server.
--   Applications where SEO is crucial since the content is available in the initial HTML.
--   Applications where privacy and security need to be handled on the server.
--   Applications that need bundle size optimization.
+KendoReact Grid supports RSC mode, executing data operations on the server to reduce client-side JavaScript, improve performance, and enhance scalability for content-heavy or SEO-critical applications.
 
 You can also consider a hybrid approach where you use server-side rendering for critical or sensitive content and logic, and client-side rendering for user interactions.
 
-### React Grid with Other KendoReact Components
+[Read more about the KendoReact Grid RSC mode, and when to use it over the Native mode...](slug:overview_rsc_grid)
 
-Combine multiple KendoReact components with the React grid in the same application to extend its data management and visualization capabilities:
+## Licensing
 
--   Add custom filtering and editing with KendoReact [Inputs]({% slug overview_inputs %}), [Dropdowns]({% slug overview_dropdowns %}), and [Date Inputs]({% slug overview_dateinputs %}).
--   Create buttons within your grid header or grid rows using KendoReact [Buttons]({% slug overview_buttons %}).
--   Prompt users for confirmation or show additional information with KendoReact [Dialogs]({% slug overview_dialogs %}).
--   Show success and error messages with KendoReact [Notification]({% slug overview_notification %}).
--   Add custom forms with KendoReact [Form]({% slug overview_form %}).
--   Extend the Grid with appointment scheduling and timeline views using the KendoReact [Scheduler]({% slug overview_scheduler %}).
--   Represent hierarchical data with the KendoReact [TreeView]({% slug overview_treeview %}).
--   Visualize data trends next to your data with KendoReact [Charts]({% slug overview_charts %}).
+The KendoReact Grid provides both free and premium features. The free features can be used without any license or registration, while the premium features require a commercial license key or an active trial license key. The Grid is part of the KendoReact library, which offers a 30-day trial with a full-featured version of the library&mdash;no restrictions! Sign up for a [free trial](https://www.telerik.com/try/kendo-react-ui) of KendoReact.
 
 ## Frequently Asked Questions
 
-### Is the KendoReact Grid Free to Use
+### Is the KendoReact Grid Free to Use?
 
-The KendoReact Grid component provides both free and premium features which require a commercial license key or an active trial license key.
+The KendoReact Grid component provides both free and premium features.
 
-You can start using the free feature of the Grid without any license or registration with Progress or Telerik.
+Premium features require a commercial license key or an active trial license key. Free features can be used without any license or registration.
+
+### When Should I Use Native or RSC Mode?
+
+You might find **the Native mode of KendoReact Grid** helpful for:
+
+- Highly interactive applications where most of the user interactions happen after the initial load.
+- Applications where the initial load can be optimized by code splitting and lazy loading.
+- Scenarios where SEO is less critical or handled through other means (for example, pre-rendering).
+
+You might find **the RSC mode of the Grid** helpful for:
+
+- Content-heavy applications where initial content needs to be quickly visible to the user.
+- Improving performance on slower devices and networks by offloading initial rendering to the server.
+- Applications where SEO is crucial since the content is available in the initial HTML.
+- Applications where privacy and security need to be handled on the server.
+- Applications that need bundle size optimization.
 
 ### How to Upgrade to the Premium Grid
 
 If you want to use any of the premium Grid features, you need a valid commercial license or an active trial license. A [free trial](https://www.telerik.com/try/kendo-react-ui) is available, if you want to try out the premium features before purchase.
 
-## Suggested Links
+## Support Options
 
--   [Getting Started with the KendoReact Grid]({% slug getstarted_grid %})
--   [Getting Started with the RSC mode of KendoReact Grid](slug:overview_rsc_grid)
--   [API Reference of the KendoReact Grid (Table)]({% slug api_grid_gridprops %})
--   [Control the Grid with natural language prompts](slug:smart_grid)
+For any questions about the use of the KendoReact Grid, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
+
+-   KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Kendo UI support system](https://www.telerik.com/account/support-tickets).
+-   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
+-   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap) provide information on the features in discussion and also those planned for release.
+-   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
+
+## Learning Resources
+
+- [Getting Started with KendoReact](slug:getting_started)
+- [Getting Started with the KendoReact Grid](slug:getstarted_grid)
+- [RSC mode of KendoReact Grid](slug:overview_rsc_grid)
+- [API Reference of the KendoReact Grid](slug:api_grid_gridprops)
+- [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+- [Prompt Library for the Grid](slug:agentic_ui_generator_prompt_library#component-assistant)
+- [Control the Grid with natural language prompts](slug:smart_grid)
+- [Video Courses](slug:virtualclass)
+- [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+- [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

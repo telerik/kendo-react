@@ -1,0 +1,107 @@
+.venue-demo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--kendo-spacing-4);
+    padding: var(--kendo-spacing-12);
+}
+
+.venue-surface-wrapper {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.venue-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--kendo-spacing-4);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-on-app-surface);
+}
+
+.venue-legend li {
+    display: flex;
+    align-items: center;
+    gap: var(--kendo-spacing-2);
+}
+
+.legend-dot {
+    inline-size: 0.75rem;
+    block-size: 0.75rem;
+    border-radius: var(--kendo-border-radius-full);
+}
+
+.legend-dot.status-available {
+    background-color: var(--kendo-color-success);
+}
+
+.legend-dot.status-limited {
+    background-color: var(--kendo-color-warning);
+}
+
+.legend-dot.status-sold-out {
+    background-color: var(--kendo-color-base-subtle);
+}
+
+.tooltip-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-1);
+    min-inline-size: 12rem;
+    padding: var(--kendo-spacing-3);
+}
+
+.tooltip-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--kendo-spacing-2);
+}
+
+.tooltip-title {
+    font-size: var(--kendo-font-size-md);
+    font-weight: var(--kendo-font-weight-bold);
+    color: var(--kendo-color-on-app-surface);
+}
+
+.tooltip-status {
+    padding-inline: var(--kendo-spacing-2);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: var(--kendo-font-size-md);
+    white-space: nowrap;
+}
+
+.tooltip-status.status-available {
+    background-color: var(--kendo-color-success-subtle);
+    color: var(--kendo-color-success-on-subtle);
+}
+
+.tooltip-status.status-limited {
+    background-color: var(--kendo-color-warning-subtle);
+    color: var(--kendo-color-warning-on-subtle);
+}
+
+.tooltip-status.status-sold-out {
+    background-color: var(--kendo-color-base-subtle);
+    color: var(--kendo-color-base-on-subtle);
+}
+
+.tooltip-price {
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-on-app-surface);
+}
+
+.tooltip-availability {
+    font-size: var(--kendo-font-size-md);
+    color: var(--kendo-color-subtle);
+}
+
+@media (max-width: 480px) {
+    .venue-demo {
+        padding: var(--kendo-spacing-6);
+    }
+}

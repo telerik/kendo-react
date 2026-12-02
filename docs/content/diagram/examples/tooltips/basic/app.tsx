@@ -1,6 +1,11 @@
 import * as React from 'react';
 import {
     Diagram,
+    DiagramWidget,
+    Group,
+    TextBlock,
+    Image,
+    Process,
     DiagramConnectionTooltip,
     DiagramShapeTooltip,
     ShapeDefaults,
@@ -8,7 +13,6 @@ import {
     DiagramLayout,
     DiagramEditable
 } from '@progress/kendo-react-diagram';
-import { Group, TextBlock, Image, Process } from '@progress/kendo-diagram-common';
 import { EmployeeDataItem, shapesData, connectionsData } from './data';
 import './styles.css';
 
@@ -75,7 +79,13 @@ const visualTemplate = (options: ShapeVisualData): Group => {
     return g;
 };
 
-const shapeDefaults: ShapeDefaults = { tooltip: { visible: true }, visual: visualTemplate };
+const shapeDefaults: ShapeDefaults = {
+    tooltip: { visible: true },
+    visual: visualTemplate,
+    resize: {
+        scaleContent: true
+    }
+};
 const connectionDefaults: ConnectionDefaults = { tooltip: { visible: true } };
 const editable: boolean | DiagramEditable = true;
 
@@ -88,7 +98,7 @@ const getEmployeeName = (shapeId: string): string => {
 };
 
 const App = () => {
-    const diagramRef = React.useRef<{ bringIntoView: (shapes: unknown[]) => void; shapes: unknown[] } | null>(null);
+    const diagramRef = React.useRef<DiagramWidget>(null);
 
     React.useEffect(() => {
         if (diagramRef.current) {

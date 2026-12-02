@@ -6,7 +6,7 @@ slug: overview_aiprompt
 position: 0
 ---
 
-# KendoReact AIPrompt Overview
+# AIPrompt Overview
 
 The KendoReact AIPrompt enables you to write prompts and execute predefined commands as well as look and interact with the output from the AI.
 

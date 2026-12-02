@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+}
+
+.floating-toolbar-demo {
+    min-height: 560px;
+}
+
+.call-window {
+    top: max(16px, calc((100vh - 610px) / 2)) !important;
+    left: max(16px, calc((100vw - 710px) / 2)) !important;
+    width: min(710px, calc(100vw - 32px)) !important;
+    height: min(610px, calc(100vh - 32px)) !important;
+}
+
+.call-window .k-window-content {
+    position: relative;
+    padding: 0;
+    overflow: visible;
+}
+
+.call-content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.call-status {
+    margin-bottom: 24px;
+    font-size: var(--kendo-font-size-xl);
+    font-family: 'Inter', var(--kendo-font-family, sans-serif);
+}
+
+.call-status-label {
+    margin-top: 8px;
+    color: var(--kendo-color-subtle);
+    font-size: 16px;
+    line-height: 150%;
+}
+
+.call-name {
+    font-size: 20px;
+    line-height: 150%;
+    font-weight: 400;
+}
+
+.call-avatar {
+    width: 144px;
+    height: 144px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.call-toolbar-anchor {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    width: 0;
+    height: 0;
+}
+
+.k-floating-toolbar.call-toolbar {
+    width: max-content;
+    max-width: min(497px, calc(70vw - 22.4px));
+}
+
+@media (max-width: 767px) {
+    .call-window {
+        top: max(16px, calc((100vh - 610px) / 2)) !important;
+        left: max(16px, calc((100vw - 540px) / 2)) !important;
+        width: min(540px, calc(100vw - 32px)) !important;
+    }
+}
+
+@media (max-width: 479px) {
+    .call-window {
+        left: max(16px, calc((100vw - 300px) / 2)) !important;
+        width: min(300px, calc(100vw - 32px)) !important;
+    }
+
+    .k-floating-toolbar.call-toolbar {
+        max-width: calc(100vw - 95px);
+    }
+}

@@ -1,6 +1,11 @@
 import * as React from 'react';
-import { Diagram, DiagramShapeTooltip, ShapeDefaults, DiagramLayout } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import {
+    Diagram,
+    DiagramWidget,
+    DiagramShapeTooltip,
+    ShapeDefaults,
+    DiagramLayout
+} from '@progress/kendo-react-diagram';
 import { shapes, connections } from './data';
 import './styles.css';
 
@@ -27,9 +32,7 @@ const App = () => {
 
     return (
         <div style={{ width: '100%', height: 400 }}>
-            <div className="info-banner">
-                Hover over the shapes to see custom tooltip template.
-            </div>
+            <div className="info-banner">Hover over the shapes to see custom tooltip template.</div>
             <Diagram
                 ref={diagramRef}
                 shapes={shapes}

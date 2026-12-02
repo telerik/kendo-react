@@ -1,0 +1,77 @@
+.demo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.demo-container .profile-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--kendo-color-surface-alt);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-md);
+}
+
+.demo-container .avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--kendo-color-primary);
+    color: var(--kendo-color-on-primary);
+    font-weight: 600;
+}
+
+.demo-container .profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.demo-container .profile-name-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.demo-container .profile-name {
+    font-weight: 600;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.demo-container .level-badge {
+    padding: 0 0.5rem;
+    background-color: var(--kendo-color-warning-subtle);
+    color: var(--kendo-color-warning-on-subtle);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.demo-container .profile-stats {
+    display: flex;
+    gap: 0.75rem;
+    color: var(--kendo-color-subtle);
+    font-size: 0.875rem;
+}
+
+.demo-container .achievements {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    margin-top: 0.25rem;
+}
+
+.demo-container .achievement-tag {
+    padding: 0 0.5rem;
+    background-color: var(--kendo-color-base-subtle);
+    color: var(--kendo-color-base-on-subtle);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: 0.875rem;
+}

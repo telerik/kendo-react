@@ -4,8 +4,6 @@ page_title: KendoReact Agentic UI Generator Prompt Library
 description: Explore the extensive collection of prompts that you can use with the KendoReact Agentic UI Generator.
 slug: agentic_ui_generator_prompt_library
 position: 20
-tag: updated
-release_tag: Q3 2026
 ---
 
 # KendoReact Agentic UI Generator Prompt Library

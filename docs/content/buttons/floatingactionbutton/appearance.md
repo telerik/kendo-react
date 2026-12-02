@@ -1,79 +1,74 @@
 ---
 title: Appearance
-description: 'Specify the appearance of the KendoReact FloatingActionButton component in React projects.'
+description: 'Configure the size, roundness, and theme color of the KendoReact FloatingActionButton to match your application design.'
 components: ['floatingactionbutton']
 slug: appearance_floatingactionbutton
-position: 5
+position: 6
 ---
 
-# Appearance
+# FloatingActionButton Appearance
 
-The FloatingActionButton component provides many predefined appearance options such as different shapes, sizes and theme colors.
+The FloatingActionButton provides predefined appearance options such as different sizes, border radii, and theme colors. If you omit an appearance property, the active Kendo theme supplies its default value.
+
+Apart from the default vision of the FloatingActionButton, these alternative styling options enable you to configure each individual aspect of the appearance of a FloatingActionButton.
 
 -   [Size](#size)
--   [Rounded](#rounded)
+-   [Roundness](#roundness)
 -   [Theme Color](#theme-color)
 
 The following example demonstrates all the available appearance options of the FloatingActionButton in a single, configurable demo.
 
-{% meta height:220 %}
-{% embed_file floatingactionbutton/appearance/func/app.tsx preview %}
-{% embed_file floatingactionbutton/appearance/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/floatingactionbutton/appearance/func/" height="220"></demo>
 
 ## Size
 
-The FloatingActionButton allows you to set different sizes.
+The KendoReact FloatingActionButton enables you to configure its size by using the [`size`](slug:api_buttons_floatingactionbuttonprops#toc-size) property.
 
-The available [`size`]({% slug api_buttons_floatingactionbuttonprops %}#toc-size) values are:
+The [`size`](slug:api_buttons_floatingactionbuttonprops#toc-size) option supports the following values:
 
--   `small`&mdash;Applies half of the default padding, e.g. `8px`.
--   `medium` (Default)&mdash;Applies the default padding, e.g. `16px`.
--   `large`&mdash;Applies one and one half of the default padding, e.g. `24px`.
+-   `xsmall`
+-   `small`
+-   `medium`
+-   `large`
 
-{% meta height:200 %}
-{% embed_file floatingactionbutton/appearance/size/func/app.tsx preview %}
-{% embed_file floatingactionbutton/appearance/size/func/main.tsx %}
-{% embed_file floatingactionbutton/appearance/size/func/styles.css %}
-{% endmeta %}
+The following example demonstrates how to define the size of the FloatingActionButton.
 
-## Rounded
+<demo metaUrl="buttons/floatingactionbutton/appearance/size/func/" height="200"></demo>
 
-The FloatingActionButton allows you to set different rounding options.
+## Roundness
 
-The available [`rounded`]({% slug api_buttons_floatingactionbuttonprops %}#toc-rounded) values are:
+The FloatingActionButton lets you apply different roundness to the component through its [`rounded`](slug:api_buttons_floatingactionbuttonprops#toc-rounded) property.
+
+The [`rounded`](slug:api_buttons_floatingactionbuttonprops#toc-rounded) option supports the following values:
 
 -   `small`
--   `medium` (Default)
+-   `medium`
 -   `large`
 -   `full`
 -   `none`
 
-{% meta height:360 %}
-{% embed_file floatingactionbutton/appearance/rounded/func/app.tsx preview %}
-{% embed_file floatingactionbutton/appearance/rounded/func/main.tsx %}
-{% embed_file floatingactionbutton/appearance/rounded/func/styles.css %}
-{% endmeta %}
+The following example demonstrates how to define the border radius of the FloatingActionButton for icon-only, text-only, and combined content.
+
+<demo metaUrl="buttons/floatingactionbutton/appearance/rounded/func/" height="360"></demo>
 
 ## Theme Color
 
-The FloatingActionButton allows you to specify predefined theme colors.
+The FloatingActionButton allows you to set different theme colors with its [`themeColor`](slug:api_buttons_floatingactionbuttonprops#toc-themeColor) property.
 
-The available [`themeColor`]({% slug api_buttons_floatingactionbuttonprops %}#toc-themeColor) values are:
+The [`themeColor`](slug:api_buttons_floatingactionbuttonprops#toc-themeColor) option supports the following values:
 
--   `base`&mdash;Applies coloring based on the base theme color.
--   `primary` (Default)&mdash;Applies coloring based on the primary theme color.
--   `secondary`&mdash;Applies coloring based on the secondary theme color.
--   `tertiary`&mdash;Applies coloring based on the tertiary theme color.
+-   `base`
+-   `primary`
+-   `secondary`
+-   `tertiary`
 
-{% meta height:280 %}
-{% embed_file floatingactionbutton/appearance/theme-color/func/app.tsx preview %}
-{% embed_file floatingactionbutton/appearance/theme-color/func/main.tsx %}
-{% embed_file floatingactionbutton/appearance/theme-color/func/styles.css %}
-{% endmeta %}
+The following example demonstrates how to define the theme color of the FloatingActionButton.
+
+<demo metaUrl="buttons/floatingactionbutton/appearance/theme-color/func/" height="280"></demo>
 
 ## Suggested Links
 
--   [API Reference of the FloatingActionButton]({% slug api_buttons_floatingactionbutton %})
--   [API Reference of the FloatingActionButtonProps]({% slug api_buttons_floatingactionbuttonprops %})
--   [Creating Custom Styles]({% slug themebuilder %})
+-   [API Reference of the FloatingActionButton](slug:api_buttons_floatingactionbutton)
+-   [API Reference of the FloatingActionButtonProps](slug:api_buttons_floatingactionbuttonprops)
+-   [Icon Options](slug:icons_floatingactionbutton)
+-   [Creating Custom Styles with ThemeBuilder](slug:themebuilder)

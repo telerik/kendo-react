@@ -1,0 +1,47 @@
+.timezone-demo {
+    max-width: 620px;
+}
+
+.timezone-demo__summary {
+    margin: 0 0 24px;
+    padding: 12px 16px;
+    border-left: 3px solid #087e8b;
+    background-color: #f5f7f8;
+}
+
+.timezone-demo__row {
+    display: grid;
+    grid-template-columns: 130px minmax(0, 1fr);
+    gap: 12px;
+    padding: 8px 0;
+}
+
+.timezone-demo__row + .timezone-demo__row {
+    border-top: 1px solid #dce3e6;
+}
+
+.timezone-demo__row dt {
+    font-weight: 600;
+}
+
+.timezone-demo__row dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+}
+
+.timezone-demo__picker {
+    min-height: 400px;
+}
+
+.timezone-demo__input {
+    width: 170px;
+    max-width: 100%;
+}
+
+@media (max-width: 480px) {
+    .timezone-demo__row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+    }
+}

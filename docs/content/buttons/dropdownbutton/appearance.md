@@ -1,108 +1,96 @@
 ---
 title: Appearance
-description: 'Add alternative styling options to the KendoReact DropDownButton in React projects.'
+description: 'Configure the size, roundness, fill mode, and theme color of the KendoReact DropDownButton to match your application design.'
 components: ['dropdownbutton']
 slug: appearance_dropdownbutton
-position: 6
+position: 5
 ---
 
-# Appearance
+# DropDownButton Appearance
 
-The DropDownButton provides a predefined set of appearance options.
+The DropDownButton provides predefined appearance options such as different sizes, border radii, fill modes, and theme colors. If you omit an appearance property, the active Kendo theme supplies its default value.
 
 Apart from the default vision of the DropDownButton, these alternative styling options enable you to configure each individual aspect of the appearance of a DropDownButton.
 
+Use these links to go directly to each appearance option:
+
 -   [Size](#size)
--   [Border Radius](#border-radius)
+-   [Roundness](#roundness)
 -   [Fill Mode](#fill-mode)
--   [Theme Colors](#theme-colors)
+-   [Theme Color](#theme-color)
 
 The following example demonstrates all the available appearance options of the DropDownButton in a single, configurable demo.
 
-{% meta height:250 %}
-{% embed_file dropdownbutton/appearance/func/app.tsx preview %}
-{% embed_file dropdownbutton/appearance/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/dropdownbutton/appearance/func/" height="300"></demo>
 
 ## Size
 
-The KendoReact DropDownButton enables you to configure its [`size`](slug:api_buttons_dropdownbuttonprops#size).
+The KendoReact DropDownButton enables you to configure its size by using the [`size`](slug:api_buttons_dropdownbuttonprops#toc-size) property.
 
+The [`size`](slug:api_buttons_dropdownbuttonprops#toc-size) option supports the following values:
+
+-   `xs`
 -   `small`
--   `medium` (Default)
+-   `medium`
 -   `large`
 
-The following example demonstrates how to set the size of the DropDownButton.
+The following example demonstrates how to define the size of the DropDownButton.
 
-{% meta height:200 %}
-{% embed_file dropdownbutton/appearance/size/app.tsx preview %}
-{% embed_file dropdownbutton/appearance/size/main.tsx %}
-{% embed_file dropdownbutton/appearance/size/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/dropdownbutton/appearance/size/" height="200"></demo>
 
-## Border Radius
+## Roundness
 
-The DropDownButton enables you to apply different `border radius` to the component through the [`rounded`](slug:api_buttons_dropdownbuttonprops#rounded) property.
+The DropDownButton lets you apply different roundness to the component through its [`rounded`](slug:api_buttons_dropdownbuttonprops#toc-rounded) property.
 
-The [`rounded`](slug:api_buttons_dropdownbuttonprops#rounded) option supports the following values:
+The [`rounded`](slug:api_buttons_dropdownbuttonprops#toc-rounded) option supports the following values:
 
 -   `small`
--   `medium` (Default)
+-   `medium`
 -   `large`
 -   `full`
+-   `none`
 
 The following example demonstrates how to define the border radius of the DropDownButton.
 
-{% meta height:200 %}
-{% embed_file dropdownbutton/appearance/rounded/app.tsx preview %}
-{% embed_file dropdownbutton/appearance/rounded/main.tsx %}
-{% embed_file dropdownbutton/appearance/rounded/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/dropdownbutton/appearance/rounded/" height="200"></demo>
 
 ## Fill Mode
 
-The DropDownButton allows you to set different fill modes by using the [`fillMode`](slug:api_buttons_dropdownbuttonprops#fillMode) property.
+The DropDownButton allows you to set different fill modes by using its [`fillMode`](slug:api_buttons_dropdownbuttonprops#toc-fillMode) property.
 
-The [`fillMode`](slug:api_buttons_dropdownbuttonprops#fillMode) option supports the following values:
+The [`fillMode`](slug:api_buttons_dropdownbuttonprops#toc-fillMode) option supports the following values:
 
--   `solid` (Default)
+-   `solid`
 -   `flat`
 -   `outline`
+-   `clear`
 -   `link`
 
 The following example demonstrates how to define the fill mode of the DropDownButton.
 
-{% meta height:200 %}
-{% embed_file dropdownbutton/appearance/fillMode/app.tsx preview %}
-{% embed_file dropdownbutton/appearance/fillMode/main.tsx %}
-{% embed_file dropdownbutton/appearance/fillMode/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/dropdownbutton/appearance/fillMode/" height="200"></demo>
 
-## Theme Colors
+## Theme Color
 
-The DropDownButton allows you to set different theme colors by using the [`themeColor`](slug:api_buttons_dropdownbuttonprops#themeColor) property. It accepts values of type [`DropDownButtonThemeColor`](slug:api_buttons_dropdownbuttonprops) or `none`.
+The DropDownButton allows you to set different theme colors with its [`themeColor`](slug:api_buttons_dropdownbuttonprops#toc-themeColor) property.
 
-The [`themeColor`](slug:api_buttons_dropdownbuttonprops#themeColor) option supports the following values:
+The [`themeColor`](slug:api_buttons_dropdownbuttonprops#toc-themeColor) option supports the following values:
 
--   `base` (Default) - Applies coloring based on the `base` theme color.
--   `primary` - Applies coloring based on the `primary` theme color.
--   `secondary` - Applies coloring based on the `secondary` theme color.
--   `tertiary` - Applies coloring based on the `tertiary` theme color.
--   `info` - Applies coloring based on the `info` theme color.
--   `success` - Applies coloring based on the `success` theme color.
--   `warning` - Applies coloring based on the `warning` theme color.
--   `error` - Applies coloring based on the `error` theme color.
--   `inverse` - Applies coloring based on the `inverse` theme color.
+-   `base`
+-   `primary`
+-   `secondary`
+-   `tertiary`
+-   `info`
+-   `success`
+-   `warning`
+-   `error`
+-   `inverse`
 
 The following example demonstrates how to define the theme color of the DropDownButton.
 
-{% meta height:170 %}
-{% embed_file dropdownbutton/appearance/themeColor/app.tsx preview %}
-{% embed_file dropdownbutton/appearance/themeColor/main.tsx %}
-{% embed_file dropdownbutton/appearance/themeColor/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/dropdownbutton/appearance/themeColor/" height="170"></demo>
 
 ## Suggested Links
 
 -   [API Reference of the DropDownButton](slug:api_buttons_dropdownbuttonprops)
--   [Creating Custom Styles](slug:themebuilder)
+-   [Creating Custom Styles with ThemeBuilder](slug:themebuilder)

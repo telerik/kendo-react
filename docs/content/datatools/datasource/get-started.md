@@ -23,7 +23,7 @@ After completing this guide, you will have a React Grid running with the [`useDa
 To follow the steps in this guide, you need to have a React project set up. If you don't have one, you can create a new React application using Vite by running the following command in your terminal:
 
 ```sh
-npm create vite@latest my-app -- --template react
+npm create vite@latest my-app -- --template react-ts
 ```
 
 This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**](slug://getting_started).
@@ -45,13 +45,7 @@ After installing the Data Tools package, import the desired hooks in the React A
 Place the `import` statements in the App component file (for example: `src/App.tsx`) for your project. Note that the steps for installing and importing all data tools are identical.
 
 ```tsx
-// ES2015 module syntax
-import { useDataSource } from '@@progress/kendo-react-data-tools';
-```
-
-```tsx
-// CommonJS format
-const { useDataSource } = require('@progress/kendo-react-data-tools');
+import { useDataSource } from '@progress/kendo-react-data-tools';
 ```
 
 ## Use the Component
@@ -116,7 +110,7 @@ The Data Tools package provides the following components:
 -   [Filter](slug://overview_filter) (premium)
 -   [Pager](slug://overview_pager)
 
-# KendoReact Inputs APIs
+## KendoReact Data Tools APIs
 
 [Data Tools API](slug://api_data-tools)
 

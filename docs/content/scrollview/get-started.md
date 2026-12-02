@@ -14,48 +14,47 @@ This guide provides the information you need to start using the KendoReact Scrol
 
 After the completion of this guide, you will be able to achieve an end result as demonstrated in the following example.
 
-{% meta height:460 %}
-{% embed_file get-started/func/app.tsx preview %}
-{% embed_file get-started/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="scrollview/get-started/func/" height="460"></demo>
 
 ## Before You Begin
 
 To follow the steps in this guide, you need to have a React project set up. If you don't have one, you can create a new React application using Vite by running the following command in your terminal:
 
 ```sh
-npm create vite@latest my-app -- --template react
+npm create vite@latest my-app -- --template react-ts
 ```
 
-This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**](slug://getting_started).
+This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**](https://www.telerik.com/kendo-react-ui/components/getting-started).
 
-> tip You can speed up the development of your KendoReact application with the [Kendo UI Template Wizard for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=KendoUI.kendotemplatewizard).
+> tip You can accelerate your ScrollView journey with the [KendoReact Agentic UI Generator](https://www.telerik.com/kendo-react-ui/components/ai-tools/agentic-ui-generator/getting-started) and the [Component Assistant prompts](https://www.telerik.com/kendo-react-ui/components/ai-tools/agentic-ui-generator/prompt-library#component-assistant).
 
 ## Install the Component
 
-To install the ScrollView package, run the following command in the root folder of your React project:
+The KendoReact ScrollView package is distributed via [npm](https://www.npmjs.com/package/@progress/kendo-react-scrollview) and can be installed using the npm package manager.
+
+To install the ScrollView package along with its [dependencies](#kendoreact-scrollview-dependencies) and Kendo theme, run the following command in the root folder of your React project:
 
 ```sh
-npm i @progress/kendo-react-scrollview
+npm i @progress/kendo-react-scrollview @progress/kendo-theme-meridian
 ```
 
-## Importing the Component
+Import the CSS file from the package in `src/App.tsx`. Add this import before your existing `App.css` import:
 
-After installing the package, import the ScrollView component in the React App. In the `src/App.js` file of your React project, import the `ScrollView` component from the ScrollView package.
+```jsx
+import '@progress/kendo-theme-meridian/dist/all.css';
+```
+
+> tip Are you looking for guidance around how to create visually appealing and consistent user interfaces with Telerik UI components? Check out the [Progress Design System](https://www.telerik.com/design-system/docs/).
+
+## Use the Component
+
+After installing the package, import the ScrollView component in the React App. In the `src/App.tsx` file of your React project, import the `ScrollView` component from the ScrollView package.
 
 ```jsx-no-run
-// ES2015 module syntax
 import { ScrollView } from "@progress/kendo-react-scrollview";
 ```
 
-```jsx-no-run
-// CommonJS format
-const { ScrollView } = require('@progress/kendo-react-scrollview');
-```
-
-## Using the Component
-
-1. Map the array of objects by adding the following code in the `src/App.js` file.
+1. Map the array of objects by adding the following code in the `src/App.tsx` file.
 
 ```jsx
 const items = [
@@ -66,10 +65,10 @@ const items = [
 ];
 ```
 
-1. Add the component's markup to the `src/App.js` file in your project.
+1. Add the component's markup to the `src/App.tsx` file in your project.
 
 ```jsx
-import 'style.css';
+import './style.css';
 
 const App = () => {
     return (
@@ -85,6 +84,7 @@ const App = () => {
                                 src={item.url}
                                 alt={'KendoReact ScrollView Photo'}
                                 style={{ width: 512, height: 384 }}
+                                // Stop native image dragging from interfering with swiping.
                                 draggable={false}
                             />
                         </div>
@@ -122,40 +122,15 @@ export default App;
 }
 ```
 
-1. To style the ScrollView, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of the [three beautiful themes]({% slug themesandstyles %}) for KendoReact.
-
-    2.1. Install the Default theme package.
-
-    ```sh
-    npm install --save @progress/kendo-theme-default
-    ```
-
-    2.2. Import the CSS file from the package in `src/App.js`. Add this import before your existing `App.css` import.
-
-    ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
-    ```
-
 1. Build and run the application by typing the following command in the root folder of your project:
 
     ```sh
-    npm start
+    npm run dev
     ```
 
-1. Navigate to <http://localhost:3000> to see the KendoReact ScrollView component on the page.
+1. Navigate to <http://localhost:5173> to see the KendoReact ScrollView component on the page.
 
-## Activating Your License Key
-
-**Important**: The KendoReact ScrollView is a premium component that requires a license key file to be installed in your project. This applies to both trial and commercial usage:
-
--   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
--   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
-
-Without a valid license key file, the component will display licensing warnings and watermarks.
-
-Follow the instructions on the KendoReact [My License page]({% slug my_license %}) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
-
-## Dependencies
+## KendoReact ScrollView Dependencies
 
 The ScrollView package requires you to install the following [peer dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/) in your application:
 
@@ -166,17 +141,34 @@ The ScrollView package requires you to install the following [peer dependencies]
 | @progress/kendo-licensing  | Contains the internal infrastructure related to licensing.                                                                                                                  |
 | @progress/kendo-react-intl | Contains the KendoReact Internationalization package that applies the desired cultures by providing services and pipes for the parsing and formatting of dates and numbers. |
 | @progress/kendo-svg-icons  | Contains the KendoReact SVG icons.                                                                                                                                          |
+| @progress/kendo-react-common | Contains common utilities for the KendoReact UI components. |
 
-## Suggested Links
+## Activating Your License Key
+
+**Important**: The KendoReact ScrollView is a premium component that requires a license key file to be installed in your project:
+
+-   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
+-   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
+
+Without a valid license key file, the component will display licensing warnings and watermarks.
+
+Follow the instructions on the KendoReact [My License page](slug:my_license) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
+
+## Next Steps
 
 -   [Enabling the endless scrolling]({% slug endlessscrolling_scrollview %})
 -   [Displaying pager overlays]({% slug paging_scrollview %})
--   [API Reference of the ScrollView]({% slug api_scrollview_scrollview %})
 
 ## Learning Resources
 
--   [Getting Started with KendoReact]({% slug getting_started %})
--   [Virtual Classroom (Introductory Course Available to Trial and Commercial License Holders)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
+-   [Getting Started with KendoReact](slug:getting_started)
+-   [React ScrollView Overview](slug:overview_scrollview)
+-   [API Reference of the KendoReact ScrollView](slug:api_scrollview)
+-   [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+-   [Video Courses](slug:virtualclass)
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)
+-   [ScrollView API](slug:api_scrollview_scrollview)
 -   [Explore the Finance Portfolio Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/finance-application/)
 -   [Explore the Coffee Warehouse Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/react-coffee-warehouse-dashboard/)
--   [Explore the Github Issues Grid Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/issues-grid/)
+-   [Explore the GitHub Issues Grid Sample Application](https://www.telerik.com/kendo-react-ui/components/sample-applications/issues-grid/)

@@ -7,7 +7,7 @@ slug: api_charts_mousewheelzoom
 ---
 
 # MousewheelZoom
-The configuration of the mousewheel action for zooming.
+Specifies the configuration of the mousewheel action for zooming.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ The configuration of the mousewheel action for zooming.
 <td class="table-cell-comment">
 
 
-Specifies an axis that will not be zoomed.
+Specifies an axis that should not be zoomed.
 
 
 </td>
@@ -94,7 +94,7 @@ number
 
 Specifies the zoom rate as percentage of the axis range. The default value is 0.3 or 30% of the axis range.
 
-The accepted range is from 0.01 to 0.9 (1% to 90%).
+Accepts the range from 0.01 to 0.9 (1% to 90%).
 
 
 

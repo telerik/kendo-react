@@ -1,0 +1,20 @@
+.k-scheduler-weekview .k-group-cell,
+.k-scheduler-monthview .k-group-cell {
+    overflow: visible;
+    min-width: 560px;
+}
+
+.k-scheduler-weekview .k-scheduler-head,
+.k-scheduler-weekview .k-scheduler-body,
+.k-scheduler-monthview .k-scheduler-head,
+.k-scheduler-monthview .k-scheduler-body {
+    min-width: calc(3 * 560px + 100px);
+}
+
+.k-scheduler .k-scheduler-layout-flex.k-scheduler-agendaview .k-group-cell {
+    overflow: hidden;
+}
+
+.k-scheduler .k-event {
+    min-width: 0;
+}

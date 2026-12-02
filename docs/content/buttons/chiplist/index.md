@@ -6,7 +6,7 @@ slug: overview_chiplist
 position: 1
 ---
 
-# KendoReact ChipList Overview
+# ChipList Overview
 
 The ChipList allows you to organize a number of individual chips in a manageable list.
 

@@ -1,6 +1,5 @@
 import * as React from 'react';
-import { Diagram, ConnectionDefaults } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import { Diagram, DiagramWidget, ConnectionDefaults } from '@progress/kendo-react-diagram';
 import { processSteps, connections } from './data';
 
 const connectionDefaults: ConnectionDefaults = {

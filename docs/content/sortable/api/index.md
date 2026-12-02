@@ -46,33 +46,6 @@ position: 1
 <span class="section-key">
 
 
-## Class
-
-
-</span>
-
-
-  <ul class="api-item-list">
-    <li class="api-item">
-        <a href="{% slug api_sortable_sortableondragendevent %}">SortableOnDragEndEvent</a>
-    </li>
-    <li class="api-item">
-        <a href="{% slug api_sortable_sortableondragoverevent %}">SortableOnDragOverEvent</a>
-    </li>
-    <li class="api-item">
-        <a href="{% slug api_sortable_sortableondragstartevent %}">SortableOnDragStartEvent</a>
-    </li>
-    <li class="api-item">
-        <a href="{% slug api_sortable_sortableonnavigateevent %}">SortableOnNavigateEvent</a>
-    </li>
-  </ul>
-</div>
-<div class="api-index-section">
-
-
-<span class="section-key">
-
-
 ## Interface
 
 
@@ -84,7 +57,22 @@ position: 1
         <a href="{% slug api_sortable_sortableemptyitemuiprops %}">SortableEmptyItemUIProps</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_sortable_sortablehandle %}">SortableHandle</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_sortable_sortableitemuiprops %}">SortableItemUIProps</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_sortable_sortableondragendevent %}">SortableOnDragEndEvent</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_sortable_sortableondragoverevent %}">SortableOnDragOverEvent</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_sortable_sortableondragstartevent %}">SortableOnDragStartEvent</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_sortable_sortableonnavigateevent %}">SortableOnNavigateEvent</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_sortable_sortableprops %}">SortableProps</a>

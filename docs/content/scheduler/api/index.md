@@ -141,6 +141,9 @@ position: 1
         <a href="{% slug api_scheduler_schedulerpropscontext %}">SchedulerPropsContext</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_scheduler_schedulerquickcreateform %}">SchedulerQuickCreateForm</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_scheduler_schedulerremovedialog %}">SchedulerRemoveDialog</a>
     </li>
     <li class="api-item">
@@ -325,6 +328,12 @@ position: 1
     </li>
     <li class="api-item">
         <a href="{% slug api_scheduler_schedulerprops %}">SchedulerProps</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_scheduler_schedulerquickcreateformprops %}">SchedulerQuickCreateFormProps</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_scheduler_schedulerquickcreateformstatechangeevent %}">SchedulerQuickCreateFormStateChangeEvent</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_scheduler_schedulerremovedialogprops %}">SchedulerRemoveDialogProps</a>
@@ -565,6 +574,9 @@ position: 1
     </li>
     <li class="api-item">
         <a href="{% slug api_scheduler_schedulerpropscontexttype %}">SchedulerPropsContextType</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_scheduler_schedulerquickcreateformdefaultprops %}">schedulerQuickCreateFormDefaultProps</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_scheduler_schedulerremovedialoghandle %}">SchedulerRemoveDialogHandle</a>

@@ -50,9 +50,10 @@ Represents the props of the KendoReact ChartNavigatorSeriesHighlight component.
 <td class="table-cell-comment">
 
 
-The border of the highlighted Chart series.
-
-The color is computed automatically from the base point color. The border option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"donut"`, `"bubble"`, `"pie"`, `"candlestick"`, or `"ohlc"`.
+Specifies the border of the highlighted Chart series.
+Computes the color automatically from the base point color.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to
+`"donut"`, `"bubble"`, `"pie"`, `"candlestick"`, or `"ohlc"`.
 
 
 </td>
@@ -87,7 +88,8 @@ string
 <td class="table-cell-comment">
 
 
-The highlight color. Accepts a valid CSS color string, including hex and rgb. The color option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"donut"` or `"pie"`.
+Specifies the highlight color. Accepts a valid CSS color string, including HEX and RGB.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"donut"` or `"pie"`.
 
 
 </td>
@@ -106,7 +108,7 @@ The highlight color. Accepts a valid CSS color string, including hex and rgb. Th
 <code>
 
 
-string | number
+number
 
 
 </code>
@@ -122,7 +124,7 @@ string | number
 <td class="table-cell-comment">
 
 
-The opacity of the series when another series is highlighted.
+Specifies the opacity of the series when another series is highlighted.
 
 
 </td>
@@ -157,7 +159,45 @@ The opacity of the series when another series is highlighted.
 <td class="table-cell-comment">
 
 
-The line of the highlighted Chart series. The color is computed automatically from the base point color. The line option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"candlestick"` or `"ohlc"`.
+Specifies the line of the highlighted Chart series.
+Computes the color automatically from the base point color.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"candlestick"` or `"ohlc"`.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### markers?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+MarkersHighlight
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the appearance of the highlighted point markers.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"line"`, `"area"`, `"scatter"`, `"scatterLine"`, or `"rangeArea"`.
 
 
 </td>
@@ -192,7 +232,8 @@ number
 <td class="table-cell-comment">
 
 
-The opacity of the highlighted points. The opacity option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bubble"`, `"pie"`, or `"donut"`.
+Specifies the opacity of the highlighted points.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bubble"`, `"pie"`, or `"donut"`.
 
 
 </td>
@@ -227,16 +268,7 @@ The opacity of the highlighted points. The opacity option is supported when [`se
 <td class="table-cell-comment">
 
 
-A function for handling the toggling of the points highlight.
-
-The available argument fields are:
-- `preventDefault`&mdash;A function that can be used to prevent the showing of the default highlight overlay.
-- `show`&mdash;A Boolean value indicating whether the highlight has to be shown.
-- `visual`&mdash;The visual element that needs to be highlighted.
-- `category`&mdash;The point category.
-- `dataItem`&mdash;The point `dataItem`.
-- `value`&mdash;The point value.
-- `series`&mdash;The point series.
+Specifies a function for handling the toggling of the points highlight.
 
 
 </td>
@@ -271,7 +303,9 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart highlights the series when the user hovers over it with the mouse. By default, the highlighting of the Chart series is enabled.
+Determines whether the Chart highlights the series when the user hovers over it with the mouse.
+When set to `true`, the Chart highlights the series when the user hovers over it with the mouse.
+By default, the highlighting of the Chart series is enabled.
 
 
 </td>
@@ -290,7 +324,7 @@ If set to `true`, the Chart highlights the series when the user hovers over it w
 <code>
 
 
-(e: [HighlightVisualArgs]({% slug api_charts_highlightvisualargs %})) => Element
+(e: [HighlightVisualArgs]({% slug api_charts_highlightvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -306,24 +340,7 @@ If set to `true`, the Chart highlights the series when the user hovers over it w
 <td class="table-cell-comment">
 
 
-A function for setting custom visuals for the point highlights.
-
-The available argument fields are:
-- `createVisual`&mdash;A function that can be used to get the default highlight visual.
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `visual`&mdash;The visual element that needs to be highlighted.
-- `options`&mdash;The point options.
-- `category`&mdash;The point category.
-- `dataItem`&mdash;The point `dataItem`.
-- `value`&mdash;The point value.
-- `sender`&mdash;The Chart instance.
-- `series`&mdash;The point series.
-- `stackValue`&mdash;The cumulative point value on the stack. Available only for the stackable series.
-- `percentage`&mdash;The point value represented as a percentage value. Available only for the Donut, Pie, and 100% stacked charts.
-- `runningTotal`&mdash;The sum of point values since the last `"runningTotal"` summary point. Available for the Waterfall series.
-- `total`&mdash;The sum of all previous series values. Available for the Waterfall series.
-- `from`&mdash;The `from` point highlight visual options. Available for the RangeArea and VerticalRangeArea series.
-- `to`&mdash;The `to` point highlight visual options. Available for the RangeArea and VerticalRangeArea series.
+Specifies a function for setting custom visuals for the point highlights.
 
 
 </td>

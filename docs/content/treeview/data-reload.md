@@ -51,6 +51,7 @@ const App = () => {
         if (newData.includes(event.item)) {
             newData.unshift({ text: `added item #${addedItemsCounter.current++}` });
         } else {
+            // The clicked item is in the last root's items, or else in the second-to-last root's.
             const parentIndex = newData[newData.length - 1].items.includes(event.item) ? newData.length - 1 : newData.length - 2;
 
             newData[parentIndex] = Object.assign({}, newData[parentIndex], { items: newData[parentIndex].items.slice() });

@@ -6,7 +6,7 @@ slug: overview_otpinput
 position: 0
 ---
 
-# KendoReact OTPInput Overview
+# OTPInput Overview
 
 The KendoReact OTPInput enables users to enter one-time passwords during multi-factor authentication.
 

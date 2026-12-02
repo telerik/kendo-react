@@ -6,7 +6,7 @@ slug: overview_rangeslider
 position: 0
 ---
 
-# KendoReact RangeSlider Overview
+# RangeSlider Overview
 
 The KendoReact RangeSlider enables the user to increase, decrease, and select predefined values by dragging its handle along the track or by clicking the value on the scale or using the arrow keys.
 

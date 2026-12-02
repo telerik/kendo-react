@@ -6,7 +6,7 @@ slug: overview_arcgauge_gauges
 position: 1
 ---
 
-# KendoReact ArcGauge Overview
+# ArcGauge Overview
 
 The KendoReact ArcGauge represents value ranges on its arc.
 

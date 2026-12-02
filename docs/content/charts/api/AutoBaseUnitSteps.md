@@ -7,9 +7,11 @@ slug: api_charts_autobaseunitsteps
 ---
 
 # AutoBaseUnitSteps
-The provided time-interval steps when `baseUnit` is set to either `"fit"` or `"auto"`.
-The axis will try to divide the active period into the smallest possible units
-that yield `maxDateGroups` or less discrete intervals.
+Specifies the allowed time-interval steps when `baseUnit` is set to either `"fit"` or `"auto"`.
+
+Divides the active period into the smallest possible intervals
+that do not exceed the set `maxDateGroups` value.
+
 
 
 <table class="api-table api-table-properties">
@@ -52,7 +54,7 @@ number[]
 <td class="table-cell-comment">
 
 
-The preferred interval steps when displaying days.
+Specifies the interval steps when displaying days.
 
 
 </td>
@@ -87,7 +89,7 @@ number[]
 <td class="table-cell-comment">
 
 
-The preferred interval steps when displaying hours.
+Specifies the interval steps when displaying hours.
 
 
 </td>
@@ -122,7 +124,7 @@ number[]
 <td class="table-cell-comment">
 
 
-The preferred interval steps when displaying milliseconds.
+Specifies the interval steps when displaying milliseconds.
 
 
 </td>
@@ -157,7 +159,7 @@ number[]
 <td class="table-cell-comment">
 
 
-The preferred interval steps when displaying minutes.
+Specifies the interval steps when displaying minutes.
 
 
 </td>
@@ -192,7 +194,7 @@ number[]
 <td class="table-cell-comment">
 
 
-The preferred interval steps when displaying months.
+Specifies the interval steps when displaying months.
 
 
 </td>
@@ -227,7 +229,7 @@ number[]
 <td class="table-cell-comment">
 
 
-The preferred interval steps when displaying seconds.
+Specifies the interval steps when displaying seconds.
 
 
 </td>
@@ -262,7 +264,7 @@ number[]
 <td class="table-cell-comment">
 
 
-The preferred interval steps when displaying weeks.
+Specifies the interval steps when displaying weeks.
 
 
 </td>
@@ -297,7 +299,7 @@ number[]
 <td class="table-cell-comment">
 
 
-The preferred interval steps when displaying years.
+Specifies the interval steps when displaying years.
 
 
 </td>

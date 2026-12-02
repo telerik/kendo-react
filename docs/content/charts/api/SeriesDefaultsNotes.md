@@ -1,0 +1,167 @@
+---
+title: SeriesDefaultsNotes
+description: "Learn how to build custom functionality when working with the React Charts by Kendo UI with the help of the SeriesDefaultsNotes."
+api_reference: true
+type: inner_api
+slug: api_charts_seriesdefaultsnotes
+---
+
+# SeriesDefaultsNotes
+Represents the configuration options of the series notes.
+
+
+<table class="api-table api-table-properties">
+<thead>
+<tr>
+<th class="th-name">Name</th>
+<th class="th-type">Type</th>
+<th class="th-default">Default</th>
+<th class="th-desc">Description</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td class="table-cell-name">
+
+
+#### icon?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[SeriesDefaultsNotesIcon]({% slug api_charts_seriesdefaultsnotesicon %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the icon of the notes.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### label?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[SeriesDefaultsNotesLabel]({% slug api_charts_seriesdefaultsnoteslabel %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the label of the notes.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### line?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[NoteLine]({% slug api_charts_noteline %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the line of the notes.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### visual?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+(e: [SeriesNoteVisualArgs]({% slug api_charts_seriesnotevisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies a function for creating a custom visual for the notes.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+
+
+

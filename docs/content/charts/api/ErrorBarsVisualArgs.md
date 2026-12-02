@@ -7,7 +7,7 @@ slug: api_charts_errorbarsvisualargs
 ---
 
 # ErrorBarsVisualArgs
-The context for the error bars visual function.
+Represents the context for the error bars `visual` function.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ The context for the error bars visual function.
 <td class="table-cell-comment">
 
 
-A function that can be used to get the default visual.
+Specifies a function that gets the default visual.
 
 
 </td>
@@ -85,7 +85,7 @@ number
 <td class="table-cell-comment">
 
 
-The high value of the error bar.
+Specifies the high value of the error bar.
 
 
 </td>
@@ -120,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The low value of the error bar.
+Specifies the low value of the error bar.
 
 
 </td>
@@ -155,7 +155,7 @@ any
 <td class="table-cell-comment">
 
 
-The `options` object of the error bar.
+Specifies the `options` object of the error bar.
 
 
 </td>
@@ -190,7 +190,7 @@ Rect
 <td class="table-cell-comment">
 
 
-The rectangle that defines the normal position of the visual.
+Specifies the rectangle that defines the normal position of the visual.
 
 
 </td>
@@ -225,7 +225,7 @@ The rectangle that defines the normal position of the visual.
 <td class="table-cell-comment">
 
 
-The instance of the Chart component.
+Specifies the instance of the Chart component.
 
 
 </td>

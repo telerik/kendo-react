@@ -12,20 +12,13 @@ The KendoReact Date Inputs is a collection of customizable, responsive, and inte
 
 <CtaPanelOverview></CtaPanelOverview>
 
-{% meta height:1140 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% endmeta %}
+## React Date Inputs Example
 
-## What are the KendoReact Date Inputs?
+<demo metaUrl="dateinputs/overview/func/" height="1140"></demo>
 
-The KendoReact Date Inputs are native KendoReact components built specifically for the React ecosystem and distributed via npm.
+## Available Components
 
-> [@progress/kendo-react-dateinputs](https://www.npmjs.com/package/@progress/kendo-react-dateinputs)
-
-### Package Contents
-
-The package includes a rich selection of fully configurable button types that help you create stylish and practical applications.
+The package includes a rich selection of fully configurable date inputs that help you create stylish and practical applications.
 
 #### Free React Date Inputs
 
@@ -70,7 +63,7 @@ The following components are available for use without a commercial license.
     </Column>
 </Row>
 
-#### Advanced React Date Inputs
+#### Premium React Date Inputs
 
 The following components require a commercial license.
 
@@ -104,52 +97,48 @@ The following components require a commercial license.
     </Column>
 </Row>
 
-### Key Features
+## React Date Inputs Key Features
 
 The KendoReact Date Inputs provide the following key features. Note that this is not an exhaustive list.
 
--   Highly customizable and easy to style **appearance**
-    -   Built-in appearance options to adjust the size, fill, and form your date inputs
-    -   [Built-in themes](slug://themesandstyles)
-    -   [Theme customization](slug://customizingthemes)
-    -   [Custom themes](slug://themebuilder)
-    -   [Unstyled mode](slug://overview_unstyled)
--   Built-in **disabled mode** and **read-only mode** via the `disabled` and `readOnly` properties
--   Native implementation for **form validation**
--   Predefined and custom **date and time formats**
--   Customization options for the inputs and popups of all Date Inputs components
--   [Globalization](slug://globalization_dateinputs)
--   Out-of-the-box **accessibility** and **keyboard navigation**
+### Appearance
 
-## How Do the KendoReact Date Inputs Work?
+The Date Inputs inherit their colors and styles from the current [Kendo UI theme](slug:themesandstyles). You can customize their appearance through [theme variables](slug:customizingthemes) or configuration options.
 
-> The KendoReact Date Inputs provide both [free React date inputs](#free-react-date-inputs) and advanced date inputs which require a commercial license key or an active trial license key. If you need to develop apps using the [advanced React date inputs](#advanced-react-date-inputs) or other advanced KendoReact components and features, follow the instructions on the [My License page](slug://my_license) to activate your license.
+You can also create [custom themes](slug:themebuilder) or use [unstyled mode](slug:overview_unstyled) for full control over styling.
 
-The KendoReact Date Inputs are built natively for React, with no dependencies. They leverage key React concepts such as components-based architecture, props and state management, conditional rendering, and event handling.
+### Disabled and Read-Only Modes
 
-You have complete control over your React date inputs and you can extend or override their default behaviors and appearance via props and event handlers.
+The Date Inputs provide built-in disabled and read-only modes through the `disabled` and `readOnly` properties. [Read more about the DatePicker disabled state...](slug:disabled_datepicker)
 
-### React Date Inputs with Other KendoReact Components
+### Form Validation
 
-You can combine multiple KendoReact components with the React date inputs in the same application:
+The Date Inputs provide native form validation. [Read more about DatePicker forms support...](slug:forms_datepicker)
 
--   Add date inputs to your [Forms](slug://overview_form).
--   Show [Notifications](slug://overview_notification) when end users select or enter a date.
--   Include date and time selections in your [Grid](slug://overview_grid).
+### Date and Time Formats
 
-> The Date Inputs package is a dependency for multiple other KendoReact components.
+The Date Inputs support predefined and custom date and time formats. [Read more about DatePicker formats...](slug:formats_datepicker)
 
-### React Date Inputs with Other Telerik Components
+### Customization
 
-Based on the frameworks and technologies used in your project, you can combine UI components from different Telerik and Progress suites.
+The Date Inputs provide customization options for their inputs and popups. [Read more about DatePicker custom rendering...](slug:custom_rendering_datepicker)
+
+### Globalization
+
+The Date Inputs support globalization. [Read more about globalization...](slug:globalization_dateinputs)
+
+### Accessibility and Keyboard Navigation
+
+The Date Inputs provide out-of-the-box accessibility and keyboard navigation.
+
+- [Read more about DatePicker accessibility...](slug:accessibility_datepicker)
+- [Read more about DatePicker keyboard navigation...](slug:keyboard_navigation_datepicker)
+
+## Licensing
+
+The KendoReact Date Inputs package provides both [free components](#free-react-date-inputs) and [premium components](#premium-react-date-inputs). The free components can be used without any license or registration, while the premium components require a commercial license key or an active trial license key. The Date Inputs are part of the KendoReact library, which offers a 30-day trial with a full-featured version of the library&mdash;no restrictions! Sign up for a [free trial](https://www.telerik.com/try/kendo-react-ui) of KendoReact.
 
 ## Frequently Asked Questions
-
-### Are the KendoReact Date Inputs Free to Use?
-
-The KendoReact Date Inputs provide both [free React date inputs](#free-react-date-inputs) and [advanced date inputs](#advanced-react-date-inputs) which require a commercial license key or an active trial license key.
-
-You can start using the free components without any license or registration with Progress or Telerik.
 
 ### How to Create Date Inputs in React?
 
@@ -157,24 +146,24 @@ To create a date input in React, you need to install the KendoReact Date Inputs 
 
 ### How to Upgrade to the Advanced Date Inputs?
 
-If you want to use any of the advanced [React date inputs](#advanced-react-date-inputs), UI components, or component features, you need a valid commercial license or an active trial license. A [free trial](https://www.telerik.com/try/kendo-react-ui) is available, if you want to try out the advanced features before purchase.
+If you want to use any of the advanced [React date inputs](#premium-react-date-inputs), UI components, or component features, you need a valid commercial license or an active trial license. A [free trial](https://www.telerik.com/try/kendo-react-ui) is available, if you want to try out the advanced features before purchase.
 
-### What are the Available Support Options?
+## Support Options
 
 For any questions about the use of KendoReact Date Inputs, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
 
--   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
--   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap/) provide information on the features in discussion and also those planned for release.
--   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+- KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+- The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
+- [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap/) provide information on the features in discussion and also those planned for release.
+- KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react/issues) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+- Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
-> tip KendoReact license holders and anyone in an active trial can also take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+## Learning Resources
 
-Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
-
-## Suggested Links
-
--   [Getting Started with the KendoReact Date Inputs]({% slug get_started_dateinputs %})
--   [Getting Started with KendoReact (Online Guide)]({% slug getting_started %})
--   [Getting Started with KendoReact (Video Tutorials)](https://www.telerik.com/kendo-react-ui/resources#videos)
--   [Virtual Classroom (Introductory Course Available to Trial and Commercial License Holders)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
--   [React UI Components](https://www.telerik.com/kendo-react-ui/)
+- [Getting Started with KendoReact](slug:getting_started)
+- [Getting Started with the KendoReact Date Inputs](slug:get_started_dateinputs)
+- [API Reference of the KendoReact Date Inputs](slug:api_dateinputs)
+- [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+- [Video Courses](slug:virtualclass)
+- [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+- [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

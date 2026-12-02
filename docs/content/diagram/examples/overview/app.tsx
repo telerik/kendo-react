@@ -1,6 +1,15 @@
 import * as React from 'react';
-import { Diagram, ShapeDefaults, DiagramLayout, DiagramEditable } from '@progress/kendo-react-diagram';
-import { Group, TextBlock, Image, Process, Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import {
+    Diagram,
+    DiagramWidget,
+    ShapeDefaults,
+    DiagramLayout,
+    DiagramEditable,
+    Group,
+    TextBlock,
+    Image,
+    Process
+} from '@progress/kendo-react-diagram';
 
 import { EmployeeDataItem, shapes, connections } from './data';
 
@@ -65,7 +74,12 @@ const visualTemplate = (options: ShapeVisualData): Group => {
     return g;
 };
 
-const shapeDefaults: ShapeDefaults = { visual: visualTemplate };
+const shapeDefaults: ShapeDefaults = {
+    visual: visualTemplate,
+    resize: {
+        scaleContent: true
+    }
+};
 
 const editable: boolean | DiagramEditable = true;
 

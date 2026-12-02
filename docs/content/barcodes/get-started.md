@@ -18,68 +18,66 @@ After completing this guide, you will be able to reproduce the following example
 {% embed_file get-started/func/main.tsx %}
 {% endmeta %}
 
-## Install the Component
+## Before You Begin
 
-To install the Barcodes package, run the following command in the root folder of your React project:
+To follow the steps in this guide, you need to have a React project set up. If you don't have one, you can create a new React application using Vite by running the following command in your terminal:
 
 ```sh
-npm i @progress/kendo-react-barcodes
+npm create vite@latest my-app -- --template react-ts
 ```
 
-## Importing the Components
+This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**]({% slug getting_started %}).
 
-After installing the Barcodes package, import the desired components in the React App. This guide shows how to add the [Barcode]({% slug overview_barcode_barcodes %}).
+> tip You can accelerate your Barcodes journey with the [KendoReact Agentic UI Generator](slug:agentic_ui_generator_getting_started) and the [Component Assistant prompts](slug:agentic_ui_generator_prompt_library#component-assistant).
 
-In the App component file of your React project (for example, `src/App.js`), add the following code:
+## Install the Component
 
-```jsx-no-run
-// ES2015 module syntax
+The KendoReact Barcodes package is distributed via [npm](https://www.npmjs.com/package/@progress/kendo-react-barcodes) and can be installed using the npm package manager.
+
+To install the Barcodes package along with its [dependencies](#kendoreact-barcodes-dependencies) and Kendo theme, run the following command in the root folder of your React project:
+
+```sh
+npm i @progress/kendo-react-barcodes @progress/kendo-theme-meridian
+```
+
+Import the CSS file from the package in `src/App.tsx`. Add this import before your existing `App.css` import:
+
+```jsx
+import '@progress/kendo-theme-meridian/dist/all.css';
+```
+
+With this import in place, you already have professionally designed styling applied to your app out-of-box. You can also try any of the other available [Kendo UI Themes](https://www.telerik.com/design-system/docs/themes/get-started/introduction/#available-themes).
+
+> tip Are you looking for guidance around how to create visually appealing and consistent user interfaces with Telerik UI components? Check out the [Progress Design System](https://www.telerik.com/design-system/docs/).
+
+## Use the Component
+
+Place the `import` statement in the App component file (for example: `src/App.tsx`).
+
+```tsx
 import { Barcode } from '@progress/kendo-react-barcodes';
 ```
 
-```jsx-no-run
-// CommonJS format
-const { Barcode } = require('@progress/kendo-react-barcodes');
-```
-
-If your project requires more Barcodes, you can import them too. The Barcodes package provides the following components:
+This guide shows how to add the [Barcode]({% slug overview_barcode_barcodes %}). If your project requires more Barcodes, you can import them too. The Barcodes package provides the following components:
 
 -   Barcode
 -   QR Code
 
-## Using the Components
+1. Add the Barcode's tag to the App component file of your React project (for example, `src/App.tsx`).
 
-1. After installing the Barcodes package and importing the components, add the Barcode's tags to the App component file of your React project (for example, `src/App.js`).
-
-    ```js
+    ```tsx
     const App = () => <Barcode type="EAN13" value="123456789012" />;
-    ```
-
-1. To style the Barcode, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of [several beautiful themes]({% slug themesandstyles %}) for KendoReact.
-
-    2.1. Install the Default theme package.
-
-    ```sh
-    npm i @progress/kendo-theme-default
-    ```
-
-    2.2. Import the CSS file from the package in `src/App.js`. Add this import before your existing `App.css` import.
-
-    ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
     ```
 
 1. Build and run the application by typing the following command in the root folder of your project:
 
     ```sh
-    npm start
+    npm run dev
     ```
 
-## Activating Your License Key
+1. Navigate to <http://localhost:5173> to see the KendoReact Barcode component on the page.
 
-For information on activating your license, see the [Set Up Your KendoReact License Key]({% slug my_license %}) page.
-
-## Dependencies
+## KendoReact Barcodes Dependencies
 
 The Barcodes package requires you to install the following [peer dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/) in your application:
 
@@ -90,10 +88,24 @@ The Barcodes package requires you to install the following [peer dependencies](h
 | @progress/kendo-drawing   | Contains the Drawing library, which provides interactive vector graphics. |
 | @progress/kendo-licensing | Contains the internal infrastructure related to licensing.                |
 
-## Suggested Links
+## Activating Your License Key
+
+**Important**: The KendoReact Barcodes are premium components that require a license key file to be installed in your project:
+
+-   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
+-   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
+
+Without a valid license key file, the components will display licensing warnings and watermarks.
+
+Follow the instructions on the KendoReact [My License page]({% slug my_license %}) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
+
+## Next Steps
 
 -   [Barcode Overview]({% slug overview_barcode_barcodes %})
 -   [QR Code Overview]({% slug overview_qrcode_barcodes %})
 -   [API Reference of the Barcodes]({% slug api_barcodes %})
+
+## Learning Resources
+
 -   [Getting Started with KendoReact]({% slug getting_started %})
 -   [Virtual Classroom (Introductory Course Available to Trial and Commercial License Holders)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)

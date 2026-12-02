@@ -1,14 +1,14 @@
 ---
 title: Overview
 description: 'Use the KendoReact Tooltip component in a React project.'
-components: ["tooltip"]
+components: ['tooltip']
 slug: overview_tooltip
 position: 1
 ---
 
 # KendoReact Tooltip Overview
 
-he KendoReact Tooltip displays informative text when the user clicks or hovers over an element.
+The KendoReact Tooltip displays informative text when the user clicks or hovers over an element.
 
 The KendoReact Tooltip component is part of the KendoReact library of React UI components. It is distributed through NPM under the [kendo-react-tooltips package](https://www.npmjs.com/package/@progress/kendo-react-tooltip).
 
@@ -18,7 +18,7 @@ The KendoReact Tooltip component is part of the KendoReact library of React UI c
 
 The following example demonstrates the Tooltip in action.
 
-{% meta height:660 %}
+{% meta height:680 %}
 {% embed_file tooltip/overview/func/app.tsx preview %}
 {% embed_file tooltip/overview/func/main.tsx %}
 {% embed_file tooltip/overview/func/styles.css %}

@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the error bars. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color of the error bars. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -120,7 +120,7 @@ If set to `false`, the caps of the error bars are not displayed. By default, the
 <td class="table-cell-comment">
 
 
-The error bars line options.
+Specifies the error bars line options.
 
 
 </td>
@@ -139,7 +139,7 @@ The error bars line options.
 <code>
 
 
-string | number | any[] | (data: { value: number; }) => string | number | any[]
+string | number | [number, number] | (e: ErrorBarsValueArgs) => [number, number]
 
 
 </code>
@@ -155,11 +155,16 @@ string | number | any[] | (data: { value: number; }) => string | number | any[]
 <td class="table-cell-comment">
 
 
-The error bars value ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-calculating-values-based-on-data)). The value option is supported when [series.type](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"line"`, or `"area"`.
+Specifies the error bars value.
+Supports the value option when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"line"`, or `"area"`.
 
-The following value types are supported:
-- `"stderr"`&mdash;The standard error of the series values will be used to calculate the point low and high values.
-- `"stddev(n)"`&mdash;The standard deviation of the series values will be used to calculate the point low and high values. Between the parentheses, a number can be specified that will be multiplied by the calculated standard deviation.
+Supports the following value types:
+
+- `"stderr"`&mdash;The standard error of the series values will be used to calculate the point low and
+high values.
+- `"stddev(n)"`&mdash;The standard deviation of the series values will be used to calculate the point low
+and high values. Between the parentheses, a number can be specified that will be multiplied by the
+calculated standard deviation.
 - `"percentage(n)"`&mdash;A percentage of the point value.
 - A number that will be subtracted or added to the point value.
 - An array that holds the low and high difference from the point value.
@@ -182,7 +187,7 @@ The following value types are supported:
 <code>
 
 
-(e: [ErrorBarsVisualArgs]({% slug api_charts_errorbarsvisualargs %})) => Element
+(e: [ErrorBarsVisualArgs]({% slug api_charts_errorbarsvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -198,15 +203,7 @@ The following value types are supported:
 <td class="table-cell-comment">
 
 
-A function that for creating custom visuals for the error bars.
-
-The available argument fields are:
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `options`&mdash;The error bar options.
-- `createVisual`&mdash;A function that can be used to get the default visual.
-- `low`&mdash;The error bar low value.
-- `high`&mdash;The error bar high value.
-- `sender`&mdash;The Chart instance.
+Specifies a function for creating custom visuals for the error bars.
 
 
 </td>
@@ -241,9 +238,9 @@ string
 <td class="table-cell-comment">
 
 
-The value of the [`xAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops) error bars ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-calculating-values-based-on-data)).
-
-For a list of the supported value types, refer to the [`series.errorBars.value`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartserieserrorbarsprops#toc-value) option. The `xValue` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"scatter"`, `"scatterLine"`, or `"bubble"`.
+Specifies the value of the `xAxis` error bars. For a list of the supported value
+types, refer to the `series.errorBars.value` option.
+Supports the `xValue` option when [`series.type`]({% slug api_charts_series %}#type) is set to `"scatter"`, `"scatterLine"`, or `"bubble"`.
 
 
 </td>
@@ -278,9 +275,9 @@ string
 <td class="table-cell-comment">
 
 
-The value of the [`yAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartyaxisitemprops) error bars ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/error-bars#toc-calculating-values-based-on-data)).
-
-For a list of supported value types, refer to the [`series.errorBars.value`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartserieserrorbarsprops#toc-value) option. The `yValue` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"scatter"`, `"scatterLine"`, or `"bubble"`.
+Specifies the value of the `yAxis` error bars. For a list of supported value types, refer
+to the `series.errorBars.value` option.
+Supports the `yValue` option when [`series.type`]({% slug api_charts_series %}#type) is set to `"scatter"`, `"scatterLine"`, or `"bubble"`.
 
 
 </td>

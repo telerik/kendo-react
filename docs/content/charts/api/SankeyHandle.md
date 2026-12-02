@@ -118,6 +118,9 @@ The props of the Sankey component.
 Exports the visual of the Sankey component to a drawing group.
 
 
+
+
+
 </td>
 </tr>
 <tr class="nested-table">
@@ -192,7 +195,7 @@ Group
 <td>
 
 
-
+A [Group](({% slug api_kendo-drawing_group %}) instance containing the visual of the Sankey component.
 
 
 </td>

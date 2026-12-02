@@ -1,5 +1,4 @@
-import { ShapeOptions } from '@progress/kendo-react-diagram';
-import { FlowchartShapeType } from '@progress/kendo-diagram-common';
+import { ShapeOptions, FlowchartShapeType } from '@progress/kendo-react-diagram';
 
 export const shapes: ShapeOptions[] = [
     {

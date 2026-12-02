@@ -1,6 +1,11 @@
 import * as React from 'react';
-import { Diagram, DiagramConnectionTooltip, ConnectionDefaults, DiagramLayout } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import {
+    Diagram,
+    DiagramWidget,
+    DiagramConnectionTooltip,
+    ConnectionDefaults,
+    DiagramLayout
+} from '@progress/kendo-react-diagram';
 import { shapes, connections } from './data';
 import './styles.css';
 

@@ -553,6 +553,61 @@ const CustomEditTask = (props) => <div>{props.title}</div>;
 <td class="table-cell-name">
 
 
+#### eventOverview?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+true
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Enables the event overview popover that opens when the user clicks/taps an appointment (or presses `Enter` on a focused appointment).
+
+The popover shows the event details together with contextual **Edit** and **Delete** actions before the edit dialog opens.
+Recurring events expose **Edit** and **Delete** as DropDownButtons offering *this occurrence* and *the series*. Read-only events show no actions.
+
+When set to `false`, clicking an appointment keeps its existing behavior and no popover is shown. Double-clicking an appointment always opens the full editor regardless of this setting.
+
+
+
+
+```jsx
+<Scheduler editable={true} eventOverview={false} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### footer?
 
 
@@ -977,6 +1032,103 @@ Fires when the user selects a new `view`. [(see example)](https://www.telerik.co
 ```jsx
 const handleViewChange = (args) => console.log(args.value);
 <Scheduler onViewChange={handleViewChange} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### quickCreate?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+true
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Enables the quick-create popover that opens when the user single-clicks an empty Scheduler slot (or presses `Enter` on a focused slot).
+
+The popover allows entering a title and saving the event, opening the full editor through **More options**, or canceling.
+
+This setting has no effect unless editing is enabled through the [`editable`](#toc-editable) property (`editable={true}` or `editable.add`). Double-clicking a slot always opens the full editor regardless of this setting.
+
+
+
+
+```jsx
+<Scheduler editable={true} quickCreate={false} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### quickCreateForm?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ComponentType&lt;[SchedulerQuickCreateFormProps]({% slug api_scheduler_schedulerquickcreateformprops %})&gt;
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Overrides the default component rendered inside the quick-create popover. Supports a `validator` for the editable `title` field, similar to the `form` prop.
+
+The default component is: [SchedulerQuickCreateForm](https://www.telerik.com/kendo-react-ui/components/scheduler/api/schedulerquickcreateform).
+
+```jsx
+const CustomQuickCreateForm = (props) => <SchedulerQuickCreateForm {...props} validator={validator} />;
+<Scheduler quickCreate={true} quickCreateForm={CustomQuickCreateForm} />
 ```
 
 

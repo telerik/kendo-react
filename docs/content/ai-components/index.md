@@ -12,15 +12,24 @@ KendoReact provides React components and Grid features for building AI-assisted 
 
 The available tools fit into three categories:
 
-1. [Chat and Prompt UI](#chat-and-prompt-ui)&mdash;AI Chat, PromptBox, Inline AI Prompt, and AIPrompt for conversational and prompt-driven interfaces.
+1. [Conversational UI](#conversational-ui)&mdash;AI Chat, PromptBox, Inline AI Prompt, AIPrompt, and DatAInsights Composer for conversational and prompt-driven interfaces.
 2. [Smart Grid Features](#smart-grid-features)&mdash;Semantic Search, AI Data Operations, AI Data Highlight, AI Column Assistant, and AI Chat Integration for AI-assisted KendoReact Grid workflows.
 3. [Utility Components](#utility-components)&mdash;SmartPaste for mapping clipboard content to form inputs, and WebMCP Support for enabling natural-language control of application UI through MCP.
 
-## Chat and Prompt UI
+## Conversational UI
 
 Build prompt-driven and chat-based interfaces with components designed for conversational workflows.
 
 <article-card-container>
+    <article-card
+        href="slug://overview_datainsights-composer"
+        src="./images/DatAInsightsComposer_Light_Large.svg"
+        darkSrc="./images/DatAInsightsComposer_Dark_Large.svg"
+        title="DatAInsights Composer"
+        subTitle="UI Component"
+        tag="new" release_tag="Q4 2026"
+        description="Generate dynamic data visualizations with Grids, Charts, and Gauges, by using natural language prompts.">
+    </article-card>
     <article-card
         href="slug://overview_chat"
         src="./images/AI-Chat-Light.svg"
@@ -121,7 +130,7 @@ Use focused AI helpers to speed up data entry and connect natural language promp
         title="WebMCP Support"
         subTitle="UI Component Feature"
         darkSrc="./images/WebMCP_Dark.svg"
-        tag="new"
+        tag="new" release_tag="Q4 2026"
         description="Perform operations like data sorting, data filtering, navigation, value changes, and more through natural language user prompts.">
     </article-card>
 </article-card-container>

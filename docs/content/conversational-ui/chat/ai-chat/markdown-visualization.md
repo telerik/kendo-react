@@ -18,24 +18,26 @@ To display markdown content inside the Chat messages interface, follow these ste
 
 ### 1. Install a markdown parsing library
 
-This example uses the [marked](https://www.npmjs.com/package/marked) library:
+This example uses the [marked](https://www.npmjs.com/package/marked) library to parse markdown and the [DOMPurify](https://www.npmjs.com/package/dompurify) library to sanitize the resulting HTML:
 
-> **Note:** KendoReact is not affiliated with the marked library. You can use any markdown parsing library that fits your project requirements.
+> **Note:** KendoReact is not affiliated with the marked or DOMPurify libraries. You can use any markdown parsing and HTML sanitizing libraries that fit your project requirements.
 
 ```bash
-npm install marked
+npm install marked dompurify
 ```
 
 ### 2. Create a function to parse markdown content
 
-To render markdown content in Chat messages, you need to parse the markdown text into HTML. Create a function that uses the marked library to convert markdown strings into HTML:
+To render markdown content in Chat messages, you need to parse the markdown text into HTML and sanitize it before rendering. Create a function that uses the marked library to convert markdown strings into HTML and DOMPurify to remove unsafe markup:
 
 ```tsx
 import { setOptions } from 'marked';
+import DOMPurify from 'dompurify';
 
 const parseMarkdown = (text: string): string => {
   const parser = setOptions({});
-  return parser.parse(text || '') as string;
+  // Bot or AI text can contain raw HTML, so sanitize it to prevent XSS.
+  return DOMPurify.sanitize(parser.parse(text || '') as string);
 };
 ```
 

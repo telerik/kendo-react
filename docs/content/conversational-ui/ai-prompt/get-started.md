@@ -37,7 +37,7 @@ npm i @progress/kendo-react-conversational-ui
 
 After installing the package, import the AIPrompt component in the React App.
 
-In the `src/App.js` file of your React project, import the `AIPrompt`, `AIPromptView`, `AIPromptCommandsView` and `AIPromptOutputView` from the Conversational UI package.
+In the `src/App.tsx` file of your React project, import the `AIPrompt`, `AIPromptView`, `AIPromptCommandsView` and `AIPromptOutputView` from the Conversational UI package.
 
 ```jsx-no-run
 // ES2015 module syntax
@@ -73,18 +73,18 @@ import { AIPrompt, AIPromptView,  AIPromptOutputView, AIPromptCommandsView} from
       </AIPrompt>
     ```
 
-1. To style the AIPrompt, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of the [themes]({% slug themesandstyles %}) for KendoReact.
+1. To style the AIPrompt, install and import the [Meridian theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/), which is one of the [themes]({% slug themesandstyles %}) for KendoReact.
 
-    3.1. Install the Default theme package.
+    3.1. Install the Meridian theme package.
 
     ```sh
-    npm i @progress/kendo-theme-default
+    npm i @progress/kendo-theme-meridian
     ```
 
-    3.2. Import the CSS file from the package in `src/App.js`. Add this import before your existing `App.css` import.
+    3.2. Import the CSS file from the package in `src/App.tsx`. Add this import before your existing `App.css` import.
 
     ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
+    import '@progress/kendo-theme-meridian/dist/all.css';
     ```
 
 ## Activating Your License Key

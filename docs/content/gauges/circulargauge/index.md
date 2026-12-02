@@ -6,7 +6,7 @@ slug: overview_circulargauge_gauges
 position: 1
 ---
 
-# KendoReact CircularGauge Overview
+# CircularGauge Overview
 
 The KendoReact CircularGauge represents a value by using an arc over a fully enclosed circle.
 

@@ -5,7 +5,7 @@ components: ['general']
 slug: available_codemods
 position: 3
 tag: new
-release_tag: Q3 2026
+release_tag: Q4 2026
 ---
 
 # Available Codemods
@@ -13,6 +13,11 @@ release_tag: Q3 2026
 This page outlines the available codemods for migrating from KendoReact v10.0.0 to each version up until the latest.
 
 <Row>
+  <Column count={[24,24,8]} style={{marginBottom: "1rem"}}>
+    <Component className="tile" href="#kendoreact-v16-0-0-to-v17-0-0">
+      <ComponentTitle>From v16 to v17</ComponentTitle>
+    </Component>
+  </Column>
   <Column count={[24,24,8]} style={{marginBottom: "1rem"}}>
     <Component className="tile" href="#kendoreact-v15-0-0-to-v16-0-0">
       <ComponentTitle>From v15 to v16</ComponentTitle>
@@ -39,6 +44,91 @@ This page outlines the available codemods for migrating from KendoReact v10.0.0 
     </Component>
   </Column>
 </Row>
+
+## KendoReact v16.0.0 to v17.0.0
+
+### Quick Guide
+
+To migrate a specific KendoReact package from v16.0.0 to v17.0.0, run the following command in your project root:
+
+```bash
+npx @progress/kendo-cli migrate @progress/kendo-react-<package-name> --from=16 --to=17
+```
+
+> If not already installed, you will be prompted to install the Kendo CLI when running this command for the first time.
+
+### Buttons
+
+To migrate the Buttons package from v16.0.0 to v17.0.0, run the following command in your project root:
+
+```bash
+npx @progress/kendo-cli migrate @progress/kendo-react-buttons --from=16 --to=17
+```
+
+The following table outlines the Buttons v17 codemod transformations:
+
+| Codemod                         | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Button custom-content affixes` | Renames the old `startIcon` and React-node `endIcon` props to `prefix` and `suffix` on `Button`, `DropDownButton`, `SplitButton`, and `SmartPasteButton`, preserving their values. Also migrates inline object spreads, directly typed props objects and their static member accesses, destructuring, and indexed-access types. Records dynamic spreads, more complex typed configuration, and conflicting old/new props for AI-assisted or manual review. |
+| `SplitButton ref type rename`   | Renames `SplitButton` and `SplitButtonClassComponent` ref type references to `SplitButtonHandle`, preserving component imports and JSX usage.                                                                                                                                                                                                                                                                                                              |
+
+### Map
+
+To migrate the Map package from v16.0.0 to v17.0.0, run the following command in your project root:
+
+```bash
+npx @progress/kendo-cli migrate @progress/kendo-react-map --from=16 --to=17
+```
+
+The following table outlines the specific Map codemod transformations:
+
+| Codemod             | Description                                                                                                                                                                                                                                                                                                                                                                                                          |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Map handle review` | Adds a TODO comment above statements that access a member which is no longer available on `MapHandle` (for example, `state`, `setState`, `forceUpdate`, `refresh`, or `trigger`) through an object or callback `Map` ref or the `target` of a Map event, including typed event variables and named handlers. Members of the public `MapHandle` API are not flagged. Removed API calls are left for manual migration. |
+
+### Scheduler
+
+To migrate the Scheduler package from v16.0.0 to v17.0.0, run the following command in your project root:
+
+```bash
+npx @progress/kendo-cli migrate @progress/kendo-react-scheduler --from=16 --to=17
+```
+
+The following table outlines the specific Scheduler codemod transformations:
+
+| Codemod                                | Description                                                                                                                                                                                                                                                                                                                                                     |
+| -------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Scheduler default behavior detection` | Detects files that use the `Scheduler` and surfaces AI migration instructions for the new default behavior: the event overview and quick-create popovers (`eventOverview` and `quickCreate`, enabled by default), the discard-changes confirmation, and the keep/reset custom events dialog for recurring series. This codemod does not modify source code.     |
+| `Scheduler event rendering detection`  | Detects usage of the `k-event-drag-hint`, `k-marquee-color`, `k-event-all-day`, and `k-event-time` CSS classes, or imports of the Scheduler item components, affected by the v17.0.0 event rendering change (CSS variable event color, drag hint classes, all-day time spans) and surfaces AI migration instructions. This codemod does not modify source code. |
+
+### Sortable
+
+To migrate the Sortable package from v16.0.0 to v17.0.0, run the following command in your project root:
+
+```bash
+npx @progress/kendo-cli migrate @progress/kendo-react-sortable --from=16 --to=17
+```
+
+The following table outlines the specific Sortable codemod transformations:
+
+| Codemod                                | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Sortable ref type rename`             | Renames `Sortable` ref and type references, including interface heritage and import aliases, to `SortableHandle`. Preserves JSX and value usages, removes unused old imports, and adds type-only imports with collision-free aliases when needed. Adds TODO comments for removed members accessed through object or callback refs or event targets, including typed event variables and named handlers.                                                                                                              |
+| `Sortable event classes to interfaces` | Replaces `new SortableOnDragStartEvent(...)`, `new SortableOnDragOverEvent(...)`, `new SortableOnDragEndEvent(...)`, and `new SortableOnNavigateEvent(...)`, including imported aliases, with equivalent object literals (including `preventDefault` and `isDefaultPrevented` for `SortableOnDragStartEvent`). Converts event imports used only in types to type-only imports, removes unused event bindings, and adds TODO comments for remaining runtime usages such as `instanceof` checks and class inheritance. |
+
+### TreeView
+
+To migrate the TreeView package from v16.0.0 to v17.0.0, run the following command in your project root:
+
+```bash
+npx @progress/kendo-cli migrate @progress/kendo-react-treeview --from=16 --to=17
+```
+
+The following table outlines the TreeView rendering migration:
+
+| Codemod                                    | Description                                                                                                                                                                                                                                                         |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `TreeView custom item rendering detection` | Detects TreeView and custom-item imports or references to the `k-treeview-leaf-text` class and surfaces AI migration instructions for custom items that no longer have this wrapper. Default item rendering is unchanged. This codemod does not modify source code. |
 
 ## KendoReact v15.0.0 to v16.0.0
 

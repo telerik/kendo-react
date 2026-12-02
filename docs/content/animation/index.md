@@ -6,58 +6,41 @@ slug: overview_animation
 position: 0
 ---
 
-# KendoReact Animation Overview
+# React Animation Overview
 
-The KendoReact Animation uses the [`TransitionGroup`](https://github.com/reactjs/react-transition-group) component to animate elements which appear, enter, or exit the viewport.
+The KendoReact Animation uses the [`TransitionGroup`](https://github.com/reactjs/react-transition-group) component to animate elements which appear, enter, or exit the viewport. The Animation package provides native KendoReact animation components built specifically for the React ecosystem.
 
 <CtaPanelOverview></CtaPanelOverview>
 
+## React Animation Example
+
 The following demo shows the Animation component.
 
-{% meta height:450 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% embed_file overview/func/styles.css %}
-{% endmeta %}
+<demo metaUrl="animation/overview/func/" height="450"></demo>
 
-## What is the KendoReact Animation?
-
-The Animation package provides native KendoReact animation components built specifically for the React ecosystem and distributed via npm.
-
-> [@progress/kendo-react-animation](https://www.npmjs.com/package/@progress/kendo-react-animation)
-
-## Key Features
+## React Animation Key Features
 
 The KendoReact Animation package provides the following key features.
 
--   Highly customizable and easy to style **appearance**:
-    -   Built-in appearance options to adjust the styles of your animation
-    -   [Built-in themes](slug://themesandstyles)
-    -   [Theme customization](slug://customizingthemes)
-    -   [Unstyled mode](slug://overview_unstyled)
--   [Control the entering and exiting effects via the `direction` property](slug://direction_animation)
--   [Adjust the duration of your animation](slug://duration_animation)
--   [Choose animation type](slug://animationtypes_animation)
+### Appearance
 
-## How Does the KendoReact Animation Work?
+The Animation delivers built-in appearance options to adjust its styles, including [built-in themes](slug://themesandstyles), [theme customization](slug://customizingthemes), and an [unstyled mode](slug://overview_unstyled).
 
-The KendoReact Animation is built natively for React, with no dependencies. It leverages key React concepts such as components-based architecture, props and state management, conditional rendering, and event handling.
+### Direction
 
-You have complete control over your React animation, and you can extend its default behavior and appearance via props and event handlers.
+The Animation lets you [control the entering and exiting effects via the `direction` property](slug://direction_animation).
 
-### React Animation with Other KendoReact Components
+### Duration
 
-You can combine multiple KendoReact components with the React animation in the same application:
+The Animation lets you [adjust the duration of your animation](slug://duration_animation).
 
--   Add animation to your [Notification](slug://overview_notification).
--   Animate your [Form](slug://overview_form) and [Inputs](slug://overview_form).
--   Enhance your [Dialogs](slug://overview_dialogs) with entering and exiting animation.
+### Animation Types
 
-> The Animation package is a dependency for multiple other KendoReact components.
+The Animation package lets you [choose an animation type](slug://animationtypes_animation) that best fits your use case.
 
-### React Animation with Other Telerik Components
+## Licensing
 
-Based on the frameworks and technologies used in your project, you can combine UI components from different Telerik and Progress suites.
+The KendoReact Animation is completely free to use in commercial and non-commercial applications — no license, trial, or registration with Progress or Telerik is required.
 
 ## Frequently Asked Questions
 
@@ -69,29 +52,22 @@ Yes. The KendoReact Animation is free to use without any license or registration
 
 To create a animation in React, you need to install the KendoReact Animation package and then import and configure the animation component in your application. For more information, refer to the [Getting Started with the KendoReact Animation](slug://get_started_animation) article.
 
-### What are the Available Support Options
+## Support Options
 
 For any questions about the use of KendoReact Animation, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several free support options available](https://www.telerik.com/kendo-react-ui/support):
 
 -   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
-
 -   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap/) provide information on the features in discussion and also those planned for release.
-
 -   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   **KendoReact license holders and anyone in an active trial** can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+-   Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
-**KendoReact license holders and anyone in an active trial** can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+## Learning Resources
 
-Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
-
-## Suggested Links
-
--   [Getting Started with the KendoReact Free Components](https://www.telerik.com/kendo-react-ui/components/getting-started)
-
--   [Getting Started with the KendoReact Animation](slug://get_started_animation)
--   [Getting Started with KendoReact (Online Guide)](slug://getting_started)
--   [Getting Started with KendoReact (Video Tutorials)](https://www.telerik.com/kendo-react-ui/resources#videos)
--   [Virtual Classroom (Training Courses for Registered Users)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
--   [React UI Components](https://www.telerik.com/kendo-react-ui/)
--   [Getting Started with the KendoReact Free Components](slug:getting_started_free_vs_premium)
--   [Explore the Free Project Tracker Sample Application](slug:project-tracker-with-free-components)
--   [Free Project Tracker app page template (built with free components)](https://www.telerik.com/design-system/docs/ui-templates/templates/project-tracker/)
+- [Getting Started with KendoReact](slug:getting_started)
+- [Getting Started with the KendoReact Animation](slug:get_started_animation)
+- [API Reference of the KendoReact Animation](slug:api_animation)
+- [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+- [Video Courses](slug:virtualclass)
+- [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+- [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

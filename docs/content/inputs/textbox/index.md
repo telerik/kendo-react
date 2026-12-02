@@ -6,7 +6,7 @@ slug: overview_textbox
 position: 0
 ---
 
-# KendoReact Textbox Overview
+# Textbox Overview
 
 The KendoReact TextBox component provides options for creating composite inputs that you can integrate within forms or use as standalone items.
 

@@ -1,0 +1,5 @@
+.events-toolbar .k-toolbar {
+    flex: 1 1 0;
+    flex-wrap: nowrap;
+    min-width: 0;
+}

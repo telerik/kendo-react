@@ -7,7 +7,7 @@ slug: overview_stacklayout
 position: 1
 ---
 
-# KendoReact StackLayout Overview
+# StackLayout Overview
 
 The KendoReact StackLayout component allows you to easily align vertically or horizontally multiple elements in a stack.
 

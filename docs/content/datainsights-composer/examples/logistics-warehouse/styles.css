@@ -1,0 +1,43 @@
+.di-control {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.di-control label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.di-hint {
+    margin: 0 0 4px;
+    font-size: 13px;
+    color: var(--kendo-color-subtle, #5c6670);
+}
+
+.di-sample-prompts {
+    display: grid;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.di-sample-prompts-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--kendo-color-subtle, #5c6670);
+}
+
+.di-sample-prompts-list {
+    display: grid;
+    gap: 6px;
+}
+
+.di-sample-prompts-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.di-sample-prompts-list .k-chip {
+    max-width: 100%;
+}

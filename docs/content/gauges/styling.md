@@ -18,7 +18,7 @@ The components automatically resize and redraw their content when the size of th
 
 ## Color
 
-The colors of the Gauges are derived from the active [KendoReact theme](https://github.com/telerik/kendo-theme-default#customization). It is possible to customize them through the [theme variables](https://github.com/telerik/kendo-theme-default#customization) and the configuration.
+The colors of the Gauges are derived from the active [KendoReact theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/customization/). It is possible to customize them through the [theme variables](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/theme-variables/) and the configuration.
 
 ## CSS Custom Properties
 

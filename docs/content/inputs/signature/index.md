@@ -6,7 +6,7 @@ slug: overview_signature
 position: 1
 ---
 
-# KendoReact Signature Overview
+# Signature Overview
 
 The Signature enables the user to create handwritten signatures and submit them as part of a form.
 

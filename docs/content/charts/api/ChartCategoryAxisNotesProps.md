@@ -85,7 +85,7 @@ any[]
 <td class="table-cell-comment">
 
 
-The items of the notes.
+Specifies the items of the notes.
 
 
 </td>
@@ -104,7 +104,7 @@ The items of the notes.
 <code>
 
 
-CategoryAxisNotesIcon
+[CategoryAxisNotesIcon]({% slug api_charts_categoryaxisnotesicon %})
 
 
 </code>
@@ -120,7 +120,7 @@ CategoryAxisNotesIcon
 <td class="table-cell-comment">
 
 
-The icon of the notes.
+Specifies the icon of the notes.
 
 
 </td>
@@ -139,7 +139,7 @@ The icon of the notes.
 <code>
 
 
-CategoryAxisNotesLabel
+[CategoryAxisNotesLabel]({% slug api_charts_categoryaxisnoteslabel %})
 
 
 </code>
@@ -155,7 +155,7 @@ CategoryAxisNotesLabel
 <td class="table-cell-comment">
 
 
-The label of the notes.
+Specifies the label of the notes.
 
 
 </td>
@@ -190,7 +190,7 @@ The label of the notes.
 <td class="table-cell-comment">
 
 
-The line of the notes.
+Specifies the line of the notes.
 
 
 </td>
@@ -225,13 +225,7 @@ The line of the notes.
 <td class="table-cell-comment">
 
 
-The position of the category axis note.
-
-The available options are:
-- `"top"`&mdash;The note is positioned on the top.
-- `"bottom"`&mdash;The note is positioned on the bottom.
-- `"left"`&mdash;The note is positioned on the left.
-- `"right"`&mdash;The note is positioned on the right.
+Specifies the position of the category axis note.
 
 
 </td>
@@ -250,7 +244,7 @@ The available options are:
 <code>
 
 
-(e: [AxisNoteVisualArgs]({% slug api_charts_axisnotevisualargs %})) => Element
+(e: [AxisNoteVisualArgs]({% slug api_charts_axisnotevisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -266,13 +260,7 @@ The available options are:
 <td class="table-cell-comment">
 
 
-A function that can be used to create a custom visual for the notes.
-
-The available argument fields are:
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines the note target rect.
-- `options`&mdash;The note options.
-- `createVisual`&mdash;A function for getting the default visual.
-- `value`&mdash;The note value.
+Specifies a function that can be used to create a custom visual for the notes.
 
 
 </td>

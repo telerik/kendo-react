@@ -50,7 +50,7 @@ any
 <td class="table-cell-comment">
 
 
-The lower boundary of the selected range.
+Specifies the lower boundary of the selected range.
 
 
 </td>
@@ -85,7 +85,7 @@ any
 <td class="table-cell-comment">
 
 
-The maximum value which the user can select.
+Specifies the maximum value which the user can select.
 
 
 </td>
@@ -120,7 +120,7 @@ any
 <td class="table-cell-comment">
 
 
-The minimum value which the user can select.
+Specifies the minimum value which the user can select.
 
 
 </td>
@@ -155,7 +155,8 @@ boolean | [MousewheelSelect]({% slug api_charts_mousewheelselect %})
 <td class="table-cell-comment">
 
 
-The mousewheel configuration of the selection. If set to `false`, the mousewheel does not update the selection.
+Specifies the mousewheel configuration of the selection.
+When set to `false`, the mousewheel does not update the selection.
 
 
 </td>
@@ -190,7 +191,9 @@ any
 <td class="table-cell-comment">
 
 
-The upper boundary of the selected range. The category with the specified index (date) is not included in the selected range unless the axis is justified. To select all categories, set a value that is larger than the last category index (date).
+Specifies the upper boundary of the selected range.
+The category with the specified index (date) is not included in the selected range unless the axis is justified.
+To select all categories, set a value that is larger than the last category index (date).
 
 
 </td>

@@ -6,7 +6,7 @@ slug: overview_colorpalette
 position: 1
 ---
 
-# KendoReact ColorPalette Overview
+# ColorPalette Overview
 
 The KendoReact ColorPalette renders colors by using sets of predefined colors (color presets) or by implementing a custom color palette.
 

@@ -7,7 +7,7 @@ slug: api_charts_bullettarget
 ---
 
 # BulletTarget
-The appearance settings for the target of the Bullet series.
+Specifies the appearance settings for the target of the Bullet series.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,8 @@ The appearance settings for the target of the Bullet series.
 <td class="table-cell-comment">
 
 
-The width of the border in pixels. By default, the border width is set to `zero`, which means that the border is not visible.
+Specifies the width of the border in pixels.
+By default, the border width is set to `zero`, which means that the border is not visible.
 
 
 </td>
@@ -85,7 +86,7 @@ string
 <td class="table-cell-comment">
 
 
-The target color.
+Specifies the target color.
 
 
 </td>
@@ -120,7 +121,7 @@ The target color.
 <td class="table-cell-comment">
 
 
-The appearance settings for the target line of the Bullet series.
+Specifies the appearance settings for the target line of the Bullet series.
 
 
 </td>

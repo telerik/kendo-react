@@ -6,7 +6,7 @@ slug: overview_dateinput
 position: 1
 ---
 
-# KendoReact DateInput Overview
+# DateInput Overview
 
 The KendoReact DateInput represents an input field that recognizes and formats scheduling values such as dates.
 

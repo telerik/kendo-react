@@ -1015,6 +1015,113 @@ Fires each time the element, or any of its child elements, receives a `mouseover
 <td class="table-cell-name">
 
 
+#### onQuickCreateFormItemChange?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+(event: any) => void
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Fires every time the `quickCreateFormItem` changes.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### quickCreateForm?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ComponentType&lt;[SchedulerQuickCreateFormProps]({% slug api_scheduler_schedulerquickcreateformprops %})&gt;
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Overrides the default component rendered inside the quick-create popover.
+
+The default Component is: [SchedulerQuickCreateForm](https://www.telerik.com/kendo-react-ui/components/scheduler/api/schedulerquickcreateform).
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### quickCreateFormItem?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+any
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Setting this property will force the `quickCreateFormItem` to be in controlled state, allowing the quick-create popover to be gated or customized.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### range
 
 

@@ -34,7 +34,7 @@ Represents the props of the KendoReact ChartNavigatorSeriesLabels component.
 <code>
 
 
-"center" | "circle" | "left" | "right" | "column"
+[SeriesLabelsAlignment]({% slug api_charts_serieslabelsalignment %})
 
 
 </code>
@@ -50,16 +50,42 @@ Represents the props of the KendoReact ChartNavigatorSeriesLabels component.
 <td class="table-cell-comment">
 
 
-The alignment of the label when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"donut"`, `"funnel"`, `"pyramid"` or `"pie"`.
+Specifies the alignment of the label when [`series.type`]({% slug api_charts_series %}#type) is set to `"donut"`, `"funnel"`, `"pyramid"` or `"pie"`.
 
-The supported values  for `"donut"` and `"pie"` are:
-- `"circle"`&mdash;The labels are positioned in circle around the Chart.
-- `"column"`&mdash;The labels are positioned in columns to the left and right of the Chart.
 
-The supported values for `"funnel"` and `"pyramid"` are:
-- `"center"`&mdash;The labels are positioned in the center over the funnel segment.
-- `"right"`&mdash;The labels are positioned on the right side of the Chart and, if there is enough space, do not overlap the funnel segments.
-- `"left"`&mdash;The labels are positioned on the left side of the Chart and, if there is enough space, do not overlap the funnel segments.
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### ariaContent?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+(e: [SeriesLabelsContentArgs]({% slug api_charts_serieslabelscontentargs %})) => string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies a function which returns the content for the ARIA label for the series labels.
 
 
 </td>
@@ -94,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the labels. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the labels. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -129,7 +155,7 @@ The background color of the labels. Accepts a valid CSS color string, including 
 <td class="table-cell-comment">
 
 
-The border of the labels.
+Specifies the border of the labels.
 
 
 </td>
@@ -201,7 +227,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the labels. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the labels. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -220,7 +246,7 @@ The text color of the labels. Accepts a valid CSS color string, including hex an
 <code>
 
 
-(e: any) => string
+(e: [SeriesLabelsContentArgs]({% slug api_charts_serieslabelscontentargs %})) => string
 
 
 </code>
@@ -236,18 +262,8 @@ The text color of the labels. Accepts a valid CSS color string, including hex an
 <td class="table-cell-comment">
 
 
-The function which returns the Chart series label content. You can split the text into multiple lines by using line feed characters (`"\n"`).
-
-The fields available in the function argument are:
-
-- `category`&mdash;The category name. Available for the Area, Bar, Column, Bubble, Donut, Line, Pie, and Waterfall series.
-- `dataItem`&mdash;The original data item used to construct the point. If binding to an array, it will be `null`.
-- `percentage`&mdash;The point value represented as a percentage value. Available only for the Donut, Pie, and 100% stacked charts.
-- `series`&mdash;The data series.
-- `stackValue`&mdash;The cumulative point value on the stack. Available only for the stackable series.
-- `value`&mdash;The point value. Can be a number or object containing each bound field.
-- `runningTotal`&mdash;The sum of point values since the last `"runningTotal"` summary point. Available for the Waterfall series.
-- `total`&mdash;The sum of all previous series values. Available for the Waterfall series.
+Specifies a function which returns the Chart series label content.
+You can split the text into multiple lines by using line feed characters (`"\n"`).
 
 
 </td>
@@ -282,7 +298,7 @@ number
 <td class="table-cell-comment">
 
 
-The distance between the labels when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"donut"` or `"pie"`.
+Specifies the distance between the labels when [`series.type`]({% slug api_charts_series %}#type)   is set to `"donut"` or `"pie"`.
 
 
 </td>
@@ -317,7 +333,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the labels.
+Specifies the font style of the labels.
 
 
 </td>
@@ -352,7 +368,8 @@ string
 <td class="table-cell-comment">
 
 
-The format of the labels. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) method of IntlService.
+Specifies the format of the labels.
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
 
 
 </td>
@@ -371,7 +388,7 @@ The format of the labels. Uses the [`format`](https://www.telerik.com/kendo-reac
 <code>
 
 
-SeriesLabelsFrom
+[SeriesLabelsFrom]({% slug api_charts_serieslabelsfrom %})
 
 
 </code>
@@ -387,7 +404,9 @@ SeriesLabelsFrom
 <td class="table-cell-comment">
 
 
-The `from` label configuration of the Chart series. The Chart displays the series from labels when either the [`series.labels.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartserieslabelsprops#toc-visible) or the [`series.labels.from.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesdefaultslabelsfromprops#toc-visible) option is set to `true`.
+Specifies the `from` label configuration of the Chart series.
+Displays the series from labels when either the [`series.labels.visible`]({% slug api_charts_serieslabels %}#visible) or
+the [`series.labels.from.visible`]({% slug api_charts_serieslabelsfrom %}#visible) option is set to `true`.
 
 
 </td>
@@ -422,7 +441,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the labels. A numeric value sets all margins.
+Specifies the margin of the labels. A numeric value sets all margins.
 
 
 </td>
@@ -457,7 +476,8 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the labels. A numeric value sets all paddings. Bar and Column series always apply full padding and ignore this setting.
+Specifies the padding of the labels. A numeric value sets all paddings.
+Bar and Column series always apply full padding and ignore this setting.
 
 
 </td>
@@ -492,7 +512,42 @@ The padding of the labels. A numeric value sets all paddings. Bar and Column ser
 <td class="table-cell-comment">
 
 
-The position of the labels.
+Specifies the position of the labels.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### rotation?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the rotation angle of the labels. By default, the labels are not rotated.
 
 
 </td>
@@ -511,7 +566,7 @@ The position of the labels.
 <code>
 
 
-SeriesLabelsTo
+[SeriesLabelsTo]({% slug api_charts_serieslabelsto %})
 
 
 </code>
@@ -527,7 +582,9 @@ SeriesLabelsTo
 <td class="table-cell-comment">
 
 
-The `to` label configuration of the Chart series. The Chart displays the series to labels when either the [`series.labels.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartserieslabelsprops#toc-visible) or the [`series.labels.to.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartserieslabelstoprops#toc-visible) option is set to `true`.
+Specifies the `to` label configuration of the Chart series.
+Displays the series to labels when either the [`series.labels.visible`]({% slug api_charts_serieslabels %}#visible) or
+the [`series.labels.to.visible`]({% slug api_charts_serieslabelsto %}#visible) option is set to `true`.
 
 
 </td>
@@ -562,7 +619,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the series labels. By default, the Chart series labels are not displayed.
+If set to `true`, the Chart displays the series labels.
+By default, the Chart series labels are not displayed.
 
 
 </td>
@@ -581,7 +639,7 @@ If set to `true`, the Chart displays the series labels. By default, the Chart se
 <code>
 
 
-(e: [SeriesLabelsVisualArgs]({% slug api_charts_serieslabelsvisualargs %})) => Element
+(e: [SeriesLabelsVisualArgs]({% slug api_charts_serieslabelsvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -597,14 +655,7 @@ If set to `true`, the Chart displays the series labels. By default, the Chart se
 <td class="table-cell-comment">
 
 
-A function that can be used to create a custom visual for the labels.
-
-The available argument fields are:
-- `text`&mdash;The label text.
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `options`&mdash;The label options.
-- `createVisual`&mdash;A function that can be used to get the default visual.
-- `sender`&mdash;The Chart instance (might be `undefined`).
+Specifies a function that can be used to create a custom visual for the labels.
 
 
 </td>

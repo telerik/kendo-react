@@ -7,7 +7,7 @@ slug: api_charts_legendlabelscontentargs
 ---
 
 # LegendLabelsContentArgs
-The context for the legend label content function.
+Represents the context for the legend label `content` function.
 
 
 <table class="api-table api-table-properties">
@@ -20,6 +20,42 @@ The context for the legend label content function.
 </tr>
 </thead>
 <tbody class="api-table-body">
+<tr>
+<td class="table-cell-name">
+
+
+#### dataItem?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+any
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the data item associated with the point.
+Available only for the Donut, Pie, Funnel and Pyramid charts.
+
+
+</td>
+</tr>
 <tr>
 <td class="table-cell-name">
 
@@ -50,7 +86,8 @@ number
 <td class="table-cell-comment">
 
 
-The point value which is represented as a percentage value. Available only for the Donut, Pie, and 100% stacked charts.
+Specifies the point value represented as a percentage.
+Available only for the Donut, Pie, Funnel and Pyramid charts.
 
 
 </td>
@@ -85,7 +122,7 @@ any
 <td class="table-cell-comment">
 
 
-The series configuration object.
+Specifies the series configuration object.
 
 
 </td>
@@ -120,7 +157,7 @@ string
 <td class="table-cell-comment">
 
 
-The text of the legend item.
+Specifies the text of the legend item.
 
 
 </td>
@@ -155,7 +192,7 @@ any
 <td class="table-cell-comment">
 
 
-The point value of the Donut and Pie charts.
+Specifies the point value of the Donut and Pie charts.
 
 
 </td>

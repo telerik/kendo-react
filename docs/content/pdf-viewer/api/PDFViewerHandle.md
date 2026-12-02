@@ -1,6 +1,6 @@
 ---
 title: PDFViewerHandle
-description: "Learn how to build custom functionality when working with the React PDF Viewer by Kendo UI with the help of the PDFViewerHandle."
+description: "Learn how to build custom functionality when working with the React PDFViewer by Kendo UI with the help of the PDFViewerHandle."
 api_reference: true
 type: inner_api
 slug: api_pdf-viewer_pdfviewerhandle
@@ -8,7 +8,7 @@ slug: api_pdf-viewer_pdfviewerhandle
 
 # PDFViewerHandle
 Represents the object which is passed to the [`ref`](https://react.dev/learn/referencing-values-with-refs#refs-and-the-dom)
-callback of the [PDF Viewer](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewer) component.
+callback of the [PDFViewer](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewer) component.
 
 
 <table class="api-table api-table-properties">
@@ -51,7 +51,7 @@ any
 <td class="table-cell-comment">
 
 
-The `PDF.js` document loaded in the PDF Viewer component.
+The `PDF.js` document loaded in the PDFViewer component.
 
 
 </td>
@@ -86,7 +86,7 @@ The `PDF.js` document loaded in the PDF Viewer component.
 <td class="table-cell-comment">
 
 
-The root DOM element of the PDF Viewer component.
+The root DOM element of the PDFViewer component.
 
 
 </td>
@@ -121,7 +121,7 @@ any[]
 <td class="table-cell-comment">
 
 
-The `PDF.js` pages loaded in the PDF Viewer component.
+The `PDF.js` pages loaded in the PDFViewer component.
 
 
 </td>
@@ -156,7 +156,7 @@ The `PDF.js` pages loaded in the PDF Viewer component.
 <td class="table-cell-comment">
 
 
-The props of the PDF Viewer component.
+The props of the PDFViewer component.
 
 
 </td>

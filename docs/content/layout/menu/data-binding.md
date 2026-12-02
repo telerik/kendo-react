@@ -28,6 +28,7 @@ The following example demonstrates how to bind the Menu to remote data.
 
 {% meta height:370 %}
 {% embed_file menu/data-binding/remote/func/app.tsx preview %}
+{% embed_file menu/data-binding/remote/func/styles.css %}
 {% embed_file menu/data-binding/remote/func/main.tsx %}
 {% endmeta %}
 

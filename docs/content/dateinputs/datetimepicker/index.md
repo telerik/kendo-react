@@ -6,7 +6,7 @@ slug: overview_datetimepicker
 position: 1
 ---
 
-# KendoReact DateTimePicker Overview
+# DateTimePicker Overview
 
 The DateTimePicker combines KendoReact DateInput, Calendar, and TimePicker component features, and enables the user to enter or pick a date and time values.
 

@@ -1,0 +1,9 @@
+.example {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.example .k-button {
+    margin-right: 8px;
+}

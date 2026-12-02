@@ -6,7 +6,7 @@ slug: overview_floatingactionbutton
 position: 1
 ---
 
-# KendoReact FloatingActionButton Overview
+# FloatingActionButton Overview
 
 The FloatingActionButton is used to specify the primary or the most common action in an application.
 

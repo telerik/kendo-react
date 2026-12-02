@@ -99,6 +99,7 @@ const handleCsvExport = (data) => {
         const stockStatus =
             product.UnitsInStock === 0 ? 'Out of Stock' : product.UnitsInStock < 10 ? 'Low Stock' : 'In Stock';
 
+        // Apply a 10% discount to products priced above 100.
         const discount = product.UnitPrice > 100 ? 0.1 : 0;
         const discountedPrice = product.UnitPrice * (1 - discount);
 
@@ -127,6 +128,7 @@ const handleCsvExport = (data) => {
 };
 
 const csvOptions = {
+    // FormattedPrice is added by handleCsvExport, so it is not a Grid column.
     keys: ['ProductID', 'ProductName', 'FormattedPrice', 'UnitsInStock'],
     names: ['ID', 'Product', 'Price', 'Stock'],
     fileName: 'active-products.csv'

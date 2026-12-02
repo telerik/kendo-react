@@ -24,6 +24,7 @@ Pinning rows requires the followings steps:
     const LockRowCell = (props: LockRowCellProps) => {
         let styles = props.style;
         let classNames = props.className;
+        // The sticky class and top/bottom offsets pin the row, which requires a fixed rowHeight.
         if (props.dataItem.locked) {
             styles!.top = props.getTop(props.dataItem);
             styles!.bottom = props.getBottom(props.dataItem);
@@ -44,6 +45,7 @@ Pinning rows requires the followings steps:
     const getTop = (dataItem, data) => {
         const allLockedRows = filterBy(data,filterDescriptorLocked);
         const indexOfLockedItem = allLockedRows.findIndex(item=> dataItem.ProductID === item.ProductID);
+        // Stack locked rows by their position among the locked rows.
         return indexOfLockedItem * rowHeight;
     }
     ```

@@ -37,16 +37,10 @@ npm i @progress/kendo-react-layout
 
 After installing the package, import the Timeline component in the React App.
 
-In the `src/App.js` file of your React project, import the `Timeline` component from the Layout package.
+In the `src/App.tsx` file of your React project, import the `Timeline` component from the Layout package.
 
 ```jsx-no-run
-// ES2015 module syntax
 import { Timeline } from '@progress/kendo-react-layout';
-```
-
-```jsx-no-run
-// CommonJS format
-const { Timeline } = require('@progress/kendo-react-layout');
 ```
 
 ## Using the Component
@@ -59,18 +53,18 @@ const { Timeline } = require('@progress/kendo-react-layout');
           />
     ```
 
-1. To style the Timeline, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of the [three beautiful themes]({% slug themesandstyles %}) for KendoReact.
+1. To style the Timeline, install and import the [Meridian theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/), which is one of the [three beautiful themes]({% slug themesandstyles %}) for KendoReact.
 
-    2.1. Install the Default theme package.
+    2.1. Install the Meridian theme package.
 
     ```sh
-    npm i @progress/kendo-theme-default
+    npm i @progress/kendo-theme-meridian
     ```
 
-    2.2. Import the CSS file from the package in `src/App.js`. Add this import before your existing `App.css` import.
+    2.2. Import the CSS file from the package in `src/App.tsx`. Add this import before your existing `App.css` import.
 
     ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
+    import '@progress/kendo-theme-meridian/dist/all.css';
     ```
 
 1. Build and run the application by typing the following command in the root folder of your project:

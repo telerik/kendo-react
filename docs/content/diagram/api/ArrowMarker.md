@@ -400,85 +400,12 @@ The fill opacity (optional)
 <td>
 
 
-Gets or sets the position of the element.
+Gets the position of the element.
 
 
 
 
 
-</td>
-</tr>
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-parameters">
-<thead class="api-table-parameters-head">
-<tr>
-<th class="th-name">Parameters</th>
-<th class="th-type"></th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td>
-
-
-x
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-The x coordinate or Point object, or undefined to get current position
-
-
-</td>
-</tr>
-<tr>
-<td>
-
-
-y?
-
-
-</td>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-The y coordinate when x is a number
-
-
-</td>
-</tr>
-</tbody>
-</table>
 </td>
 </tr>
 
@@ -509,7 +436,7 @@ The y coordinate when x is a number
 <td>
 
 
-The current position as a Point when called as getter
+The current element position.
 
 
 </td>
@@ -518,6 +445,175 @@ The current position as a Point when called as getter
 </table>
 </td>
 </tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### position
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the position of the element from a point.
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+point
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+[Point]({% slug api_diagram_point %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The new element position.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### position
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the position of the element from coordinates.
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+x
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The horizontal coordinate.
+
+
+</td>
+</tr>
+<tr>
+<td>
+
+
+y
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The vertical coordinate.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
 </tbody>
 </table>
 
@@ -608,7 +704,7 @@ The path on which to position the arrow marker
 <td>
 
 
-
+Updates the marker with the provided options, recalculating path-derived stroke settings when needed.
 
 
 </td>
@@ -648,7 +744,7 @@ any
 <td>
 
 
-
+New options to apply to the marker
 
 
 </td>
@@ -678,7 +774,72 @@ any
 <td>
 
 
-Gets or sets the rotation of the element.
+Gets the rotation of the element.
+
+
+
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[Rotation]({% slug api_diagram_rotation %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The current element rotation.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### rotate
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the rotation of the element.
 
 
 
@@ -711,7 +872,7 @@ angle
 <code>
 
 
-any
+number
 
 
 </code>
@@ -721,7 +882,7 @@ any
 <td>
 
 
-The rotation angle in radians, or undefined to get current rotation
+The rotation angle in radians.
 
 
 </td>
@@ -740,7 +901,7 @@ center
 <code>
 
 
-any
+[Point]({% slug api_diagram_point %})
 
 
 </code>
@@ -750,7 +911,7 @@ any
 <td>
 
 
-The center point for rotation
+The center of rotation.
 
 
 </td>
@@ -777,7 +938,7 @@ The center point for rotation
 <code>
 
 
-Rotation
+[Rotation]({% slug api_diagram_rotation %})
 
 
 </code>
@@ -787,7 +948,7 @@ Rotation
 <td>
 
 
-The current rotation when called as getter
+The applied element rotation.
 
 
 </td>
@@ -944,10 +1105,72 @@ The stroke opacity
 <td>
 
 
-Gets or sets the visibility of the element.
+Gets the visibility of the element.
 
 
 
+
+
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td>
+
+
+`true` when the element is visible; otherwise, `false`.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### visible
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Sets the visibility of the element.
 
 
 </td>
@@ -977,7 +1200,7 @@ value
 <code>
 
 
-any
+boolean
 
 
 </code>
@@ -987,7 +1210,7 @@ any
 <td>
 
 
-The visibility value to set, or undefined to get current visibility
+Whether the element should be visible.
 
 
 </td>
@@ -997,42 +1220,6 @@ The visibility value to set, or undefined to get current visibility
 </td>
 </tr>
 
-<tr class="nested-table">
-<td>
-<table class="api-table api-table-returns">
-<thead class="api-table-returns-head">
-<tr>
-<th class="th-type">Returns</th>
-<th class="th-desc"></th>
-</tr>
-</thead>
-<tbody class="api-table-body">
-<tr>
-<td type>
-
-
-<code>
-
-
-any
-
-
-</code>
-
-
-</td>
-<td>
-
-
-The current visibility state when called as getter
-
-
-</td>
-</tr>
-</tbody>
-</table>
-</td>
-</tr>
 </tbody>
 </table>
 

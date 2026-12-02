@@ -1,27 +1,25 @@
 ---
-title: Content Types
-description: 'Set different content types to the KendoReact Floating Action Button in React projects.'
-components: ["floatingactionbutton"]
+title: Content Setup
+description: 'Set the text label of the KendoReact FloatingActionButton and combine it with an icon in React projects.'
+components: ['floatingactionbutton']
 slug: contenttypes_floatingactionbutton
 position: 3
 ---
 
-# Content Types
+# FloatingActionButton Content Setup
 
-The Floating Action Button component allows you to specify the visual content of the rendered button. It can display the button with an icon indicator, a text label or a combination of both.
+The FloatingActionButton lets you set its textual content and icons according to the specific project requirements. The component enables you to display the button with an [icon indicator](slug:icons_floatingactionbutton), a text label, or a combination of both.
 
-To configure the content of the Floating Action Button, use the following properties:
+>tip To learn how to display an icon in the FloatingActionButton, check out the [Icon Options](slug:icons_floatingactionbutton) article.
 
--   [`svgIcon`]({% slug api_buttons_floatingactionbuttonprops %}#toc-svgIcon) &mdash; Using the built-in [Kendo UI Icons](https://www.telerik.com/design-system/docs/foundation/iconography/icon-list/) to set an icon inside the Floating Action Button.
--   [`iconClass`]({% slug api_buttons_floatingactionbuttonprops %}#toc-iconClass) &mdash; Defines a CSS class or multiple classes separated by spaces which are applied to a span element inside the Floating Action Button. Allows the usage of custom icons.
--   [`text`]({% slug api_buttons_floatingactionbuttonprops %}#toc-text) &mdash; Sets a text inside the Floating Action Button.
+Set the [`text`](slug:api_buttons_floatingactionbuttonprops#toc-text) prop to display a label inside the button. The text that you pass represents the rendered content of the component. Without `text`, a button with an icon renders as an icon-only button.
 
-{% meta height:130 %}
-{% embed_file floatingactionbutton/content-types/func/app.tsx preview %}
-{% embed_file floatingactionbutton/content-types/func/main.tsx %}
-{% endmeta %}
+The following demo compares an icon, a text label, and both together.
+
+<demo metaUrl="buttons/floatingactionbutton/content-types/func/" height="130"></demo>
 
 ## Suggested Links
 
--   [API Reference of the FloatingActionButton]({% slug api_buttons_floatingactionbutton %})
--   [API Reference of the FloatingActionButtonProps]({% slug api_buttons_floatingactionbuttonprops %})
+-   [API Reference of the FloatingActionButton](slug:api_buttons_floatingactionbutton)
+-   [API Reference of the FloatingActionButtonProps](slug:api_buttons_floatingactionbuttonprops)
+-   [Icon Options](slug:icons_floatingactionbutton)

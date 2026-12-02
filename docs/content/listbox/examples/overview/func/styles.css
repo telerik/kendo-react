@@ -1,0 +1,58 @@
+.skills-container {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.listbox-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.listbox-wrapper h4 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    min-height: 32px;
+}
+
+.skill-icon {
+    color: inherit;
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    opacity: 0.7;
+}
+
+.skill-name {
+    flex: 1;
+    font-size: 13px;
+    line-height: 1.4;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: inherit;
+}
+
+.category-badge {
+    font-size: 9px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 3px 6px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    min-width: 50px;
+    text-align: center;
+    background-color: var(--kendo-color-surface, #fafafa);
+    color: var(--kendo-color-on-app-surface, #3d3d3d);
+}

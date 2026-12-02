@@ -1,35 +1,35 @@
-import React from 'react';
+import * as React from 'react';
 import { Button, ButtonGroup } from '@progress/kendo-react-buttons';
-import { userIcon, gearIcon } from '@progress/kendo-svg-icons';
-import { Label } from '@progress/kendo-react-labels';
-import { Switch, SwitchChangeEvent } from '@progress/kendo-react-inputs';
 
 const App = () => {
-    const [isDisabled, setIsDisabled] = React.useState<boolean>(false);
-
-    const handleSwitchChange = (event: SwitchChangeEvent) => {
-        setIsDisabled(event.value);
-    };
+    const [disabled, setDisabled] = React.useState<boolean>(true);
 
     return (
-        <div>
-            <div>
-                <Label>
-                    Disabled&nbsp;&nbsp;
-                    <Switch checked={isDisabled} onChange={handleSwitchChange} />
-                </Label>
+        <>
+            <div className="row example-wrapper">
+                <div className="col-xs-12 col-sm-6 example-col">
+                    <p>Disabled ButtonGroup</p>
+                    <ButtonGroup disabled={disabled}>
+                        <Button togglable={true}>Bold</Button>
+                        <Button togglable={true}>Italic</Button>
+                        <Button togglable={true}>Underline</Button>
+                    </ButtonGroup>
+                </div>
+                <div className="col-xs-12 col-sm-6 example-col">
+                    <p>ButtonGroup with Disabled Button</p>
+                    <ButtonGroup>
+                        <Button togglable={true}>Bold</Button>
+                        <Button togglable={true} disabled={disabled}>
+                            Italic
+                        </Button>
+                        <Button togglable={true}>Underline</Button>
+                    </ButtonGroup>
+                </div>
             </div>
-            <br />
-
-            <ButtonGroup disabled={isDisabled}>
-                <Button togglable={true} svgIcon={userIcon} themeColor={'primary'} disabled={isDisabled}>
-                    User Mode
-                </Button>
-                <Button togglable={true} svgIcon={gearIcon} themeColor={'info'} disabled={isDisabled}>
-                    Admin Mode
-                </Button>
-            </ButtonGroup>
-        </div>
+            <Button themeColor="primary" onClick={() => setDisabled(!disabled)}>
+                Toggle Disabled States
+            </Button>
+        </>
     );
 };
 

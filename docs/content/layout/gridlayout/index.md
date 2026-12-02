@@ -7,7 +7,7 @@ slug: overview_gridlayout
 position: 1
 ---
 
-# KendoReact GridLayout Overview
+# GridLayout Overview
 
 The KendoReact GridLayout component allows you to easily arrange the contents of the component in rows and columns in a grid structure.
 

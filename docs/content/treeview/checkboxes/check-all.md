@@ -51,6 +51,7 @@ const App = () => {
     const [check, setCheck] = useState([]);
 
     const checkAll = () => {
+        // The hierarchical index of every item in the tree.
         setCheck(['0', '0_0', '0_1', '0_2', '1', '1_0', '1_1', '1_2']);
     };
 

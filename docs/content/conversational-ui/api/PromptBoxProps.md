@@ -34,7 +34,7 @@ Represents the props of the PromptBox component.
 <code>
 
 
-boolean | ButtonProps
+boolean | [PromptBoxActionButtonProps]({% slug api_conversational-ui_promptboxactionbuttonprops %})
 
 
 </code>

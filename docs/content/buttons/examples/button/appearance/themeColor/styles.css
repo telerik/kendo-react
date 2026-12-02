@@ -1,3 +1,4 @@
-.k-button {
-    margin: 5px;
-  }
+.example {
+    display: flex;
+    justify-content: space-evenly;
+}

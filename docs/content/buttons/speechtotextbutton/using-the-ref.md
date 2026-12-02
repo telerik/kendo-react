@@ -1,25 +1,31 @@
 ---
-title: Using the Component Ref
-description: 'Get an overview how to create ref and use it for the KendoReact SpeechToTextButton component in React projects.'
-components: ["speechtotextbutton"]
+title: Programmatic Control
+description: 'Use a ref to start, stop, abort, and check whether speech recognition is active in the KendoReact SpeechToTextButton.'
+components: ['speechtotextbutton']
 slug: using_the_ref_speechtotextbutton
 position: 4
 ---
 
-# Using the Component Ref
+# SpeechToTextButton Programmatic Control
 
-The KendoReact SpeechToTextButton component provides programmatic control through the [`ref`](slug://api_buttons_speechtotextbuttonhandle) that allows you to start, stop, abort, and check the status of speech recognition operations from your application code.
+The KendoReact SpeechToTextButton exposes methods that let you control speech recognition from your application code through the component [`ref`](slug:api_buttons_speechtotextbuttonhandle). These methods allow you to start, stop, abort, and check the status of speech recognition operations from your application code.
 
-The following example demonstrates how to create `ref` for the SpeechToTextButton and use it to programmatically invoke the `start()`, `stop()`, `abort()` and the `isActive()` methods.
+To control speech recognition programmatically, create a ref with the `SpeechToTextButtonHandle` type, pass it to the SpeechToTextButton, and call the methods from your own controls.
 
-{% meta height:720 %}
-{% embed_file speechtotextbutton/using-ref/app.tsx preview %}
-{% embed_file speechtotextbutton/using-ref/main.tsx %}
-{% embed_file speechtotextbutton/using-ref/styles.css %}
-{% endmeta %}
+```tsx
+const sttButtonRef = React.useRef<SpeechToTextButtonHandle | null>(null);
 
-## See Also
+<SpeechToTextButton ref={sttButtonRef} />;
+<Button onClick={() => sttButtonRef.current?.start()}>Start Recognition</Button>;
+```
 
--   [SpeechToTextButton Events](slug://events_speechtotextbutton)
--   [SpeechToTextButton Third-Party Integration](slug://integration_speechtotextbutton)
--   [SpeechToTextButton Speech Configurations](slug://speech_configs_speechtotextbutton)
+The following example demonstrates how to create a `ref` for the SpeechToTextButton and use it to invoke the [`start()`](slug:api_buttons_speechtotextbuttonhandle#start), [`stop()`](slug:api_buttons_speechtotextbuttonhandle#stop), [`abort()`](slug:api_buttons_speechtotextbuttonhandle#abort), and [`isActive()`](slug:api_buttons_speechtotextbuttonhandle#isactive) methods.
+
+<demo metaUrl="buttons/speechtotextbutton/using-ref/" height="720"></demo>
+
+## Suggested Links
+
+-   [SpeechToTextButton API Reference](slug:api_buttons_speechtotextbuttonprops)
+-   [SpeechToTextButton Events](slug:events_speechtotextbutton)
+-   [SpeechToTextButton Integration](slug:integration_speechtotextbutton)
+-   [SpeechToTextButton Configuration Options](slug:speech_configs_speechtotextbutton)

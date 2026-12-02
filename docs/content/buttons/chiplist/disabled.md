@@ -1,22 +1,20 @@
 ---
-title: Disabled ChipList
-description: 'Enable or disable the KendoReact ChipList in React projects.'
-components: ["chiplist"]
+title: Disabled State
+description: 'Learn how to disable the whole KendoReact ChipList and manage its disabled state separately from its individual Chips.'
+components: ['chiplist']
 slug: disabled_chiplist
 position: 7
 ---
 
-# Disabled ChipList
+# ChipList Disabled State
 
-By default, the ChipList is enabled.
+The ChipList is enabled by default. Set its [`disabled`](slug:api_buttons_chiplistprops#toc-disabled) prop to `true` to disable the whole list. The prop applies to the list itself. To disable an individual Chip, set its [`disabled`](slug:api_buttons_chipprops#toc-disabled) prop when rendering the Chip.
 
-To disable it, set the [`disabled`]({% slug api_buttons_chiplistprops %}#toc-disabled) property to `true`.
+The following example demonstrates a disabled ChipList.
 
-{% meta height:130 %}
-{% embed_file chiplist/disabled/func/app.tsx preview %}
-{% embed_file chiplist/disabled/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/chiplist/disabled/func/" height="130"></demo>
 
 ## Suggested Links
 
--   [API Reference of the ChipList]({% slug api_buttons_chiplistprops %})
+-   [Chip Disabled State](slug:disabled_chip)
+-   [API Reference of the ChipList](slug:api_buttons_chiplistprops)

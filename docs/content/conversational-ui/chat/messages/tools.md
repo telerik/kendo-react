@@ -62,6 +62,7 @@ When a user clicks any of the file action buttons, the [`onFileAction`](slug:api
 
 ## Suggested Links
 
+-   [Disable the KendoReact Chat Context Menu](slug:chat-disable-context-menu)
 -   [Message Appearance](slug:messages_appearance_chat)
 -   [Message Persistence](slug:messages_persistence_chat)
 -   [Events Handling](slug:events_chat)

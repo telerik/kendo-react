@@ -1,60 +1,64 @@
-import React, { useState } from 'react';
-import { Grid, GridColumn as Column, GridItemChangeEvent } from '@progress/kendo-react-grid';
-import products from './gd-products';
+import * as React from 'react';
+import { Grid, GridColumn as Column } from '@progress/kendo-react-grid';
 
-interface ProductCategory {
-    CategoryID?: number;
-    CategoryName?: string;
-    Description?: string;
-}
+const employees = [
+    {
+        name: 'Avery Chen',
+        role: 'Product Designer',
+        department: 'Product',
+        office: 'Boston'
+    },
+    {
+        name: 'Samira Patel',
+        role: 'Frontend Developer',
+        department: 'Engineering',
+        office: 'Toronto'
+    },
+    {
+        name: 'Jordan Kim',
+        role: 'Customer Success Manager',
+        department: 'Customer Success',
+        office: 'Austin'
+    },
+    {
+        name: 'Morgan Rivera',
+        role: 'Account Executive',
+        department: 'Sales',
+        office: 'Denver'
+    },
+    {
+        name: 'Taylor Brooks',
+        role: 'Content Strategist',
+        department: 'Marketing',
+        office: 'Seattle'
+    },
+    {
+        name: 'Casey Nguyen',
+        role: 'Software Engineer',
+        department: 'Engineering',
+        office: 'Boston'
+    },
+    {
+        name: 'Riley Morgan',
+        role: 'People Operations Partner',
+        department: 'Human Resources',
+        office: 'Toronto'
+    },
+    {
+        name: 'Drew Williams',
+        role: 'Financial Analyst',
+        department: 'Finance',
+        office: 'Chicago'
+    }
+];
 
-interface Product {
-    ProductID: number;
-    ProductName?: string;
-    SupplierID?: number;
-    CategoryID?: number;
-    QuantityPerUnit?: string;
-    UnitPrice?: number;
-    UnitsInStock?: number;
-    UnitsOnOrder?: number;
-    ReorderLevel?: number;
-    Discontinued?: boolean;
-    Category?: ProductCategory;
-    inEdit?: boolean | string;
-}
-
-const App = () => {
-    const [data, setData] = useState<Array<Product>>(products);
-
-    const handleItemChange = (event: GridItemChangeEvent) => {
-        const newData = data.map((item) =>
-            item.ProductID === event.dataItem.ProductID ? { ...item, [event.field!]: event.value } : item
-        );
-        setData(newData);
-    };
-
-    return (
-        <Grid
-            style={{ height: '475px' }}
-            data={data}
-            dataItemKey="ProductID"
-            autoProcessData={true}
-            sortable={true}
-            pageable={true}
-            filterable={true}
-            editable={{ mode: 'incell' }}
-            defaultSkip={0}
-            defaultTake={10}
-            onItemChange={handleItemChange}
-        >
-            <Column field="ProductID" title="ID" editable={false} filterable={false} width="75px" />
-            <Column field="ProductName" title="Name" editor="text" />
-            <Column field="Category.CategoryName" title="Category" editable={false} width="200px"></Column>
-            <Column field="UnitPrice" title="Price" editor="numeric" width="150px" />
-            <Column field="UnitsInStock" title="In stock" editor="numeric" width="150px" />
-            <Column field="Discontinued" title="Discontinued" editor="boolean" width="150px" />
-        </Grid>
-    );
-};
+const App = (): React.JSX.Element => (
+    <Grid data={employees} autoProcessData={true} filterable={true}>
+        <Column field="name" title="Employee" />
+        <Column field="role" title="Role" />
+        <Column field="department" title="Department" />
+        <Column field="office" title="Office" />
+    </Grid>
+);
 
 export default App;

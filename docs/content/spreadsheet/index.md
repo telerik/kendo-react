@@ -1,28 +1,23 @@
 ---
 title: Overview
 page_title: React Spreadsheet Component & Overview | KendoReact UI
-description: 'Discover the React Spreadsheet component that provides out-of-the-box support for timezone conversion, resources visualization, grouping, editing, and recurring events.'
+description: 'Discover the React Spreadsheet component for editing and visualizing tabular data with formatting, formulas, and Excel import and export.'
 components: ["spreadsheet"]
 slug: overview_spreadsheet
 position: 0
 ---
 
-# KendoReact Spreadsheet Overview
+# React Spreadsheet Overview
 
 The [React Spreadsheet library](https://www.telerik.com/kendo-react-ui/spreadsheet) allows you to edit and visualize tabular data by using cell formatting options, styles, and themes.
 
-The KendoReact Spreadsheet component is part of the KendoReact library of React UI components. It is distributed through NPM under the [@progress/kendo-react-spreadsheet](https://www.npmjs.com/package/@progress/kendo-react-spreadsheet) npm package.
-
 <CtaPanelOverview></CtaPanelOverview>
 
-The following example demonstrates the KendoReact Spreadsheet component in action.
+## React Spreadsheet Example
 
-{% meta height:860 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="spreadsheet/overview/func/" height="960"></demo>
 
-## Key Features
+## React Spreadsheet Key Features
 
 The KendoReact Spreadsheet provides a wide and always growing range of built-in features that isn't limited by the list in this section. The component provides features such as built-in formulas, formatting, keyboard navigation, editing, scrolling, import and export of Excel files, and more.
 
@@ -57,6 +52,10 @@ The KendoReact Spreadsheet exposes several events to let you easily handle any f
 
 The KendoReact Spreadsheet comes with globalization features that allow you to create applications that can be used all over the world. This is achieved by combining the translation of component messages with adaptation to specific cultures. [Read more about the globalization of the Spreadsheet...]({% slug globalization_spreadsheet %})
 
+## Licensing
+
+The KendoReact Spreadsheet is a premium component and requires a commercial license key or an active trial license key. The Spreadsheet is part of the KendoReact library, which offers a 30-day trial with a full-featured version of the library&mdash;no restrictions! Sign up for a [free trial](https://www.telerik.com/try/kendo-react-ui) of KendoReact.
+
 ## Support Options
 
 For any questions about the use of KendoReact Spreadsheet, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
@@ -64,13 +63,16 @@ For any questions about the use of KendoReact Spreadsheet, or any other [KendoRe
 -   KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
 -   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
 -   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/kendo-react-ui/roadmap/) provide information on the features in discussion and also those planned for release.
--   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react/issues) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
 -   Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
-## Suggested Links
+## Learning Resources
 
--   [Getting Started with KendoReact](https://www.telerik.com/try/kendo-react-ui)
--   [API Reference of the KendoReact Spreadsheet]({% slug api_spreadsheet %})
+-   [Getting Started with KendoReact](slug:getting_started)
+-   [Getting Started with the KendoReact Spreadsheet](slug:getstarted_spreadsheet)
+-   [API Reference of the KendoReact Spreadsheet](slug:api_spreadsheet)
+-   [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+-   [Video Courses](slug:virtualclass)
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)
 -   [KendoReact End User License Agreement](https://www.telerik.com/purchase/license-agreement/progress-kendoreact)
--   [Virtual Classroom (Training Courses for Registered Users)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
--   [React UI Components](https://www.telerik.com/kendo-react-ui/)

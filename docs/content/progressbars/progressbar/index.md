@@ -1,12 +1,12 @@
 ---
 title: Overview
 description: 'Get an overview of the features the KendoReact ProgressBar delivers and use the component in React projects.'
-components: ["progressbar"]
+components: ['progressbar']
 slug: overview_progressbar
 position: 1
 ---
 
-# KendoReact ProgressBar Overview
+# ProgressBar Overview
 
 The ProgressBar displays and tracks the progress of a task.
 
@@ -16,9 +16,10 @@ It supports different label formats, horizontal and vertical orientation, and al
 
 The following example demonstrates the ProgressBar in action.
 
-{% meta height:170 %}
+{% meta height:720 %}
 {% embed_file progressbar/overview/func/app.tsx preview %}
 {% embed_file progressbar/overview/func/main.tsx %}
+{% embed_file progressbar/overview/func/styles.css %}
 {% endmeta %}
 
 > The ProgressBar is part of the [KendoReact ProgressBars]({% slug overview_progressbars %}) component library. The procedures for installing, importing, and using the ProgressBars are identical for all components in the package. To learn how to use the ProgressBar and the rest of the ProgressBars, see the [Getting Started with the KendoReact ProgressBars]({% slug get_started_progressbars %}) guide.

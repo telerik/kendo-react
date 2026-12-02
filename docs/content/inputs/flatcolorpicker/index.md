@@ -6,7 +6,7 @@ slug: overview_flatcolorpicker
 position: 1
 ---
 
-# KendoReact FlatColorPicker Overview
+# FlatColorPicker Overview
 
 The FlatColorPicker component provides a flat view for the ColorGradient and the ColorPalette components and adds a header and footer. The header contains the current color, the previously selected color, and a button that clears the selected value. The footer contains two buttons that you can configure to apply or cancel the selection.
 

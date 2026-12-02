@@ -1,56 +1,29 @@
 import * as React from 'react';
 
-import { Button } from '@progress/kendo-react-buttons';
-import { Label } from '@progress/kendo-react-labels';
-import { Switch, SwitchChangeEvent } from '@progress/kendo-react-inputs';
+import { Button, ButtonProps } from '@progress/kendo-react-buttons';
 
 import './styles.css';
 
-const App = () => {
-    const [isDisabled, setIsDisabled] = React.useState<boolean>(false);
-    const handleSwitchChange = (event: SwitchChangeEvent) => {
-        setIsDisabled(event.value);
-    };
+const themeColors: NonNullable<ButtonProps['themeColor']>[] = [
+    'base',
+    'primary',
+    'secondary',
+    'tertiary',
+    'info',
+    'success',
+    'warning',
+    'error',
+    'inverse'
+];
 
+const App = () => {
     return (
-        <div>
-            <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" />
-            <div>
-                <Label>
-                    Disabled&nbsp;&nbsp;
-                    <Switch checked={isDisabled} onChange={handleSwitchChange} />
-                </Label>
-                <br />
-                <br />
-                <Button type="button" themeColor={'base'} disabled={isDisabled}>
-                    Base
+        <div className="example">
+            {themeColors.map((color) => (
+                <Button key={color} themeColor={color}>
+                    {color.charAt(0).toUpperCase() + color.slice(1)}
                 </Button>
-                <Button type="button" themeColor={'primary'} disabled={isDisabled}>
-                    Primary
-                </Button>
-                <Button type="button" themeColor={'secondary'} disabled={isDisabled}>
-                    Secondary
-                </Button>
-                <Button type="button" themeColor={'tertiary'} disabled={isDisabled}>
-                    Tertiary
-                </Button>
-                <Button type="button" themeColor={'info'} disabled={isDisabled}>
-                    Info
-                </Button>
-                <Button type="button" themeColor={'success'} disabled={isDisabled}>
-                    Success
-                </Button>
-                <Button type="button" themeColor={'warning'} disabled={isDisabled}>
-                    Warning
-                </Button>
-                <Button type="button" themeColor={'error'} disabled={isDisabled}>
-                    Error
-                </Button>
-                <Button type="button" themeColor={'inverse'} disabled={isDisabled}>
-                    Inverse
-                </Button>
-            </div>
-            <br />
+            ))}
         </div>
     );
 };

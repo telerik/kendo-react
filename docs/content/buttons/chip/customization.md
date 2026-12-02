@@ -1,56 +1,52 @@
 ---
 title: Customization
-description: 'Customize the KendoReact Chip in React projects.'
-components: ["chip"]
+description: 'Customize the avatar, select icon, and remove icon of the KendoReact Chip to match your application in React projects.'
+components: ['chip']
 slug: customization_chip
-position: 5
+position: 7
 ---
 
-# Customization
+# Chip Customization
 
-The Chip component provides the following options for customizing its look and feel:
+The Chip provides options for customizing its avatar and its select and remove icons.
 
--   [Display avatar, custom classes and icons](#display-avatar-custom-classes-and-icons)
--   [Select icon](#custom-select-icon)
--   [Custom remove icon](#custom-remove-icon)
--   [Custom content](#custom-content)
+The component enables you to:
 
-## Display avatar, custom classes and icons
+-   [Display avatars](#displaying-avatars)
+-   [Customize the select icon](#customizing-the-select-icon)
+-   [Customize the remove icon](#customizing-the-remove-icon)
 
-You can specify a display avatar or custom classes, icons by using the [`icon`]({% slug api_buttons_chipprops %}#toc-icon) property.
+## Displaying Avatars
 
-{% meta height:180 %}
-{% embed_file chip/customization/icon/func/app.tsx preview %}
-{% embed_file chip/customization/icon/func/main.tsx %}
-{% endmeta %}
+To provide visual recognition and improve the end user interactions with your app, you can show an avatar in your Chip components. To achieve this, use the [`avatar`](slug:api_buttons_chipprops#toc-avatar) property, which accepts a [`ChipAvatarProps`](slug:api_buttons_chipavatarprops) object.
 
-## Custom Select Icon
+To show an image avatar, specify the image source and its alternative text through [`image`](slug:api_buttons_chipavatarprops#toc-image) and [`imageAlt`](slug:api_buttons_chipavatarprops#toc-imageAlt). You can further adjust the avatar with [`rounded`](slug:api_buttons_chipavatarprops#toc-rounded) and [`style`](slug:api_buttons_chipavatarprops#toc-style).
 
-You can specify a select icon by using the [`selectedIcon`]({% slug api_buttons_chipprops %}#toc-selectedIcon) property.
+The following demo displays image avatars in Chips.
 
-{% meta height:130 %}
-{% embed_file chip/customization/select-icon/func/app.tsx preview %}
-{% embed_file chip/customization/select-icon/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/chip/avatar-chip/" height="180"></demo>
 
-## Custom Remove Icon
+## Customizing the Select Icon
 
-You can specify a custom remove icon by using the [`removeIcon`]({% slug api_buttons_chipprops %}#toc-removeIcon) property. You should also allow the Chip to be removable by setting the [`removable`]({% slug api_buttons_chipprops %}#toc-removable) property to `true` in order to allow the vizualization of the custom `removeIcon`.
+To customize the icon that appears when the Chip is selected, set the [`selectedSvgIcon`](slug:api_buttons_chipprops#toc-selectedSvgIcon) prop to an [`SVGIcon`](slug:api_common_svgicon) definition, or set [`selectedIcon`](slug:api_buttons_chipprops#toc-selectedIcon) to the name of a font icon.
 
-{% meta height:130 %}
-{% embed_file chip/customization/remove-icon/func/app.tsx preview %}
-{% embed_file chip/customization/remove-icon/func/main.tsx %}
-{% endmeta %}
+The following example demonstrates custom select icons that appear when you click on a Chip.
 
-## Custom Content
+<demo metaUrl="buttons/chip/customization/select-icon/func/" height="130"></demo>
 
-You can also define any custom content as children. For example:
+## Customizing the Remove Icon
 
-{% meta height:130 %}
-{% embed_file chip/customization/custom-content/func/app.tsx preview %}
-{% embed_file chip/customization/custom-content/func/main.tsx %}
-{% endmeta %}
+A removable Chip displays a remove icon that you can replace with your own. The icon appears only when you set [`removable`](slug:api_buttons_chipprops#toc-removable) to `true`. Set [`removeSvgIcon`](slug:api_buttons_chipprops#toc-removeSvgIcon) to an [`SVGIcon`](slug:api_common_svgicon) definition, or set [`removeIcon`](slug:api_buttons_chipprops#toc-removeIcon) to the name of a font icon.
+
+The following example demonstrates removable Chips with custom remove icons.
+
+<demo metaUrl="buttons/chip/customization/remove-icon/func/" height="130"></demo>
 
 ## Suggested Links
 
--   [API Reference of the ChipList]({% slug api_buttons_chiplistprops %})
+-   [Chip Content Setup](slug:content_chip)
+-   [Remove Chip](slug:remove_chip)
+-   [Chip Appearance](slug:appearance_chip)
+-   [ChipList Customization](slug:customization_chiplist)
+-   [API Reference of the Chip](slug:api_buttons_chipprops)
+-   [API Reference of the ChipList](slug:api_buttons_chiplistprops)

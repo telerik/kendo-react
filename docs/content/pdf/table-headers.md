@@ -12,7 +12,7 @@ The PDF Processing component enables you to render recurrent table headers.
 
 To repeat the `<thead>` elements on each page, set the [`repeatHeaders`]({% slug api_pdf_pdfexportprops %}#toc-repeatheaders) option.
 
-For more information on how to render recurrent table headers with the Drawing library, refer to its [PDF output documentation]({% slug recurrenttableheaders_drawing %}).
+For more information on how to render recurrent table headers with the Drawing library, refer to its [PDF output documentation](slug:multipagecontent_drawing#repeated-table-headers).
 
 {% meta height:600 %}
 {% embed_file table-headers/func/app.tsx preview %}
@@ -22,5 +22,5 @@ For more information on how to render recurrent table headers with the Drawing l
 
 ## Suggested Links
 
--   [API Reference of the PDF Processing Component]({% slug api_pdf_pdfexportprops %})
--   [Rendering Recurring Table Headers with the Drawing Library]({% slug recurrenttableheaders_drawing %})
+-   [API Reference of the PDF Processing Component](slug:api_pdf_pdfexportprops)
+-   [Rendering Recurring Table Headers with the Drawing Library](slug:multipagecontent_drawing#repeated-table-headers)

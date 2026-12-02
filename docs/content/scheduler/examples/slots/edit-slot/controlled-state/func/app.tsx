@@ -3,6 +3,7 @@ import {
     Scheduler,
     TimelineView,
     WeekView,
+    DataItem,
     SchedulerViewSlot,
     SchedulerEditSlot,
     SchedulerViewSlotProps,
@@ -10,19 +11,42 @@ import {
 } from '@progress/kendo-react-scheduler';
 import { sampleData, displayDate } from './sc-events-utc';
 
+interface EditItemChangeEvent {
+    value: DataItem | null;
+}
+
 const CustomEditSlot = (props: SchedulerEditSlotProps) => {
-    const [formItem, setFormItem] = React.useState(null);
+    const [quickCreateFormItem, setQuickCreateFormItem] = React.useState<DataItem | null>(null);
+    const [formItem, setFormItem] = React.useState<DataItem | null>(null);
+    const allowed = Boolean(props.isWorkDay && props.isWorkHour);
+
+    const handleQuickCreateFormItemChange = React.useCallback(
+        (event: EditItemChangeEvent) => {
+            if (allowed || event.value === null) {
+                setQuickCreateFormItem(event.value);
+            }
+        },
+        [allowed]
+    );
 
     const handleFormItemChange = React.useCallback(
-        (event) => {
-            if (props.isWorkDay && props.isWorkHour) {
+        (event: EditItemChangeEvent) => {
+            if (allowed || event.value === null) {
                 setFormItem(event.value);
             }
         },
-        [props.isWorkDay, props.isWorkHour]
+        [allowed]
     );
 
-    return <SchedulerEditSlot {...props} formItem={formItem} onFormItemChange={handleFormItemChange} />;
+    return (
+        <SchedulerEditSlot
+            {...props}
+            quickCreateFormItem={quickCreateFormItem}
+            onQuickCreateFormItemChange={handleQuickCreateFormItemChange}
+            formItem={formItem}
+            onFormItemChange={handleFormItemChange}
+        />
+    );
 };
 
 const CustomViewSlot = (props: SchedulerViewSlotProps) => {

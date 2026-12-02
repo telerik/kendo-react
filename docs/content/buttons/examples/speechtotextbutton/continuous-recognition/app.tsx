@@ -5,7 +5,7 @@ import './styles.css';
 
 const App = () => {
     const [isListening, setIsListening] = useState(false);
-    const [continuousMode, setContinuousMode] = useState(true);
+    const [continuousMode, setContinuousMode] = useState(false);
     const [statusText, setStatusText] = useState('Ready to listen');
     const [allResults, setAllResults] = useState<string[]>([]);
 

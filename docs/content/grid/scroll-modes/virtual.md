@@ -46,6 +46,7 @@ Depending on your scenario, use the following sections:
 | [Using Virtualization with Detail Rows](#using-virtualization-with-detail-rows)               | Keep detail rows compatible with virtualization by configuring the expand state and detail row height.                              |
 | [Using Virtualization with Responsive Columns](#using-virtualization-with-responsive-columns) | Preserve virtual scrolling while adapting cell templates to different column widths.                                                |
 | [Debouncing PageChange Events](#debouncing-pagechange-events)                                 | Reduce unnecessary remote requests when users scroll quickly through large result sets.                                             |
+| [Using the Proxied Scrollbar](#using-the-proxied-scrollbar)                                   | Render an overlay scrollbar to avoid white-space flashes during large scroll jumps and scale mouse-wheel and trackpad scrolling.    |
 
 Each section below includes configuration guidance and a live example for that virtualization scenario.
 
@@ -141,6 +142,26 @@ The following example demonstrates remote virtual scrolling with a debounced `on
 {% embed_file virtual-scrolling-remote-debounce/func/app.tsx preview %}
 {% embed_file virtual-scrolling-remote-debounce/func/main.tsx %}
 {% endmeta %}
+
+## Using the Proxied Scrollbar
+
+By default, the virtual Grid uses the native browser scrollbar. To eliminate the white-space flash that can appear during large virtual scrolling jumps, set the [`scrollbar`](slug:api_grid_gridscrollablesettings#scrollbar) option of the [`scrollable`](slug:api_grid_gridprops#scrollable) prop to `proxied`. The Grid then renders a native scrollbar-based overlay on top of the content area.
+
+The following snippet shows how to enable the proxied scrollbar in virtual mode.
+
+```tsx
+<Grid scrollable={{ mode: 'virtual', scrollbar: 'proxied' }} style={{ height: 400 }} />
+```
+
+When you use the proxied scrollbar, the following behavior applies:
+
+- The proxied scrollbar renders only in `virtual` mode. In the `scrollable` mode, the Grid keeps the native scrollbar.
+- The overlay is hidden from assistive technologies (`aria-hidden="true"`) and is not focusable.
+- The Grid hides only the native vertical scrollbar of the content area. The horizontal scrollbar remains the native one.
+- The Grid handles mouse-wheel and trackpad scrolling, and multiplies the scrolled distance by the [`wheelMultiplier`](slug:api_grid_gridscrollablesettings#wheelmultiplier) option. The default value is `1`.
+- The Grid handles touch drag scrolling over the content area.
+
+> The `wheelMultiplier` option also applies to the native scrollbar in the `scrollable` and `virtual` modes.
 
 ## Suggested Links
 

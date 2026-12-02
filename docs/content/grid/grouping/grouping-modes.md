@@ -6,8 +6,6 @@ slug: groupingmodes_grid
 position: 15
 tier: premium
 subject: Grouping feature of the Grid
-tag: new
-release_tag: Q3 2026
 ---
 
 # Grid Grouping Display Modes
@@ -126,6 +124,7 @@ To configure each generated group column individually, assign a [`GridGroupColum
 ```js
 const groupColumnCb = (group) => ({
     width: group.field === 'department' ? 260 : 160,
+    // Any field other than department or officeLocation is labeled Device Type.
     title: group.field === 'department' ? 'Department' : group.field === 'officeLocation' ? 'Location' : 'Device Type',
     reorderable: false
 });

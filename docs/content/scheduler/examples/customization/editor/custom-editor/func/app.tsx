@@ -10,27 +10,27 @@ const App = () => {
     const [data, setData] = React.useState(sampleDataWithCustomSchema);
 
     const handleDataChange = ({ created, updated, deleted }: SchedulerDataChangeEvent) => {
-        setData(old => old
-            .filter((item) => deleted.find(current => current.AppointmentID === item.AppointmentID) === undefined)
-            .map((item) => updated.find(current => current.AppointmentID === item.AppointmentID) || item)
-            .concat(created.map((item) => Object.assign({}, item, { AppointmentID: guid() }))));
+        setData((old) =>
+            old
+                .filter((item) => deleted.find((current) => current.AppointmentID === item.AppointmentID) === undefined)
+                .map((item) => updated.find((current) => current.AppointmentID === item.AppointmentID) || item)
+                .concat(created.map((item) => Object.assign({}, item, { AppointmentID: guid() })))
+        );
     };
 
     return (
-      <Scheduler
-        timezone={'Etc/UTC'}
-
-        height={820}
-        editable={true}
-        defaultDate={displayDate}
-
-        modelFields={customModelFields}
-
-        group={{
+        <Scheduler
+            timezone={'Etc/UTC'}
+            height={820}
+            editable={true}
+            eventOverview={false}
+            defaultDate={displayDate}
+            modelFields={customModelFields}
+            group={{
                 resources: ['Rooms', 'Therapist'],
                 orientation: 'horizontal'
             }}
-        resources={[
+            resources={[
                 {
                     name: 'Rooms',
                     data: rooms,
@@ -47,15 +47,13 @@ const App = () => {
                     colorField: 'color'
                 }
             ]}
-
-        data={data}
-        onDataChange={handleDataChange}
-
-        editItem={EditItemWithDynamicTitle}
-        form={FormWithCustomEditor}
-    >
-        <DayView workDayEnd={'14:00'} />
-      </Scheduler>
+            data={data}
+            onDataChange={handleDataChange}
+            editItem={EditItemWithDynamicTitle}
+            form={FormWithCustomEditor}
+        >
+            <DayView workDayEnd={'14:00'} />
+        </Scheduler>
     );
 };
 

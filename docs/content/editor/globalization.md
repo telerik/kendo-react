@@ -129,7 +129,7 @@ The following example demonstrates how to utilize the RTL support for the Editor
 
 ## Suggested Links
 
--   [React Rich Text Editor](slug://overview_editor)
+-   [React Editor](slug://overview_editor)
 -   [Globalization]({% slug overview_globalization %})
 -   [Internationalization]({% slug overview_intl %})
 -   [Localization]({% slug localization_intl %})

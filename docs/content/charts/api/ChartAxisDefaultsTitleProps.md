@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the title. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the title. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the title. Accepts a valid CSS color string, including h
 <td class="table-cell-comment">
 
 
-The border of the title.
+Specifies the border of the title.
 
 
 </td>
@@ -120,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the title. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the title. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -155,7 +155,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the title.
+Specifies the font style of the title.
 
 
 </td>
@@ -190,7 +190,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the title. A numeric value sets all margins.
+Specifies the margin of the title. A numeric value sets all margins.
 
 
 </td>
@@ -225,7 +225,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the title. A numeric value sets all paddings.
+Specifies the padding of the title. A numeric value sets all paddings.
 
 
 </td>
@@ -260,15 +260,7 @@ The padding of the title. A numeric value sets all paddings.
 <td class="table-cell-comment">
 
 
-The position of the title.
-
-The supported values are:
-
-- `"top"`&mdash;The axis title is positioned on the top (applicable for the vertical axis).
-- `"bottom"`&mdash;The axis title is positioned on the bottom (applicable for the vertical axis).
-- `"left"`&mdash;The axis title is positioned on the left (applicable for the horizontal axis).
-- `"right"`&mdash;The axis title is positioned on the right (applicable for the horizontal axis).
-- `"center"`&mdash;The axis title is positioned in the center.
+Specifies the position of the title.
 
 
 </td>
@@ -303,7 +295,7 @@ number
 <td class="table-cell-comment">
 
 
-The rotation angle of the title. By default, the title is not rotated.
+Specifies the rotation angle of the title. By default, the title is not rotated.
 
 
 </td>
@@ -338,7 +330,7 @@ string
 <td class="table-cell-comment">
 
 
-The text of the title. The text can be split into multiple lines by using the line feed characters (`"\n"`).
+Specifies the text of the title. Use line feed characters (`"\n"`) to split the text into multiple lines.
 
 
 </td>
@@ -373,7 +365,7 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the axis title. By default, the axis title is visible.
+Determines whether the Chart displays the axis title. By default, the axis title is visible.
 
 
 </td>
@@ -392,7 +384,7 @@ If set to `true`, the Chart displays the axis title. By default, the axis title 
 <code>
 
 
-(e: [TitleVisualArgs]({% slug api_charts_titlevisualargs %})) => Element
+(e: [TitleVisualArgs]({% slug api_charts_titlevisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -408,15 +400,7 @@ If set to `true`, the Chart displays the axis title. By default, the axis title 
 <td class="table-cell-comment">
 
 
-A function that can be used to create a custom visual for the title.
-
-The available argument fields are:
-
-- `text`&mdash;The label text.
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `sender`&mdash;The Chart instance (can be `undefined`).
-- `options`&mdash;The label options.
-- `createVisual`&mdash;A function for getting the default visual.
+Specifies a function for creating a custom visual for the title.
 
 
 </td>

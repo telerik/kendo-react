@@ -50,7 +50,8 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the Chart plot area. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the Chart plot area.
+Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +86,7 @@ The background color of the Chart plot area. Accepts a valid CSS color string, i
 <td class="table-cell-comment">
 
 
-The border of the plot area.
+Specifies the border of the plot area.
 
 
 </td>
@@ -120,7 +121,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the plot area. A numeric value sets all margins.
+Specifies the margin of the plot area. A numeric value sets all margins.
 
 
 </td>
@@ -155,7 +156,7 @@ number
 <td class="table-cell-comment">
 
 
-The background opacity of the plot area. By default, the background is opaque.
+Specifies the background opacity of the plot area. By default, the background is opaque.
 
 
 </td>
@@ -190,7 +191,8 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the plot area. A numeric value sets all paddings. The default padding for the Pie, Donut, Radar, and Polar Charts is proportional of the Chart size.
+Specifies the padding of the plot area. A numeric value sets all paddings.
+For Pie, Donut, Radar, and Polar Charts, the default padding is proportional to the Chart size.
 
 
 </td>

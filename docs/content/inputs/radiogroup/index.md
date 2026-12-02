@@ -6,7 +6,7 @@ slug: overview_radiogroup
 position: 1
 ---
 
-# KendoReact RadioGroup Overview
+# RadioGroup Overview
 
 The KendoReact RadioGroup is a wrapper used to group two or more RadioButton components.
 

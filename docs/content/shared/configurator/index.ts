@@ -17,5 +17,6 @@ export type {
 } from './ConfiguratorContext';
 export { ConfiguratorPanel } from './ConfiguratorPanel';
 export { ConfiguratorTrigger } from './ConfiguratorTrigger';
+export type { ConfiguratorTriggerProps } from './ConfiguratorTrigger';
 export { roundedIcons, fillModeIcons } from './icons';
 export { sizeOptions, roundedOptions, fillModeOptions, themeColorOptions } from './presets';

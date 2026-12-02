@@ -35,7 +35,7 @@ Extends the base connection options and adds tooltip support.
 <code>
 
 
-AccessibilityOptions
+[AccessibilityOptions]({% slug api_diagram_accessibilityoptions %})
 
 
 </code>
@@ -255,7 +255,7 @@ The connections end cap configuration.
 <code>
 
 
-string | number | [Coordinate]({% slug api_diagram_coordinate %})
+[ConnectionEndpointDefinition]({% slug api_diagram_connectionendpointdefinition %})
 
 
 </code>
@@ -271,7 +271,7 @@ string | number | [Coordinate]({% slug api_diagram_coordinate %})
 <td class="table-cell-comment">
 
 
-The source of the connection. Can be a shape id or an object with XY-coordinates.
+The source of the connection. Can be a shape id, a shape/connector reference, or an object with XY-coordinates.
 
 
 </td>
@@ -350,6 +350,77 @@ Defines the default styling that is applied when the user hovers over a connecti
 <td class="table-cell-name">
 
 
+#### id?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string | number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+The unique identifier for a connection.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### locks?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[ConnectionLock]({% slug api_diagram_connectionlock %})[]
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Defines the connection routing locks as absolute x/y axis values in global diagram coordinates.
+Applicable only when the connection type is set to "cascading".
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### points?
 
 
@@ -376,7 +447,8 @@ Defines the default styling that is applied when the user hovers over a connecti
 <td class="table-cell-comment">
 
 
-Sets the intermediate points (in global coordinates) of the connection.
+Defines the intermediate routing points of the connection in global coordinates.
+Applicable only when the connection type is set to "polyline".
 
 
 </td>
@@ -535,7 +607,7 @@ Defines the connection line configuration.
 <code>
 
 
-string | number | [Coordinate]({% slug api_diagram_coordinate %})
+[ConnectionEndpointDefinition]({% slug api_diagram_connectionendpointdefinition %})
 
 
 </code>
@@ -551,7 +623,7 @@ string | number | [Coordinate]({% slug api_diagram_coordinate %})
 <td class="table-cell-comment">
 
 
-The target of the connection. Can be a shape id or an object with XY-coordinates.
+The target of the connection. Can be a shape id, a shape/connector reference, or an object with XY-coordinates.
 
 
 </td>

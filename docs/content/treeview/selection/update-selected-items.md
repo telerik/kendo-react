@@ -55,6 +55,7 @@ const App = () => {
 
     const onItemClick = (event) => {
         event.item.selected = !event.item.selected;
+        // A new array reference re-renders after the in-place mutation.
         setData([...data]);
     };
 

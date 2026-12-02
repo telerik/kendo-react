@@ -7,9 +7,8 @@ slug: api_charts_legenditemtype
 ---
 
 # LegendItemType
-The type of the Chart legend item.
+Specifies the type of the Chart legend item.
 
-- `"line"`&mdash;the legend items are rendered as a line. This is the default value for line charts.
-- `"area"`&mdash;the legend items are rendered as a filled rectangle. This is the default value for area charts.
+The options are `"line"` for rendering legend items as a line (default for line charts) and `"area"` for rendering legend items as a filled rectangle (default for area charts).
 
 `type` LegendItemType = "line" | "area";

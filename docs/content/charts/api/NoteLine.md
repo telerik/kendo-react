@@ -7,7 +7,7 @@ slug: api_charts_noteline
 ---
 
 # NoteLine
-The appearance settings for the note-connecting line.
+Specifies the appearance settings for the note-connecting line.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the note line. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color of the note line. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -85,7 +85,7 @@ The color of the note line. Accepts a valid CSS color string, including hex and 
 <td class="table-cell-comment">
 
 
-The dash type of the note line.
+Specifies the dash type of the note line.
 
 
 </td>
@@ -120,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The length of the connecting line in pixels.
+Specifies the length of the connecting line in pixels.
 
 
 </td>
@@ -155,7 +155,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the connecting line in pixels.
+Specifies the width of the connecting line in pixels.
 
 
 </td>

@@ -1,22 +1,27 @@
 ---
-title: Disabled DropDownButton
-description: 'Enable or disable the KendoReact DropDownButton in React projects.'
-components: ["dropdownbutton"]
+title: Disabled State
+description: 'Learn how to disable the KendoReact DropDownButton and how to disable individual items in its popup.'
+components: ['dropdownbutton']
 slug: disabled_dropdownbutton
-position: 2
+position: 7
 ---
 
-# Disabled DropDownButton
+# DropDownButton Disabled State
 
-By default, the DropDownButton is enabled.
+The DropDownButton is enabled by default. Set its [`disabled`](slug:api_buttons_dropdownbuttonprops#toc-disabled) prop to `true` to prevent users from interacting with it.
 
-To disable it, set the [`disabled`]({% slug api_buttons_dropdownbuttonprops %}#toc-disabled) property to `true`.
+The following example demonstrates how to toggle the disabled state of the DropDownButton.
 
-{% meta height:190 %}
-{% embed_file dropdownbutton/disabled/func/app.tsx preview %}
-{% embed_file dropdownbutton/disabled/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/dropdownbutton/disabled/func/" height="190"></demo>
+
+## Disabled Items
+
+All items in the DropDownButton popup are enabled by default. To disable a specific item, set `disabled` to `true` on that item in the [`items`](slug:api_buttons_dropdownbuttonprops#toc-items) collection. A disabled item remains visible in the popup, but users cannot select it.
+
+The following example demonstrates how to disable and enable an item in the popup.
+
+<demo metaUrl="buttons/dropdownbutton/disabled-items/func/" height="240"></demo>
 
 ## Suggested Links
 
--   [API Reference of the DropDownButton]({% slug api_buttons_dropdownbuttonprops %})
+-   [API Reference of the DropDownButton](slug:api_buttons_dropdownbuttonprops)

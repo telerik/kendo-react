@@ -1,36 +1,79 @@
 ---
 title: Integration
 description: 'Learn how to integrate the KendoReact SpeechToTextButton component with other KendoReact components or external services.'
-components: ["speechtotextbutton"]
+components: ['speechtotextbutton']
 slug: integration_speechtotextbutton
 position: 3
 ---
 
 # SpeechToTextButton Integration
 
-The KendoReact SpeechToTextButton can be seamlessly integrated with other KendoReact components to create powerful voice-enabled user interfaces as well as third-party integration with external service providers. This article demonstrates common integration patterns and use cases.
 
-## KendoReact TextArea Integration
+The [KendoReact SpeechToTextButton](slug:overview_speechtotextbutton) provides flexible integration options for speech recognition. By default, it uses the browser's native [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API), which provides a seamless out-of-the-box experience. This enables you to pass the transcript to other components, such as a text input, and create powerful voice-enabled user interfaces.
 
-One of the most practical integrations is using the SpeechToTextButton as a prefix/suffix for text input components. This allows users to dictate text directly into text areas, enhancing accessibility and user experience.
+## Default Integration with the Web Speech API
 
-### TextArea with Speech-to-Text Suffix
+The SpeechToTextButton works immediately without any additional configuration&mdash;the browser recognition engine starts when the user activates the button. Simply add the component to your template and handle `onResult` to process recognized speech.
 
-The following example demonstrates how to integrate the SpeechToTextButton as a suffix for a TextArea component, creating a voice-enabled text input experience:
+```tsx
+const handleResult = (event: SpeechToTextResultEvent) => {
+    if (event.alternatives.length > 0) {
+        setTextAreaValue((prev) => prev + event.alternatives[0].transcript + ' ');
+    }
+};
 
-{% meta height:400 %}
-{% embed_file speechtotextbutton/textarea-suffix/app.tsx preview %}
-{% embed_file speechtotextbutton/textarea-suffix/main.tsx %}
-{% embed_file speechtotextbutton/textarea-suffix/styles.css %}
-{% endmeta %}
+<SpeechToTextButton onResult={handleResult} />;
+```
+
+The Web Speech API provides:
+
+- Built-in speech recognition without external dependencies
+- Support for multiple languages
+- Real-time processing
+- Interim results capability
+- Multiple recognition alternatives
+
+For details on enabling features such as continuous recognition, interim results, and changing the recognition language, refer to the [Configuration Options](slug:speech_configs_speechtotextbutton) documentation.
+
+## TextArea Integration
+
+The following example demonstrates the default Web Speech API integration. It adds the SpeechToTextButton to a TextArea suffix and sends final recognition results to the field.
+
+<demo metaUrl="buttons/speechtotextbutton/textarea-suffix/" height="400"></demo>
 
 ## External Service Integration
 
-The SpeechToTextButton can be integrated with external speech recognition services or APIs, such as Google Cloud Speech-to-Text or OpenAI Whisper.
+For scenarios requiring custom speech recognition providers, you can integrate the component with third-party services by setting the [`integrationMode`](slug:api_buttons_speechtotextbuttonprops#integrationmode) prop to `none`.
 
-### Google Cloud Speech-to-Text Integration
+This approach is ideal when you want to:
 
-The following example demonstrates how to integrate the SpeechToTextButton with the Google Cloud Speech-to-Text API by using async event handlers to record audio and send it to the Google Cloud service. To test the demo, copy it locally and set your API key to the `GOOGLE_API_KEY` variable.
+-   Use a cloud-based speech recognition service (such as Azure, Google, or AWS).
+-   Integrate with an on-premises or proprietary speech-to-text engine.
+-   Implement custom business logic for processing audio input.
+
+### How It Works
+
+When `integrationMode` is set to `none`, the SpeechToTextButton disables its built-in speech recognition. Instead, you can handle the button's events to implement your own speech recognition logic. Typically, you will:
+
+1. Capture audio from the user (using the browser's APIs or a custom solution).
+2. Send the audio data to your chosen speech-to-text provider.
+3. Process the provider's response and update your UI accordingly.
+
+> When the SpeechToTextButton is used for the first time, the browser will prompt the user for permission to access the microphone. This is required for capturing audio input. Users must grant permission for speech recognition to function.
+
+### Integration Flow
+
+Use the [`onStart`](slug:api_buttons_speechtotextbuttonprops#onstart) and [`onEnd`](slug:api_buttons_speechtotextbuttonprops#onend) callbacks, so you can handle audio capture and speech recognition entirely within your own logic.
+
+1. Use `onStart` to begin capturing audio from the user.
+2. Use `onEnd` to stop audio capture and send the recorded audio to your chosen speech-to-text provider.
+3. Process the provider's response and update your UI with the recognized text.
+
+All result handling and UI updates should be implemented in your custom event handlers, as the component will not emit recognition results when using third-party or custom integrations.
+
+### Implementation Example
+
+The following example integrates the SpeechToTextButton with the Google Cloud Speech-to-Text API by using async event handlers to record audio and send it to the Google Cloud service. To test the example, copy it locally and set your API key to the `GOOGLE_API_KEY` variable. In production, call the API through a server so the key is not exposed in the browser.
 
 ```tsx
 import { useRef, useState } from 'react';
@@ -41,7 +84,7 @@ const App = () => {
     const audioChunksRef = useRef<Blob[]>([]);
     const [transcript, setTranscript] = useState('');
 
-    const GOOGLE_API_KEY = 'YOUR_GOOGLE_API_KEY_HERE'; // Replace with your actual Google API key
+    const GOOGLE_API_KEY = 'YOUR_GOOGLE_API_KEY_HERE'; // Replace with your actual Google API key; in production, call the API through a server so the key is not exposed in the browser
 
     const handleStart = async () => {
         setTranscript('');
@@ -58,6 +101,7 @@ const App = () => {
                 }
             };
 
+            // Transcribe only after the recorder has delivered all audio chunks.
             mediaRecorder.onstop = handleAudioStop;
 
             mediaRecorder.start();
@@ -88,6 +132,7 @@ const App = () => {
                 },
                 body: JSON.stringify({
                     config: {
+                        // Must match the browser's MediaRecorder output (WebM Opus at 48 kHz).
                         encoding: 'WEBM_OPUS',
                         sampleRateHertz: 48000,
                         languageCode: 'en-US'
@@ -129,13 +174,28 @@ const App = () => {
 export default App;
 ```
 
-When integrating the SpeechToTextButton with Google Cloud Speech-to-Text or other external services, several key configurations should be made:
+> When integrating with third-party or custom speech-to-text providers (`integrationMode="none"`), you are responsible for:
+>
+> -   Capturing and recording audio from the user.
+> -   Converting the audio to the format required by your provider (for example, WAV/PCM).
+> -   Handling authentication (such as API keys).
+> -   Sending the audio to the provider's API and processing the response.
+>
+> Refer to your provider's documentation for details on supported formats and API usage.
 
--   **Async event handlers**: Configure the `onStart` and `onEnd` event handlers to return promises that resolve only after external service communication is complete. This ensures the component waits for your service calls.
--   **Integration mode**: Set the `integrationMode` prop to control how the component behaves with external services. Use `none` to disable built-in speech recognition when relying entirely on external services.
+## Browser Support and Microphone Permissions
 
-## See Also
+Web Speech API support varies by browser and environment. For the latest browser compatibility, refer to the [Web Speech API browser compatibility table](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API#browser_compatibility). The component checks for the `SpeechRecognition` or `webkitSpeechRecognition` browser API. If neither exists, it reports an unsupported-browser message through [`onError`](slug:api_buttons_speechtotextbuttonprops#onerror) when you provide that callback.
 
--   [SpeechToTextButton Events](slug://events_speechtotextbutton)
--   [SpeechToTextButton Appearance](slug://appearance_speechtotextbutton)
--   [SpeechToTextButton Speech Configurations](slug://speech_configs_speechtotextbutton)
+The browser controls microphone permission for speech recognition. Handle permission or recognition errors with `onError`. If your custom integration captures audio with [`getUserMedia()`](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia), run it in a secure context and handle microphone permission separately.
+
+## Suggested Links
+
+-   [SpeechToTextButton API Reference](slug:api_buttons_speechtotextbuttonprops)
+-   [SpeechToTextButton Events](slug:events_speechtotextbutton)
+-   [SpeechToTextButton Appearance](slug:appearance_speechtotextbutton)
+-   [SpeechToTextButton Configuration Options](slug:speech_configs_speechtotextbutton)
+-   [Azure Speech-to-Text REST API](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text-short)
+-   [Google Cloud Speech-to-Text REST API](https://cloud.google.com/speech-to-text/docs/reference/rest)
+-   [Amazon Transcribe API Reference](https://docs.aws.amazon.com/transcribe/latest/dg/API_Reference.html)
+-   [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API)

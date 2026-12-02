@@ -1,46 +1,43 @@
 ---
 title: Data Binding
-description: 'Bind the KendoReact DropDownButton to data in React projects.'
-components: ["dropdownbutton"]
+description: 'Bind the KendoReact DropDownButton to arrays of strings or objects, or declare child items, and set the popup item text and icons.'
+components: ['dropdownbutton']
 slug: binding_dropdownbutton
-position: 5
+position: 2
 ---
 
-# Data Binding
+# DropDownButton Data Binding
 
-The DropDownButton enables you to bind it to an [array of strings](#toc-arrays-of-strings), [an array of objects](#toc-arrays-of-objects), or [`DropDownButtonItem` child components](#toc-child-components).
+The DropDownButton enables you to bind its popup to an array of strings or an array of objects through the [`items`](slug:api_buttons_dropdownbuttonprops#toc-items) prop. Alternatively, you can declare the popup items as [`DropDownButtonItem`](slug:api_buttons_dropdownbuttonitemprops) child components.
 
-## Arrays of Strings
+## Arrays of Primitive Data
 
 The following example demonstrates how to bind the DropDownButton to an array of strings.
 
-{% meta height:240 %}
-{% embed_file dropdownbutton/data-binding/strings/func/app.tsx preview %}
-{% embed_file dropdownbutton/data-binding/strings/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/dropdownbutton/data-binding/strings/func/" height="240"></demo>
 
-## Arrays of Objects
+## Arrays of Complex Data
 
-When the DropDownButton is bound to an array of objects, the component extracts the `text` value from the data items and, in this way, sets the text of the items in the popup. If the `text` field in the data objects is named `text`, the component gets its value automatically. However, if the name of the property in the data source is different&mdash;for example, `actionText`&mdash;you have to set it to the [`textField`]({% slug api_buttons_dropdownbuttonprops %}#toc-textfield) property of the DropDownButton.
+When the DropDownButton is bound to complex data (objects), the component displays the [`text`](slug:api_buttons_buttonitem#toc-text) field of each item when it is defined. Otherwise, set [`textField`](slug:api_buttons_dropdownbuttonprops#toc-textfield) to the name of the field that contains the display text. If an object has both `text` and the configured field, `text` takes precedence.
 
-For a list of all fields the items model uses, refer to the article on the [`ButtonItem`]({% slug api_buttons_buttonitem %}) configuration.
+Data items can also set `disabled`, `icon`, `svgIcon`, `iconClass`, `imageUrl`, and `render`. For the complete list of item fields, see [`ButtonItem`](slug:api_buttons_buttonitem).
 
-{% meta height:240 %}
-{% embed_file dropdownbutton/data-binding/objects/func/app.tsx preview %}
-{% embed_file dropdownbutton/data-binding/objects/func/main.tsx %}
-{% endmeta %}
+> To customize the popup item content, see [Item Templates](slug:customization_dropdownbutton#item-templates).
+
+The following example demonstrates how to bind the DropDownButton to object data.
+
+<demo metaUrl="buttons/dropdownbutton/data-binding/objects/func/" height="240"></demo>
 
 ## Child Components
 
-The following example demonstrates how to use the [`DropDownButtonItem`]({% slug api_buttons_dropdownbuttonitemprops %}) child components to populate the popup items.
+Use [`DropDownButtonItem`](slug:api_buttons_dropdownbuttonitemprops) child components when you want to declare popup items as children instead of supplying an array through `items`.
 
-{% meta height:240 %}
-{% embed_file dropdownbutton/data-binding/child/func/app.tsx preview %}
-{% embed_file dropdownbutton/data-binding/child/func/main.tsx %}
-{% endmeta %}
+The following example demonstrates how to use the `DropDownButtonItem` child components to populate the popup items.
+
+<demo metaUrl="buttons/dropdownbutton/data-binding/child/func/" height="240"></demo>
 
 ## Suggested Links
 
--   [API Reference of the DropDownButton]({% slug api_buttons_dropdownbuttonprops %})
--   [API Reference of the DropDownButtonItem]({% slug api_buttons_dropdownbuttonitemprops %})
--   [API Reference of the ButtonItem Model]({% slug api_buttons_buttonitem %})
+-   [DropDownButton API Reference](slug:api_buttons_dropdownbuttonprops)
+-   [DropDownButtonItem API Reference](slug:api_buttons_dropdownbuttonitemprops)
+-   [ButtonItem Model API Reference](slug:api_buttons_buttonitem)

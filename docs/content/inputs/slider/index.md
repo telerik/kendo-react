@@ -6,7 +6,7 @@ slug: overview_slider
 position: 0
 ---
 
-# KendoReact Slider Overview
+# Slider Overview
 
 The KendoReact Slider enables the user to increase, decrease, and select predefined values by dragging its handle along the track or by clicking the side arrow buttons.
 

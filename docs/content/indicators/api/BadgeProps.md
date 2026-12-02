@@ -223,7 +223,7 @@ Represents the `dir` HTML attribute. This is used to switch from LTR to RTL.
 <code>
 
 
-"solid" | "outline"
+"solid" | "tint" | "outline"
 
 
 </code>
@@ -250,6 +250,7 @@ Specifies the appearance fill style of the Badge.
 
 The possible values are:
 * `solid`
+* `tint`
 * `outline`
 
 
@@ -277,7 +278,7 @@ The possible values are:
 <code>
 
 
-"null" | "edge" | "outside" | "inside"
+"null" | "edge" | "outside" | "inside" | "inline"
 
 
 </code>
@@ -299,6 +300,7 @@ The possible values are:
 * `'edge'`&mdash;The center of the Badge is positioned on the edge of the container element.
 * `'outside'`&mdash;The Badge is entirely positioned outside the edge of the container element.
 * `'inside'`&mdash;The Badge is entirely positioned inside the edge of the the container element.
+* `'inline'`&mdash;The Badge is positioned inline without alignment classes.
 * `null`&mdash;The Badge is positioned inline with the content of the container element.
 
 

@@ -15,15 +15,15 @@ This article lists the accessibility compliance of the KendoReact components.
 
 The [Accessibility Conformance Report (ACR)](https://www.section508.gov/sell/acr/) is a document that explains how information and communication technology products such as software, hardware, electronic content, and support documentation conform to leading global accessibility standards. KendoReact provides an ACR through the <a href="https://www.itic.org/policy/accessibility/vpat" target="_blank">Voluntary Product Accessibility Template (VPAT®)</a>.
 
-> tip Download the latest version of the [KendoReact Accessibility Conformance Report](<https://demos.telerik.com/kendo-react-ui/assets/accessibility/ReactVPAT2.4RevINT(June2023).pdf>)
+> tip Download the latest version of the [KendoReact Accessibility Conformance Report](<https://demos.telerik.com/kendo-react-ui/assets/accessibility/ReactVPAT2.5RevINT(November2026).pdf>)
 
 ## Compliance Table
 
 The table below specifies the level of WCAG 2.2 compliance of each KendoReact component.
 
--   The _Keyboard Navigation_ column links to component-specific online demos or keyboard shortcut lists. For general information on how the keyboard support works, see the [Keyboard Navigation]({%slug overview_accessibilty%}#keyboard-navigation) section.
--   The _Accessibility Documentation_ column links to component-specific details and information about WAI-ARIA attributes.
--   For information about **Section 508** of the US Rehabilitation Act, the **European Accessibility Act** in the EU, or any other national accessibility legislation, see section [Legal and Technical Compliance]({%slug overview_accessibilty%}#legal-and-technical-compliance).
+- The _Keyboard Navigation_ column links to component-specific online demos or keyboard shortcut lists. For general information on how the keyboard support works, see the [Keyboard Navigation]({%slug overview_accessibilty%}#keyboard-navigation) section.
+- The _Accessibility Documentation_ column links to component-specific details and information about WAI-ARIA attributes.
+- For information about **Section 508** of the US Rehabilitation Act, the **European Accessibility Act** in the EU, or any other national accessibility legislation, see section [Legal and Technical Compliance]({%slug overview_accessibilty%}#legal-and-technical-compliance).
 
 Also check the [notes below the table](#accessibility-compliance-notes).
 
@@ -69,7 +69,7 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 | `ExpansionPanel`        | `AA`     | [Enhanced]({% slug keyboard_navigation_expansionpanel %})       | [Documentation]({% slug accessibility_expansionpanel %})       |
 | `Filter`                | `AA`     | [Enhanced]({% slug keyboard_navigation_filter %})               | [Documentation]({% slug accessibility_filter %})               |
 | `FlatColorPicker`       | `AA`     | [Enhanced]({% slug keyboard_navigation_flatcolorpicker %})      | [Documentation]({% slug accessibility_flatcolorpicker %})      |
-| `FloatingActionButton ` | `AA`     | [Enhanced]({% slug keyboard_navigation_floatingactionbutton %}) | [Documentation]({% slug accessibility_floatingactionbutton %}) |
+| `FloatingActionButton` | `AA`     | [Enhanced]({% slug keyboard_navigation_floatingactionbutton %}) | [Documentation]({% slug accessibility_floatingactionbutton %}) |
 | `FloatingLabel`         | `N/A`    | `N/A`                                                           | `N/A`                                                          |
 | `Form`                  | `N/A`    | `N/A`                                                           | `N/A`                                                          |
 | `Gantt`                 | `AA`     | [Enhanced]({% slug keyboard_navigation_gantt %})                | [Documentation]({% slug accessibility_gantt %})                |
@@ -90,7 +90,7 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 | `MultiViewCalendar`     | `AA`     | [Enhanced]({% slug keyboard_navigation_multiviewcalendar %})    | [Documentation]({% slug accessibility_multiviewcalendar %})    |
 | `Notification`          | `AA`     | `N/A`                                                           | [Documentation]({% slug accessibility_notification %})         |
 | `NumericTextBox`        | `AA`     | [Standard]({% slug keyboard_navigation_numerictextbox %})       | [Documentation]({% slug accessibility_numerictextbox %})       |
-| `Pager `                | `AA`     | [Enhanced]({% slug keyboard_navigation_pager %})                | [Documentation]({% slug accessibility_pager %})                |
+| `Pager`                | `AA`     | [Enhanced]({% slug keyboard_navigation_pager %})                | [Documentation]({% slug accessibility_pager %})                |
 | `PanelBar`              | `AA`     | [Enhanced]({% slug keyboard_navigation_panelbar %})             | [Documentation]({% slug accessibility_panelbar %})             |
 | `PDFViewer`             | `AA`     | [Enhanced]({% slug keyboard_navigation_pdfviewer %})            | [Documentation]({% slug accessibility_pdfviewer %})            |
 | `PivotGrid`             | `AA`     | [Enhanced]({% slug keyboard_navigation_pivotgrid %})            | [Documentation]({% slug accessibility_pivotgrid %})            |
@@ -135,13 +135,13 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 
 The information in the compliance table above is subject to the following considerations:
 
--   All components implement the required WAI-ARIA attributes without the need for any extra configuration. Some components may provide parameters that render additional optional WAI-ARIA attributes, for example, `aria-label` or `aria-describedby`.
--   The compliance levels are achievable with the [_Default Ocean Blue A11y_ theme swatch](slug:overview_accessibilty#color-contrast) or any other [custom theme swatch]({%slug customizingthemes%}) that provides the minimum required color contrast.
--   The accessibility and compliance of some components may depend on the enabled features. In such cases, the compliance table information is based on the default component configuration.
--   Component templates introduce custom markup that may not be accessible. Test any modifications to ensure the web content still meets the desired level of accessibility compliance. Be mindful of components that work with user input such as images, text, or HTML content.
--   Due to the complexity of some components, there are scenarios that are not covered by the WAI-ARIA specification.
+- All components implement the required WAI-ARIA attributes without the need for any extra configuration. Some components may provide parameters that render additional optional WAI-ARIA attributes, for example, `aria-label` or `aria-describedby`.
+- The compliance levels are achievable with the [_Default Ocean Blue A11y_ theme swatch](slug:overview_accessibilty#color-contrast) or any other [custom theme swatch]({%slug customizingthemes%}) that provides the minimum required color contrast.
+- The accessibility and compliance of some components may depend on the enabled features. In such cases, the compliance table information is based on the default component configuration.
+- Component templates introduce custom markup that may not be accessible. Test any modifications to ensure the web content still meets the desired level of accessibility compliance. Be mindful of components that work with user input such as images, text, or HTML content.
+- Due to the complexity of some components, there are scenarios that are not covered by the WAI-ARIA specification.
 
 ## Suggested Links
 
--   [Overview of Accessibility](slug:overview_accessibilty)
--   [Telerik Blogs: Accessibility Guidebook for Web Development](https://www.telerik.com/blogs/web-accessibility-guidebook-for-developers?fbclid=IwAR2L0K0iOGfagkvLQQUBM5hxkO2s7P_ZM7gT3dqdj1_LO328eHN9NkVjk0o)
+- [Overview of Accessibility](slug:overview_accessibilty)
+- [Telerik Blogs: Accessibility Guidebook for Web Development](https://www.telerik.com/blogs/web-accessibility-guidebook-for-developers?fbclid=IwAR2L0K0iOGfagkvLQQUBM5hxkO2s7P_ZM7gT3dqdj1_LO328eHN9NkVjk0o)

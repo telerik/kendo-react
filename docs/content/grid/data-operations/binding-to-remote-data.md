@@ -17,7 +17,7 @@ The following example demonstrates how to bind the [`data`](slug:api_grid_gridpr
 {% embed_file binding-to-remote-data/func/main.tsx %}
 {% endmeta %}
 
-# Indicating Ongoing Data Operations
+## Indicating Ongoing Data Operations
 
 Loading indicators inform the user that data is being fetched.
 

@@ -12,47 +12,54 @@ This guide provides the information you need to start using the KendoReact Chart
 
 <div data-component="StartKendoReactFreeSection"></div>
 
-After the completion of this guide, you will be able to achieve an end result as demonstrated in the following example.
+After completing this guide, you will be able to reproduce the following example.
 
-{% meta height:750 %}
-{% embed_file get-started/app.tsx preview %}
-{% embed_file get-started/main.tsx %}
-{% endmeta %}
+<demo metaUrl="chart-wizard/get-started/" height="750"></demo>
+
+## Before You Begin
+
+If you do not have a React project, create one with Vite by running the following command:
+
+```sh
+npm create vite@latest my-app -- --template react-ts
+```
+
+This guide requires that you have **basic knowledge of React and TypeScript**, and that you have already created [**a blank React project**](https://www.telerik.com/kendo-react-ui/components/getting-started).
+
+> tip You can accelerate your Chart Wizard journey with the [KendoReact Agentic UI Generator](https://www.telerik.com/kendo-react-ui/components/ai-tools/agentic-ui-generator/getting-started) and the [Component Assistant prompts](https://www.telerik.com/kendo-react-ui/components/ai-tools/agentic-ui-generator/prompt-library#component-assistant).
 
 ## Install the Component
 
-To install the Chart Wizard package, run the following command in the root folder of your React project:
+The KendoReact Chart Wizard package is distributed via [npm](https://www.npmjs.com/package/@progress/kendo-react-chart-wizard) and can be installed using the npm package manager.
+
+To install the Chart Wizard package along with its [dependencies](#kendoreact-chart-wizard-dependencies) and Kendo theme, run the following command in the root folder of your React project:
 
 ```sh
- npm i @progress/kendo-react-chart-wizard
+npm i @progress/kendo-react-chart-wizard @progress/kendo-theme-meridian
 ```
 
-## Importing the Component
+Import the CSS file from the package in `src/App.tsx`. Add this import before your existing `App.css` import:
 
-After installing the package, import the ChartWizard component in the React App.
-
-1. In the `src/App.js` file of your React project, import the `ChartWizard` and `ChartWizardDataRow` components to enable the entire feature set of the Chart Wizard:
-
-```jsx-no-run
-// ES2015 module syntax
- import {
-    ChartWizard,
-    ChartWizardDataRow
-    } from '@progress/kendo-react-chart-wizard';
+```jsx
+import '@progress/kendo-theme-meridian/dist/all.css';
 ```
 
-## Using the Component
+> tip Are you looking for guidance around how to create visually appealing and consistent user interfaces with Telerik UI components? Check out the [Progress Design System](https://www.telerik.com/design-system/docs/).
 
-1. After successfully installing the Chart Wizard package and importing its component, add the following code to the App component file of your React project (for example, `src/App.tsx`).
+## Use the Component
 
-    ```jsx
-    <ChartWizard data={chartWizardData} />
+> The KendoReact Chart Wizard is a premium component that requires a [commercial license key or an active trial license key](slug:my_license).
+
+1. In `src/App.tsx`, import the `ChartWizard` component and the `ChartWizardDataRow` type from the Chart Wizard package:
+
+    ```tsx
+    import { ChartWizard, type ChartWizardDataRow } from '@progress/kendo-react-chart-wizard';
     ```
 
-1. Bind the `data` property to an object array in the `App.tsx` file:
+1. Define the data passed to the `ChartWizard` component:
 
-    ```ts
-    public data: ChartWizardDataRow[] = [
+    ```tsx
+    const chartWizardData: ChartWizardDataRow[] = [
         [
             { field: 'Product Name', value: 'Calzone' },
             { field: 'Quantity', value: 1 },
@@ -77,38 +84,21 @@ After installing the package, import the ChartWizard component in the React App.
     ];
     ```
 
-1. To style the PDF Viewer, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of the [four beautiful themes]({% slug themesandstyles %}) for KendoReact.
+1. Add the Chart Wizard markup to the return statement of the `App` component in `src/App.tsx`:
 
-    3.1. Install the Default theme package.
+    ```tsx
+    return <ChartWizard data={chartWizardData} />;
+    ```
+
+1. Run the application from the root folder of your project:
 
     ```sh
-    npm i @progress/kendo-theme-default
+    npm run dev
     ```
 
-    3.2. Import the CSS file from the package in `src/App.tsx`. Add this import before your existing `App.css` import.
+1. Navigate to <http://localhost:5173> to see the KendoReact Chart Wizard on the page.
 
-    ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
-    ```
-
-1. Build and run the application by typing the following command in the root folder of your project:
-
-    ```sh
-    npm start
-    ```
-
-## Activating Your License Key
-
-**Important**: The KendoReact Chart Wizard is a premium component that requires a license key file to be installed in your project. This applies to both trial and commercial usage:
-
--   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
--   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
-
-Without a valid license key file, the component will display licensing warnings and watermarks.
-
-Follow the instructions on the KendoReact [My License page]({% slug my_license %}) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
-
-## Dependencies
+## KendoReact Chart Wizard Dependencies
 
 The Chart Wizard package requires you to install the following [peer dependencies](https://nodejs.org/en/blog/npm/peer-dependencies/) in your application:
 
@@ -122,7 +112,7 @@ The Chart Wizard package requires you to install the following [peer dependencie
 | @progress/kendo-react-dialogs   | Contains the KendoReact Dialog components.                                                                                                                                  |
 | @progress/kendo-react-form      | Contains the KendoReact Form components.                                                                                                                                    |
 | @progress/kendo-react-dropdowns | Contains the KendoReact Dropdowns, which allows users to choose from a predefined list of options.                                                                          |
-| @progress/kendo-react-grid      | Contains the KendoReact Grid component.                                                                                                                                |
+| @progress/kendo-react-grid      | Contains the KendoReact Grid component.                                                                                                                                     |
 | @progress/kendo-react-inputs    | Contains the KendoReact Inputs, which the input of data, based on a specific and predefined format.                                                                         |
 | @progress/kendo-react-intl      | Contains the KendoReact Internationalization package that applies the desired cultures by providing services and pipes for the parsing and formatting of dates and numbers. |
 | @progress/kendo-react-labels    | Contains the KendoReact Label components.                                                                                                                                   |
@@ -131,7 +121,29 @@ The Chart Wizard package requires you to install the following [peer dependencie
 | @progress/kendo-licensing       | Contains the internal infrastructure related to licensing.                                                                                                                  |
 | @progress/kendo-svg-icons       | Contains the KendoReact SVG icons.                                                                                                                                          |
 
-## Suggested Links
+## Activating Your License Key
+
+**Important**: The KendoReact Chart Wizard is a premium component that requires a license key file to be installed in your project:
+
+-   **Trial usage**: [Start a free trial](https://www.telerik.com/try/kendo-react-ui) and download a trial license key file
+-   **Commercial usage**: [Purchase a license](https://www.telerik.com/kendo-react-ui/pricing) and download a commercial license key file
+
+Without a valid license key file, the component will display licensing warnings and watermarks.
+
+Follow the instructions on the KendoReact [My License page](slug:my_license) to download and install your license key file. You can skip this step if your application already contains a KendoReact license file.
+
+## Next Steps
 
 -   [Binding the Chart Wizard to data](slug:databinding_chart-wizard)
--   [API Reference of the Chart Wizard](slug:api_chart-wizard)
+-   [Export Options](slug:export_chart-wizard)
+-   [Globalization](slug:globalization_chart-wizard)
+
+## Learning Resources
+
+-   [Getting Started with KendoReact](slug:getting_started)
+-   [KendoReact Chart Wizard Overview](slug:overview_chart-wizard)
+-   [KendoReact Chart Wizard API Reference](slug:api_chart-wizard)
+-   [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+-   [Video Courses](slug:virtualclass)
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

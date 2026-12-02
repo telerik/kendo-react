@@ -3,7 +3,7 @@ title: Keyboard Navigation
 description: 'Use the KendoReact SplitButton keyboard navigation in React projects.'
 components: ["splitbutton"]
 slug: keyboard_navigation_splitbutton
-position: 6
+position: 70
 ---
 
 # Keyboard Navigation

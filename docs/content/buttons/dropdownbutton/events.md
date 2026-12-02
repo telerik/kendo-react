@@ -1,22 +1,19 @@
 ---
 title: Events
-description: 'Using the KendoReact DropDownButton events in React projects.'
-components: ["dropdownbutton"]
+description: 'Handle KendoReact DropDownButton focus, blur, item-selection, and popup callbacks, including the selected item and its index.'
+components: ['dropdownbutton']
 slug: events_dropdownbutton
 position: 8
 ---
 
 # DropDownButton Events
 
-The KendoReact DropDownButton generates a variety of events that you can handle. This allows you to tailor the DropDownButton's behavior to your specific requirements.
+The KendoReact DropDownButton emits a number of events which enable you to control its behavior upon user interaction. For example, the [`onItemClick` callback](slug:api_buttons_dropdownbuttonprops#toc-onitemclick) provides the selected item and its zero-based index ([event details](slug:api_buttons_dropdownbuttonitemclickevent)).
 
-The following example demonstrates the DropDownButton events.
+Interact with the DropDownButton to see the emitted events logged in the following example.
 
-{% meta height:300 %}
-{% embed_file dropdownbutton/overview/events/func/app.tsx preview %}
-{% embed_file dropdownbutton/overview/events/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/dropdownbutton/overview/events/func/" height="300"></demo>
 
 ## Suggested Links
 
--   [API Reference of the DropDownButton]({% slug api_buttons_dropdownbuttonprops %})
+-   [API Reference of the DropDownButton](slug:api_buttons_dropdownbuttonprops)

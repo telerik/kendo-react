@@ -6,7 +6,7 @@ slug: overview_multiviewcalendar
 position: 1
 ---
 
-# KendoReact MultiViewCalendar Overview
+# MultiViewCalendar Overview
 
 The KendoReact MultiViewCalendar supports the selection of and navigation between dates as well as date ranges for scheduling appointments.
 

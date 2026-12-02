@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the series markers.
+Specifies the background color of the series markers.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the series markers.
 <td class="table-cell-comment">
 
 
-The border of the markers.
+Specifies the border of the markers.
 
 
 </td>
@@ -120,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The border radius in pixels when `type` is set to `"roundedRect"`. Defaults to 1/5 of the marker size.
+Specifies the border radius in pixels when `type` is set to `"roundedRect"`. Defaults to 1/5 of the marker size.
 
 
 </td>
@@ -155,15 +155,7 @@ The border radius in pixels when `type` is set to `"roundedRect"`. Defaults to 1
 <td class="table-cell-comment">
 
 
-The shape of the series markers.
-
-The supported values are:
-* `"circle"`&mdash;The marker shape is a circle.
-* `"square"`&mdash;The marker shape is a square.
-* `"triangle"`&mdash;The marker shape is a triangle.
-* `"cross"`&mdash;The marker shape is a cross.
-* `"rect"`&mdash;An alias for "square".
-* `"roundedRect"`&mdash;The marker shape is a rounded rectangle.
+Specifies the shape of the series markers.
 
 
 </td>
@@ -198,7 +190,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the series markers. By default, the Chart series markers are displayed.
+If set to `true`, the Chart displays the series markers.
+By default, the Chart series markers are displayed.
 
 
 </td>
@@ -217,7 +210,7 @@ If set to `true`, the Chart displays the series markers. By default, the Chart s
 <code>
 
 
-(e: [MarkersVisualArgs]({% slug api_charts_markersvisualargs %})) => Element
+(e: [MarkersVisualArgs]({% slug api_charts_markersvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -233,17 +226,7 @@ If set to `true`, the Chart displays the series markers. By default, the Chart s
 <td class="table-cell-comment">
 
 
-A function for creating a custom visual for the markers.
-
-The available argument fields are:
-- `rect`&mdash;The [geometry Rect](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `options`&mdash;The marker options.
-- `createVisual`&mdash;A function that can be used to get the default visual.
-- `category`&mdash;The category of the marker point.
-- `dataItem`&mdash;The `dataItem` of the marker point.
-- `value`&mdash;The value of the marker point.
-- `sender`&mdash;The Chart instance.
-- `series`&mdash;The series of the marker point.
+Specifies a function for creating a custom visual for the markers.
 
 
 </td>

@@ -7,7 +7,7 @@ slug: api_charts_labelrotation
 ---
 
 # LabelRotation
-The rotation configuration for the axis labels.
+Specifies the rotation configuration for the axis labels.
 
 
 <table class="api-table api-table-properties">
@@ -50,13 +50,13 @@ The rotation configuration for the axis labels.
 <td class="table-cell-comment">
 
 
-The alignment of the rotated labels relative to the slot center.
-
+Specifies the alignment of the rotated labels relative to the slot center.
 The supported values are:
 * `"end"`
 * `"center"`
 
-By default, the Charts align the closest end of the label to the center. If set to `"center"`, the center of the rotated label will be aligned instead.
+By default, Charts align the closest end of the label to the center.
+If set to `"center"`, Charts align the center of the rotated label instead.
 
 
 </td>
@@ -91,7 +91,11 @@ number | "auto"
 <td class="table-cell-comment">
 
 
-The rotation angle of the labels. By default, the labels are not rotated. Can be set to `"auto"`. In this case, the labels will be rotated only if the slot size is not sufficient for the entire labels.
+Specifies the rotation angle of the labels.
+By default, labels are not rotated.
+
+Can be set to `"auto"`. In this case, labels rotate
+only if the slot size is not sufficient for the entire labels.
 
 
 </td>

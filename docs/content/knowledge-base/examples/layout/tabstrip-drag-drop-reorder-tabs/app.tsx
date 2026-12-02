@@ -1,4 +1,5 @@
 import * as React from 'react';
+import { DragAndDrop } from '@progress/kendo-react-common';
 import { TabStrip, TabStripTab, type TabStripSelectEventArguments } from '@progress/kendo-react-layout';
 import { DraggableTabTitle, type DragState, type DropPosition } from './draggable-tab-title';
 import './styles.css';
@@ -19,6 +20,18 @@ const App = () => {
     const [tabs, setTabs] = React.useState<Tab[]>(initialTabs);
     const [selected, setSelected] = React.useState<number>(0);
     const dragState = React.useRef<DragState>({ fromIndex: null, didDrag: false });
+
+    const handleInteractionStart = () => {
+        dragState.current.didDrag = false;
+    };
+
+    const handleClickCapture = (event: React.MouseEvent<HTMLDivElement>) => {
+        if (dragState.current.didDrag) {
+            dragState.current.didDrag = false;
+            event.stopPropagation();
+            event.preventDefault();
+        }
+    };
 
     const handleSelect = (event: TabStripSelectEventArguments) => {
         if (dragState.current.didDrag) {
@@ -50,23 +63,31 @@ const App = () => {
     };
 
     return (
-        <TabStrip selected={selected} onSelect={handleSelect}>
-            {tabs.map((tab, index) => (
-                <TabStripTab
-                    key={tab.title}
-                    title={
-                        <DraggableTabTitle
-                            title={tab.title}
-                            index={index}
-                            dragState={dragState}
-                            onReorder={handleReorder}
-                        />
-                    }
-                >
-                    <p>{tab.content}</p>
-                </TabStripTab>
-            ))}
-        </TabStrip>
+        <div
+            onPointerDownCapture={handleInteractionStart}
+            onKeyDownCapture={handleInteractionStart}
+            onClickCapture={handleClickCapture}
+        >
+            <DragAndDrop>
+                <TabStrip selected={selected} onSelect={handleSelect}>
+                    {tabs.map((tab, index) => (
+                        <TabStripTab
+                            key={tab.title}
+                            title={
+                                <DraggableTabTitle
+                                    title={tab.title}
+                                    index={index}
+                                    dragState={dragState}
+                                    onReorder={handleReorder}
+                                />
+                            }
+                        >
+                            <p>{tab.content}</p>
+                        </TabStripTab>
+                    ))}
+                </TabStrip>
+            </DragAndDrop>
+        </div>
     );
 };
 

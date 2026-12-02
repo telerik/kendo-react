@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+}
+
+.cancel-drag-demo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 220px;
+    padding: 16px;
+    box-sizing: border-box;
+}

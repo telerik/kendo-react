@@ -94,6 +94,7 @@ To implement an AI Custom Column in your Grid:
                     responseContent: data.content,
                     prompt
                 };
+                // Keep only the latest response in the prompt.
                 setOutputs([newOutput]);
                 setStreaming(false);
             })

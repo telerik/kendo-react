@@ -50,9 +50,7 @@ any
 <td class="table-cell-comment">
 
 
-* (Only for objects) The value at which the Y axis crosses this axis.
-* (Only for arrays) The value indices at which the y axes cross the value axis.
-* (Only for dates) The date at which the Y axis crosses this axis.
+When dealing with objects, it specifies the value at which the Y axis crosses this axis, for arrays it denotes the value indices at which the Y axes cross the value axis, and for dates, it represents the date at which the Y axis crosses this axis.
 
 To denote the far end of the axis, set a value that is greater than or equal to the axis maximum value.
 
@@ -89,7 +87,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the axis.
+Specifies the background color of the axis.
 
 
 </td>
@@ -124,17 +122,8 @@ The background color of the axis.
 <td class="table-cell-comment">
 
 
-The base time interval for the axis labels. The default `baseUnit` is automatically determined from the value range.
-
-The available options are:
-- milliseconds
-- seconds
-- minutes
-- hours
-- days
-- weeks
-- months
-- years
+The base time interval for the axis labels.
+The default `baseUnit` is automatically determined from the value range.
 
 
 </td>
@@ -204,7 +193,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the axis. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color of the axis. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -223,7 +212,7 @@ The color of the axis. Accepts a valid CSS color string, including hex and rgb.
 <code>
 
 
-XAxisCrosshair
+[XAxisCrosshair]({% slug api_charts_xaxiscrosshair %})
 
 
 </code>
@@ -239,7 +228,8 @@ XAxisCrosshair
 <td class="table-cell-comment">
 
 
-The configuration options of the crosshair. The crosshair is displayed when the [`xAxis.crosshair.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxiscrosshairprops#toc-visible) option is set to `true`.
+The configuration options of the crosshair.
+The crosshair is displayed when the [`xAxis.crosshair.visible`]({% slug api_charts_xaxiscrosshair %}#visible) option is set to `true`.
 
 
 </td>
@@ -258,7 +248,7 @@ The configuration options of the crosshair. The crosshair is displayed when the 
 <code>
 
 
-XAxisLabels
+[XAxisLabels]({% slug api_charts_xaxislabels %})
 
 
 </code>
@@ -344,7 +334,8 @@ The configuration of the axis lines. Also affects the major and minor ticks, but
 <td class="table-cell-comment">
 
 
-The configuration of the major grid lines. These are the lines that are an extension of the major ticks through the body of the Chart.
+The configuration of the major grid lines. These are the lines that are an extension of the major
+ticks through the body of the Chart.
 
 
 </td>
@@ -414,7 +405,9 @@ number
 <td class="table-cell-comment">
 
 
-The interval between major divisions. If this is a date axis, the value represents the number of [`xAxis.baseUnits`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops#toc-baseunit) between major divisions. If [`xAxis.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops#toc-type) is set to `"log"`, the `majorUnit` value is used for the base of the logarithm.
+The interval between major divisions.
+If this is a date axis, the value represents the number of [`xAxis.baseUnit`]({% slug api_charts_xaxis %}#baseunit) between major divisions.
+If [`xAxis.type`]({% slug api_charts_xaxis %}#type) is set to `"log"`, the `majorUnit` value is used for the base of the logarithm.
 
 
 </td>
@@ -519,7 +512,8 @@ The minimum value of the axis.
 <td class="table-cell-comment">
 
 
-The configuration of the minor grid lines. These are the lines that are an extension of the minor ticks through the body of the Chart.
+The configuration of the minor grid lines. These are the lines that are an extension of the minor
+ticks through the body of the Chart.
 
 
 </td>
@@ -589,7 +583,9 @@ number
 <td class="table-cell-comment">
 
 
-The interval between minor divisions. It defaults to 1/5 of the [`xAxis.majorUnit`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops#toc-majorunit). If [`xAxis.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxisitemprops#toc-type) is set to `"log"`, the `minorUnit` value represents the number of divisions between two major units and defaults to the major unit minus one.
+The interval between minor divisions. It defaults to 1/5 of the [`xAxis.majorUnit`]({% slug api_charts_xaxis %}#majorunit).
+If [`xAxis.type`]({% slug api_charts_xaxis %}#type) is set to `"log"`, the `minorUnit` value represents the number of divisions between
+two major units and defaults to the major unit minus one.
 
 
 </td>
@@ -624,7 +620,7 @@ string
 <td class="table-cell-comment">
 
 
-The unique axis name. Used to associate a series with a X axis by using the [`series.xAxis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-xaxis) option.
+The unique axis name. Used to associate a series with a X axis by using the [`series.xAxis`]({% slug api_charts_series %}#xaxis) option.
 
 
 </td>
@@ -659,7 +655,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart prevents the automatic axis range from snapping to zero. Setting it to `false` forces the automatic axis range to snap to zero.
+If set to `true`, the Chart prevents the automatic axis range from snapping to zero.
+Setting it to `false` forces the automatic axis range to snap to zero.
 
 
 </td>
@@ -678,7 +675,7 @@ If set to `true`, the Chart prevents the automatic axis range from snapping to z
 <code>
 
 
-XAxisNotes
+[XAxisNotes]({% slug api_charts_xaxisnotes %})
 
 
 </code>
@@ -729,7 +726,8 @@ string
 <td class="table-cell-comment">
 
 
-The name of the pane in which the axis has to be rendered. If not set, the axis is rendered in the first (default) pane.
+The name of the pane in which the axis has to be rendered.
+If not set, the axis is rendered in the first (default) pane.
 
 
 </td>
@@ -799,7 +797,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the value axis direction is reversed. By default, values increase from left to right and from bottom to top.
+If set to `true`, the value axis direction is reversed.
+By default, values increase from left to right and from bottom to top.
 
 
 </td>
@@ -834,7 +833,8 @@ number
 <td class="table-cell-comment">
 
 
-The angle (in degrees) where the zero value is placed. Angles increase counterclockwise and zero is to the right. Negative values are acceptable.
+Specifies the angle (in degrees) where the zero value is placed.
+Angles increase counterclockwise and zero is to the right. Negative values are acceptable.
 
 
 </td>
@@ -853,7 +853,7 @@ The angle (in degrees) where the zero value is placed. Angles increase countercl
 <code>
 
 
-XAxisTitle
+[XAxisTitle]({% slug api_charts_xaxistitle %})
 
 
 </code>
@@ -869,7 +869,8 @@ XAxisTitle
 <td class="table-cell-comment">
 
 
-The title configuration of the Scatter Chart X axis. To display the title, set the [`xAxis.title.text`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartxaxistitleprops#toc-text) option.
+The title configuration of the Scatter Chart X axis.
+To display the title, set the [`xAxis.title.text`]({% slug api_charts_xaxistitle %}#text) option.
 
 
 </td>
@@ -906,12 +907,10 @@ The title configuration of the Scatter Chart X axis. To display the title, set t
 
 The axis type.
 
-The supported values are:
-- `"numeric"`&mdash;Numeric axis.
-- `"date"`&mdash;Specialized axis for displaying chronological data.
-- `"log"`&mdash;Logarithmic axis.
+The options are `numeric` for a numeric axis, `date` for a specialized axis for displaying chronological data, and `log` for a logarithmic axis.
 
-If the series X value is of the `date` type, the Chart automatically switches to a date axis. To avoid this behavior, set the `type`.
+If the series X value is of the `date` type, the Chart automatically switches to a date axis.
+To avoid this behavior, set the `type`.
 
 
 </td>
@@ -947,6 +946,41 @@ boolean
 
 
 If set to `true`, the Chart displays the X axis. By default, the X axis is visible.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### weekStartDay?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[WeekStartDay]({% slug api_charts_weekstartday %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+The week start day when the `baseUnit` is set to `"weeks"`.
 
 
 </td>

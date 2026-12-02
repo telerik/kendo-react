@@ -1,0 +1,5 @@
+.di-hint {
+    margin: 0 0 16px;
+    font-size: 13px;
+    color: var(--kendo-color-subtle, #5c6670);
+}

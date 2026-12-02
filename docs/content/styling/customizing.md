@@ -27,7 +27,7 @@ There are several ways to customize the appearance of the KendoReact components.
 
 ## Setting Theme Variables
 
-Each theme defines the same collection of variables, but with different values. For example, here are the [Default theme variables](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/theme-variables/). You can override the theme variable values outside the theme CSS file. In this way, you can customize the appearance of the KendoReact components without the need to create and maintain a full custom theme.
+Each theme defines the same collection of variables, but with different values. For example, here are the [Meridian theme variables](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/theme-variables/) and the [Default theme variables](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/theme-variables/). The primary color of a theme is stored in the `$kendo-color-primary` Sass variable, which is available as the `--kendo-color-primary` CSS variable. Its value depends on the theme and its swatch, so check the variables page of your theme for the current value. You can override the theme variable values outside the theme CSS file. In this way, you can customize the appearance of the KendoReact components without the need to create and maintain a full custom theme.
 
 This approach is supported starting with theme version `8.0.0` and KendoReact version `8.0.0`. Upgrading the KendoReact components does not require any additional steps with regard to the CSS code, unless there are breaking changes in the CSS variable names.
 
@@ -47,7 +47,7 @@ To customize a Sass-based theme, create a .scss file and consume the theme packa
 1. Obtain the theme source through the NPM package.
 
     ```sh
-    npm i @progress/kendo-theme-default
+    npm i @progress/kendo-theme-meridian
     ```
 
 2. Create a `.scss` file that will consume the theme. For the purposes of the example, this is `App.scss`.
@@ -58,14 +58,14 @@ To customize a Sass-based theme, create a .scss file and consume the theme packa
 
     ```scss
     // App.scss
-    @use '@progress/kendo-theme-default/scss/all.scss' as *;
+    @use '@progress/kendo-theme-meridian/scss/all.scss' as *;
     ```
 
     The `scss/all.scss` file adds the styles for all components that are available in the theme. To trim down the size of the generated CSS, import only the source for the components that you use in your application. You can do that by using the `scss/index.scss` file and the corresponding mixins for desired components. Each of them can be found in the `scss/index.scss` file under the `kendo-theme--styles()` mixin.
 
     ```scss
     // Import only the Button and Grid styles
-    @use '@progress/kendo-theme-default/scss/index.scss' as *;
+    @use '@progress/kendo-theme-meridian/scss/index.scss' as *;
 
     @include kendo-button--styles();
     @include kendo-grid--styles();
@@ -75,23 +75,23 @@ To customize a Sass-based theme, create a .scss file and consume the theme packa
 
     ```scss
     // Use the theme with the modified base background of the Button.
-    @use '@progress/kendo-theme-default/scss/all.scss' as * with (
+    @use '@progress/kendo-theme-meridian/scss/all.scss' as * with (
         $kendo-button-bg: #ff69b4
     );
     ```
 
-Here is the full list of [available theme variables](https://www.telerik.com/design-system/docs/themes/theme-default/theme-variables/) for the Kendo Default theme.
+Here is the full list of [available theme variables](https://www.telerik.com/design-system/docs/themes/theme-meridian/theme-variables/) for the Kendo Meridian theme.
 
 5. You can further customize the other parts of the theme foundations such as:
-    - [Color System](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/customization/#color)
-    - [Spacing System](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/customization/#spacing)
-    - [Typography](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/customization/#typography)
-    - [Border Radii System](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/customization/#border-radius)
-    - [Elevation System](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/customization/#elevation).
+    - [Color System](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/customization/#color)
+    - [Spacing System](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/customization/#spacing)
+    - [Typography](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/customization/#typography)
+    - [Border Radii System](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/customization/#border-radius)
+    - [Elevation System](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/customization/#elevation).
 
 ## Customizing Themes with Swatches
 
-A swatch is a set of variables that customize the appearance of the theme. To preview and test the swatches, visit any of the demos across the KendoReact docs. Choose a product, go to its online component demos, and enable the swatch from the **Change Theme** dropdown above any of the examples. For more information on how to [use swatches](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/swatches/#using-swatches) or [creating a custom one](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/swatches/#creating-new-swatches), refer to the [Swatches section](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/swatches/) in the Progress Design System Documentation.
+A swatch is a set of variables that customize the appearance of the theme. To preview and test the swatches, visit any of the demos across the KendoReact docs. Choose a product, go to its online component demos, and enable the swatch from the **Change Theme** dropdown above any of the examples. For more information on how to [use swatches](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/swatches/#using-swatches) or [creating a custom one](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/swatches/#creating-new-swatches), refer to the [Swatches section](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/swatches/) in the Progress Design System Documentation.
 
 ## Overriding Theme Styles
 

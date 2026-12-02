@@ -1,0 +1,140 @@
+.orgchart-demo {
+    padding: var(--kendo-spacing-4);
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-3);
+    align-items: center;
+}
+
+.orgchart-demo__header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kendo-spacing-1);
+    align-items: center;
+    text-align: center;
+}
+
+.orgchart-demo__title {
+    font-size: var(--kendo-font-size-lg);
+    font-weight: 700;
+    color: var(--kendo-color-on-app-surface);
+}
+
+.orgchart-demo__subtitle {
+    font-size: var(--kendo-font-size-sm);
+    color: var(--kendo-color-subtle);
+    max-width: 460px;
+}
+
+.orgchart-demo__canvas {
+    width: 100%;
+    overflow-x: auto;
+    text-align: center;
+}
+
+.orgchart-demo__canvas .k-orgchart {
+    display: inline-block;
+    overflow: visible;
+    text-align: start;
+}
+
+div.k-orgchart-container {
+    height: 700px !important;
+}
+
+/* Custom card template */
+.member-card {
+    display: flex;
+    align-items: center;
+    gap: var(--kendo-spacing-3);
+    width: 100%;
+    padding: var(--kendo-spacing-1) 0;
+}
+
+.member-card__avatar {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 0 0 2px var(--kendo-color-surface), 0 0 0 4px var(--kendo-color-border);
+}
+
+.member-card__avatar img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    display: block;
+}
+
+.member-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    text-align: start;
+}
+
+.member-card__name {
+    font-size: var(--kendo-font-size-md);
+    font-weight: 600;
+    color: var(--kendo-color-on-app-surface);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.member-card__role {
+    font-size: var(--kendo-font-size-sm);
+    color: var(--kendo-color-subtle);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.member-card__location {
+    font-size: var(--kendo-font-size-xs);
+    color: var(--kendo-color-subtle);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.member-card__dept {
+    align-self: flex-start;
+    margin-top: 4px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.member-card__dept--executive {
+    background: #ece9fb;
+    color: #3a2c9c;
+}
+
+.member-card__dept--engineering {
+    background: #e3f0fb;
+    color: #0a4f83;
+}
+
+.member-card__dept--product {
+    background: #e0f5ef;
+    color: #0a6553;
+}
+
+.member-card__dept--marketing {
+    background: #fbe9e3;
+    color: #973b21;
+}
+
+.member-card__dept--quality {
+    background: #fbe3f0;
+    color: #8c1f53;
+}
+

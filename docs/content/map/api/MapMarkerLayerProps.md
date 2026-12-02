@@ -382,10 +382,11 @@ string | (dataItem: any) => string
 The template which renders the content of the marker.
 
 Accepts a string template or a function that receives the data item and returns an HTML string.
+Returned strings are treated as trusted HTML. Escape interpolated data or sanitize untrusted HTML before returning it.
 
 ```tsx
 <MapMarkerLayer
-  template={(dataItem) => `<span>${dataItem.name}</span>`}
+  template="<span>Marker</span>"
 />
 ```
 

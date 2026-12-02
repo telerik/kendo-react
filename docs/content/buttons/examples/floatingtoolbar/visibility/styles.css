@@ -1,0 +1,68 @@
+.visibility-demo {
+    box-sizing: border-box;
+    padding: 16px;
+}
+
+.visibility-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    padding: 24px;
+    box-sizing: border-box;
+    background: var(--kendo-color-surface-alt, #f5f6f7);
+    border: 1px solid var(--kendo-color-border, #e3e3e3);
+    border-radius: 4px;
+}
+
+.visibility-toolbar.k-floating-toolbar {
+    width: max-content;
+}
+
+.visibility-toolbar .k-toolbar {
+    flex-wrap: nowrap;
+}
+
+.visibility-anchor {
+    position: absolute;
+    display: block;
+    pointer-events: none;
+}
+
+.visibility-document {
+    width: 100%;
+    max-width: 420px;
+    padding: 16px 20px;
+    box-sizing: border-box;
+    background: var(--kendo-color-app-surface, #fff);
+    border: 1px solid var(--kendo-color-border, #e3e3e3);
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.visibility-document-title {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.visibility-document-text {
+    margin: 0;
+    color: var(--kendo-color-subtle, #6f6f6f);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.visibility-hint {
+    margin: 12px 0 0;
+    color: var(--kendo-color-subtle, #6f6f6f);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.visibility-size {
+    width: 64px;
+}

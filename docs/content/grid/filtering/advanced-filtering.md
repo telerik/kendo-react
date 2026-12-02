@@ -51,6 +51,7 @@ Use the following steps to implement filtering through a column menu:
     export const ColumnMenuCheckboxFilter = (props: GridColumnMenuProps) => {
         return (
             <div>
+                {/* Pass the full dataset so the checkbox list can build its distinct values. */}
                 <GridColumnMenuCheckboxFilter {...props} data={products} expanded={true} />
             </div>
         );

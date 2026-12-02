@@ -22,7 +22,7 @@ To manage the state of the PanelBar:
 {% embed_file panelbar/controlled-state/basic/func/main.tsx %}
 {% endmeta %}
 
-# Control All PanelBarItems And Use Unique Item Id
+## Control All PanelBarItems And Use Unique Item Id
 
 
 The following example demonstrates how to collapse and expand all PanelBar items while controlling the state and implementing own unique ids for each PanelBar item.

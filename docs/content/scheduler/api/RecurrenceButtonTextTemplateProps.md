@@ -10,6 +10,9 @@ slug: api_scheduler_recurrencebuttontexttemplateprops
 Represents the props passed to the [`recurrenceButtonTextTemplate`](https://www.telerik.com/kendo-react-ui/components/scheduler/api/schedulerformeditorprops#toc-recurrenceButtonTextTemplate) component.
 
 
+
+
+
 <table class="api-table api-table-properties">
 <thead>
 <tr>

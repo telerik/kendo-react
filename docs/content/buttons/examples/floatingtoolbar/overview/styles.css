@@ -1,0 +1,186 @@
+.overview-demo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 100%;
+    padding: 24px 16px;
+}
+
+.overview-frame {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    background: var(--kendo-color-surface-alt, #fff);
+    box-shadow: 0 0 12px 4px rgba(0, 0, 0, 0.08);
+}
+
+.overview-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    box-sizing: border-box;
+    width: 100%;
+    border-radius: 12px;
+    font-family: 'Inter', var(--kendo-font-family, sans-serif);
+    color: var(--kendo-color-on-app-surface);
+}
+
+.overview-profile {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.k-button.overview-photo {
+    flex: none;
+    box-sizing: border-box;
+    width: 104px;
+    height: 104px;
+    padding: 4px;
+    border-radius: 64px;
+    background: none;
+}
+
+.k-button.overview-photo[aria-expanded='true'] {
+    outline: none;
+}
+
+.overview-photo-image {
+    position: relative;
+    display: block;
+    width: 96px;
+    height: 96px;
+}
+
+.overview-photo-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+}
+
+.overview-photo[aria-expanded='true'] .overview-photo-image::after {
+    box-shadow: inset 0 0 0 1.71429px #756f82, inset 0 0 0 3.42857px #fefbff;
+}
+
+.overview-photo-image img {
+    display: block;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.overview-photo-anchor {
+    position: absolute;
+    top: 80px;
+    left: 80px;
+    width: 113px;
+    height: 0;
+    pointer-events: none;
+}
+
+.overview-profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.overview-person {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.overview-name {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.overview-card .overview-role {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--kendo-color-subtle);
+}
+
+.overview-card .overview-hint {
+    margin: 0;
+    padding-top: 4px;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.42;
+    color: var(--kendo-color-subtle);
+}
+
+.overview-about {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.overview-about-label {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.42;
+}
+
+.overview-description {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.overview-description p {
+    margin: 0;
+}
+
+.overview-description ::selection,
+.overview-description::selection,
+.overview-highlight-selected {
+    background: color-mix(in srgb, var(--kendo-color-primary) 20%, transparent);
+}
+
+.overview-highlight {
+    font-weight: 700;
+    color: #3b1751;
+}
+
+.overview-anchor {
+    position: absolute;
+    pointer-events: none;
+}
+
+.k-floating-toolbar.overview-toolbar {
+    width: max-content;
+    flex-wrap: nowrap;
+}
+
+.overview-toolbar .k-colorpicker {
+    width: 70px;
+}
+
+@media (max-width: 600px) {
+    my-app:has(.overview-demo) {
+        padding: 0;
+    }
+
+    .overview-demo {
+        padding: 0;
+    }
+
+    .overview-profile {
+        gap: 12px;
+    }
+
+    .overview-about-label {
+        font-weight: 500;
+    }
+}

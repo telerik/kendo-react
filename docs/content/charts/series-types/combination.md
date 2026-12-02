@@ -5,8 +5,6 @@ description: 'Create combination charts that display multiple related metrics in
 components: ["chart"]
 subject: Combination Chart
 slug: combination_seriestypes_charts
-tag: new
-release_tag: Q3 2026
 ---
 
 # React Combination Charts

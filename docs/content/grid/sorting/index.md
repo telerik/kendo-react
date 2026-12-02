@@ -102,6 +102,7 @@ The Grid allows you to reverse the sorting order of its columns. To apply higher
 ```jsx-no-run
 sortChange(event: GridSortChangeEvent) {
     const sort = event.sort;
+    // Move the newest sort descriptor first so it takes priority; skip when a column was removed.
     if (sort.length >= state.sort.length) {
         sort.unshift(sort.pop());
     }

@@ -55,6 +55,8 @@ const App = () => {
 
 You can display error messages and fully customize the behavior of the rendered component by using the additional properties of the Field component.
 
+The Field passes every property that is not part of its own API, such as `type` or `label`, to the rendered `component`, together with the [`FieldRenderProps`]({% slug api_form_fieldrenderprops %}). When `component` is the name of an HTML element, such as `"input"`, the additional properties become attributes of that element. When `component` is a custom component, the component receives them in its props and has to apply them. For example, spread the received `type` onto the `Input` to render an email input.
+
 The following example demonstrates how to render a required custom checkbox a terms agreement.
 
 {% meta height:180 %}

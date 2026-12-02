@@ -17,7 +17,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Jane',
             lastName: 'Simons',
-            image: './assets/diagram/jane.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/jane.png',
             title: 'CEO',
             colorScheme: '#E0F8F1',
             strokeColor: '#A3CFBB'
@@ -28,7 +28,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Liam',
             lastName: 'Turner',
-            image: './assets/diagram/liam.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/liam.png',
             title: 'General Manager',
             colorScheme: '#E0F8F1',
             strokeColor: '#A3CFBB'
@@ -39,7 +39,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Amelia',
             lastName: 'Carter',
-            image: './assets/diagram/amelia.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/amelia.png',
             title: 'HR Director',
             colorScheme: '#E2D9F3',
             strokeColor: '#C5B3E6'
@@ -50,7 +50,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Noah',
             lastName: 'Sullivan',
-            image: './assets/diagram/noah.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/noah.png',
             title: 'UX Manager',
             colorScheme: '#E2D9F3',
             strokeColor: '#C5B3E6'
@@ -61,7 +61,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Zara',
             lastName: 'Mitchell',
-            image: './assets/diagram/zara.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/zara.png',
             title: 'Marketing Manager',
             colorScheme: '#E2D9F3',
             strokeColor: '#C5B3E6'
@@ -72,7 +72,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Kapoor',
             lastName: 'Chandra',
-            image: './assets/diagram/kapoor.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/kapoor.png',
             title: 'HR Manager',
             colorScheme: '#CFE2FF',
             strokeColor: '#9EC5FE'
@@ -83,7 +83,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Isabella',
             lastName: 'Hayes',
-            image: './assets/diagram/isabella.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/isabella.png',
             title: 'UX/UI Design Lead',
             colorScheme: '#CFE2FF',
             strokeColor: '#9EC5FE'
@@ -94,7 +94,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Leo',
             lastName: 'Anderson',
-            image: './assets/diagram/leo.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/leo.png',
             title: 'Marketing Lead',
             colorScheme: '#CFE2FF',
             strokeColor: '#9EC5FE'
@@ -105,7 +105,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Sofia',
             lastName: 'Bennett',
-            image: './assets/diagram/sofia.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/sofia.png',
             title: 'Recruitment Lead',
             colorScheme: '#CFE2FF',
             strokeColor: '#9EC5FE'
@@ -116,7 +116,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Mateo',
             lastName: 'Brooks',
-            image: './assets/diagram/mateo.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/mateo.png',
             title: 'UX/UI Designer',
             colorScheme: '#CFE2FF',
             strokeColor: '#9EC5FE'
@@ -127,7 +127,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Elias',
             lastName: 'Parker',
-            image: './assets/diagram/elias.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/elias.png',
             title: 'Senior Copywriter',
             colorScheme: '#CFE2FF',
             strokeColor: '#9EC5FE'
@@ -138,7 +138,7 @@ export const shapes: ShapeOptions[] = [
         dataItem: {
             firstName: 'Lena',
             lastName: 'Robinson',
-            image: './assets/diagram/lena.png',
+            image: (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/diagram/lena.png',
             title: 'UX/UI Intern',
             colorScheme: '#CFE2FF',
             strokeColor: '#9EC5FE'

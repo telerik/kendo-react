@@ -63,6 +63,7 @@ function App() {
 
     const onExpandChange = (event) => {
         event.item.expanded = !event.item.expanded;
+        // The in-place mutation does not re-render, so change state to trigger it.
         setUpdateTrigger(prev => prev + 1);
     };
 

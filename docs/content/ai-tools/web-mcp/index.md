@@ -116,6 +116,7 @@ Some tools are never registered by default even when `webMcp` is set. For exampl
     data={data}
     webMcp={{
         dataName: 'sales',
+        // get_data is opt-in because it sends raw rows to the AI model.
         tools: (tools) => tools.map((t) => (t.name === 'get_data' ? { ...t, enabled: true } : t))
     }}
     sortable

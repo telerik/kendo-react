@@ -27,43 +27,21 @@ slug: overview_layout
 position: 0
 ---
 
-# KendoReact Layout Overview
+# React Layout Overview
 
 The KendoReact Layout package provides a collection of customizable, responsive, and interactive UI components designed to help you create intuitive, easy-to-navigate application layouts for your web projects. The rich configuration options provided by these components give you the flexibility needed to meet any project requirements.
 
 <CtaPanelOverview></CtaPanelOverview>
 
-{% meta height:610 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% embed_file overview/func/styles.css %}
-{% embed_file overview/func/DrawerRouterContainer.tsx %}
-{% embed_file overview/func/AvatarComponent.tsx %}
-{% embed_file overview/func/BottomNavigationComponent.tsx %}
-{% embed_file overview/func/BreadcrumbComponent.tsx %}
-{% embed_file overview/func/CardComponent.tsx %}
-{% embed_file overview/func/ExpansionPanelComponent.tsx %}
-{% embed_file overview/func/GridLayoutComponent.tsx %}
-{% embed_file overview/func/MenuComponent.tsx %}
-{% embed_file overview/func/PanelBarComponent.tsx %}
-{% embed_file overview/func/SplitterComponent.tsx %}
-{% embed_file overview/func/StackLayoutComponent.tsx %}
-{% embed_file overview/func/StepperComponent.tsx %}
-{% embed_file overview/func/TabStripComponent.tsx %}
-{% embed_file overview/func/TileLayoutComponent.tsx %}
-{% endmeta %}
+## React Layout Example
 
-## What Are the KendoReact Layout Components?
+<demo metaUrl="layout/overview/func/" height="610"></demo>
 
-The KendoReact Layout components are native KendoReact components built specifically for the React ecosystem and distributed via npm.
-
-> [@progress/kendo-react-layout](https://www.npmjs.com/package/@progress/kendo-react-layout)
-
-### Package Contents
+## Available Components
 
 The package includes a rich selection of fully configurable UI components that help you define the structure, arrangement, and alignment of content in your web applications.
 
-#### Free React Layout Components
+#### Free React Layout
 
 The following React layout components are available for use without a commercial license.
 
@@ -114,6 +92,15 @@ The following React layout components are available for use without a commercial
         </svg>
         <ComponentTitle>Card</ComponentTitle>
         <ComponentDescription>A component for displaying data in Card layout.</ComponentDescription>
+      </Component>
+    </Column>
+    <Column count={6}>
+      <Component href="{% slug overview_contextmenu %}">
+        <svg id="contextmenu" viewBox="0 0 24 24">
+          <path d="M0,0h24v6H0V0z M0,9h24v6H0V9z M0,18h24v6H0V18z"/>
+        </svg>
+        <ComponentTitle>ContextMenu</ComponentTitle>
+        <ComponentDescription>A component that displays a contextual popup menu with a traditional menu-like structure.</ComponentDescription>
       </Component>
     </Column>
     <Column count={6}>
@@ -200,7 +187,7 @@ The following React layout components are available for use without a commercial
     </Column>
 </Row>
 
-#### Premium React Layout Components
+#### Premium React Layout
 
 The following components require a commercial license.
 
@@ -225,47 +212,41 @@ The following components require a commercial license.
     </Column>
 </Row>
 
-### Key Features
+## React Layout Key Features
 
 The KendoReact Layout components provide the following key features. Note that this is not an exhaustive list.
 
--   Highly customizable and easy to style **appearance**
-    -   Built-in content arrangement and positioning options
-    -   [Built-in themes](slug://themesandstyles)
-    -   [Theme customization](slug://customizingthemes)
-    -   [Custom themes](slug://themebuilder)
-    -   [Unstyled mode](slug://overview_unstyled)
--   Built-in **animations** for the components that show and hide
--   Configurable **orientation** to determine the direction of the elements
--   [Globalization](slug://rtl_layout)
--   Out-of-the-box **accessibility** and **keyboard navigation**
+### Appearance
 
-## How Do the KendoReact Layout Components Work?
+The Layout components inherit their colors and styles from the current [Kendo UI theme](slug:themesandstyles). You can customize their appearance through [theme variables](slug:customizingthemes) or configuration options.
 
-> The KendoReact Layout components provide both [free React layout components](#free-react-layout-components) and premium layout components which require a commercial license key or an active trial license key. If you need to develop apps using the [premium React layout components](#premium-react-layout-components) or other premium KendoReact components and features, follow the instructions on the [My License page](slug://my_license) to activate your license.
+You can also create [custom themes](slug:themebuilder) or use [unstyled mode](slug:overview_unstyled) for full control over styling.
 
-The KendoReact Layout components are built natively for React, with no dependencies. They leverage key React concepts such as components-based architecture, props and state management, conditional rendering, and event handling.
+### Animations
 
-You have complete control over your React layout components and you can extend or override their default behaviors and appearance via props and event handlers.
+The Layout components that show and hide provide built-in animations.
 
-### React Layout Components with Other KendoReact Components
+### Orientation
 
-You can combine multiple KendoReact components with the React layout components in the same application, for example:
+You can configure the orientation to determine the direction of the elements.
 
--   Add a [chart](slug://overview_charts) or a [grid](slug://overview_grid) to a [TileLayout](slug://overview_tilelayout).
--   Show a [Calendar](slug://overview_calendar) when end users select an item in the [Drawer](slug://overview_drawer) component.
+### Globalization
 
-> The Layouts package is a dependency for multiple other KendoReact components.
+The Layout components support globalization. [Read more about globalization...](slug:rtl_layout)
 
-### React Layout Components with Other Telerik Components
+### Accessibility and Keyboard Navigation
 
-Based on the frameworks and technologies used in your project, you can combine UI components from different Telerik and Progress suites.
+The Layout components provide out-of-the-box accessibility and keyboard navigation.
+
+## Licensing
+
+The KendoReact Layout package provides both [free components](#free-react-layout) and [premium components](#premium-react-layout). The free components can be used without any license or registration, while the premium components require a commercial license key or an active trial license key. The Layout components are part of the KendoReact library, which offers a 30-day trial with a full-featured version of the library&mdash;no restrictions! Sign up for a [free trial](https://www.telerik.com/try/kendo-react-ui) of KendoReact.
 
 ## Frequently Asked Questions
 
 ### Are the KendoReact Layout Components Free to Use?
 
-The KendoReact Layout components provide both [free React layout components](#free-react-layout-components) and [advanced layout components](#premium-react-layout-components) which require a commercial license key or an active trial license key.
+The KendoReact Layout components provide both [free React layout components](#free-react-layout) and [advanced layout components](#premium-react-layout) which require a commercial license key or an active trial license key.
 
 You can start using the free components without any license or registration with Progress or Telerik.
 
@@ -275,24 +256,24 @@ To create a layout component, you need to install the KendoReact Layout package 
 
 ### How to Upgrade to the Premium Layout Components?
 
-If you want to use any of the advanced [React layout](#premium-react-layout-components), UI components, or component features, you need a valid commercial license or an active trial license. A [free trial](https://www.telerik.com/try/kendo-react-ui) is available, if you want to try out the advanced features before purchase.
+If you want to use any of the advanced [React layout](#premium-react-layout), UI components, or component features, you need a valid commercial license or an active trial license. A [free trial](https://www.telerik.com/try/kendo-react-ui) is available, if you want to try out the advanced features before purchase.
 
-### What Are the Available Support Options?
+## Support Options
 
 For any questions about the use of KendoReact Layout components, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
 
+-   KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
 -   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
 -   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap/) provide information on the features in discussion and also those planned for release.
--   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react/issues) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
-> tip KendoReact license holders and anyone in an active trial can also take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+## Learning Resources
 
-Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
-
-## Suggested Links
-
--   [Getting Started with the KendoReact Layout Components]({% slug getstarted_layout %})
--   [Getting Started with KendoReact (Online Guide)]({% slug getting_started %})
--   [Getting Started with KendoReact (Video Tutorials)](https://www.telerik.com/kendo-react-ui/resources#videos)
--   [Virtual Classroom (Training Courses for Registered Users)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
--   [React UI Components](https://www.telerik.com/kendo-react-ui/)
+-   [Getting Started with KendoReact](slug:getting_started)
+-   [Getting Started with the KendoReact Layout](slug:getstarted_layout)
+-   [API Reference of the KendoReact Layout](slug:api_layout)
+-   [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+-   [Video Courses](slug:virtualclass)
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

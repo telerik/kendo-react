@@ -6,7 +6,7 @@ slug: controlled_input
 position: 1
 ---
 
-## Controlled Mode
+# Controlled Mode
 
 By default, the React Input, part of KendoReact, is in an uncontrolled mode.
 

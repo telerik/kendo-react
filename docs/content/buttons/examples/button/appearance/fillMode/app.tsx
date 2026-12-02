@@ -6,25 +6,12 @@ import './styles.css';
 
 const App = () => {
     return (
-        <div>
-            <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" />
-            <div>
-                <Button type="button" fillMode={'solid'} themeColor={'primary'}>
-                    Solid
-                </Button>
-                <Button type="button" fillMode={'flat'} themeColor={'primary'}>
-                    Flat
-                </Button>
-                <Button type="button" fillMode={'outline'} themeColor={'primary'}>
-                    Outline
-                </Button>
-                <Button type="button" fillMode={'clear'} themeColor={'primary'}>
-                    Clear
-                </Button>
-                <Button type="button" fillMode={'link'} themeColor={'primary'}>
-                    Link
-                </Button>
-            </div>
+        <div className="example">
+            <Button fillMode="solid">Solid</Button>
+            <Button fillMode="flat">Flat</Button>
+            <Button fillMode="outline">Outline</Button>
+            <Button fillMode="clear">Clear</Button>
+            <Button fillMode="link">Link</Button>
         </div>
     );
 };

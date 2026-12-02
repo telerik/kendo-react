@@ -285,7 +285,7 @@ Determines whether the component is disabled ([see example](https://www.telerik.
 <code>
 
 
-React.ReactNode
+string
 
 
 </code>
@@ -301,8 +301,52 @@ React.ReactNode
 <td class="table-cell-comment">
 
 
-Sets an SVG icon or custom element after the content of the DropDownButton. For the custom component, we recommend using [Phrasing content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#phrasing_content)
-but there must be no [Interactive content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content).
+Sets the font icon rendered after the DropDownButton text.
+
+```tsx
+<DropDownButton text="Actions" endIcon="chevron-right" />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### endSvgIcon?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+SVGIcon
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets the SVG icon rendered after the DropDownButton text.
+
+```tsx
+<DropDownButton text="Actions" endSvgIcon={chevronRightIcon} />
+```
+
 
 
 </td>
@@ -860,6 +904,42 @@ Configures the popup
 <td class="table-cell-name">
 
 
+#### prefix?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ReactNode
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets React content before the leading icon and text of the DropDownButton. For custom elements, we recommend using [Phrasing content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#phrasing_content)
+but there must be no [Interactive content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content).
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### rounded?
 
 
@@ -973,42 +1053,6 @@ The available options are:
 <td class="table-cell-name">
 
 
-#### startIcon?
-
-
-</td>
-<td type class="table-cell-type">
-
-
-<code>
-
-
-React.ReactNode
-
-
-</code>
-
-
-</td>
-<td class="table-cell-default">
-
-
-
-
-</td>
-<td class="table-cell-comment">
-
-
-Sets an SVG icon or custom element before the content of the DropDownButton. For the custom component, we recommend using [Phrasing content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#phrasing_content)
-but there must be no [Interactive content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content).
-
-
-</td>
-</tr>
-<tr>
-<td class="table-cell-name">
-
-
 #### style?
 
 
@@ -1036,6 +1080,42 @@ React.CSSProperties
 
 
 Sets additional CSS styles to the component.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### suffix?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ReactNode
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets React content after the text and trailing icon of the DropDownButton. For custom elements, we recommend using [Phrasing content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#phrasing_content)
+but there must be no [Interactive content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content).
 
 
 </td>

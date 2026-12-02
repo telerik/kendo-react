@@ -7,7 +7,7 @@ slug: api_charts_highlightline
 ---
 
 # HighlightLine
-The appearance settings for the highlight line of the Candlestick and OHLC series.
+Specifies the appearance settings for the highlight line of the Candlestick and OHLC series.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,8 @@ string
 <td class="table-cell-comment">
 
 
-The color of the highlighted line. Accepts a valid CSS color string, including hex and rgb. The default color is computed from the base-point color.
+Specifies the color of the highlighted line. Accepts a valid CSS color string, including hex and rgb.
+By default, the color is computed from the base-point color.
 
 
 </td>
@@ -85,7 +86,7 @@ The color of the highlighted line. Accepts a valid CSS color string, including h
 <td class="table-cell-comment">
 
 
-The dash type of the line.
+Specifies the dash type of the line.
 
 
 </td>
@@ -120,7 +121,7 @@ number
 <td class="table-cell-comment">
 
 
-The opacity of the line. By default, the border is opaque (`opacity = 1`).
+Specifies the opacity of the line. By default, the border is opaque (`opacity = 1`).
 
 
 </td>
@@ -155,7 +156,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the line in pixels.
+Specifies the width of the line in pixels.
 
 
 </td>

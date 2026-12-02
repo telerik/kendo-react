@@ -1,18 +1,26 @@
 ---
 title: Overview
 description: 'Try now the React Barcodes package by KendoReact and discover the variety of features that it provides for your next React project.'
-components: ['barcode']
+components: ['barcode', 'qrcode']
 slug: overview_barcodes
 position: 0
 ---
 
-# KendoReact Barcodes Overview
+# React Barcodes Overview
 
 The KendoReact Barcodes render common industry barcodes including a variety of one-dimensional (1D) and two-dimensional (2D or "matrix") barcodes suitable for display and high-quality prints.
 
-The Barcodes components are part of the KendoReact library which provides native KendoReact components for the React ecosystem and are available under the [kendo-react-barcodes NPM package](https://www.npmjs.com/package/@progress/kendo-react-barcodes).
-
 <CtaPanelOverview></CtaPanelOverview>
+
+## React Barcodes Example
+
+The following example demonstrates the Barcode and QR Code in action.
+
+<demo metaUrl="barcodes/overview/func/" height="420"></demo>
+
+## Available Components
+
+#### Premium React Barcodes
 
 <Row>
   <Column count={6}>
@@ -39,14 +47,9 @@ The Barcodes components are part of the KendoReact library which provides native
   </Column>
 </Row>
 
-The following example demonstrates the Barcode and QR Code in action.
+## React Barcodes Key Features
 
-{% meta height:420 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% endmeta %}
-
-## Key Features
+Each KendoReact Barcodes component delivers a range of developer-friendly features whose number and further development are not limited by the list in this section.
 
 ### Rendering Modes
 
@@ -56,11 +59,26 @@ The Barcodes support two modes for rendering&mdash;Canvas (bitmap) and SVG (vect
 
 The Barcodes provide built-in support to save your the output as an image (PNG), PDF, SVG, and the Kendo UI Drawing format (useful for further processing). [Read more about the export options of the Barcodes]({% slug export_barcodes %}).
 
+## Licensing
+
+All components in the KendoReact Barcodes package are premium and require a commercial license key or an active trial license key. The Barcodes package is part of the KendoReact library, which offers a 30-day trial with a full-featured version of the library&mdash;no restrictions! Sign up for a [free trial](https://www.telerik.com/try/kendo-react-ui) of KendoReact.
+
 ## Support Options
 
-For support options, see the [KendoReact Support](https://www.telerik.com/kendo-react-ui/support) page.
+For any questions about the use of the KendoReact Barcodes, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
 
-## Suggested Links
+-   KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Kendo UI support system](https://www.telerik.com/account/support-tickets).
+-   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
+-   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap) provide information on the features in discussion and also those planned for release.
+-   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
+## Learning Resources
+
+-   [Getting Started with KendoReact]({% slug getting_started %})
 -   [Getting Started with the KendoReact Barcodes]({% slug get_started_barcodes %})
--   [Virtual Classroom (Introductory Course Available to Trial and Commercial License Holders)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
+-   [API Reference of the KendoReact Barcodes]({% slug api_barcodes %})
+-   [KendoReact Free vs. Premium]({% slug getting_started_free_vs_premium %})
+-   [Video Courses]({% slug virtualclass %})
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

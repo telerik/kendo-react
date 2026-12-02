@@ -1,0 +1,11 @@
+.chip-card-media {
+    width: 130px;
+    min-height: 130px;
+    object-fit: cover;
+}
+
+.chip-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}

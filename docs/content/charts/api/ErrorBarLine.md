@@ -7,7 +7,7 @@ slug: api_charts_errorbarline
 ---
 
 # ErrorBarLine
-The appearance settings for the error bar lines.
+Specifies the appearance settings for the error bar lines.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ The appearance settings for the error bar lines.
 <td class="table-cell-comment">
 
 
-The dash type of the line.
+Specifies the dash type of the line.
 
 
 </td>
@@ -85,7 +85,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the line in pixels.
+Specifies the width of the line in pixels.
 
 
 </td>

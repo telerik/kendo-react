@@ -7,7 +7,7 @@ slug: api_charts_seriesvisualargs
 ---
 
 # SeriesVisualArgs
-The context for the series point visual function.
+Represents the context for the `visual` function of the series point.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ any
 <td class="table-cell-comment">
 
 
-The point category.
+Specifies the category of the point.
 
 
 </td>
@@ -85,8 +85,7 @@ Point
 <td class="table-cell-comment">
 
 
-The center point of the segment.
-Available for the Donut and Pie series.
+Specifies the center point of the segment. Available for the Donut and Pie series.
 
 
 </td>
@@ -121,7 +120,7 @@ Available for the Donut and Pie series.
 <td class="table-cell-comment">
 
 
-A function that can be used to get the default visual.
+Specifies a function that gets the default visual.
 
 
 </td>
@@ -156,7 +155,7 @@ any
 <td class="table-cell-comment">
 
 
-The point data item.
+Provides the data item associated with the point.
 
 
 </td>
@@ -191,7 +190,7 @@ number
 <td class="table-cell-comment">
 
 
-The end angle of the segment. Available for the Donut and Pie series.
+Specifies the end angle of the segment. Available for the Donut and Pie series.
 
 
 </td>
@@ -226,7 +225,7 @@ number
 <td class="table-cell-comment">
 
 
-The inner radius of the segment. Available for the Donut and Pie series.
+Specifies the inner radius of the segment. Available for the Donut and Pie series.
 
 
 </td>
@@ -261,7 +260,7 @@ any
 <td class="table-cell-comment">
 
 
-The point options.
+Defines the options for the point.
 
 
 </td>
@@ -296,7 +295,8 @@ number
 <td class="table-cell-comment">
 
 
-The point value represented as a percentage value. Available only for the Donut, Pie, and 100% stacked charts.
+Specifies the point value represented as a percentage.
+Available only for the Donut, Pie, and 100% stacked charts.
 
 
 </td>
@@ -331,7 +331,7 @@ Point[]
 <td class="table-cell-comment">
 
 
-The segment points. Available for the Donut and Pie series.
+Specifies the segment points. Available for the Donut and Pie series.
 
 
 </td>
@@ -366,7 +366,7 @@ number
 <td class="table-cell-comment">
 
 
-The segment radius. Available for the Donut and Pie series.
+Specifies the segment radius. Available for the Donut and Pie series.
 
 
 </td>
@@ -401,7 +401,7 @@ Rect
 <td class="table-cell-comment">
 
 
-The rectangle that defines the normal position of the visual.
+Specifies the rectangle that defines the normal position of the visual.
 
 
 </td>
@@ -436,7 +436,8 @@ number
 <td class="table-cell-comment">
 
 
-The sum of point values since the last `runningTotal` summary point. Available for the Waterfall series.
+Specifies the sum of point values from the last `"runningTotal"` summary point onwards.
+Available for the Waterfall series.
 
 
 </td>
@@ -471,7 +472,7 @@ The sum of point values since the last `runningTotal` summary point. Available f
 <td class="table-cell-comment">
 
 
-The instance of the Chart component.
+Specifies the instance of the Chart component.
 
 
 </td>
@@ -506,7 +507,7 @@ any
 <td class="table-cell-comment">
 
 
-The point series.
+Specifies the series to which the point belongs.
 
 
 </td>
@@ -541,7 +542,7 @@ number
 <td class="table-cell-comment">
 
 
-The start angle of the segment. Available for the Donut and Pie series.
+Specifies the start angle of the segment. Available for the Donut and Pie series.
 
 
 </td>
@@ -576,7 +577,8 @@ number
 <td class="table-cell-comment">
 
 
-The sum of all previous series values. Available for the Waterfall series.
+Specifies the sum of all previous series values.
+Available for the Waterfall series.
 
 
 </td>
@@ -611,7 +613,7 @@ any
 <td class="table-cell-comment">
 
 
-The point value.
+Represents the value of the point.
 
 
 </td>

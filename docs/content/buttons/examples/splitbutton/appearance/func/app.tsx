@@ -25,12 +25,12 @@ const App = () => {
                 ]
             },
             {
-                label: 'Border Radius',
+                label: 'Roundness',
                 controls: [
                     {
                         type: 'segmented',
                         name: 'rounded',
-                        options: roundedOptions(['default', 'small', 'medium', 'large', 'full']),
+                        options: roundedOptions(['default', 'small', 'medium', 'large', 'full', 'none']),
                         defaultValue: 'default'
                     }
                 ]
@@ -62,7 +62,7 @@ const App = () => {
         size: SplitButtonProps['size'];
         themeColor: SplitButtonProps['themeColor'];
         fillMode: SplitButtonProps['fillMode'];
-        rounded: Exclude<SplitButtonProps['rounded'], 'none'>;
+        rounded: SplitButtonProps['rounded'];
     };
 
     return (

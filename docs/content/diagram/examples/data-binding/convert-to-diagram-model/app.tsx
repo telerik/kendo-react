@@ -1,12 +1,12 @@
 import * as React from 'react';
 import {
     Diagram,
+    DiagramWidget,
     convertToDiagramModel,
     DiagramMapping,
     ShapeOptions,
     ConnectionOptions
 } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
 
 type OrganizationApiResponse = {
     organizationData: {

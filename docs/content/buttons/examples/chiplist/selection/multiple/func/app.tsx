@@ -5,34 +5,28 @@ import { ChipList } from '@progress/kendo-react-buttons';
 interface Fruit {
     text: string;
     value: string;
-    disabled: boolean;
 }
 
 const fruits: Fruit[] = [
     {
         text: 'Berry',
-        value: 'berry',
-        disabled: true
+        value: 'berry'
     },
     {
         text: 'Apple',
-        value: 'apple',
-        disabled: true
+        value: 'apple'
     },
     {
         text: 'Strawberry',
-        value: 'strawberry',
-        disabled: true
+        value: 'strawberry'
     },
     {
         text: 'Banana',
-        value: 'banana',
-        disabled: true
+        value: 'banana'
     },
     {
         text: 'Kiwi',
-        value: 'kiwi',
-        disabled: true
+        value: 'kiwi'
     }
 ];
 

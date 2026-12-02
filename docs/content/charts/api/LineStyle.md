@@ -7,8 +7,14 @@ slug: api_charts_linestyle
 ---
 
 # LineStyle
-The line style of the series.
+Specifies the line style of the series.
 
+The possible values are:
+- `"normal"`&mdash;Connects the values with a straight line.
+- `"step"`&mdash;Connects the values with a right-angled line. Available when [`series.type`]({% slug api_charts_series %}#type) is set to `"line"`.
+- `"smooth"`&mdash;Connects the values with a smooth line. Not supported for stacked area series with missing values.
+
+Basic usage of the `lineStyle` option in the Chart series configuration.
 ```jsx
 import {
  Chart,

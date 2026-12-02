@@ -1,5 +1,6 @@
 import * as React from 'react';
 import { Menu } from '@progress/kendo-react-layout';
+import './styles.css';
 
 const url = 'https://odatasampleservices.azurewebsites.net/V4/Northwind/Northwind.svc/Categories?$expand=Products';
 
@@ -24,7 +25,7 @@ const App = () => {
         fetch(url)
             .then(response => response.json())
             .then(json => {
-                setItems(mapItems(json.value));
+                setItems(mapItems(json.value.slice(0, 4)));
             });
     },[])
 

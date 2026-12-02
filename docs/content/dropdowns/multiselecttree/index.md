@@ -6,7 +6,7 @@ slug: overview_multiselecttree
 position: 1
 ---
 
-# KendoReact MultiSelectTree Overview
+# MultiSelectTree Overview
 
 The KendoReact MultiSelectTree is a form component that lets you choose multiple predefined values from a hierarchical list and is a richer version of the `<select>` element. Supports filtering, custom rendering, keyboard navigation, expand and collapse of the hierarchical data items.
 

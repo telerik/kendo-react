@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+}
+
+.drag-demo {
+    padding: 16px;
+    min-height: 400px;
+    box-sizing: border-box;
+}
+
+.drag-status {
+    margin: 0;
+    color: var(--kendo-color-subtle);
+    font-size: var(--kendo-font-size-sm);
+}

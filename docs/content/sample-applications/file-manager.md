@@ -15,7 +15,7 @@ The KendoReact FileManager is an Explorer-like application enabling you to manag
 
 <CtaPanelOverview message="The File Manager Sample App was created with KendoReact, an enterprise-grade UI library with 120+ free and premium components. To try out the premium components used in this app, you need to sign up for a 30-day trial, which gives you access to the full KendoReact library."></CtaPanelOverview>
 
-<iframe src="https://telerik.github.io/kendo-react/kendo-react-file-manager/" frameborder="0" width="100%" height="460px"></iframe>
+<iframe src="https://telerik.github.io/kendo-react/kendo-react-file-manager/" title="KendoReact File Manager sample application" frameborder="0" width="100%" height="460px"></iframe>
 
 ## How to Run the Demo
 

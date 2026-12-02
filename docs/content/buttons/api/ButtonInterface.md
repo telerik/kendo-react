@@ -69,6 +69,86 @@ Specifies if the Button is disabled ([see example](https://www.telerik.com/kendo
 <td class="table-cell-name">
 
 
+#### endIcon?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets the font icon rendered after the Button text.
+
+```tsx
+<Button endIcon="chevron-right">Continue</Button>
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### endSvgIcon?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+SVGIcon
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets the SVG icon rendered after the Button text.
+
+```tsx
+<Button endSvgIcon={chevronRightIcon}>Continue</Button>
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### icon?
 
 

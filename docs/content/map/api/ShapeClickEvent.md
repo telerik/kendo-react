@@ -139,7 +139,7 @@ The shape instance.
 <code>
 
 
-[Map]({% slug api_map_map %})
+[MapHandle]({% slug api_map_maphandle %})
 
 
 </code>

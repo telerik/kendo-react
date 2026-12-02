@@ -1,0 +1,25 @@
+.employee-name-cell {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.employee-name-cell .k-treelist-toggle {
+    width: 14px;
+    height: 14px;
+    font-size: 14px;
+}
+
+.employee-name-cell .k-treelist-toggle svg {
+    width: 14px;
+    height: 14px;
+}
+
+.employee-photo {
+    display: block;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: inset 0 0 1px 1px rgba(0, 0, 0, 0.15);
+}

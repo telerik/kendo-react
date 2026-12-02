@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the Chart area. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the Chart area. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the Chart area. Accepts a valid CSS color string, includ
 <td class="table-cell-comment">
 
 
-The border of the Chart area.
+Specifies the border of the Chart area.
 
 
 </td>
@@ -120,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The height of the Chart area.
+Specifies the height of the Chart area.
 
 
 </td>
@@ -155,7 +155,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the Chart area. A numeric value sets all margins.
+Specifies the margin of the Chart area. A numeric value sets all margins.
 
 
 </td>
@@ -190,7 +190,7 @@ number
 <td class="table-cell-comment">
 
 
-The background opacity of the Chart area. By default, the background is opaque.
+Specifies the background opacity of the Chart area. By default, the background is opaque.
 
 
 </td>
@@ -225,7 +225,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the Chart area.
+Specifies the width of the Chart area.
 
 
 </td>

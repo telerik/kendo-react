@@ -22,17 +22,18 @@ The following steps demonstrate how to add the KendoReact components to a Next.j
 
 1. Install and import any of the following KendoReact themes that are available:
 
-    - [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/)
-    - [Material theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/material/)
+    - [Meridian theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/)
     - [Bootstrap theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/bootstrap/)
+    - [Material theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/material/)
     - [Fluent theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/fluent/)
+    - [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/)
 
     ```jsx
-        npm i @progress/kendo-theme-default
+        npm i @progress/kendo-theme-meridian
     ```
 
     ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
+    import '@progress/kendo-theme-meridian/dist/all.css';
     ```
 
 If you are using the `app` directory for routing, you can import the theme in the main `layout.js` file.
@@ -79,6 +80,7 @@ const MyGrid: any = dynamic(
     import("@progress/kendo-react-grid").then(
       (module) => module.Grid
     ) as any,
+  // Skip server rendering so the random ids cannot mismatch during hydration.
   { ssr: false }
 );
 ```

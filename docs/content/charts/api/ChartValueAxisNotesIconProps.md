@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the notes icon.
+Sets the background color of the notes icon.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the notes icon.
 <td class="table-cell-comment">
 
 
-The border of the notes icon.
+Configures the border of the notes icon.
 
 
 </td>
@@ -120,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The size of the notes icon.
+Sets the size of the notes icon.
 
 
 </td>
@@ -155,13 +155,7 @@ The size of the notes icon.
 <td class="table-cell-comment">
 
 
-The shape of the notes icon.
-
-The supported values are:
-* `"circle"`&mdash;The marker shape is a circle.
-* `"square"`&mdash;The marker shape is a square.
-* `"triangle"`&mdash;The marker shape is a triangle.
-* `"cross"`&mdash;The marker shape is a cross.
+Sets the shape of the notes icon.
 
 
 </td>
@@ -196,7 +190,7 @@ boolean
 <td class="table-cell-comment">
 
 
-The visibility of the notes icon.
+Sets the visibility of the notes icon.
 
 
 </td>

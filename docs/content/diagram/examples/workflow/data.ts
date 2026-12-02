@@ -1,5 +1,4 @@
-import { ShapeOptions, ConnectionOptions } from '@progress/kendo-react-diagram';
-import { FlowchartShapeType } from '@progress/kendo-diagram-common';
+import { ShapeOptions, ConnectionOptions, FlowchartShapeType } from '@progress/kendo-react-diagram';
 
 export const shapeWidth = 150;
 export const shapeHeight = 100;

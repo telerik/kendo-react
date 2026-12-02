@@ -4,52 +4,103 @@ import {
     PivotGrid,
     PivotGridContainer,
     PivotGridConfigurator,
-    usePivotOLAPService,
+    PivotGridConfiguratorButton,
     PivotGridAxis,
-    PivotGridConfiguratorButton
+    Dimension,
+    Measure,
+    usePivotLocalDataService,
+    PivotLocalDataServiceArgs,
+    sumAggregate,
+    minAggregate,
+    maxAggregate,
+    averageAggregate
 } from '@progress/kendo-react-pivotgrid';
 import { Loader } from '@progress/kendo-react-indicators';
+import { FilterDescriptor, SortDescriptor } from '@progress/kendo-data-query';
 
-import { WideColumn } from './wide-column';
+import { createData } from './data';
+import { WideColumn, NarrowColumn } from './wide-column';
 
-const defaultColumnAxes: PivotGridAxis[] = [
-    { name: ['[Date].[Calendar]'], expand: true },
-    { name: ['[Product].[Category]'] }
+const data = createData(1000);
+
+const dimensions: { [key: string]: Dimension } = {
+    Category: {
+        caption: 'Categories',
+        displayValue: (item) => item.Category,
+        sortValue: (displayValue: string) => displayValue
+    },
+    Product: {
+        caption: 'Products',
+        displayValue: (item) => item.Product,
+        sortValue: (displayValue: string) => displayValue
+    },
+    Region: {
+        caption: 'Regions',
+        displayValue: (item) => item.Region,
+        sortValue: (displayValue: string) => displayValue
+    },
+    Country: {
+        caption: 'Countries',
+        displayValue: (item) => item.Country,
+        sortValue: (displayValue: string) => displayValue
+    }
+};
+
+const measures: Measure[] = [
+    { name: 'Total', value: (item) => item.Price, aggregate: sumAggregate },
+    { name: 'Max', value: (item) => item.Price, aggregate: maxAggregate },
+    { name: 'Min', value: (item) => item.Price, aggregate: minAggregate },
+    { name: 'Average', value: (item) => item.Price, aggregate: averageAggregate }
 ];
 
-const defaultRowAxes: PivotGridAxis[] = [{ name: ['[Geography].[City]'] }];
+const defaultMeasureAxes: PivotGridAxis[] = [{ name: ['Total'] }];
+const defaultRowAxes: PivotGridAxis[] = [{ name: ['Region'], expand: true }, { name: ['Country'] }];
+const defaultColumnAxes: PivotGridAxis[] = [{ name: ['Category'], expand: true }, { name: ['Product'] }];
+const defaultFilter: FilterDescriptor[] = [];
+const defaultSort: SortDescriptor[] = Object.keys(dimensions).map((k) => ({ field: k, dir: 'asc' as const }));
 
-const defaultMeasureAxes: PivotGridAxis[] = [{ name: ['[Measures].[Reseller Freight Cost]'] }];
-
-const catalog = 'Adventure Works DW 2008R2';
-const cube = 'Adventure Works';
-const url = 'https://demos.telerik.com/service/v2/olap/msmdpump.dll';
+const serviceArgs: PivotLocalDataServiceArgs = {
+    dimensions,
+    measures,
+    data,
+    defaultRowAxes,
+    defaultColumnAxes,
+    defaultMeasureAxes,
+    defaultSort,
+    defaultFilter
+};
 
 const App = () => {
     const [show, setShow] = React.useState(false);
-    const { pivotProps, configuratorProps, state } = usePivotOLAPService({
-        catalog,
-        cube,
-        url,
-        defaultRowAxes,
-        defaultColumnAxes,
-        defaultMeasureAxes
-    });
+    const { pivotProps, configuratorProps, state } = usePivotLocalDataService(serviceArgs);
 
     const handleButtonClick = React.useCallback(() => {
-        setShow(!show);
-    }, [show]);
+        setShow((prev) => !prev);
+    }, []);
 
     return (
         <PivotGridContainer>
-            <PivotGrid {...pivotProps} style={{ height: 700 }} column={WideColumn} />
+            <PivotGrid
+                {...pivotProps}
+                rowHeadersColumn={NarrowColumn}
+                columnHeadersColumn={NarrowColumn}
+                dataColumn={WideColumn}
+                style={{
+                    height: state.loading ? 350 : undefined,
+                    maxHeight: state.loading ? undefined : 700
+                }}
+            />
             {show && <PivotGridConfigurator {...configuratorProps} />}
             <PivotGridConfiguratorButton onClick={handleButtonClick} />
             {state.loading && (
                 <Loader
-                    style={{ position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%,-50%)' }}
+                    style={{
+                        position: 'absolute',
+                        top: '60%',
+                        left: '50%',
+                        transform: 'translate(-50%,-50%)'
+                    }}
                     size="large"
-                    type={'converging-spinner'}
                 />
             )}
         </PivotGridContainer>

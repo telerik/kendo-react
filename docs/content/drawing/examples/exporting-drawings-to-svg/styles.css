@@ -1,0 +1,47 @@
+.certificate-demo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--kendo-spacing-6);
+    padding: var(--kendo-spacing-12);
+}
+
+.certificate-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--kendo-spacing-4);
+    max-width: 100%;
+}
+
+.certificate-fields {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--kendo-spacing-4);
+    max-width: 100%;
+}
+
+.certificate-field {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--kendo-spacing-1);
+}
+
+.certificate-surface-wrapper {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+@media (max-width: 480px) {
+    .certificate-demo {
+        padding: var(--kendo-spacing-6);
+    }
+
+    .certificate-fields {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

@@ -6,7 +6,7 @@ slug: overview_menu
 position: 1
 ---
 
-# KendoReact Menu Overview
+# Menu Overview
 
 The KendoReact Menu is a multi-level component for displaying hierarchical data.
 
@@ -30,7 +30,8 @@ The following example demonstrates the Menu in action.
 ## Key Features
 
 -   [Data binding]({% slug databinding_menu %})&mdash;You can bind the Menu to local arrays of data or to remote data.
--   [Items]({% slug items_menu %})&mdash;To configure the items, you can use a variety of built-in properties or you can override their default rendering.
+-   [Items]({% slug itemproperties_menu %})&mdash;Configure built-in item properties such as text, descriptions, URLs, and group headers.
+-   [Menu Item Customization]({% slug rendering_menu %})&mdash;Override the default rendering of Menu items, links, group headers, and submenu content.
 -   [Vertical Menu]({% slug vertical_menu %})&mdash;You can easily render a vertical menu by using the `vertical` property.
 -   [Opening and closing]({% slug opening_closing_menu %})&mdash;The Menu allows you to control its behavior on item click or hover.
 -   [Routing]({% slug routing_menu %})&mdash;You can use the Menu as a container for navigational components with any router library.

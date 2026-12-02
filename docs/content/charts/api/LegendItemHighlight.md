@@ -50,7 +50,7 @@ The configuration of the Chart legend item highlight state.
 <td class="table-cell-comment">
 
 
-The `markers` configuration of the legend item when it is hovered.
+Specifies the `markers` configuration of the legend item when it is hovered.
 
 
 </td>
@@ -85,7 +85,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `false`, the hover effect of the legend item is disabled.
+Determines whether the hover effect of the legend item is disabled.
+When set to `false`, the hover effect is disabled.
 
 
 </td>

@@ -24,7 +24,7 @@ Unstyled mode refers to using a version of the KendoReact components that comes 
 -   **Avoid Conflicting Styles**&mdash;Predefined styles sometimes conflict with an application custom styles, leading to difficult-to-debug issues. Using unstyled components helps developers avoid these problems.
 -   **Reduce Bundle Size**&mdash;By not importing default Kendo Themes styles, the bundle size can be smaller, leading to performance benefits.
 
-> The Unstyled mode is currently available only for some of the components in the KendoReact suite. You can find an up-to-date-list [here](#toc-kendo-react-unstyled-components).
+> The Unstyled mode is currently available only for some of the components in the KendoReact suite. See the [list of supported components](#toc-kendo-react-unstyled-components).
 
 ## How to Enable the Kendo React Unstyled Mode?
 
@@ -91,7 +91,7 @@ You can also combine [Kendo Themes]({% slug themesandstyles %}) with the Unstyle
 
 You can also style your unstyled KendoReact components by integrating third-party CSS libraries, like Tailwind CSS, Uno CSS, StyleX, etc. The React unstyled components come without any default styles, allowing you to easily add utility classes or predefined styles from your chosen CSS library.
 
-You can see a sample integration of the unstyled KendoReact components with Tailwind CSS v4 [here](slug:tailwind_unstyled#demo).
+See the [KendoReact Unstyled Mode with Tailwind CSS v4 sample](slug:tailwind_unstyled#demo).
 
 ## Using CSS-in-JS with Unstyled Mode
 

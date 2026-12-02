@@ -31,7 +31,7 @@ const alignments: Alignment[] = [
     { title: 'bottom end', value: { vertical: 'bottom', horizontal: 'end' } },
 ];
 
-const positions: BadgePosition[] = ['inside', 'edge', 'outside'];
+const positions: BadgePosition[] = ['inline', 'inside', 'edge', 'outside'];
 
 const initialAlignmentValue: BadgeAlign = {
     vertical: 'top',

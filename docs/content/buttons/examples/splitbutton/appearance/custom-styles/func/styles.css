@@ -1,0 +1,13 @@
+.custom-main-button {
+    background: pink;
+    border: solid rgb(255, 92, 120);
+}
+
+.custom-split-button {
+    outline: 2px solid #887300;
+    outline-offset: 2px;
+}
+
+.custom-split-button .k-split-button-arrow {
+    background-color: #f5edc9;
+}

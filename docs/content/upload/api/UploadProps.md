@@ -1465,15 +1465,16 @@ boolean
 <td class="table-cell-comment">
 
 
-Configures whether credentials (cookies, headers) will be sent for cross-site requests.
-Defaults to `true`. Setting `withCredentials` has no effect on same-site requests.
-To add credentials to the request, use the `saveHeaders` or `removeHeaders` property.
+Configures whether browser-managed credentials, such as cookies, are sent with cross-origin requests.
+When not set, cross-origin requests are sent without credentials. Same-origin requests include
+browser-managed credentials, such as cookies, by default; `withCredentials` does not affect them.
+For cross-origin requests, set it to `true` to send credentials or to `false` to omit them.
+To add custom request headers, use the `saveHeaders` or `removeHeaders` property.
 
 
 </td>
 </tr>
 </tbody>
 </table>
-
 
 

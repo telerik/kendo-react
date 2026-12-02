@@ -1,89 +1,100 @@
 ---
 title: Appearance
-description: 'Customize the appearance of the KendoReact SmartPasteButton with predefined styling options.'
+description: 'Configure the KendoReact SmartPasteButton with supported sizes, roundness values, fill modes, and theme colors.'
 components: ['smartpaste']
 slug: appearance_smartpaste
-position: 40
+position: 41
 ---
 
-# Appearance
+# SmartPasteButton Appearance
 
-The SmartPasteButton provides predefined appearance options that enable you to configure each individual aspect of its styling.
+The SmartPasteButton provides predefined appearance options such as different sizes, border radii, fill modes, and theme colors. By default, it uses medium size, medium roundness, and solid fill mode, and the active Kendo theme supplies the theme color.
+
+Apart from the default vision of the SmartPasteButton, these alternative styling options enable you to configure each individual aspect of the appearance of a SmartPasteButton.
 
 -   [Size](#size)
--   [Border Radius](#border-radius)
+-   [Roundness](#roundness)
 -   [Fill Mode](#fill-mode)
--   [Theme Colors](#theme-colors)
--   [Icons](#icons)
+-   [Theme Color](#theme-color)
+
+The following example demonstrates all the available appearance options of the SmartPasteButton in a single, configurable demo.
+
+<demo metaUrl="buttons/smartpaste/appearance/func/" height="250"></demo>
 
 ## Size
 
-The SmartPasteButton supports different size options through the [`size`](slug:api_buttons_smartpastebuttonprops#size) property.
+The KendoReact SmartPasteButton enables you to configure its size by using the [`size`](slug:api_buttons_smartpastebuttonprops#toc-size) property.
 
-The `size` option supports the following values:
+The [`size`](slug:api_buttons_smartpastebuttonprops#toc-size) option supports the following values:
 
+-   `xs`
 -   `small`
--   `medium` (Default)
+-   `medium`
 -   `large`
+
+The following example demonstrates how to define the size of the SmartPasteButton.
 
 <demo metaUrl="buttons/smartpaste/size/" height="120"></demo>
 
-## Border Radius
+## Roundness
 
-The SmartPasteButton enables you to apply different border radius through the [`rounded`](slug:api_buttons_smartpastebuttonprops#rounded) property.
+The SmartPasteButton lets you apply different roundness to the component through its [`rounded`](slug:api_buttons_smartpastebuttonprops#toc-rounded) property.
 
-The `rounded` option supports the following values:
+The [`rounded`](slug:api_buttons_smartpastebuttonprops#toc-rounded) option supports the following values:
 
 -   `small`
--   `medium` (Default)
+-   `medium`
 -   `large`
 -   `full`
 -   `none`
+
+The following example demonstrates how to define the border radius of the SmartPasteButton.
 
 <demo metaUrl="buttons/smartpaste/rounded/" height="110"></demo>
 
 ## Fill Mode
 
-The SmartPasteButton allows you to set different fill modes by using the [`fillMode`](slug:api_buttons_smartpastebuttonprops#fillMode) property.
+The SmartPasteButton allows you to set different fill modes by using its [`fillMode`](slug:api_buttons_smartpastebuttonprops#toc-fillMode) property.
 
-The `fillMode` option supports the following values:
+The [`fillMode`](slug:api_buttons_smartpastebuttonprops#toc-fillMode) option supports the following values:
 
--   `solid` (Default)
+-   `solid`
 -   `flat`
 -   `outline`
 -   `clear`
 -   `link`
 
+The following example demonstrates how to define the fill mode of the SmartPasteButton.
+
 <demo metaUrl="buttons/smartpaste/fillmode/" height="110"></demo>
 
-## Theme Colors
+## Theme Color
 
-The SmartPasteButton allows you to set different theme colors by using the [`themeColor`](slug:api_buttons_smartpastebuttonprops#themeColor) property.
+The SmartPasteButton allows you to set different theme colors with its [`themeColor`](slug:api_buttons_smartpastebuttonprops#toc-themeColor) property.
 
-The `themeColor` option supports the following values:
+The [`themeColor`](slug:api_buttons_smartpastebuttonprops#toc-themeColor) option supports the following values:
 
--   `base` (Default)—Applies coloring based on the base theme color
--   `primary`—Applies coloring based on the primary theme color
--   `secondary`—Applies coloring based on the secondary theme color
--   `tertiary`—Applies coloring based on the tertiary theme color
--   `info`—Applies coloring based on the info theme color
--   `success`—Applies coloring based on the success theme color
--   `warning`—Applies coloring based on the warning theme color
--   `error`—Applies coloring based on the error theme color
--   `inverse`—Applies coloring based on the inverse theme color
+-   `base`
+-   `primary`
+-   `secondary`
+-   `tertiary`
+-   `info`
+-   `success`
+-   `warning`
+-   `error`
+-   `inverse`
+
+The following example demonstrates how to define the theme color of the SmartPasteButton. Toggle **Disabled** to compare the disabled appearance of each theme color.
 
 <demo metaUrl="buttons/smartpaste/themecolor/" height="220"></demo>
-
-## Icons
-
-The SmartPasteButton features a default AI-themed icon. You can customize the icon using the [`svgIcon`](slug:api_buttons_smartpastebuttonprops#svgIcon) property.
-
-<demo metaUrl="buttons/smartpaste/icons/" height="110"></demo>
 
 ## Suggested Links
 
 -   [API Reference of the SmartPasteButton](slug:api_buttons_smartpastebuttonprops)
--   [Button size options](slug:api_buttons_buttonprops#size)
--   [Button rounded options](slug:api_buttons_buttonprops#rounded)
--   [Button fillMode options](slug:api_buttons_buttonprops#fillMode)
--   [Button themeColor options](slug:api_buttons_buttonprops#themeColor)
+-   [SmartPasteButton Icon Options](slug:icons_smartpaste)
+-   [SmartPasteButton Configuration](slug:configuration_smartpaste)
+-   [Button size options](slug:api_buttons_buttonprops#toc-size)
+-   [Button rounded options](slug:api_buttons_buttonprops#toc-rounded)
+-   [Button fillMode options](slug:api_buttons_buttonprops#toc-fillMode)
+-   [Button themeColor options](slug:api_buttons_buttonprops#toc-themeColor)
+-   [Creating Custom Styles with ThemeBuilder](slug:themebuilder)

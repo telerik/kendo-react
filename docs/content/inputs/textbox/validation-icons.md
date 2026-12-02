@@ -6,7 +6,7 @@ slug: validation_icons_textbox
 position: 3
 ---
 
-## Validation Icons
+# Validation Icons
 
 The TextBox enables you to display icons indicating successful and erroneous processes based on different conditions or validation.
 

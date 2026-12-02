@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the crosshair. Accepts a valid CSS color string, including `hex` and `rgb`.
+Specifies the color of the crosshair. Accepts a valid CSS color string, including `hex` and `rgb`.
 
 
 </td>
@@ -85,17 +85,7 @@ The color of the crosshair. Accepts a valid CSS color string, including `hex` an
 <td class="table-cell-comment">
 
 
-The dash type of the crosshair.
-
-The following dash types are supported:
-
-- `"dash"`&mdash;A line which consists of dashes.
-- `"dashDot"`&mdash;A line which consists of a repeating pattern of dash-dot.
-- `"dot"`&mdash;A line which consists of dots.
-- `"longDash"`&mdash;A line which consists of a repeating pattern of long-dash.
-- `"longDashDot"`&mdash;A line which consists of a repeating pattern of long-dash-dot.
-- `"longDashDotDot"`&mdash;A line which consists of a repeating pattern of long-dash-dot-dot.
-- `"solid"`&mdash;A solid line.
+Specifies the dash type of the crosshair.
 
 
 </td>
@@ -130,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The opacity of the crosshair. By default, the crosshair is opaque.
+Specifies the opacity of the crosshair. By default, the crosshair is opaque.
 
 
 </td>
@@ -149,7 +139,7 @@ The opacity of the crosshair. By default, the crosshair is opaque.
 <code>
 
 
-AxisDefaultsCrosshairTooltip
+[AxisDefaultsCrosshairTooltip]({% slug api_charts_axisdefaultscrosshairtooltip %})
 
 
 </code>
@@ -165,7 +155,9 @@ AxisDefaultsCrosshairTooltip
 <td class="table-cell-comment">
 
 
-The options of the crosshair tooltip. The crosshair tooltip is displayed when the [`axisDefaults.crosshair.tooltip.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartaxisdefaultscrosshairtooltipprops#toc-visible) option is set to `true`.
+Specifies the options of the crosshair tooltip.
+The crosshair tooltip is displayed when the [`axisDefaults.crosshair.tooltip.visible`]({% slug api_charts_axisdefaultscrosshairtooltip %})
+option is set to `true`.
 
 
 </td>
@@ -200,7 +192,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the axis crosshair. By default, the axis crosshair is not visible.
+Determines whether the Chart displays the axis crosshair.
+By default, the axis crosshair is not visible.
 
 
 </td>
@@ -235,7 +228,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the crosshair in pixels.
+Specifies the width of the crosshair in pixels.
 
 
 </td>

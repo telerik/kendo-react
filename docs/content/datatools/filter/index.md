@@ -6,7 +6,7 @@ slug: overview_filter
 position: 0
 ---
 
-# KendoReact Filter Overview
+# Filter Overview
 
 The KendoReact Filter provides options for building and editing a [`CompositeFilterDescriptor`]({% slug api_kendo-data-query_compositefilterdescriptor %}) object.
 

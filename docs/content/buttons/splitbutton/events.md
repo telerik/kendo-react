@@ -1,22 +1,19 @@
 ---
 title: Events
-description: 'Using the KendoReact SplitButton events in React projects.'
-components: ["splitbutton"]
+description: 'Handle KendoReact SplitButton callbacks for clicks, focus changes, and popup state. Review the item-click payload and try the event log.'
+components: ['splitbutton']
 slug: events_splitbutton
-position: 8
+position: 50
 ---
 
-# Events
+# SplitButton Events
 
-The KendoReact SplitButton generates a variety of events that you can handle. This allows you to tailor the DropDownButton's behavior to your specific requirements.
+The KendoReact SplitButton emits a number of events which enable you to control its behavior upon user interaction.
 
-The following example demonstrates the SplitButton events.
+The following example logs the available events as you interact with the SplitButton.
 
-{% meta height:350 %}
-{% embed_file splitbutton/overview/events/func/app.tsx preview %}
-{% embed_file splitbutton/overview/events/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/splitbutton/overview/events/func/" height="350"></demo>
 
 ## Suggested Links
 
--   [API Reference of the SplitButton]({% slug api_buttons_splitbuttonprops %})
+-   [API Reference of the SplitButton](slug:api_buttons_splitbuttonprops)

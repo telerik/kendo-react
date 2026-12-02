@@ -6,7 +6,7 @@ slug: overview_multicolumncombobox
 position: 1
 ---
 
-# KendoReact MultiColumnComboBox Overview
+# MultiColumnComboBox Overview
 
 The MultiColumnComboBox is a ComboBox that can display data in multiple columns. You can think of it as a dropdown that has a grid-like layout.
 

@@ -6,7 +6,7 @@ slug: overview_dropdowntree
 position: 1
 ---
 
-# KendoReact DropDownTree Overview
+# DropDownTree Overview
 
 The KendoReact DropDownTree is a form component that lets you choose a single predefined value from a hierarchical list and is a richer version of the `<select>` element. Supports filtering, custom rendering, keyboard navigation, expand and collapse of the hierarchical data items.
 

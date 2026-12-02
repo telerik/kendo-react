@@ -25,7 +25,7 @@ const App = () => {
 
     return (
         <div className="example" style={{ position: 'relative' }}>
-            <DropDownList data={positionModes} textField="text" value={positionMode} onChange={handleChange} />
+            <DropDownList style={{ width: '250px' }} data={positionModes} textField="text" value={positionMode} onChange={handleChange} />
 
             <div className="mt-3">
                 <p>

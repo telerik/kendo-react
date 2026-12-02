@@ -24,6 +24,76 @@ Represents the props of the KendoReact ChartSeriesDefaults component ([see examp
 <td class="table-cell-name">
 
 
+#### area?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for area series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### bar?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for bar series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### border?
 
 
@@ -50,7 +120,182 @@ Represents the props of the KendoReact ChartSeriesDefaults component ([see examp
 <td class="table-cell-comment">
 
 
-The border of the series.
+Specifies the border of the series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### bubble?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for bubble series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### bullet?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for bullet series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### candlestick?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for candlestick series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### column?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for column series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### donut?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for donut series.
 
 
 </td>
@@ -85,7 +330,42 @@ The border of the series.
 <td class="table-cell-comment">
 
 
-The focus highlight configuration options.
+Specifies the focus highlight configuration options.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### funnel?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for funnel series.
 
 
 </td>
@@ -120,7 +400,42 @@ number
 <td class="table-cell-comment">
 
 
-The distance between category clusters.
+Specifies the distance between category clusters.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### highlight?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[SeriesHighlight]({% slug api_charts_serieshighlight %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the default highlight configuration.
 
 
 </td>
@@ -139,7 +454,7 @@ The distance between category clusters.
 <code>
 
 
-SeriesDefaultsLabels
+[SeriesDefaultsLabels]({% slug api_charts_seriesdefaultslabels %})
 
 
 </code>
@@ -155,7 +470,43 @@ SeriesDefaultsLabels
 <td class="table-cell-comment">
 
 
-The label configuration of the Chart series. The Chart displays the series labels when the [`seriesDefaults.labels.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesdefaultslabelsprops#toc-visible) option is set to `true`.
+Specifies the label configuration of the Chart series.
+Displays the series labels when the [`seriesDefaults.labels.visible`]({% slug api_charts_seriesdefaultslabels %}#visible) option is set to `true`.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### line?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for line series.
 
 
 </td>
@@ -174,7 +525,7 @@ The label configuration of the Chart series. The Chart displays the series label
 <code>
 
 
-SeriesDefaultsNotes
+[SeriesDefaultsNotes]({% slug api_charts_seriesdefaultsnotes %})
 
 
 </code>
@@ -190,7 +541,42 @@ SeriesDefaultsNotes
 <td class="table-cell-comment">
 
 
-The `seriesDefaults` notes configuration.
+Specifies the `seriesDefaults` notes configuration.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### ohlc?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for ohlc series.
 
 
 </td>
@@ -225,7 +611,462 @@ The `seriesDefaults` notes configuration.
 <td class="table-cell-comment">
 
 
-The Chart series overlay options.
+Specifies the Chart series overlay options.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### pie?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for pie series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### polarArea?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for polarArea series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### polarLine?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for polarLine series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### polarScatter?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for polarScatter series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### pyramid?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for pyramid series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### radarArea?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for radarArea series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### radarColumn?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for radarColumn series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### radarLine?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for radarLine series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### rangeArea?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for rangeArea series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### rangeBar?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for rangeBar series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### rangeColumn?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for rangeColumn series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### scatter?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for scatter series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### scatterLine?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for scatterLine series.
 
 
 </td>
@@ -260,7 +1101,9 @@ number
 <td class="table-cell-comment">
 
 
-The space between the Chart series as a proportion of the series width. The `spacing` option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"candlestick"`, `"ohlc"`, and `"waterfall"`.
+Specifies the space between the Chart series as a proportion of the series width.
+The `spacing` option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"candlestick"`, `"ohlc"`,
+and `"waterfall"`.
 
 
 </td>
@@ -295,7 +1138,9 @@ string | boolean | [SeriesStack]({% slug api_charts_seriesstack %})
 <td class="table-cell-comment">
 
 
-A Boolean value which indicates if the series has to be stacked. The stack option is supported when [`series.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-type) is set to `"bar"`, `"column"`, `"line"`, `"area"`, `"verticalLine"`, `"verticalArea"`, `"radarLine"`, `"radarArea"`, and `"radarColumn"`.
+Determines whether the series has to be stacked.
+This option is supported when [`series.type`]({% slug api_charts_series %}#type) is set to `"bar"`, `"column"`, `"line"`, `"area"`,
+`"verticalLine"`, `"verticalArea"`, `"radarLine"`, `"radarArea"`, and `"radarColumn"`.
 
 
 </td>
@@ -314,7 +1159,7 @@ A Boolean value which indicates if the series has to be stacked. The stack optio
 <code>
 
 
-SeriesDefaultsTooltip
+[SeriesDefaultsTooltip]({% slug api_charts_seriesdefaultstooltip %})
 
 
 </code>
@@ -330,7 +1175,7 @@ SeriesDefaultsTooltip
 <td class="table-cell-comment">
 
 
-The configuration options of the Chart series tooltip.
+Specifies the configuration options of the Chart series tooltip.
 
 
 </td>
@@ -365,38 +1210,147 @@ The configuration options of the Chart series tooltip.
 <td class="table-cell-comment">
 
 
-The default type of the series.
+Specifies the default type of the series.
 
-The supported values are:
-- `area`
-- `bar`
-- `bubble`
-- `bullet`
-- `candlestick`
-- `column`
-- `donut`
-- `funnel`
-- `pyramid`
-- `line`
-- `ohlc`
-- `pie`
-- `polarArea`
-- `polarLine`
-- `polarScatter`
-- `radarArea`
-- `radarColumn`
-- `radarLine`
-- `rangeArea`
-- `rangeBar`
-- `rangeColumn`
-- `scatter`
-- `scatterLine`
-- `waterfall`
-- `verticalArea`
-- `verticalBullet`
-- `verticalLine`
-- `verticalRangeArea`
-- `waterfall`
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### verticalArea?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for verticalArea series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### verticalBullet?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for verticalBullet series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### verticalLine?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for verticalLine series.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### verticalRangeArea?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for verticalRangeArea series.
 
 
 </td>
@@ -415,7 +1369,7 @@ The supported values are:
 <code>
 
 
-(e: [SeriesVisualArgs]({% slug api_charts_seriesvisualargs %})) => Element
+(e: [SeriesVisualArgs]({% slug api_charts_seriesvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -431,17 +1385,43 @@ The supported values are:
 <td class="table-cell-comment">
 
 
-A function for creating custom visuals for the points. Applicable for the Bar and Column series.
+Specifies a function for creating custom visuals for the points.
+Applicable for the Bar and Column series.
 
-The available argument fields are:
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `options`&mdash;The point options.
-- `createVisual`&mdash;A function that can be used to get the default visual.
-- `category`&mdash;The point category.
-- `dataItem`&mdash;The point `dataItem`.
-- `value`&mdash;The point value.
-- `sender`&mdash;The Chart instance.
-- `series`&mdash;The point series.
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### waterfall?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Series]({% slug api_charts_series %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Default settings for waterfall series.
 
 
 </td>

@@ -5,15 +5,13 @@ import { clipboardIcon, copyIcon, cutIcon, gearIcon, redoIcon, undoIcon } from '
 
 const App = () => {
     return (
-        <div>
-            <DropDownButton text="Edit" svgIcon={gearIcon}>
-                <DropDownButtonItem text="Undo" svgIcon={undoIcon} />
-                <DropDownButtonItem text="Redo" svgIcon={redoIcon} disabled={true} />
-                <DropDownButtonItem text="Cut" svgIcon={cutIcon} />
-                <DropDownButtonItem text="Copy" svgIcon={copyIcon} />
-                <DropDownButtonItem text="Paste" svgIcon={clipboardIcon} />
-            </DropDownButton>
-        </div>
+        <DropDownButton text="Edit" svgIcon={gearIcon}>
+            <DropDownButtonItem text="Undo" svgIcon={undoIcon} />
+            <DropDownButtonItem text="Redo" svgIcon={redoIcon} disabled={true} />
+            <DropDownButtonItem text="Cut" svgIcon={cutIcon} />
+            <DropDownButtonItem text="Copy" svgIcon={copyIcon} />
+            <DropDownButtonItem text="Paste" svgIcon={clipboardIcon} />
+        </DropDownButton>
     );
 };
 export default App;

@@ -159,5 +159,5 @@ The following example demonstrates how to implement a custom paragraph marker to
 
 ## Suggested Links
 
--   [React Rich Text Editor](slug://overview_editor)
+-   [React Editor](slug://overview_editor)
 -   [API Reference of the Editor]({% slug api_editor_editor %})

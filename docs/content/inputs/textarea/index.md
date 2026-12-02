@@ -6,7 +6,7 @@ slug: overview_textarea
 position: 0
 ---
 
-# KendoReact TextArea Overview
+# TextArea Overview
 
 The KendoReact TextArea component offers a highly customizable interface for the user to submit value on multiple lines.
 

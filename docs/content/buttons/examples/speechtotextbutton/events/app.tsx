@@ -1,5 +1,9 @@
 import React, { useState } from 'react';
-import { SpeechToTextButton } from '@progress/kendo-react-buttons';
+import {
+    SpeechToTextButton,
+    type SpeechToTextErrorEvent,
+    type SpeechToTextResultEvent
+} from '@progress/kendo-react-buttons';
 import Logger from './Logger.tsx';
 import './styles.css';
 
@@ -8,7 +12,7 @@ const App = () => {
     const [recognizedText, setRecognizedText] = useState('');
     const [eventLog, setEventLog] = useState<string[]>([]);
 
-    const addEvent = (eventType, details = '') => {
+    const addEvent = (eventType: string, details = '') => {
         const timestamp = new Date().toLocaleTimeString();
         const message = details ? `${eventType} - ${details} (${timestamp})` : `${eventType} (${timestamp})`;
 
@@ -20,7 +24,7 @@ const App = () => {
         addEvent('start', 'Speech recognition started');
     };
 
-    const handleResult = (event) => {
+    const handleResult = (event: SpeechToTextResultEvent) => {
         const { isFinal, alternatives } = event;
 
         if (alternatives.length > 0) {
@@ -30,10 +34,7 @@ const App = () => {
             if (isFinal) {
                 setRecognizedText(text);
                 setCurrentStatus('Recognition completed');
-                addEvent(
-                    'result',
-                    `Final: "${text}" (confidence: ${confidence ? (confidence * 100).toFixed(1) + '%' : 'N/A'})`
-                );
+                addEvent('result', `Final: "${text}" (confidence: ${(confidence * 100).toFixed(1)}%)`);
             } else {
                 addEvent('result', `Interim: "${text}"`);
             }
@@ -45,10 +46,9 @@ const App = () => {
         addEvent('end', 'Speech recognition stopped');
     };
 
-    const handleError = (event) => {
-        setCurrentStatus(`Error: ${event.error}`);
-        addEvent('error', `Error occurred: ${event.error}`);
-        console.error('Speech recognition error:', event);
+    const handleError = (event: SpeechToTextErrorEvent) => {
+        setCurrentStatus(`Error: ${event.errorMessage}`);
+        addEvent('error', `Error occurred: ${event.errorMessage}`);
     };
 
     return (

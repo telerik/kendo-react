@@ -7,7 +7,7 @@ slug: api_charts_axisrange
 ---
 
 # AxisRange
-The axis range.
+Represents the axis range with minimum and maximum values.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ number | Date
 <td class="table-cell-comment">
 
 
-The axis maximum value.
+Specifies the axis maximum value.
 
 
 </td>
@@ -85,7 +85,7 @@ number | Date
 <td class="table-cell-comment">
 
 
-The axis minimum value.
+Specifies the axis minimum value.
 
 
 </td>

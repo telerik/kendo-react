@@ -1,131 +1,188 @@
 import './style.css';
 
-import React from 'react';
+import * as React from 'react';
 
-import { GridPDFExport } from '@progress/kendo-react-pdf';
+import { Button } from '@progress/kendo-react-buttons';
 import { ExcelExport } from '@progress/kendo-react-excel-export';
-import { Button, ButtonGroup } from '@progress/kendo-react-buttons';
-import { Grid, GridColumn as Column, GridToolbar, GridSearchBox } from '@progress/kendo-react-grid';
+import {
+    Grid,
+    GridColumn as Column,
+    GridHeaderSelectionChangeEvent,
+    GridSelectionChangeEvent,
+    GridToolbar,
+    GridToolbarSpacer,
+    GridSearchBox
+} from '@progress/kendo-react-grid';
+import { GridPDFExport } from '@progress/kendo-react-pdf';
+import { getSelectedState, SelectDescriptor } from '@progress/kendo-react-data-tools';
+import { fileExcelIcon, filePdfIcon } from '@progress/kendo-svg-icons';
 
-import { BudgetCell, ColumnMenu, PersonCell, ProgressCell, RatingCell, CountryCell } from './custom-cells';
+import {
+    BudgetCell,
+    ColumnMenu,
+    EngagementCell,
+    PersonCell,
+    RatingCell,
+    StatusCell,
+    CountryCell
+} from './custom-cells';
 import { employees } from './employees';
 
 const DATA_ITEM_KEY = 'id';
+const SEARCH_FIELDS = ['full_name', 'job_title', 'budget', 'phone', 'address'];
+
+const onSearchKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
+    if (event.key === ' ') {
+        event.stopPropagation();
+    }
+};
 
 const App = () => {
-    let _pdfExport;
+    const [select, setSelect] = React.useState<SelectDescriptor>({});
+    const excelExport = React.useRef<ExcelExport>(null);
+    const pdfExport = React.useRef<GridPDFExport>(null);
+
+    const onSelectionChange = (event: GridSelectionChangeEvent) => {
+        setSelect((selectedState) =>
+            getSelectedState({
+                event: { ...event, ctrlKey: !event.shiftKey || event.ctrlKey },
+                selectedState,
+                dataItemKey: DATA_ITEM_KEY
+            })
+        );
+    };
+    const onHeaderSelectionChange = (event: GridHeaderSelectionChangeEvent) => setSelect(event.select);
+
     const exportExcel = () => {
-        _export.save();
+        if (excelExport.current) {
+            excelExport.current.save();
+        }
     };
 
-    let _export;
     const exportPDF = () => {
-        _pdfExport.save();
+        if (pdfExport.current) {
+            pdfExport.current.save();
+        }
     };
 
     const grid = (
         <Grid
-            style={{ height: '670px' }}
+            style={{ height: '600px' }}
             dataItemKey={DATA_ITEM_KEY}
             data={employees}
             autoProcessData={true}
+            selectable={{ enabled: true, mode: 'multiple', drag: false }}
+            select={select}
+            onSelectionChange={onSelectionChange}
+            onHeaderSelectionChange={onHeaderSelectionChange}
             sortable={true}
-            defaultGroup={[{ field: 'job_title' }]}
-            pageable={{ pageSizes: true }}
             groupable={true}
-            selectable={true}
-            rowSpannable={{ valueGetter: (dataItem, field) => `${dataItem.job_title}-${dataItem[field]}` }}
-            defaultTake={10}
+            reorderable={true}
+            resizable={true}
+            navigatable={true}
+            pageable={{ type: 'numeric' }}
+            defaultTake={20}
             defaultSkip={0}
+            searchFields={SEARCH_FIELDS}
         >
             <GridToolbar>
-                <GridSearchBox style={{ width: 210 }} />
-                <ButtonGroup>
-                    <Button themeColor={'base'} onClick={exportExcel}>
-                        Export to Excel
-                    </Button>
-                    <Button themeColor={'base'} onClick={exportPDF}>
-                        Export to PDF
-                    </Button>
-                </ButtonGroup>
+                <GridSearchBox
+                    style={{ width: 250 }}
+                    rounded="full"
+                    placeholder="Search in all columns..."
+                    onKeyDown={onSearchKeyDown}
+                />
+                <GridToolbarSpacer />
+                <Button type="button" themeColor="base" svgIcon={fileExcelIcon} onClick={exportExcel}>
+                    Export to Excel
+                </Button>
+                <Button type="button" themeColor="base" svgIcon={filePdfIcon} onClick={exportPDF}>
+                    Export to PDF
+                </Button>
             </GridToolbar>
-            <Column filterable={false} groupable={false} width={50} columnType="checkbox" />
+            <Column
+                columnType="checkbox"
+                width="45px"
+                headerClassName="text-center"
+                className="text-center"
+                filterable={false}
+                groupable={false}
+                resizable={false}
+            />
             <Column title="Employee" groupable={false} sortable={false}>
                 <Column
                     field="full_name"
                     title="Contact Name"
+                    width="220px"
                     columnMenu={ColumnMenu}
-                    cells={{
-                        data: PersonCell
-                    }}
-                    width="250px"
+                    cells={{ data: PersonCell }}
                 />
-                <Column field="job_title" title="Job Title" columnMenu={ColumnMenu} width="220px" />
+                <Column field="job_title" title="Job Title" width="280px" columnMenu={ColumnMenu} />
                 <Column
                     field="country"
                     title="Country"
-                    cells={{
-                        data: CountryCell
-                    }}
+                    width="130px"
+                    className="text-center"
+                    resizable={false}
                     columnMenu={ColumnMenu}
-                    width="120px"
+                    cells={{ data: CountryCell }}
+                />
+                <Column
+                    field="is_online"
+                    title="Status"
+                    width="100px"
+                    className="text-center"
+                    resizable={false}
+                    filter="boolean"
+                    columnMenu={ColumnMenu}
+                    cells={{ data: StatusCell }}
                 />
             </Column>
             <Column title="Performance" groupable={false} sortable={false}>
                 <Column
+                    field="rating"
+                    title="Rating"
+                    width="240px"
+                    resizable={false}
+                    filter="numeric"
+                    columnMenu={ColumnMenu}
+                    cells={{ data: RatingCell }}
+                />
+                <Column
                     field="target"
                     title="Engagement"
-                    cells={{
-                        data: ProgressCell
-                    }}
+                    width="230px"
+                    resizable={false}
+                    filter="numeric"
                     columnMenu={ColumnMenu}
-                    width="250px"
+                    cells={{ data: EngagementCell }}
                 />
                 <Column
                     field="budget"
                     title="Budget"
+                    width="180px"
+                    filter="numeric"
                     columnMenu={ColumnMenu}
-                    cells={{
-                        data: BudgetCell
-                    }}
-                    width="150px"
-                />
-                <Column
-                    field="rating"
-                    title="Rating"
-                    cells={{
-                        data: RatingCell
-                    }}
-                    columnMenu={ColumnMenu}
-                    width="230px"
+                    cells={{ data: BudgetCell }}
                 />
             </Column>
             <Column title="Contacts" groupable={false} sortable={false}>
-                <Column field="phone" title="Phone" columnMenu={ColumnMenu} width="230px" />
-                <Column field="address" title="Address" columnMenu={ColumnMenu} width="230px" />
+                <Column field="phone" title="Phone" width="200px" columnMenu={ColumnMenu} />
+                <Column field="address" title="Address" width="260px" columnMenu={ColumnMenu} />
             </Column>
         </Grid>
     );
 
     return (
         <>
-            <ExcelExport
-                data={employees}
-                ref={(exporter) => {
-                    _export = exporter;
-                }}
-            >
+            <ExcelExport ref={excelExport} data={employees} fileName="Employees.xlsx">
                 {grid}
             </ExcelExport>
-            <GridPDFExport
-                margin="1cm"
-                ref={(element) => {
-                    _pdfExport = element;
-                }}
-            >
+            <GridPDFExport ref={pdfExport} margin="1cm" repeatHeaders={true} fileName="Employees.pdf">
                 {grid}
             </GridPDFExport>
         </>
     );
 };
+
 export default App;

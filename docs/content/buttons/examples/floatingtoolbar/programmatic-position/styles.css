@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+}
+
+.programmatic-position-demo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    min-height: 260px;
+    padding: 16px;
+    box-sizing: border-box;
+}

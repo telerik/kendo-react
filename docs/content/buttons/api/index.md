@@ -51,9 +51,6 @@ position: 1
         <a href="{% slug api_buttons_dropdownbutton %}">DropDownButton</a>
     </li>
     <li class="api-item">
-        <a href="{% slug api_buttons_dropdownbuttonhandle %}">DropDownButtonHandle</a>
-    </li>
-    <li class="api-item">
         <a href="{% slug api_buttons_dropdownbuttonitem %}">DropDownButtonItem</a>
     </li>
     <li class="api-item">
@@ -64,6 +61,9 @@ position: 1
     </li>
     <li class="api-item">
         <a href="{% slug api_buttons_floatingactionbuttonitem %}">FloatingActionButtonItem</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_buttons_floatingtoolbar %}">FloatingToolbar</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_buttons_segmentedcontrol %}">SegmentedControl</a>
@@ -177,6 +177,9 @@ position: 1
         <a href="{% slug api_buttons_dropdownbuttonfocusevent %}">DropDownButtonFocusEvent</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_buttons_dropdownbuttonhandle %}">DropDownButtonHandle</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_buttons_dropdownbuttonitemclickevent %}">DropDownButtonItemClickEvent</a>
     </li>
     <li class="api-item">
@@ -214,6 +217,21 @@ position: 1
     </li>
     <li class="api-item">
         <a href="{% slug api_buttons_floatingactionbuttonprops %}">FloatingActionButtonProps</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_buttons_floatingtoolbardragendevent %}">FloatingToolbarDragEndEvent</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_buttons_floatingtoolbardragstartevent %}">FloatingToolbarDragStartEvent</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_buttons_floatingtoolbarhandle %}">FloatingToolbarHandle</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_buttons_floatingtoolbarmoveevent %}">FloatingToolbarMoveEvent</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_buttons_floatingtoolbarprops %}">FloatingToolbarProps</a>
     </li>
     <li class="api-item">
         <a href="{% slug api_buttons_segmentedcontrolhandle %}">SegmentedControlHandle</a>
@@ -325,6 +343,9 @@ position: 1
     </li>
     <li class="api-item">
         <a href="{% slug api_buttons_floatingactionbuttonthemecolor %}">FloatingActionButtonThemeColor</a>
+    </li>
+    <li class="api-item">
+        <a href="{% slug api_buttons_floatingtoolbarposition %}">FloatingToolbarPosition</a>
     </li>
   </ul>
 </div>

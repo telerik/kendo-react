@@ -7,7 +7,7 @@ slug: api_charts_bullettargetline
 ---
 
 # BulletTargetLine
-The appearance settings for the target line of the Bullet series.
+Specifies the appearance settings for the target line of the Bullet series.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the Bullet target line in pixels.
+Specifies the width of the Bullet target line in pixels.
 
 
 </td>

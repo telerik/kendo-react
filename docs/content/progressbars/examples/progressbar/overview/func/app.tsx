@@ -1,55 +1,84 @@
-import * as React from 'react'
+import * as React from 'react';
 
 import { ProgressBar } from '@progress/kendo-react-progressbars';
-import { Button } from '@progress/kendo-react-buttons';
 
-const App = () => {
-    const { value, start, stop, reset } = useInterval(0, 50);
+import './styles.css';
 
-    return (
-    <div>
-      <div className="text-center">
-        <Button type="button" themeColor={'primary'} onClick={start}>start</Button>
-        <Button type="button" onClick={stop}>stop</Button>
-        <Button type="button" onClick={reset}>reset</Button>
-      </div>
-      <br />
-      <div className="text-center">
-        <ProgressBar value={value} />
-      </div>
-    </div>
-    );
+interface UploadFile {
+    name: string;
+    size: string;
+    progress: number;
+    status: 'uploading' | 'complete' | 'paused';
+}
+
+const initialFiles: UploadFile[] = [
+    { name: 'project-proposal.pdf', size: '4.2 MB', progress: 100, status: 'complete' },
+    { name: 'quarterly-report.xlsx', size: '12.8 MB', progress: 68, status: 'uploading' },
+    { name: 'presentation-final.pptx', size: '34.5 MB', progress: 35, status: 'uploading' },
+    { name: 'design-assets.zip', size: '156 MB', progress: 12, status: 'uploading' },
+    { name: 'meeting-notes.docx', size: '1.1 MB', progress: 45, status: 'paused' }
+];
+
+const getProgressStyle = (file: UploadFile): React.CSSProperties => {
+    if (file.status === 'complete') { return { background: 'var(--kendo-color-success)' }; }
+    if (file.status === 'paused') { return { background: 'var(--kendo-color-warning)' }; }
+    return {};
 };
 
-function useInterval(initialValue, ms) {
-    const [value, setValue] = React.useState(initialValue);
-    const intervalRef = React.useRef<any>(null);
-    let val = 0;
+const getFileDetail = (file: UploadFile): string => {
+    if (file.status === 'complete') { return `${file.size} — Done`; }
+    if (file.status === 'paused') { return `${file.size} — Paused`; }
+    return file.size;
+};
 
-    const start = React.useCallback(() => {
-        if (intervalRef.current !== null) {
-            return;
-        }
+const App = () => {
+    const [files, setFiles] = React.useState<UploadFile[]>(initialFiles);
 
-        intervalRef.current = setInterval(() => {
-            if (val < 100) {
-                setValue(v => v + 1);
-                val = val + 1;
-            }
-        }, ms);
+    const completedCount = files.filter((f) => f.status === 'complete').length;
+
+    React.useEffect(() => {
+        const intervalId = setInterval(() => {
+            setFiles((prev) =>
+                prev.map((f) => {
+                    if (f.status !== 'uploading') { return f; }
+                    const newProgress = Math.min(100, f.progress + Math.floor(Math.random() * 6) + 2); // NOSONAR
+                    return {
+                        ...f,
+                        progress: newProgress,
+                        status: newProgress >= 100 ? ('complete' as const) : ('uploading' as const)
+                    };
+                })
+            );
+        }, 800);
+
+        return () => clearInterval(intervalId);
     }, []);
-    const stop = React.useCallback(() => {
-        if (intervalRef.current === null) {
-            return;
-        }
-        clearInterval(intervalRef.current);
-        intervalRef.current = null;
-    }, []);
-    const reset = React.useCallback(() => {
-        setValue(0);
-        val = 0;
-    }, []);
-    return { value, start, stop, reset };
-}
+
+    return (
+        <div className="demo-container">
+            <div className="upload-header">
+                <h3 className="upload-title">File Uploads</h3>
+                <span className="upload-summary">{completedCount} / {files.length} complete</span>
+            </div>
+
+            <div className="file-list">
+                {files.map((file) => (
+                    <div key={file.name} className="file-item">
+                        <div className="file-meta">
+                            <span className="file-name">{file.name}</span>
+                            <span className="file-detail">{getFileDetail(file)}</span>
+                        </div>
+                        <ProgressBar
+                            value={file.progress}
+                            animation={true}
+                            progressStyle={getProgressStyle(file)}
+                            labelPlacement="end"
+                        />
+                    </div>
+                ))}
+            </div>
+        </div>
+    );
+};
 
 export default App;

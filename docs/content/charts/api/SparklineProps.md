@@ -34,7 +34,7 @@ Represents the props of the KendoReact Sparkline component.
 <code>
 
 
-AxisDefaults
+[AxisDefaults]({% slug api_charts_axisdefaults %})
 
 
 </code>
@@ -783,7 +783,7 @@ This option allows to override the default pane options.
 <code>
 
 
-Pane[]
+[Pane]({% slug api_charts_pane %})[]
 
 
 </code>
@@ -927,7 +927,7 @@ The default colors for the Chart series. When all colors are used, new colors ar
 <code>
 
 
-SeriesDefaults
+[SeriesDefaults]({% slug api_charts_seriesdefaults %})
 
 
 </code>
@@ -1067,7 +1067,7 @@ The data for the default Sparkline series. Discarded if series are supplied.
 <code>
 
 
-boolean | Zoomable
+boolean | [Zoomable]({% slug api_charts_zoomable %})
 
 
 </code>

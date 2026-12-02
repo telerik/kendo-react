@@ -4,6 +4,8 @@ description: 'Learn how to customize the header, footer, filter, group header, a
 components: ['grid']
 slug: header_footer_filter_cells_grid
 position: 20
+tag: updated
+release_tag: Q4 2026
 subject: Cells customization feature of the Grid
 ---
 
@@ -44,6 +46,7 @@ import * as React from 'react';
 import { HeaderThElement } from '@progress/kendo-react-data-tools';
 import { GridCustomHeaderCellProps } from '@progress/kendo-react-grid';
 
+// Forward thProps to keep sort state, ARIA attributes, and keyboard focus connected to the Grid.
 const CustomHeaderCell = (props: GridCustomHeaderCellProps) => (
     <HeaderThElement columnId={props.thProps?.columnId || ''} {...props.thProps} style={{ color: '#533291' }}>
         {props.children}
@@ -68,6 +71,21 @@ const CustomHeaderCell = (props: GridCustomHeaderCellProps) => (
     <GridColumn field="UnitPrice" title="Unit Price" />
 </Grid>;
 ```
+
+### Composing Header Cells With the Default Slots
+
+Rendering `children` gives you the entire default header content as a single opaque node. That works well for styling changes and outer-element tweaks, but not when you want to keep the built-in sort icon, column menu, and resizer while extending or replacing just the title area.
+
+For that case, `GridCustomHeaderCellProps` also exposes the default header content as individual slot nodes:
+
+-   `titleElement`&mdash;The default `<span class="k-column-title">` element with the column title text and the grouping-row class when applicable.
+-   `sortIcon`&mdash;The default sort direction icon and sort-order badge. `null` when the column is not sorted.
+-   `columnMenu`&mdash;The default column menu / filter button wrapper. `null` when the column has no column menu configured.
+-   `resizer`&mdash;The default column resize handle.
+
+Compose these slots inside the standard `k-cell-inner` / `k-link` structure and attach `props.onClick` to the link element to preserve click-to-sort. The Grid keeps ownership of the sort icon rendering, filter popup, and resizing behavior — you only decide what appears around them.
+
+<demo metaUrl="grid/grid-custom-cell/header-slots/func/" height="460"></demo>
 
 ## Custom Filter Cells
 
@@ -117,6 +135,7 @@ const CustomFooterCell = (props: GridCustomFooterCellProps) => {
     const max = Math.max(...values);
 
     return (
+        // Forward tdProps to keep locked (sticky) column positioning.
         <td {...props.tdProps}>
             min: {min}, max: {max}
         </td>

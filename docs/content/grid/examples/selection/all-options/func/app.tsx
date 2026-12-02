@@ -1,5 +1,10 @@
 import * as React from 'react';
-import { Grid, GridColumn as Column, GridSelectableSettings, GridSelectionChangeEvent } from '@progress/kendo-react-grid';
+import {
+    Grid,
+    GridColumn as Column,
+    GridSelectableSettings,
+    GridSelectionChangeEvent
+} from '@progress/kendo-react-grid';
 import { SelectDescriptor, TableSelectableMode } from '@progress/kendo-react-data-tools';
 import { Checkbox, RadioGroup, CheckboxChangeEvent, RadioGroupChangeEvent } from '@progress/kendo-react-inputs';
 import products from './gd-products';
@@ -19,7 +24,7 @@ const selectionModes = [
 interface DataItem {
     id: number;
     name: string;
-  }
+}
 
 const App = () => {
     const [select, setSelect] = React.useState<SelectDescriptor>({});

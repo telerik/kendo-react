@@ -20,6 +20,7 @@ import { sampleData } from './gd-sampleChartData';
 import { chartAreaStackedIcon } from '@progress/kendo-svg-icons';
 import { orderBy, SortDescriptor } from '@progress/kendo-data-query';
 import { SelectDescriptor } from '@progress/kendo-react-data-tools';
+import { InfoPopup } from '@docs-shared/info-popup/InfoPopup';
 
 const DATA_ITEM_KEY = 'ID';
 const initialSort: Array<SortDescriptor> = [{ field: 'Price', dir: 'desc' }];
@@ -78,9 +79,7 @@ const App = () => {
 
     return (
         <>
-            <div className="example-config">
-                <strong>Select rows and click the "Chart of Selected Data" button.</strong>
-            </div>
+            <InfoPopup>Select rows and click the "Chart of Selected Data" button.</InfoPopup>
             <Grid
                 ref={gridRef}
                 style={{ height: '500px' }}

@@ -1,0 +1,354 @@
+---
+title: PanesTitle
+description: "Learn how to build custom functionality when working with the React Charts by Kendo UI with the help of the PanesTitle."
+api_reference: true
+type: inner_api
+slug: api_charts_panestitle
+---
+
+# PanesTitle
+Represents the `panes.title` options.
+
+
+<table class="api-table api-table-properties">
+<thead>
+<tr>
+<th class="th-name">Name</th>
+<th class="th-type">Type</th>
+<th class="th-default">Default</th>
+<th class="th-desc">Description</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td class="table-cell-name">
+
+
+#### background?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the background color of the title. Accepts a valid CSS color string, including HEX and RGB.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### border?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[Border]({% slug api_charts_border %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the border of the title.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### color?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the text color of the title. Accepts a valid CSS color string, including HEX and RGB.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### font?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the font style of the title.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### margin?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number | [Margin]({% slug api_charts_margin %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the margin of the title. A numeric value sets all margins.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### position?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+"center" | "left" | "right"
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the position of the title.
+
+You can set the positioning to `left` for left positioning, `right` for right positioning (both applicable to the horizontal axis), or `center` for positioning in the center.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### text?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the text of the title.
+You can split the text into multiple lines by using line feed characters (`"\n"`).
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### visible?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Determines whether the Chart displays the pane title.
+When set to `true`, the title is visible. By default, the pane title is visible.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### visual?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+(e: any) => Element
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies a function that can be used to create a custom visual for the title.
+
+The available argument fields are:
+
+- `text`&mdash;The label text.
+- `rect`&mdash;The geometry [`Rect`]({% slug api_kendo-drawing_geometry_rect %}) that defines where the visual has to be rendered.
+- `sender`&mdash;The Chart instance (might be `undefined`).
+- `options`&mdash;The label options.
+- `createVisual`&mdash;A function that can be used to get the default visual.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+
+
+

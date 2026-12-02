@@ -11,7 +11,7 @@ tier: premium
 
 The KendoReact Diagram ships with a comprehensive set of standard ANSI flowchart symbols. These shapes let you build process maps, decision trees, and software flowcharts without writing custom visual templates.
 
-The following example demonstrates a complete workflow process built with flowchart shapes, custom connection markers, and decision branches.
+The following example demonstrates a complete workflow process built with flowchart shapes.
 
 <demo metaUrl="diagram/workflow/" height="860"></demo>
 
@@ -28,11 +28,10 @@ To create a workflow diagram, use flowchart shapes from the [`FlowchartShapeType
 -   [`Delay`](slug:api_diagram_delay) - Wait periods or time-based operations.
 -   [`ManualOperation`](slug:api_diagram_manualoperation) - Manual tasks requiring human intervention.
 
-Import [`FlowchartShapeType`](slug:api_diagram_flowchartshapetype) from `@progress/kendo-diagram-common` and use it as the `type` property of a shape.
+Import [`FlowchartShapeType`](slug:api_diagram_flowchartshapetype) from `@progress/kendo-react-diagram` and use it as the `type` property of a shape.
 
 ```tsx-no-run
-import { FlowchartShapeType } from '@progress/kendo-diagram-common';
-import { ShapeOptions } from '@progress/kendo-react-diagram';
+import { FlowchartShapeType, ShapeOptions } from '@progress/kendo-react-diagram';
 
 const shapes: ShapeOptions[] = [
     {
@@ -108,27 +107,10 @@ const connections: ConnectionOptions[] = [
 | [`LogicalOr`](slug:api_diagram_logicalor)                     | Circle with a plus sign.                                |
 | [`Delay`](slug:api_diagram_delay)                             | D-shaped symbol for a delay step.                       |
 
-## Custom Connection Markers
-
-When building workflow diagrams, you can use a custom [`MarkerType`](slug:api_diagram_markertype) for connection end caps to match standard flowchart notation.
-
-```tsx-no-run
-import { MarkerType } from '@progress/kendo-diagram-common';
-
-const connectionDefaults: ConnectionDefaults = {
-    endCap: {
-        type: MarkerType.ArrowEnd,
-        path: 'M 0 0 L 8 7 L 0 14',
-        anchor: { x: 8, y: 7 },
-        stroke: { color: '#4E4E4E', lineCap: 'round', lineJoin: 'round', width: 2 }
-    },
-    stroke: { color: '#4E4E4E', width: 2 }
-};
-```
-
 ## Suggested Links
 
--   [Shapes]({% slug shapes_diagram %})
--   [Connections]({% slug connections_diagram %})
--   [Layouts]({% slug layouts_diagram %})
--   [`FlowchartShapeType` API]({% slug api_diagram_flowchartshapetype %})
+-   [Shapes](slug:shapes_diagram)
+-   [Connections](slug:connections_diagram)
+-   [Diagram Editor](slug:diagram_editor)
+-   [Layouts](slug:layouts_diagram)
+-   [`FlowchartShapeType` API](slug:api_diagram_flowchartshapetype)

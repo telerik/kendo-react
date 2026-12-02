@@ -42,6 +42,6 @@ To utilize the React Editor, part of KendoReact, in uncontrolled mode, use its [
 
 ## Suggested Links
 
--   [React Rich Text Editor](slug://overview_editor)
+-   [React Editor](slug://overview_editor)
 -   [API Reference of the Editor]({% slug api_editor_editorprops %})
 -   [Editor's value/document object](https://prosemirror.net/docs/guide/#doc)

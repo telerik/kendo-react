@@ -1,0 +1,38 @@
+.combined-example {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.combined-example .k-speech-to-text-button {
+    margin: 10px 0;
+    min-width: 200px;
+}
+
+.combined-example .k-textarea {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.info-panel {
+    background-color: var(--kendo-color-surface-alt, #f8f9fa);
+    padding: 10px;
+    border-radius: 4px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.info-panel div {
+    margin-bottom: 5px;
+}
+
+.alternatives {
+    margin: 15px 0;
+}
+
+.alternative {
+    padding: 5px;
+    margin: 3px 0;
+    background-color: var(--kendo-color-surface, #f0f0f0);
+    border-radius: 3px;
+}

@@ -1,16 +1,18 @@
 /*
- * Theming tokens. Each one mirrors an existing docs-builder global design token (see
- * kendo-react-private ../docs-builder/src/styles/telerik/{light,dark}-theme/_styles.scss
- * and theme-customizer.module.scss), via `var(--token, fallback)` — the fallback is what
- * renders when running standalone (StackBlitz/CodeSandbox exports, "open in new window"),
- * where no docs-builder shell exists to provide it.
+ * Theming tokens. Each one is a literal color hardcoded to match an existing docs-builder
+ * global design token (see kendo-react-private ../docs-builder/src/styles/telerik/
+ * {light,dark}-theme/_styles.scss and theme-customizer.module.scss) — kept in sync by hand
+ * rather than bridged live from docs-builder's CSS custom properties.
  *
- * When embedded in docs-builder's demo iframe, the shell bridges its current light/dark
- * mode by posting a `dark-mode-changed` message (see apps/docs/main.tsx) carrying the
- * live values of the underlying tokens (--bg-primary, --border-accent, etc.) as inline
- * custom properties on <html>, which take precedence over the fallbacks below — this is
- * what makes the configurator look just like docs-builder's own "Theme Customization"
- * panel, including its brand accent color, in both light and dark mode.
+ * These values must render correctly standalone too (StackBlitz/CodeSandbox exports, "open
+ * in new window"), where no docs-builder shell exists — a live bridge would only have
+ * worked embedded, so hardcoding here keeps embedded and standalone appearance identical.
+ * When embedded in docs-builder's demo iframe, the shell still posts a lightweight
+ * `dark-mode-changed` message (see apps/docs/main.tsx) carrying only an `isDark` flag, which
+ * toggles `.cfg-dark` below to pick the right hardcoded palette — no colors cross the
+ * iframe boundary.
+ *
+ * IMPORTANT: if docs-builder's palette changes, update the matching value(s) here by hand.
  */
 :root {
     /* Dark mode uses three distinct surface tiers (confirmed against the "Component
@@ -22,86 +24,193 @@
        --cfg-input-bg   chip, radio/checkbox, switch track  (segment-bg: #fff-ish / #1a1f5e)
        --cfg-field-bg   textbox, numeric shell, seg. track  (input-bg, translucent both modes)
      */
-    --cfg-bg: var(--card-bg, #ffffff);
-    --cfg-control-bg: var(--bg-primary, #ffffff);
+    --cfg-bg: #ffffff;
+    --cfg-control-bg: #ffffff;
     /* The floating trigger button (.cfg-trigger) is rendered directly on top of the demo
      content rather than inside the panel, so it uses docs-builder's own "Theme
      Customization" pill background instead of --cfg-control-bg — matching it exactly
      (rather than the close-but-different --bg-primary) in both light and dark mode. */
-    --cfg-trigger-bg: var(--demo-customizer-surface-bg, #fafafa);
+    --cfg-trigger-bg: #ffffff;
+    --cfg-trigger-border: #e0e5e8;
+    --cfg-trigger-hover-bg: #ebf2fc;
+    --cfg-trigger-focus-border: #3d57d8;
+    --cfg-trigger-selected-fill: rgba(61, 87, 216, 0.5);
+    --cfg-trigger-selected-stroke: #383f55;
     /* The panel's OWN surface is a distinct, slightly tinted tier (confirmed against the
      "Component Properties" popup spec, Figma nodes 15206:27203 / 15282:49119) — it is
      NOT the same as --cfg-bg/--cfg-border used by inner controls like the dropdown menu. */
-    --cfg-panel-bg: var(--bg-search, #f5f6f7);
-    --cfg-panel-border: var(--demo-customizer-icon-subtle, #b3bfc7);
-    --cfg-border: var(--theme-selector-border, #e0e5e8);
-    --cfg-text: var(--text-secondary, #383f55);
-    --cfg-text-secondary: var(--text-subtle, #64737d);
-    --cfg-text-strong: var(--text-primary, #000000);
-    --cfg-title-color: var(--text-label, #536071);
-    --cfg-input-bg: var(--demo-customizer-segment-bg, #e8ecef);
-    --cfg-field-bg: var(--theme-selector-border, rgba(224, 229, 232, 0.5));
-    --cfg-track-bg: var(--demo-customizer-slider-track, rgba(179, 191, 199, 0.5));
-    /* No dedicated docs-builder token for tick markers — reuses the bridged border token
-     so marks still darken/lighten with the shell's theme instead of staying static. */
-    --cfg-marker: var(--theme-selector-border, #b3bfc7);
-    --cfg-hover-bg: var(--demo-icon-button-hover-bg, #e0e5e8);
-    --cfg-accent: var(--border-accent, #3d57d8);
-    --cfg-accent-soft: var(--demo-accent-tint-bg, #ebf2fc);
+    --cfg-panel-bg: #f5f6f7;
+    --cfg-panel-border: #b3bfc7;
+    --cfg-border: #e0e5e8;
+    --cfg-text: #383f55;
+    --cfg-text-secondary: #64737d;
+    --cfg-text-strong: #000000;
+    /* Segmented-item (size/rounded/fillMode option) unselected icon + label color (Figma
+     "Border Radius/Size/Fill Mode Icons", State=Normal) — kept apart from
+     --cfg-text-secondary because its dark-mode value comes from a different docs-builder
+     token (--demo-customizer-icon-subtle, a translucent blue) than plain secondary text
+     (--text-subtle, a neutral gray); overridden for dark mode below via `.cfg-dark`. */
+    --cfg-segment-icon-color: #64737d;
+    /* Segmented-item icon/label color on hover (docs-builder's theme-customizer.module.scss
+     `.elevationOption:hover { color: var(--text-subtle); }`) — a plain mirror of
+     --text-subtle, distinct from the Normal state's --demo-customizer-icon-subtle so hover
+     reads as a deliberately stronger/more opaque color, not a state that happens to match
+     Normal. Overridden for dark mode below via `.cfg-dark` (confirmed against
+     docs-builder's dark-theme _styles.scss: --text-subtle is #bcbcd5 in dark mode). */
+    --cfg-segment-hover-icon: #64737d;
+    /* Translucent glyph fill shared by the rounded-corner shapes and the flat/link/clear
+     fill-mode glyphs (Figma "Border Radius/Fill Mode Icons") — constant in light mode
+     regardless of selected state; overridden per state in dark mode below. */
+    --cfg-shape-fill: rgba(179, 191, 199, 0.5);
+    /* Diagonal strike-through on the `rounded="none"` glyph (Figma "Border Radius Icons",
+     type=Default — a plain, unfilled square crossed out to signal "corners forced square").
+     Figma's asset is #dc3545 at 50% opacity for the Normal state and fully opaque for
+     Selected, in both light and dark mode — overridden per state below. */
+    --cfg-rounded-none-mark: rgba(220, 53, 69, 0.5);
+    --cfg-title-color: #536071;
+    --cfg-input-bg: #e8ecef80;
+    --cfg-field-bg: rgba(224, 229, 232, 0.5);
+    --cfg-track-bg: rgba(179, 191, 199, 0.5);
+    /* No dedicated docs-builder token for tick markers — reuses the border color so marks
+     still match the shell's theme instead of staying static. */
+    --cfg-marker: #b3bfc7;
+    --cfg-hover-bg: #e0e5e8;
+    --cfg-accent: #3d57d8;
+    --cfg-accent-soft: #ebf2fc;
+    /* Dropdown list-item hover/selected backgrounds (Figma "List Item", node 14504:26787) —
+     kept apart from --cfg-accent-soft because dark mode diverges to solid navy tints
+     (#282f89/#3038a8) rather than a translucent accent glow. */
+    --cfg-item-hover-bg: #f5f6f7;
+    --cfg-item-selected-bg: #ebf2fc;
     /* Focus ring / border color for controls (buttons, dropdown trigger, switch) — kept
      distinct from --cfg-accent because docs-builder's own dark-mode focus border
      (--demo-customizer-focus-border, #98b9fe) differs from its --border-accent (#71a6ff). */
-    --cfg-focus-border: var(--demo-customizer-focus-border, #3d57d8);
+    --cfg-focus-border: #3d57d8;
     /* Hover background for bordered surface controls (buttons, dropdown trigger) — mirrors
      docs-builder's theme-customizer.module.scss dropdown/footer button hover fix. */
-    --cfg-control-hover-bg: var(--demo-customizer-dropdown-hover-bg, #eef0f2);
-    --cfg-icon-subtle: var(--demo-customizer-icon-subtle, #b3bfc7);
+    --cfg-control-hover-bg: #eef0f2;
+    --cfg-icon-subtle: #b3bfc7;
     /* Switch ON track/thumb — mirrors docs-builder's .toggle/.toggleOn/.toggleThumb fix
      (theme-customizer.module.scss), which uses --hyperlink-text rather than --border-accent
      for the ON background (they differ in dark mode). */
-    --cfg-switch-on-bg: var(--hyperlink-text, #3d57d8);
-    --cfg-switch-on-hover-bg: var(--hyperlink-hover-text, #2b2bb2);
-    --cfg-switch-on-border: var(--demo-customizer-toggle-on-border, #e0e5e8);
-    --cfg-switch-on-hover-border: var(--demo-customizer-toggle-on-hover-border, #b3bfc7);
-    --cfg-switch-on-focus-border: var(--demo-customizer-toggle-on-focus-border, #2b2bb2);
-    --cfg-switch-off-thumb: var(--demo-customizer-toggle-off-handle, #b3bfc7);
-    --cfg-switch-on-thumb: var(--demo-customizer-toggle-on-handle, #ffffff);
+    --cfg-switch-on-bg: #3d57d8;
+    --cfg-switch-on-hover-bg: #2b2bb2;
+    --cfg-switch-on-border: #e0e5e8;
+    --cfg-switch-on-hover-border: #b3bfc7;
+    --cfg-switch-on-focus-border: #2b2bb2;
+    --cfg-switch-off-thumb: #b3bfc7;
+    --cfg-switch-on-thumb: #ffffff;
     /* Segmented control selected-item thumb — mirrors docs-builder's .elevationThumb
      (theme-customizer.module.scss), which diverges from --cfg-control-bg/--cfg-border
      in dark mode (a light-blue highlight with no border, not a plain navy surface). */
-    --cfg-segment-selected-bg: var(--demo-customizer-segment-selected-bg, #ffffff);
-    --cfg-segment-selected-border: var(--demo-customizer-segment-selected-border, #e0e5e8);
-    --cfg-segment-selected-icon: var(--demo-customizer-segment-selected-icon, #383f55);
+    --cfg-segment-selected-bg: #ffffff;
+    --cfg-segment-selected-border: #e0e5e8;
+    --cfg-segment-selected-icon: #383f55;
     /* Docs-builder's slider tooltip (theme-customizer.module.scss `.sliderTooltip`) is themed
      per light/dark mode: navy-on-white in light, light-blue-on-navy in dark. */
-    --cfg-tooltip-bg: var(--demo-customizer-tooltip-bg, #06163e);
-    --cfg-tooltip-color: var(--demo-customizer-tooltip-text, #ffffff);
+    --cfg-tooltip-bg: #06163e;
+    --cfg-tooltip-color: #ffffff;
+}
+
+/* Dark-mode overrides for the tokens above that genuinely differ from their light-mode
+   value (see per-token comments above) — `.cfg-dark` is toggled on <html> by
+   apps/docs/main.tsx's `dark-mode-changed` handler. Values confirmed against Figma
+   "Border Radius/Size/Fill Mode Icons" dark-mode specs and docs-builder's dark-theme
+   _styles.scss / theme-customizer.module.scss. */
+html.cfg-dark {
+    --cfg-bg: #151950;
+    --cfg-control-bg: #20256c;
+    --cfg-trigger-bg: #1a1f5e;
+    --cfg-trigger-border: rgba(113, 166, 255, 0.32);
+    --cfg-trigger-hover-bg: #20256c;
+    --cfg-trigger-focus-border: #98b9fe;
+    --cfg-trigger-selected-fill: rgba(152, 185, 254, 0.5);
+    --cfg-trigger-selected-stroke: #dedeeb;
+    --cfg-panel-bg: #151950;
+    --cfg-panel-border: rgba(113, 166, 255, 0.54);
+    --cfg-border: rgba(113, 166, 255, 0.32);
+    --cfg-text: #ffffff;
+    --cfg-text-secondary: #bcbcd5;
+    --cfg-text-strong: #ffffff;
+    --cfg-segment-icon-color: rgba(113, 166, 255, 0.54);
+    --cfg-shape-fill: #282f89;
+    /* Segmented-item selected icon/label color: light mode uses --text-paragraph (#383f55)
+     for both Normal-hover and Selected states, but dark mode diverges to a distinct navy
+     (Figma "Border Radius/Size/Fill Mode/Elevation Icons", State=Selected, Mode=Dark:
+     dark-blue-7 #20256c) rather than reusing the same value. */
+    --cfg-segment-selected-icon: #20256c;
+    /* Segmented-item hover icon/label color: docs-builder's --text-subtle is #bcbcd5 in
+     dark mode (vs #64737d in light) — a lighter, more opaque gray than the translucent
+     Normal-state blue, giving hover a clearly stronger, legible contrast against the dark
+     panel instead of reusing --cfg-segment-selected-icon's navy (meant for the light
+     selected-thumb pill, not the plain dark panel background). */
+    --cfg-segment-hover-icon: #bcbcd5;
+    --cfg-title-color: #bcbcd5;
+    --cfg-input-bg: #20256c;
+    --cfg-field-bg: #20256c;
+    --cfg-track-bg: rgba(113, 166, 255, 0.32);
+    --cfg-marker: rgba(113, 166, 255, 0.32);
+    /* --cfg-hover-bg's light-mode value (#e0e5e8) is docs-builder's light-mode icon-button
+     hover background; its dark-mode counterpart (confirmed against docs-builder's
+     dark-theme _styles.scss) is #20256c, not a lighter tint. */
+    --cfg-hover-bg: #20256c;
+    --cfg-accent: #71a6ff;
+    --cfg-accent-soft: rgba(113, 166, 255, 0.16);
+    --cfg-item-hover-bg: #282f89;
+    --cfg-item-selected-bg: #3038a8;
+    --cfg-focus-border: #98b9fe;
+    --cfg-control-hover-bg: #1a1f5e;
+    --cfg-icon-subtle: rgba(113, 166, 255, 0.54);
+    --cfg-switch-on-bg: #98b9fe;
+    --cfg-switch-on-hover-bg: #c1d5fe;
+    --cfg-switch-on-border: transparent;
+    --cfg-switch-on-hover-border: transparent;
+    --cfg-switch-on-focus-border: #98b9fe;
+    --cfg-switch-off-thumb: #98b9fe;
+    --cfg-switch-on-thumb: #282f89;
+    --cfg-segment-selected-bg: #98b9fe;
+    --cfg-segment-selected-border: transparent;
+    --cfg-tooltip-bg: #98b9fe;
+    --cfg-tooltip-color: #06163e;
+}
+html.cfg-dark button.cfg-segmented-item-active {
+    --cfg-shape-fill: #5777ea;
+}
+
+/* Selected state's diagonal mark is fully opaque in both modes (see --cfg-rounded-none-mark
+   declaration above). */
+button.cfg-segmented-item-active {
+    --cfg-rounded-none-mark: #dc3545;
 }
 
 .cfg-panel {
     position: fixed;
-    top: 64px;
-    right: 12px;
+    top: 0;
+    right: 0;
     min-width: 300px;
-    max-height: 464px;
+    max-height: calc(100vh - 80px);
     display: flex;
     flex-direction: column;
     overflow: clip;
     background: var(--cfg-panel-bg);
     border: 1px solid var(--cfg-panel-border);
     border-radius: 20px;
-    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: none;
     box-sizing: border-box;
     font-family: Metric, Helvetica, Arial, sans-serif;
     font-size: 16px;
     color: var(--cfg-text);
-    z-index: 10000;
+    z-index: 100000;
+}
+.cfg-trigger-container:not(.trigger-hidden) .cfg-panel {
+    top: 64px;
+    right: 12px;
 }
 .cfg-panel-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 4px 8px 4px 20px;
+    padding: 8px 8px 8px 20px;
     flex-shrink: 0;
     border-bottom: 1px solid var(--cfg-panel-border);
 }
@@ -115,8 +224,8 @@
     background: none;
     border: none;
     cursor: pointer;
-    width: 24px;
-    height: 24px;
+    width: 16px;
+    height: 16px;
     padding: 4px;
     box-sizing: content-box;
     color: var(--cfg-text);
@@ -176,6 +285,15 @@
     font-weight: 500;
     font-size: 16px;
     color: var(--cfg-text-secondary);
+}
+.cfg-field-label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 17px;
+    color: var(--cfg-text-secondary);
+}
+.cfg-field-labeled + .cfg-field-labeled {
+    margin-top: 14px;
 }
 
 .cfg-button-group {
@@ -269,15 +387,26 @@ button.cfg-chip:focus {
 }
 
 .cfg-radio {
+    position: relative;
     display: flex;
     align-items: center;
     gap: 8px;
+    /* Overrides Bootstrap's `label { margin-bottom: .5rem }`, which the demo pages load. */
+    margin: 0;
     cursor: pointer;
     font-size: 16px;
     color: var(--cfg-text);
 }
 .cfg-radio input {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
 }
 .cfg-radio-indicator {
     width: 16px;
@@ -296,7 +425,12 @@ input:checked + .cfg-radio-indicator {
     border: 4px solid var(--cfg-accent);
     background: var(--cfg-control-bg);
 }
+.cfg-radio input:focus-visible + .cfg-radio-indicator {
+    outline: 2px solid var(--cfg-focus-border);
+    outline-offset: 2px;
+}
 .cfg-radio-label {
+    line-height: 1;
     user-select: none;
 }
 
@@ -359,7 +493,7 @@ input:checked + .cfg-radio-indicator {
     border: 1px solid var(--cfg-border);
     border-radius: 8px;
     box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
-    z-index: 10001;
+    z-index: 100001;
     max-height: 200px;
     /* Clip the scroll wrapper so it respects the rounded corners. */
     overflow: hidden;
@@ -400,10 +534,11 @@ input:checked + .cfg-radio-indicator {
     color: var(--cfg-text);
 }
 .cfg-dropdown-item:hover {
-    background: var(--cfg-accent-soft);
+    background: var(--cfg-item-hover-bg);
 }
-.cfg-dropdown-item-active {
-    color: var(--cfg-accent);
+.cfg-dropdown-item-active,
+.cfg-dropdown-item-active:hover {
+    background: var(--cfg-item-selected-bg);
 }
 
 .cfg-switch {
@@ -509,6 +644,13 @@ input:checked + .cfg-checkbox-indicator {
     height: 32px;
     box-sizing: border-box;
 }
+.cfg-segmented-full {
+    display: flex;
+    width: 100%;
+}
+.cfg-segmented-full button.cfg-segmented-item {
+    flex: 1 1 0;
+}
 .cfg-segmented-thumb {
     position: absolute;
     top: 3px;
@@ -535,7 +677,7 @@ button.cfg-segmented-item {
     border: none;
     border-radius: 6px;
     background: transparent;
-    color: var(--cfg-text-secondary);
+    color: var(--cfg-segment-icon-color);
     cursor: pointer;
     font-family: Metric, Helvetica, Arial, sans-serif;
     font-size: 16px;
@@ -547,8 +689,14 @@ button.cfg-segmented-item {
     transition: color 0.15s ease;
     outline: none;
 }
+/* Hover feedback mirrors docs-builder's theme-customizer.module.scss
+   `.elevationOption:hover { color: var(--text-subtle); }` — a plain color swap, not a
+   background highlight. The color previously reused here (--cfg-segment-selected-icon) is
+   meant to sit on the *selected* item's light thumb pill (see --cfg-segment-selected-bg
+   above); applied on a merely-hovered, non-selected item it renders as dark navy directly
+   on the dark panel background, which is why it looked almost invisible. */
 button.cfg-segmented-item:hover {
-    color: var(--cfg-text);
+    color: var(--cfg-segment-hover-icon);
 }
 button.cfg-segmented-item-active {
     color: var(--cfg-segment-selected-icon);
@@ -558,13 +706,17 @@ button.cfg-segmented-item-active:hover {
     color: var(--cfg-segment-selected-icon);
 }
 
+html.cfg-dark button.cfg-segmented-item:not(.cfg-segmented-item-active):hover {
+    color: var(--cfg-segment-icon-color);
+}
+
 button.cfg-segmented-item:focus-visible {
     outline: none;
     box-shadow: 0 0 0 2px var(--cfg-accent);
 }
 button.cfg-segmented-item svg {
-    width: 16px;
-    height: 16px;
+    width: 12px;
+    height: 12px;
 }
 
 /* Portaled to `document.body` (the panel clips its overflow), positioned via inline
@@ -582,7 +734,7 @@ button.cfg-segmented-item svg {
     border-radius: 6px;
     white-space: nowrap;
     pointer-events: none;
-    z-index: 10001;
+    z-index: 100001;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
 }
 .cfg-tooltip-callout {
@@ -608,7 +760,7 @@ button.cfg-segmented-item svg {
     position: relative;
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 10px;
 }
 .cfg-slider-tooltip-anchor {
     position: absolute;
@@ -618,7 +770,7 @@ button.cfg-segmented-item svg {
 }
 .cfg-slider-tooltip {
     position: absolute;
-    bottom: calc(100% + 10px);
+    bottom: calc(100% + 9px);
     left: 50%;
     transform: translateX(-50%);
     background: var(--cfg-tooltip-bg);
@@ -627,7 +779,7 @@ button.cfg-segmented-item svg {
     font-family: Metric, Helvetica, Arial, sans-serif;
     font-weight: 500;
     line-height: 1;
-    padding: 5px 8px;
+    padding: 1px 4px;
     border-radius: 6px;
     white-space: nowrap;
     z-index: 10;
@@ -800,39 +952,74 @@ button.cfg-segmented-item svg {
     -moz-appearance: textfield;
 }
 
-button.cfg-trigger {
+.cfg-trigger-container {
     position: fixed;
     top: 12px;
     right: 272px;
     z-index: 99999;
     width: 40px;
     height: 40px;
-    border-radius: 50%;
-    border: 1px solid var(--cfg-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    overflow: clip;
+    border: 1px solid var(--cfg-trigger-border);
+    border-radius: 99px;
     background: var(--cfg-trigger-bg);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+button.cfg-trigger {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 99px;
+    background: transparent;
     color: var(--cfg-text);
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
     outline: none;
 }
 .cfg-trigger:focus-visible {
     outline: none;
-    border-color: var(--cfg-accent);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: inset 0 0 0 1px var(--cfg-trigger-focus-border);
 }
 .cfg-trigger:hover {
-    background: var(--cfg-hover-bg);
+    background: var(--cfg-trigger-hover-bg);
     color: var(--cfg-text-strong);
+}
+.cfg-trigger.selected {
+    color: var(--cfg-trigger-selected-stroke);
+}
+.cfg-trigger.selected .cfg-trigger-shape {
+    fill: var(--cfg-trigger-selected-fill);
+    stroke: var(--cfg-trigger-selected-stroke);
+}
+.cfg-trigger:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+.cfg-trigger-container:has(.cfg-trigger:focus-visible) {
+    border-color: var(--cfg-trigger-focus-border);
+}
+.cfg-trigger-container.trigger-hidden {
+    position: static;
+    width: 0;
+    height: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
 }
 .cfg-trigger svg {
     width: 16px;
     height: 16px;
 }
-.cfg-standalone .cfg-trigger {
+.cfg-standalone .cfg-trigger-container {
     right: 12px;
 }
 .cfg-color-row {
@@ -887,58 +1074,7 @@ button.cfg-trigger {
 }
 
 @media (max-width: 589px) {
-    button.cfg-trigger {
+    .cfg-trigger-container {
         right: 201px;
-    }
-}
-
-/* Load animation — once the icon is rendered the four diamonds ripple outwards one
-   after another (clockwise from the top) and return to place. The 130ms stagger is
-   shorter than the 400ms travel time, so a diamond is still on its way out while the
-   previous one is already coming back. Plays once, on mount. */
-.cfg-trigger-icon {
-    /* The diamonds sit flush against the 16x16 viewBox, so they would be clipped by the
-       SVG viewport while travelling outwards. */
-    overflow: visible;
-}
-.cfg-trigger-shape {
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: cfg-trigger-ripple 400ms ease-in-out both;
-}
-.cfg-trigger-shape-top {
-    --cfg-out-x: 0px;
-    --cfg-out-y: -2.5px;
-    animation-delay: 250ms;
-}
-.cfg-trigger-shape-right {
-    --cfg-out-x: 2.5px;
-    --cfg-out-y: 0px;
-    animation-delay: 380ms;
-}
-.cfg-trigger-shape-bottom {
-    --cfg-out-x: 0px;
-    --cfg-out-y: 2.5px;
-    animation-delay: 510ms;
-}
-.cfg-trigger-shape-left {
-    --cfg-out-x: -2.5px;
-    --cfg-out-y: 0px;
-    animation-delay: 640ms;
-}
-
-@keyframes cfg-trigger-ripple {
-    0%,
-    100% {
-        transform: translate(0, 0);
-    }
-    50% {
-        transform: translate(var(--cfg-out-x), var(--cfg-out-y));
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .cfg-trigger-shape {
-        animation: none;
     }
 }

@@ -1,6 +1,6 @@
 ---
 title: Events
-description: 'Using the KendoReact PDF Viewer events in React projects.'
+description: 'Using the KendoReact PDFViewer events in React projects.'
 components: ["pdfviewer"]
 slug: events_pdfviewer
 position: 3
@@ -8,7 +8,7 @@ position: 3
 
 # Events
 
-The KendoReact PDF Viewer component exposes several events to let you easily handle file operations logic in React apps. Below is a summary of the available events and their triggers:
+The KendoReact PDFViewer component exposes several events to let you easily handle file operations logic in React apps. Below is a summary of the available events and their triggers:
 
 -   `onLoad`—Fires when a PDF document has been loaded.
 -   `onError`—Fires when an error occurs, for example, when the selected file cannot be read.
@@ -19,7 +19,7 @@ The KendoReact PDF Viewer component exposes several events to let you easily han
 -   `onRenderLoader`—Fires when the loading indication component is about to be rendered.
 -   `onRenderToolbar`—Fires when the toolbar component is about to be rendered.
 
-The following example demonstrates basic PDF Viewer events.
+The following example demonstrates basic PDFViewer events.
 
 {% meta height:850 %}
 {% embed_file events/func/app.tsx preview %}
@@ -28,5 +28,5 @@ The following example demonstrates basic PDF Viewer events.
 
 ## Suggested Links
 
--   [React PDF Viewer](slug://overview_pdfviewer)
--   [API Reference of the KendoReact PDF Viewer]({% slug api_pdf-viewer_pdfviewer %})
+-   [React PDFViewer](slug://overview_pdfviewer)
+-   [API Reference of the KendoReact PDFViewer]({% slug api_pdf-viewer_pdfviewer %})

@@ -7,7 +7,9 @@ slug: api_charts_border
 ---
 
 # Border
-The appearance settings for the border lines (see the [basic usage example](https://www.telerik.com/kendo-react-ui/components/charts/api/charttitle)).
+Specifies the appearance settings for the border lines.
+
+See [Chart Title](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/title) example.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +52,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the border line. Accepts a valid CSS color string, including HEX and RGB.
+Specifies the color of the border line. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -85,7 +87,7 @@ The color of the border line. Accepts a valid CSS color string, including HEX an
 <td class="table-cell-comment">
 
 
-The dash type of the border line.
+Specifies the dash type of the border line.
 
 
 </td>
@@ -114,23 +116,13 @@ number
 <td class="table-cell-default">
 
 
-<code>
-
-
-1
-
-
-</code>
 
 
 </td>
 <td class="table-cell-comment">
 
 
-The opacity of the border. By default the border is opaque.
-
-
-
+Specifies the border opacity.
 
 
 </td>
@@ -165,7 +157,7 @@ number
 <td class="table-cell-comment">
 
 
-The width of the border line in pixels.
+Specifies the width of the border line in pixels.
 
 
 </td>

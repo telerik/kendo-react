@@ -12,7 +12,7 @@ The TextArea component can be easily integrated with [HTML5 form](https://develo
 
 The form enables you to validate textarea value and prevent the submission of forms which are in an invalid state.
 
-### Support for KendoReact Form
+## Support for KendoReact Form
 
 The KendoReact Form component [integrates with all KendoReact form components](https://www.telerik.com/kendo-react-ui/components/form/guidelines-with-examples/).
 

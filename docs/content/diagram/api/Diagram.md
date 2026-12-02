@@ -41,7 +41,7 @@ A [Functional Component](https://react.dev/reference/react/Component).
 <code>
 
 
-[DiagramProps]({% slug api_diagram_diagramprops %}) [intersected](https://www.typescriptlang.org/docs/handbook/advanced-types.html#intersection-types) with RefAttributes&lt;Diagram&gt;
+[DiagramProps]({% slug api_diagram_diagramprops %}) [intersected](https://www.typescriptlang.org/docs/handbook/advanced-types.html#intersection-types) with RefAttributes&lt;[Diagram]({% slug api_diagram_diagramwidget %})&gt;
 
 
 </code>

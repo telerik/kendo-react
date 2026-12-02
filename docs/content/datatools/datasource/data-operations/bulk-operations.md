@@ -57,6 +57,7 @@ Performing bulk operations allows you to handle the server's response appropriat
 
 ```jsx
 const dataSource = useRemoteDataSource({
+    // Send all pending changes to the submit endpoint in one request.
     bulk: true,
     transport: {
         submit: {

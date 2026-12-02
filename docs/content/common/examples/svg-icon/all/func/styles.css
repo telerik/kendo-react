@@ -21,11 +21,13 @@
     width: 150px;
     height: 90px;
     text-align: center;
-    font-size: 12px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    border-radius: 8px;
+    font-size: var(--kendo-font-size-sm);
+    color: var(--kendo-color-on-app-surface);
+    background-color: var(--kendo-color-surface-alt);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-lg);
+    box-shadow: var(--kendo-elevation-1);
     padding: 12px;
-    background-color: #f5f5f5;
 }
 
 .icon-item .k-svg-icon {

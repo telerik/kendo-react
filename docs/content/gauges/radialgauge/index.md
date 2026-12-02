@@ -6,7 +6,7 @@ slug: overview_radialgauge_gauges
 position: 1
 ---
 
-# KendoReact RadialGauge Overview
+# RadialGauge Overview
 
 The KendoReact RadialGauge represents values on a circular arc.
 

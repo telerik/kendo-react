@@ -87,18 +87,18 @@ import { InlineAIPrompt } from '@progress/kendo-react-conversational-ui';
     };
     ```
 
-1. To style the Inline AI Prompt, install and import the [Default theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/), which is one of the [themes]({% slug themesandstyles %}) for KendoReact.
+1. To style the Inline AI Prompt, install and import the [Meridian theme](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/), which is one of the [themes]({% slug themesandstyles %}) for KendoReact.
 
-    3.1. Install the Default theme package.
+    3.1. Install the Meridian theme package.
 
     ```sh
-    npm i @progress/kendo-theme-default
+    npm i @progress/kendo-theme-meridian
     ```
 
     3.2. Import the CSS file from the package in `src/App.js`. Add this import before your existing `App.css` import.
 
     ```jsx
-    import '@progress/kendo-theme-default/dist/all.css';
+    import '@progress/kendo-theme-meridian/dist/all.css';
     ```
 
 ## Activating Your License Key

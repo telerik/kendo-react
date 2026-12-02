@@ -9,6 +9,7 @@ components:
         'chiplist',
         'dropdownbutton',
         'floatingactionbutton',
+        'floatingtoolbar',
         'segmentedcontrol',
         'smartpaste',
         'speechtotextbutton',
@@ -19,27 +20,19 @@ slug: overview_buttons
 position: 0
 ---
 
-# KendoReact Buttons Overview
+# React Buttons Overview
 
 The KendoReact Buttons is a collection of customizable, responsive, and interactive UI components that you can use to trigger actions or display content in your React apps.
 
 <CtaPanelOverview></CtaPanelOverview>
 
+## React Buttons Example
+
 The following demo shows the components included in the KendoReact Buttons package:
 
-{% meta height:710 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% embed_file overview/func/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/overview/func/" height="710"></demo>
 
-## What are the KendoReact Buttons?
-
-The Buttons are native KendoReact components built specifically for the React ecosystem and distributed via npm.
-
-> [@progress/kendo-react-buttons](https://www.npmjs.com/package/@progress/kendo-react-buttons)
-
-### Package Contents
+## Available Components
 
 #### Free React Buttons
 
@@ -134,6 +127,16 @@ The following components require a commercial license.
     </Component>
   </Column>
   <Column count={6}>
+    <Component href="slug://overview_floatingtoolbar">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <title>floatingtoolbar</title>
+        <path class="cls-1" d="M0,0V24H20l4-4V0ZM22,19.17,19.17,22H2V10H22ZM22,8H2V2H22ZM20,4H16V6h4ZM8,4H4V6H8Zm6,0H10V6h4Z" />
+      </svg>
+      <ComponentTitle>FloatingToolbar</ComponentTitle>
+      <ComponentDescription>A movable, popup-based toolbar container that displays actions close to the user's current context.</ComponentDescription>
+    </Component>
+  </Column>
+  <Column count={6}>
     <Component href="slug://overview_splitbutton">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
         <title>splitbutton</title>
@@ -163,43 +166,50 @@ The following components require a commercial license.
   </Column>
 </Row>
 
-### Key Features
+## React Buttons Key Features
 
 The KendoReact Buttons provide the following key features. Note that this is not an exhaustive list.
 
--   Highly customizable and easy to style **appearance**
-    -   Built-in appearance options to adjust the form and dimensions of your buttons
-    -   [Built-in themes](slug://themesandstyles)
-    -   [Theme customization](slug://customizingthemes)
-    -   [Custom themes](slug://themebuilder)
-    -   [Unstyled mode](slug://overview_unstyled)
--   Built-in **disabled mode** via the `disabled` property
--   Customization with **[icons](slug://icons_button)**, **[avatars](slug://customization_chip)**, and **[animations](slug://customization_dropdownbutton)**
--   [Globalization](slug://rtl_buttons)
--   Out-of-the-box **accessibility** and **keyboard navigation**
+### Appearance
 
-## How Do the KendoReact Buttons Work?
+The Buttons provide highly customizable and easy-to-style appearance options, including [built-in themes](slug://themesandstyles), [theme customization](slug://customizingthemes), [custom themes](slug://themebuilder), and an [unstyled mode](slug://overview_unstyled).
 
-The KendoReact Buttons are built natively for React, with no dependencies. They leverage key React concepts such as components-based architecture, props and state management, conditional rendering, and event handling.
+### Disabled State
 
-You have complete control over your React buttons and you can extend or override their default behaviors and appearance via props and event handlers.
+The Buttons support a built-in disabled mode via the `disabled` property.
 
-### React Buttons with Other KendoReact Components
+### Customization
 
-You can combine multiple KendoReact components with the React buttons in the same application:
+The Buttons let you customize their content with [icons](slug://icons_button), [avatars](slug://customization_chip), and [animations](slug://customization_dropdownbutton).
 
--   Add buttons to your [Grid](slug://overview_grid) header or rows.
--   Use buttons to submit data with [Inputs](slug://overview_inputs).
--   Build more interactive [Dialogs](slug://overview_dialogs) with buttons.
--   Show [Notifications](slug://overview_notification) when you trigger an action with a button.
--   Toggle between [Chart](slug://overview_charts) types in complex reporting apps.
+### Globalization
 
-> The Buttons package is a dependency for multiple other KendoReact components.
+The Buttons provide [globalization](slug://rtl_buttons) support.
+
+### Accessibility and Keyboard Navigation
+
+The Buttons deliver out-of-the-box accessibility and keyboard navigation support.
+
+## Licensing
+
+The KendoReact Buttons package provides both [free components](#free-react-buttons) and [premium components](#premium-react-buttons). The free components can be used without any license or registration, while the premium components require a commercial license key or an active trial license key. The Buttons package is part of the KendoReact library, which offers a 30-day trial with a full-featured version of the library&mdash;no restrictions! Sign up for a [free trial](https://www.telerik.com/try/kendo-react-ui) of KendoReact.
 
 ## Support Options
 
-For support options, see the [KendoReact Support](https://www.telerik.com/kendo-react-ui/support) page.
+For any questions about the use of the KendoReact Buttons, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
 
-## Suggested Links
+-   KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+-   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
+-   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap) provide information on the features in discussion and also those planned for release.
+-   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
--   [Getting Started with the KendoReact Free Components](slug:getting_started_free_vs_premium)
+## Learning Resources
+
+-   [Getting Started with KendoReact](slug:getting_started)
+-   [Getting Started with the KendoReact Buttons](slug:getstarted_buttons)
+-   [API Reference of the KendoReact Buttons](slug:api_buttons)
+-   [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+-   [Video Courses](slug:virtualclass)
+-   [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+-   [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

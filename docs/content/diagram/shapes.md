@@ -94,6 +94,8 @@ The following example demonstrates the editable [Shape options](slug:api_diagram
 
 <demo metaUrl="diagram/shapes/editable/" height="460"></demo>
 
+To provide toolbar controls for shape formatting, rotation, duplication, and deletion, add the [Diagram Editor](slug:diagram_editor).
+
 ## Changing the Shape Visuals
 
 The Diagram supports a [`visual`](slug:api_diagram_shapeoptions#visual) function that replaces the default Shape rendering with fully programmatic drawing. Use it when built-in styling is not enough—for example, to render org-chart cards with photos and titles, show network nodes with status indicators, or build data-driven shapes whose appearance reflects underlying values. The function receives the Shape's data item and other properties, so you can drive the visual output directly from your data.
@@ -107,10 +109,11 @@ To use a visual function, follow these steps:
 1. Create the visual template function that returns a [`Group`](slug:api_diagram_group) containing the desired visual elements:
 
     ```tsx-no-run
-    import { Group, Rectangle, Image, TextBlock } from '@progress/kendo-diagram-common';
+    import { Group, Rectangle, Image, TextBlock } from '@progress/kendo-react-diagram';
 
     const visualTemplate = (options): Group => {
         const g = new Group();
+        // options.dataItem is the shape; its nested dataItem holds your own data.
         const dataItem = options.dataItem.dataItem;
 
         g.append(new Rectangle({

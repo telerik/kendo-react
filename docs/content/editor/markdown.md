@@ -21,5 +21,5 @@ The following example demonstrates how to use the KendoReact Editor as a markdow
 
 ## Suggested Links
 
--   [React Rich Text Editor](slug://overview_editor)
+-   [React Editor](slug://overview_editor)
 -   [API Reference of the Editor]({% slug api_editor_editor %})

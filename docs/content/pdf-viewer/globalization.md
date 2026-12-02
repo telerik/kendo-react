@@ -1,6 +1,6 @@
 ---
 title: Globalization
-description: 'Globalize the KendoReact PDF Viewer in React projects by adapting it to specific cultures, loading translated messages, or using the RTL support.'
+description: 'Globalize the KendoReact PDFViewer in React projects by adapting it to specific cultures, loading translated messages, or using the RTL support.'
 components: ["pdfviewer"]
 slug: globalization_pdfviewer
 position: 5
@@ -23,7 +23,7 @@ For more information, refer to:
 
 ## Messages
 
-The PDF Viewer supports the localization of its messages by utilizing the [KendoReact Internationalization package]({% slug overview_intl %}).
+The PDFViewer supports the localization of its messages by utilizing the [KendoReact Internationalization package]({% slug overview_intl %}).
 
 The following table lists the built-in message keys and their default values.
 
@@ -67,7 +67,7 @@ The following example demonstrates how to load and apply the messages.
 
 ## Right-to-Left Support
 
-The following example demonstrates how to utilize the RTL support for the PDF Viewer.
+The following example demonstrates how to utilize the RTL support for the PDFViewer.
 
 {% meta height:730 %}
 {% embed_file rtl/func/app.tsx preview %}
@@ -77,7 +77,7 @@ The following example demonstrates how to utilize the RTL support for the PDF Vi
 
 ## Suggested Links
 
--   [React PDF Viewer](slug://overview_pdfviewer)
+-   [React PDFViewer](slug://overview_pdfviewer)
 -   [Globalization]({% slug overview_globalization %})
 -   [Internationalization]({% slug overview_intl %})
 -   [Localization]({% slug localization_intl %})

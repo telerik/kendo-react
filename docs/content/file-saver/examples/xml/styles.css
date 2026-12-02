@@ -1,0 +1,31 @@
+.demo-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.demo-container .info-banner {
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background-color: var(--kendo-color-info-subtle);
+    color: var(--kendo-color-info-on-subtle);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: 0.875rem;
+}
+
+.demo-container .preview {
+    margin: 0;
+    padding: 0.75rem;
+    background-color: var(--kendo-color-surface-alt);
+    border: 1px solid var(--kendo-color-border);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: 0.875rem;
+    white-space: pre-wrap;
+}
+
+.demo-container .demo-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}

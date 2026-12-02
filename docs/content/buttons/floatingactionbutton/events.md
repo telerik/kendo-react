@@ -1,23 +1,22 @@
 ---
 title: Events
-description: 'Using the KendoReact FloatingActionButton events in React projects.'
-components: ["floatingactionbutton"]
+description: 'Handle focus, blur, click, item-selection, keyboard, and popup callbacks on the KendoReact FloatingActionButton.'
+components: ['floatingactionbutton']
 slug: events_floatingactionbutton
-position: 8
+position: 9
 ---
 
 # FloatingActionButton Events
 
-The KendoReact FloatingActionButton generates a variety of events that you can handle. This allows you to tailor the DropDownButton's behavior to your specific requirements.
+The KendoReact FloatingActionButton emits a number of events which enable you to control its behavior upon user interaction.
 
-The following example demonstrates the FloatingActionButton events.
+When you do not provide `items`, clicking the main button calls the `onClick` handler. When you provide `items`, clicking the main button toggles the popup instead, and selecting an enabled item calls the `onItemClick` handler. The popup callbacks notify your code when clicking the main button, selecting an item, or moving focus away from the FloatingActionButton changes the popup state.
 
-{% meta height:360 %}
-{% embed_file floatingactionbutton/events/func/app.tsx preview %}
-{% embed_file floatingactionbutton/events/func/main.tsx %}
-{% endmeta %}
+Interact with the FloatingActionButton to see the emitted events logged in the following example.
+
+<demo metaUrl="buttons/floatingactionbutton/events/func/" height="360"></demo>
 
 ## Suggested Links
 
--   [API Reference of the FloatingActionButton]({% slug api_buttons_floatingactionbutton %})
--   [API Reference of the FloatingActionButtonProps]({% slug api_buttons_floatingactionbuttonprops %})
+-   [API Reference of the FloatingActionButton](slug:api_buttons_floatingactionbutton)
+-   [API Reference of the FloatingActionButtonProps](slug:api_buttons_floatingactionbuttonprops)

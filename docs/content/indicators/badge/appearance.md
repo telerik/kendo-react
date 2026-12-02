@@ -64,11 +64,14 @@ The available [`size`]({% slug api_indicators_badgeprops %}#toc-size) values are
 
 ## FillMode
 
-The Badge enables you to set styling options and create solid or outline badges by setting the `fillMode` property.
+The Badge enables you to create solid, tint, or outline badges through the `fillMode` property.
+
+Use `tint` for a subtle background and border with a contrasting text color based on the selected theme color.
 
 The available [`fillMode`]({% slug api_indicators_badgeprops %}#toc-fillmode) values are:
 
 -   `solid` (Default)
+-   `tint`
 -   `outline`
 
 {% meta height:130 %}

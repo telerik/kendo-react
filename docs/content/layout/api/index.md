@@ -498,6 +498,9 @@ position: 1
         <a href="{% slug api_layout_panelbarselecteventarguments %}">PanelBarSelectEventArguments</a>
     </li>
     <li class="api-item">
+        <a href="{% slug api_layout_splitterhandle %}">SplitterHandle</a>
+    </li>
+    <li class="api-item">
         <a href="{% slug api_layout_splitteronchangeevent %}">SplitterOnChangeEvent</a>
     </li>
     <li class="api-item">

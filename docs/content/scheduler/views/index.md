@@ -1,9 +1,11 @@
 ---
 title: Basics
 description: 'Get started with the KendoReact Scheduler component and configure the available views it delivers.'
-components: ["scheduler"]
+components: ['scheduler']
 slug: views_scheduler
 position: 0
+tag: updated
+release_tag: Q4 2026
 ---
 
 # Views Basics
@@ -66,6 +68,16 @@ The following example demonstrates how to control the view state based on an ext
 {% embed_file views/controlled-state/func/app.tsx preview %}
 {% embed_file views/controlled-state/func/main.tsx %}
 {% endmeta %}
+
+## Multi-Day Timed Events
+
+In **Day**, **Week**, and **WorkWeek** views, multi-day timed events appear in the all-day row with their start and end times. Arrows at the sides of an event indicate that it starts before or ends after the visible date range.
+
+The event's dates and `isAllDay` value do not change. Single-day timed events stay in the time grid. All-day events (`isAllDay: true`) have no time labels.
+
+The example below shows all three event types.
+
+<demo metaUrl="scheduler/views/multi-day-events/" height="750"></demo>
 
 ## Suggested Links
 

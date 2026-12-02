@@ -71,6 +71,7 @@ By default, you can group all columns of the Grid multiple times. To enable grou
 const [group, setGroup] = React.useState<GroupDescriptor[]>(initialGroup);
 
 const isGroupable = (field) => {
+    // Disable grouping for fields that are already grouped.
     return !((group || []).find((g) => g.field === field));
 }
 ```

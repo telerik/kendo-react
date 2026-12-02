@@ -83,6 +83,7 @@ const [currentPage, setCurrentPage] = React.useState(1);
 
 const dataSource = useDataSource({
     data: products,
+    // Convert the 1-based page number to a zero-based item offset.
     skip: (currentPage - 1) * pageSize,
     take: pageSize
 });

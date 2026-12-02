@@ -4,6 +4,8 @@ description: 'Get started with the SchedulerForm component and learn how to cust
 components: ['scheduler']
 slug: overview_customization_form_scheduler
 position: 1
+tag: updated
+release_tag: Q4 2026
 ---
 
 # Form Customization
@@ -102,7 +104,19 @@ The following example demonstrates customizing the `Dialog` component through th
 {% embed_file customization/form/custom-components/func/styles.css %}
 {% endmeta %}
 
+## Customizing the Quick-Create Form
+
+The quick-create popover renders the [`SchedulerQuickCreateForm`](slug:api_scheduler_schedulerquickcreateform) component. To customize it, set the [`quickCreateForm`](slug:api_scheduler_schedulerprops#quickCreateForm) property of the Scheduler. Wrap the default component to keep its layout and add a `validator`, or provide your own component and forward its `onSubmit`, `onMoreOptions`, and `onCancel` callbacks.
+
+The following example requires a non-empty title before the event can be saved. It uses `useSchedulerFieldsContext` to support custom model field names.
+
+<demo metaUrl="scheduler/customization/form/quick-create/" height="750"></demo>
+
+The default popover edits only the title. If your validator requires another field, users must choose **More options** and complete that field in the full editor, so apply the same requirement to the full form as well.
+
 ## Suggested Links
 
 -   [Custom Form Editor](slug:overview_customization_form_editor_scheduler)
+-   [Editing](slug:editing_scheduler)
+-   [SchedulerQuickCreateFormProps API](slug:api_scheduler_schedulerquickcreateformprops)
 -   [KendoReact Scheduler](https://www.telerik.com/kendo-react-ui/components/scheduler/)

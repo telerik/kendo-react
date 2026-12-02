@@ -1,9 +1,9 @@
 ---
 title: Rendering Modes
 description: 'Learn the basic approaches to render a KendoReact Chart component in React projects.'
-components: ["chart"]
+components: ['chart']
 slug: rendering_chart_charts
-position: 5
+position: 6
 ---
 
 # Rendering Modes

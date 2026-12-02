@@ -590,6 +590,48 @@ The proxy receives a `POST` request with the following parameters in the request
 
 </td>
 </tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### title?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+The title of the workbook document. It is exported as the `Title` document property of the Excel file, which assistive technology reads when the document is opened.
+
+This is the title of the whole document and is not related to the titles of the individual sheets.
+
+```tsx
+<ExcelExport title={'Sales Report'} />
+```
+
+
+
+</td>
+</tr>
 </tbody>
 </table>
 

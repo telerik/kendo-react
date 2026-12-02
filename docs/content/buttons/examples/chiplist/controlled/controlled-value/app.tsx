@@ -4,35 +4,14 @@ import { ChipList, ChipListChangeEvent } from '@progress/kendo-react-buttons';
 interface Fruit {
     text: string;
     value: string;
-    disabled: boolean;
 }
 
 const fruitsData: Fruit[] = [
-    {
-        text: 'Berry',
-        value: 'berry',
-        disabled: true
-    },
-    {
-        text: 'Apple',
-        value: 'apple',
-        disabled: true
-    },
-    {
-        text: 'Strawberry',
-        value: 'strawberry',
-        disabled: true
-    },
-    {
-        text: 'Banana',
-        value: 'banana',
-        disabled: true
-    },
-    {
-        text: 'Kiwi',
-        value: 'kiwi',
-        disabled: true
-    }
+    { text: 'Berry', value: 'berry' },
+    { text: 'Apple', value: 'apple' },
+    { text: 'Strawberry', value: 'strawberry' },
+    { text: 'Banana', value: 'banana' },
+    { text: 'Kiwi', value: 'kiwi' }
 ];
 
 const App = () => {
@@ -40,7 +19,12 @@ const App = () => {
     const handleValueChange = (event: ChipListChangeEvent) => {
         setValue(event.value);
     };
-    return <ChipList data={fruitsData} selection="multiple" onChange={handleValueChange} value={value} />;
+    return (
+        <div>
+            <ChipList data={fruitsData} selection="multiple" onChange={handleValueChange} value={value} />
+            <p>Selected values: {value.join(', ') || 'none'}</p>
+        </div>
+    );
 };
 
 export default App;

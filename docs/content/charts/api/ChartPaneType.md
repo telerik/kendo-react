@@ -95,3 +95,116 @@ The Drawing group that is used to draw the pane.
 
 
 
+## Methods
+
+<table class="api-table api-table-methods">
+<thead class="api-table-methods-head">
+<tr>
+<th>
+
+
+#### findAxisByName
+
+
+</th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+Returns the axis from the pane with the specified name.
+
+
+
+
+
+</td>
+</tr>
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-parameters">
+<thead class="api-table-parameters-head">
+<tr>
+<th class="th-name">Parameters</th>
+<th class="th-type"></th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td>
+
+
+name
+
+
+</td>
+<td type>
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The name of the axis.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
+<tr class="nested-table">
+<td>
+<table class="api-table api-table-returns">
+<thead class="api-table-returns-head">
+<tr>
+<th class="th-type">Returns</th>
+<th class="th-desc"></th>
+</tr>
+</thead>
+<tbody class="api-table-body">
+<tr>
+<td type>
+
+
+<code>
+
+
+[ChartAxisType]({% slug api_charts_chartaxistype %})
+
+
+</code>
+
+
+</td>
+<td>
+
+
+The axis with the corresponding name.
+
+
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+
+
+

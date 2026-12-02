@@ -6,7 +6,7 @@ slug: overview_dropdownbutton
 position: 1
 ---
 
-# KendoReact DropDownButton Overview
+# DropDownButton Overview
 
 The KendoReact DropDownButton displays a popup list with action items and provides options for enabling or disabling its content, displaying icons, and binding it to data.
 

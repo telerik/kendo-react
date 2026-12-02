@@ -1,0 +1,13 @@
+.grouped-horizontal .k-group-cell {
+    overflow: visible;
+    min-width: 560px;
+}
+
+.grouped-horizontal .k-scheduler-head,
+.grouped-horizontal .k-scheduler-body {
+    min-width: calc(4 * 560px);
+}
+
+.k-scheduler:not(.grouped-horizontal) .k-group-cell.k-heading-cell {
+    overflow: hidden;
+}

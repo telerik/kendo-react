@@ -7,7 +7,7 @@ slug: api_charts_seriestrendline
 ---
 
 # SeriesTrendline
-The configuration options of the series trendlines.
+Represents the series trendlines options.
 
 
 <table class="api-table api-table-properties">
@@ -50,9 +50,8 @@ The configuration options of the series trendlines.
 <td class="table-cell-comment">
 
 
-The trendline forecast settings. By default, the trendline does not display a forecast.
-
-The forecast setting is supported for Linear Trendlines on date and scatter series.
+Configures the trendline forecast settings.
+By default, the trendline does not display a forecast and this setting is supported for Linear Trendlines on date and scatter series.
 
 
 </td>
@@ -81,20 +80,29 @@ number
 <td class="table-cell-default">
 
 
+<code>
+
+
+2
+
+
+</code>
 
 
 </td>
 <td class="table-cell-comment">
 
 
-The order (degree) of the Polynomial trendline. The default value is 2.
-
+Sets the order (degree) of the Polynomial trendline.
 Accepted values are from 2 to 6:
-* 2: a Quadratic polynomial trendline with a single extreme point (minimum or maximum) point.
-* 3: a Cubic polynomial trendline with up to 2 extreme points.
-* 4: a polynomial trendline of 4th degree with up to 3 extreme points.
-* 5: a polynomial trendline of 5th degree with up to 4 extreme points.
-* 6: a polynomial trendline of 6th degree with up to 5 extreme points.
+* 2&mdash;Creates a Quadratic polynomial trendline with a single extreme point (minimum or maximum) point.
+* 3&mdash;Creates a Cubic polynomial trendline with up to 2 extreme points.
+* 4&mdash;Creates a polynomial trendline of 4th degree with up to 3 extreme points.
+* 5&mdash;Creates a polynomial trendline of 5th degree with up to 4 extreme points.
+* 6&mdash;Creates a polynomial trendline of 6th degree with up to 5 extreme points.
+
+
+
 
 
 </td>
@@ -129,9 +137,8 @@ number
 <td class="table-cell-comment">
 
 
-The number of intervals to take when calculating averages. The value should be an integer greater than 2.
-
-The period setting is supported only for Moving Average trendlines.
+Sets the number of intervals to take when calculating averages.
+The value should be an integer greater than 2 and this setting is supported only for Moving Average trendlines.
 
 
 </td>

@@ -1,7 +1,7 @@
 ---
 title: Overview
 description: 'Learn how to modify the existing slots inside the scheduler. Provide custom visuals, positioning logic or extend the editing functionality of the slots inside the KendoReact Scheduler Component'
-components: ["scheduler"]
+components: ['scheduler']
 slug: overview_slots_scheduler
 position: 0
 ---
@@ -65,7 +65,13 @@ For example, if you want to modify the visual part of all slots inside the [Sche
 const CustomSlot = (props) => (
     <SchedulerSlot
         {...props}
-        style={{ ...props.style, backgroundColor: props.isAllDay ? 'lightgray' : 'darkgray }}
+        style={{
+            ...props.style,
+            backgroundColor:
+                !props.isAllDay && props.start.getHours() === 12
+                    ? '#D33F001F'
+                    : undefined
+        }}
     />
 )
 ```
@@ -79,7 +85,7 @@ Now lets tell the `Scheduler` to use our component instead of the default one.
 </Scheduler>
 ```
 
-Pass some dummy data and see our custom slots in action. The following example changes the color of every item inside the `Scheduler`.
+Pass some dummy data and see our custom slots in action. The following example highlights the slots of the lunch hour inside the `Scheduler`.
 
 {% meta height:780 %}
 {% embed_file slots/overview/func/app.tsx preview %}

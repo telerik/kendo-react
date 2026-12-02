@@ -31,6 +31,8 @@ The following example demonstrates the SvgIcon component in action.
 
 ## SVG Icons List
 
+Browse the built-in icons of the SvgIcon in the following example. Use the search box to find an icon, and import the icon with the name displayed below it from the `@progress/kendo-svg-icons` package. For more information on rendering the icons, see [Using SVG Icons](slug:icons#using-svg-icons).
+
 {% meta height:500 %}
 {% embed_file svg-icon/all/func/app.tsx preview %}
 {% embed_file svg-icon/all/func/main.tsx %}

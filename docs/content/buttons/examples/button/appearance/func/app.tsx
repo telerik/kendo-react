@@ -24,7 +24,7 @@ const App = () => {
                 ]
             },
             {
-                label: 'Border Radius',
+                label: 'Roundness',
                 controls: [
                     {
                         type: 'segmented',

@@ -50,7 +50,7 @@ any[]
 <td class="table-cell-comment">
 
 
-The items of the notes.
+Specifies the items of the notes.
 
 
 </td>
@@ -69,7 +69,7 @@ The items of the notes.
 <code>
 
 
-YAxisNotesIcon
+[YAxisNotesIcon]({% slug api_charts_yaxisnotesicon %})
 
 
 </code>
@@ -85,7 +85,7 @@ YAxisNotesIcon
 <td class="table-cell-comment">
 
 
-The icon of the notes.
+Specifies the icon of the notes.
 
 
 </td>
@@ -104,7 +104,7 @@ The icon of the notes.
 <code>
 
 
-YAxisNotesLabel
+[YAxisNotesLabel]({% slug api_charts_yaxisnoteslabel %})
 
 
 </code>
@@ -120,7 +120,7 @@ YAxisNotesLabel
 <td class="table-cell-comment">
 
 
-The label of the notes.
+Specifies the label of the notes.
 
 
 </td>
@@ -155,7 +155,7 @@ The label of the notes.
 <td class="table-cell-comment">
 
 
-The line of the notes.
+Specifies the line of the notes.
 
 
 </td>
@@ -190,13 +190,7 @@ The line of the notes.
 <td class="table-cell-comment">
 
 
-The position of the Y-axis notes.
-
-The supported values are:
-- `"top"`&mdash;The note is positioned on the top.
-- `"bottom"`&mdash;The note is positioned on the bottom.
-- `"left"`&mdash;The note is positioned on the left.
-- `"right"`&mdash;The note is positioned on the right.
+Specifies the position of the Y-axis notes.
 
 
 </td>
@@ -215,7 +209,7 @@ The supported values are:
 <code>
 
 
-(e: [AxisNoteVisualArgs]({% slug api_charts_axisnotevisualargs %})) => Element
+(e: [AxisNoteVisualArgs]({% slug api_charts_axisnotevisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -231,13 +225,7 @@ The supported values are:
 <td class="table-cell-comment">
 
 
-A function for creating custom visuals for the notes.
-
-The available argument fields are:
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines the note target rect.
-- `options`&mdash;The note options.
-- `createVisual`&mdash;A function that can be used to get the default visual.
-- `value`&mdash;The note value.
+Specifies a function for creating custom visuals for the notes.
 
 
 </td>

@@ -1,22 +1,27 @@
 ---
-title: Disabled SplitButton
-description: 'Enable or disable the KendoReact SplitButton in React projects.'
-components: ["splitbutton"]
+title: Disabled State
+description: 'Learn how to disable the KendoReact SplitButton, including its main action, and how to disable popup items.'
+components: ['splitbutton']
 slug: disabled_splitbutton
-position: 2
+position: 8
 ---
 
-# Disabled SplitButton
+# SplitButton Disabled State
 
-By default, the SplitButton is enabled.
+The SplitButton is enabled by default. Set its [`disabled`](slug:api_buttons_splitbuttonprops#toc-disabled) prop to `true` to disable the main action and the dropdown button.
 
-To disable it, set the [`disabled`]({% slug api_buttons_splitbuttonprops %}#toc-disabled) property to `true`.
+The following example demonstrates how to toggle the disabled state of the SplitButton.
 
-{% meta height:180 %}
-{% embed_file splitbutton/disabled/func/app.tsx preview %}
-{% embed_file splitbutton/disabled/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/splitbutton/disabled/func/" height="180"></demo>
+
+## Disabled Items
+
+All items in the SplitButton popup are enabled by default. To disable a specific item, set `disabled` to `true` on that item in the [`items`](slug:api_buttons_splitbuttonprops#toc-items) collection. A disabled item remains visible in the popup, but users cannot select it.
+
+The following example demonstrates a SplitButton with a disabled item in its popup.
+
+<demo metaUrl="buttons/splitbutton/disabled-items/func/" height="220"></demo>
 
 ## Suggested Links
 
--   [API Reference of the SplitButton]({% slug api_buttons_splitbuttonprops %})
+-   [API Reference of the SplitButton](slug:api_buttons_splitbuttonprops)

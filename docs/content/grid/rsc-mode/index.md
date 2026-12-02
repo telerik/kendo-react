@@ -34,6 +34,7 @@ To use enable the RSC mode of the Grid and utilize its hybrid data operations, y
 import { Grid } from '@progress/kendo-react-grid';
 
 const onDataStateChange = async (event: ServerEvent<GridDataStateChangeEvent>) => {
+    // Required so the Grid runs this callback on the server.
     'use server';
 
     saveState(event.dataState);

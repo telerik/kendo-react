@@ -24,7 +24,7 @@ The following example demonstrates basic column resizing, where users can drag t
 {% embed_file resizing/func/main.tsx %}
 {% endmeta %}
 
-# Limiting the Resizing
+## Limiting the Resizing
 
 To restrict the resizing of the column within a certain range, set its [`minWidth`]({% slug api_grid_gridcolumnprops %}#toc-minWidth) and [`maxWidth`]({% slug api_grid_gridcolumnprops %}#toc-maxWidth)
 
@@ -35,7 +35,7 @@ The following example demonstrates how to constrain column resizing using `minWi
 {% embed_file resizing/limiting-the-resizing/main.tsx %}
 {% endmeta %}
 
-# Auto-Resizing
+## Auto-Resizing
 
 The KendoReact Grid enables you to auto-resize columns to fit their content by double-clicking on the resize handle. To enable column auto-resizing, set the [`resizable`]({% slug api_grid_gridprops %}#toc-resizable) property of the Grid to `true`.
 

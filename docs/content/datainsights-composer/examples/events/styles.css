@@ -1,0 +1,13 @@
+.di-events-demo .event-log-layout {
+    height: auto;
+}
+
+.di-events-demo .event-log-content {
+    flex: 0 0 auto;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.di-events-demo .event-log-panel {
+    margin-inline: 0;
+}

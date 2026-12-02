@@ -35,7 +35,7 @@ These settings apply to shapes unless overridden by individual shape options.
 <code>
 
 
-AccessibilityOptions
+[AccessibilityOptions]({% slug api_diagram_accessibilityoptions %})
 
 
 </code>
@@ -240,6 +240,42 @@ Defines the corner radius of the shape.
 
 
 
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### data?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+string
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+The custom SVG path data used to render path-based shapes.
+The format follows the standard SVG path syntax.
 
 
 </td>

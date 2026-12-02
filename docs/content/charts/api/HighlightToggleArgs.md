@@ -7,7 +7,7 @@ slug: api_charts_highlighttoggleargs
 ---
 
 # HighlightToggleArgs
-The context for the highlight toggle function.
+Represents the context for the series highlight `toggle` function.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ any
 <td class="table-cell-comment">
 
 
-The point category.
+Specifies the category of the point.
 
 
 </td>
@@ -85,7 +85,7 @@ any
 <td class="table-cell-comment">
 
 
-The point `dataItem`.
+Specifies the data item associated with the point.
 
 
 </td>
@@ -120,7 +120,7 @@ The point `dataItem`.
 <td class="table-cell-comment">
 
 
-A function that can be used to prevent the showing of the default highlight overlay.
+Provides a function that prevents the default highlight overlay from appearing.
 
 
 </td>
@@ -155,7 +155,7 @@ any
 <td class="table-cell-comment">
 
 
-The series of the point.
+Specifies the series to which the point belongs.
 
 
 </td>
@@ -190,7 +190,7 @@ boolean
 <td class="table-cell-comment">
 
 
-A Boolean value which indicates whether to show the highlight.
+Indicates whether the highlight should be displayed.
 
 
 </td>
@@ -225,7 +225,7 @@ any
 <td class="table-cell-comment">
 
 
-The value of the point.
+Specifies the value of the point.
 
 
 </td>
@@ -260,7 +260,7 @@ Element
 <td class="table-cell-comment">
 
 
-The visual element that needs to be highlighted.
+Specifies the visual element that needs to be highlighted.
 
 
 </td>

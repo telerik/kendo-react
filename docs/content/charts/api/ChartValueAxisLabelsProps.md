@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the labels. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the labels. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the labels. Accepts a valid CSS color string, including 
 <td class="table-cell-comment">
 
 
-The border of the labels.
+Specifies the border of the labels.
 
 
 </td>
@@ -120,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the labels. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the labels. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -139,7 +139,7 @@ The text color of the labels. Accepts a valid CSS color string, including hex an
 <code>
 
 
-(e: any) => string
+(e: [AxisLabelContentArgs]({% slug api_charts_axislabelcontentargs %})) => string
 
 
 </code>
@@ -155,14 +155,9 @@ The text color of the labels. Accepts a valid CSS color string, including hex an
 <td class="table-cell-comment">
 
 
-The function which returns the label content. The function argument contains a `value` field. It defines the label value. You can split the text into multiple lines by using the line feed characters (`"\n"`).
-
-The available fields in the function argument are:
-- `value`&mdash;The category value.
-- `format`&mdash;The default format of the label.
-- `text`&mdash;The default label text.
-- `index`&mdash;The index of the label.
-- `count`&mdash;The total number of rendered labels.
+Specifies a function which returns the label content.
+Specifies the function argument contains a `value` field which defines the label value.
+You can split the text into multiple lines by using the line feed characters (`"\n"`).
 
 
 </td>
@@ -197,7 +192,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the labels.
+Specifies the font style of the labels.
 
 
 </td>
@@ -232,7 +227,8 @@ string
 <td class="table-cell-comment">
 
 
-The format for displaying the labels. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) method of IntlService. Contains one placeholder (`"{0}"`) which represents the category value.
+Specifies the format for displaying the labels.
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
 
 
 </td>
@@ -267,7 +263,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the labels. A numeric value sets all margins.
+Specifies the margin of the labels. A numeric value sets all margins.
 
 
 </td>
@@ -302,7 +298,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart mirrors the axis labels and ticks. If the labels are normally on the left side of the axis, the mirroring of the axis renders them to the right.
+If set to `true`, the Chart mirrors the axis labels and ticks. If the labels are normally on the
+left side of the axis, the mirroring of the axis renders them to the right.
 
 
 </td>
@@ -337,7 +334,44 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the labels. A numeric value sets all margins.
+Specifies the padding of the labels. A numeric value sets all margins.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### position?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+[AxisLabelsPosition]({% slug api_charts_axislabelsposition %})
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the position of the axis labels. By default, labels are positioned next to the axis.
+When `position` is set to `end`, the labels are placed at the end of the crossing axis, usually at the top or right end of the Chart unless the crossing axis has been reversed.
+Alternatively, when the `position` property is set to `start`, the axis labels will be positioned at the beginning of the crossing axis, typically located at the left or bottom end of the Chart, unless the crossing axis has been reversed.
 
 
 </td>
@@ -372,7 +406,10 @@ number | "auto" | [LabelRotation]({% slug api_charts_labelrotation %})
 <td class="table-cell-comment">
 
 
-The rotation angle (in degrees) of the labels. By default, the labels are not rotated. Angles increase clockwise and zero is to the left. Negative values are acceptable. Can be set to `"auto"` if the axis is horizontal. In this case, the labels will be rotated only if the slot size is not sufficient for the entire labels.
+Specifies the rotation angle (in degrees) of the labels. By default, the labels are not rotated. Angles
+increase clockwise and zero is to the left. Negative values are acceptable. Can be set to `"auto"` if
+the axis is horizontal. In this case, labels will be rotated only if the slot size is not
+sufficient for the entire labels.
 
 
 </td>
@@ -407,7 +444,7 @@ number
 <td class="table-cell-comment">
 
 
-The number of labels to skip. By default, no labels are skipped.
+Specifies the number of labels to skip. By default, no labels are skipped.
 
 
 </td>
@@ -442,7 +479,7 @@ number
 <td class="table-cell-comment">
 
 
-The label rendering step.
+Specifies the label rendering step.
 Every n<sup>th</sup> label is rendered where `n` is the step.
 
 
@@ -478,7 +515,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the value axis labels. By default, the category axis labels are visible.
+If set to `true`, the Chart displays the value axis labels.
+By default, the category axis labels are visible.
 
 
 </td>
@@ -497,7 +535,7 @@ If set to `true`, the Chart displays the value axis labels. By default, the cate
 <code>
 
 
-(e: [AxisLabelVisualArgs]({% slug api_charts_axislabelvisualargs %})) => Element
+(e: [AxisLabelVisualArgs]({% slug api_charts_axislabelvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -513,17 +551,7 @@ If set to `true`, the Chart displays the value axis labels. By default, the cate
 <td class="table-cell-comment">
 
 
-A function for creating custom visuals for the labels.
-
-The available argument fields are:
-- `createVisual`&mdash;A function for getting the default visual.
-- `culture`&mdash;The default culture (if set) on the label.
-- `format`&mdash;The default format of the label.
-- `options`&mdash;The label options.
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
-- `sender`&mdash;The Chart instance (might be `undefined`).
-- `text`&mdash;The label text.
-- `value`&mdash;The category value.
+Specifies a function for creating custom visuals for the labels.
 
 
 </td>

@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the label. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the label. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the label. Accepts a valid CSS color string, including h
 <td class="table-cell-comment">
 
 
-The border of the label.
+Specifies the border of the label.
 
 
 </td>
@@ -120,7 +120,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the label. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the label. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -139,7 +139,7 @@ The text color of the label. Accepts a valid CSS color string, including hex and
 <code>
 
 
-(e: any) => string
+(e: [AxisNoteContentArgs]({% slug api_charts_axisnotecontentargs %})) => string
 
 
 </code>
@@ -155,7 +155,8 @@ The text color of the label. Accepts a valid CSS color string, including hex and
 <td class="table-cell-comment">
 
 
-The function which returns the label content. The function argument contains a `value` field and defines the category value. You can split the text into multiple lines by using the line feed characters (`"\n"`).
+Specifies the function which returns the label content.
+You can split the text into multiple lines by using the line feed characters (`"\n"`).
 
 
 </td>
@@ -190,7 +191,7 @@ string
 <td class="table-cell-comment">
 
 
-The font style of the label.
+Specifies the font style of the label.
 
 
 </td>
@@ -225,7 +226,9 @@ string
 <td class="table-cell-comment">
 
 
-The format for displaying the notes label. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) method of IntlService. Contains one placeholder (`"{0}"`) which represents the category value.
+Specifies the format for displaying the notes label.
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
+Contains one placeholder (`"{0}"`) which represents the category value.
 
 
 </td>
@@ -260,11 +263,7 @@ The format for displaying the notes label. Uses the [`format`](https://www.teler
 <td class="table-cell-comment">
 
 
-The position of the label.
-
-The available options are:
-- `"inside"`&mdash;The label is positioned inside the icon.
-- `"outside"`&mdash;The label is positioned outside the icon.
+Specifies the position of the label.
 
 
 </td>
@@ -299,7 +298,7 @@ number
 <td class="table-cell-comment">
 
 
-The rotation angle of the label. By default, the label is not rotated.
+Specifies the rotation angle of the label. By default, the label is not rotated.
 
 
 </td>
@@ -334,7 +333,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the category notes label. By default, the category notes label is visible.
+Determines whether the Chart displays the category notes label.
+When set to `true`, the category notes label is visible. By default, the category notes label is visible.
 
 
 </td>

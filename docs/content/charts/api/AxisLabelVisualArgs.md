@@ -7,7 +7,7 @@ slug: api_charts_axislabelvisualargs
 ---
 
 # AxisLabelVisualArgs
-The context for the visual function of the axis label.
+Represents the context for the axis label `visual` function.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ The context for the visual function of the axis label.
 <td class="table-cell-comment">
 
 
-A function that can be used to get the default visual.
+Specifies a function that gets the default visual.
 
 
 </td>
@@ -85,7 +85,7 @@ string
 <td class="table-cell-comment">
 
 
-The default culture (if set) of the label.
+Specifies the default culture (if set) of the label.
 
 
 </td>
@@ -120,7 +120,7 @@ any
 <td class="table-cell-comment">
 
 
-If a field is specified, represents the data item.
+Specifies the data item if a field is specified.
 
 
 </td>
@@ -155,7 +155,7 @@ string
 <td class="table-cell-comment">
 
 
-The default format of the label.
+Specifies the default format of the label.
 
 
 </td>
@@ -190,7 +190,7 @@ any
 <td class="table-cell-comment">
 
 
-The label options.
+Specifies the label options.
 
 
 </td>
@@ -225,7 +225,7 @@ Rect
 <td class="table-cell-comment">
 
 
-The rectangle that defines the normal position of the visual.
+Specifies the rectangle that defines the normal position of the visual.
 
 
 </td>
@@ -260,7 +260,7 @@ The rectangle that defines the normal position of the visual.
 <td class="table-cell-comment">
 
 
-The instance of the Chart component.
+Specifies the instance of the Chart component.
 
 
 </td>
@@ -295,7 +295,7 @@ string
 <td class="table-cell-comment">
 
 
-The text of the label.
+Specifies the text of the label.
 
 
 </td>
@@ -330,7 +330,7 @@ any
 <td class="table-cell-comment">
 
 
-The value of the label.
+Specifies the value of the label.
 
 
 </td>

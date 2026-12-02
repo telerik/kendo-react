@@ -7,7 +7,7 @@ slug: api_charts_plotbandlabel
 ---
 
 # PlotBandLabel
-The appearance configuration for the plot band label.
+Specifies the appearance configuration for the plot band label.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ The appearance configuration for the plot band label.
 <td class="table-cell-comment">
 
 
-The horizontal alignment of the label text.
+Specifies the horizontal alignment of the label text.
 
 By default, the label is aligned to the left.
 
@@ -92,7 +92,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the label. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the label. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -127,7 +127,7 @@ The background color of the label. Accepts a valid CSS color string, including h
 <td class="table-cell-comment">
 
 
-The border of the label.
+Specifies the border of the label.
 
 
 </td>
@@ -162,7 +162,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the plot band label text.
+Specifies the color of the plot band label text.
 Accepts a valid [CSS `color`](https://developer.mozilla.org/en-US/docs/Web/CSS/color)
 configuration string, including hex and rgb.
 
@@ -199,7 +199,7 @@ string
 <td class="table-cell-comment">
 
 
-The font of the plot band label text.
+Specifies the font of the plot band label text.
 Accepts a valid [CSS `font`](https://developer.mozilla.org/en-US/docs/Web/CSS/font)
 configuration string.
 
@@ -236,7 +236,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the label. A numeric value sets all margins.
+Specifies the margin of the label. A numeric value sets all margins.
 
 
 </td>
@@ -271,7 +271,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the label. A numeric value sets all paddings.
+Specifies the padding of the label. A numeric value sets all paddings.
 
 
 </td>
@@ -306,7 +306,7 @@ The padding of the label. A numeric value sets all paddings.
 <td class="table-cell-comment">
 
 
-The vertical position of the label inside the plot band.
+Specifies the vertical position of the label inside the plot band.
 
 By default, the label is aligned to the top.
 
@@ -348,7 +348,7 @@ number
 <td class="table-cell-comment">
 
 
-The rotation angle of the label. By default, the label is not rotated.
+Specifies the rotation angle of the label. By default, the label is not rotated.
 
 
 </td>
@@ -383,9 +383,9 @@ string
 <td class="table-cell-comment">
 
 
-The text of the label.
+Specifies the text of the label.
 
-> The text can be split into multiple lines by using line feed characters ("\n").
+You can split the text into multiple lines by using line feed characters ("\n").
 
 
 </td>
@@ -420,7 +420,7 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `false`, the will not display the plot band label.
+Determines whether to display the plot band label.
 By default, the plot band labels are not displayed.
 
 
@@ -440,7 +440,7 @@ By default, the plot band labels are not displayed.
 <code>
 
 
-(e: [PlotBandLabelVisualArgs]({% slug api_charts_plotbandlabelvisualargs %})) => Element
+(e: [PlotBandLabelVisualArgs]({% slug api_charts_plotbandlabelvisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -456,12 +456,12 @@ By default, the plot band labels are not displayed.
 <td class="table-cell-comment">
 
 
-A function that can be used to create a custom visual for the label.
+Specifies a function that can be used to create a custom visual for the label.
 
 The available argument fields are:
 
 - `text`&mdash;The label text.
-- `rect`&mdash;The geometry [`Rect`](https://www.telerik.com/kendo-react-ui/components/drawing/api/geometry/rect) that defines where the visual has to be rendered.
+- `rect`&mdash;The geometry [`Rect`]({% slug api_kendo-drawing_geometry_rect %}) that defines where the visual has to be rendered.
 - `options`&mdash;The label options.
 - `createVisual`&mdash;A function that can be used to get the default visual.
 - `sender`&mdash;A reference to the Chart instance.

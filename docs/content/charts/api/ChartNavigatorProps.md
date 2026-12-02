@@ -34,7 +34,7 @@ Represents the props of the KendoReact ChartNavigator component.
 <code>
 
 
-CategoryAxis
+[CategoryAxis]({% slug api_charts_categoryaxis %})
 
 
 </code>
@@ -50,7 +50,7 @@ CategoryAxis
 <td class="table-cell-comment">
 
 
-The configuration options of the category axis.
+Specifies the configuration options of the category axis.
 
 
 </td>
@@ -85,7 +85,7 @@ The configuration options of the category axis.
 <td class="table-cell-comment">
 
 
-The default options of the navigator hint.
+Specifies the default options of the navigator hint.
 
 
 </td>
@@ -104,7 +104,7 @@ The default options of the navigator hint.
 <code>
 
 
-Pane
+[Pane]({% slug api_charts_pane %})
 
 
 </code>
@@ -120,7 +120,7 @@ Pane
 <td class="table-cell-comment">
 
 
-The configuration of the navigator pane.
+Specifies the navigator pane configuration.
 
 
 </td>
@@ -155,7 +155,7 @@ The configuration of the navigator pane.
 <td class="table-cell-comment">
 
 
-The position of the navigator.
+Specifies the position of the navigator.
 By default, the navigator is positioned at the bottom.
 
 
@@ -175,7 +175,7 @@ By default, the navigator is positioned at the bottom.
 <code>
 
 
-NavigatorSelect
+[NavigatorSelect]({% slug api_charts_navigatorselect %})
 
 
 </code>
@@ -191,7 +191,8 @@ NavigatorSelect
 <td class="table-cell-comment">
 
 
-Specifies the initially selected range. If no range is specified, the full range of values is shown.
+Specifies the initially selected range.
+If no range is specified, the full range of values is shown.
 
 
 </td>
@@ -210,7 +211,7 @@ Specifies the initially selected range. If no range is specified, the full range
 <code>
 
 
-Series | Series[]
+[Series]({% slug api_charts_series %}) | [Series]({% slug api_charts_series %})[]
 
 
 </code>
@@ -226,7 +227,9 @@ Series | Series[]
 <td class="table-cell-comment">
 
 
-An array of series definitions. Accepts the same options as the root series collection. Omitting the array and specifying a single series is also acceptable.
+An array of series definitions.
+Accepts the same options as the root series collection.
+Omitting the array and specifying a single series is also acceptable.
 
 
 </td>
@@ -261,7 +264,7 @@ boolean
 <td class="table-cell-comment">
 
 
-The visibility of the navigator.
+Specifies the visibility of the navigator.
 
 
 </td>

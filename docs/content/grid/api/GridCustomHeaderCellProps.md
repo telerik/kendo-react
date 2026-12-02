@@ -59,6 +59,45 @@ The default children of the table cell.
 <td class="table-cell-name">
 
 
+#### columnMenu?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ReactNode
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+The default column menu / filter button wrapper for the column.
+
+`null` when the column has no column menu configured. Render this inside your custom
+header cell to preserve the built-in filter popup, column menu, and their keyboard and
+accessibility behavior.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### columnMenuWrapperProps
 
 
@@ -199,6 +238,44 @@ The `click` event handler of the cell.
 <td class="table-cell-name">
 
 
+#### resizer?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ReactNode
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+The default column resize handle.
+
+Render this inside your custom header cell (typically as the last child) to preserve the
+built-in column resizing behavior.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### selectionChange
 
 
@@ -261,6 +338,45 @@ any
 
 
 The `selectionValue` event handler of the column in which the cell is located.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### sortIcon?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ReactNode
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+The default sort direction icon and sort-order badge for the column.
+
+`null` when the column is not currently sorted. Render this inside your custom header cell
+to keep the built-in sort indicator without reimplementing sort icon rendering. The
+click-to-sort behavior remains attached to the `onClick` prop.
 
 
 </td>
@@ -337,6 +453,46 @@ string
 
 
 The title of the column in which the cell is located.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### titleElement?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ReactNode
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+The default column title element (`<span class="k-column-title">` with the column title text).
+
+Render this inside your custom header cell to reuse the built-in title styling and the
+grouping-row text class instead of rebuilding the title span yourself. Combine it with
+additional custom content (icons, badges, etc.) to keep the default appearance while
+extending it.
 
 
 </td>

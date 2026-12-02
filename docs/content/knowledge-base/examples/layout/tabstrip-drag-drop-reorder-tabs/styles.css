@@ -16,6 +16,13 @@
     opacity: 0.4;
 }
 
+.tab-drag-hint {
+    position: fixed;
+    width: 1px;
+    height: 1px;
+    pointer-events: none;
+}
+
 .reorder-icon {
     opacity: 0.6;
 }

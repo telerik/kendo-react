@@ -4,6 +4,8 @@ description: 'Get started with the SchedulerFormEditor component and learn how t
 components: ['scheduler']
 slug: overview_customization_form_editor_scheduler
 position: 2
+tag: updated
+release_tag: Q4 2026
 ---
 
 # Editor Customization
@@ -52,12 +54,20 @@ For each `field`, we expose an `Editor` property and where applicable a `Label` 
 
 The following example demonstrates how to provide custom editor components.
 
-{% meta height:500 %}
+{% meta height:800 %}
 {% embed_file customization/editor/default-editor/replacing-editors/func/app.tsx preview %}
 {% embed_file customization/editor/default-editor/replacing-editors/func/main.tsx %}
 {% embed_file customization/editor/default-editor/replacing-editors/func/custom-form-editor.tsx %}
 {% embed_file customization/editor/default-editor/replacing-editors/func/custom-form.tsx %}
 {% endmeta %}
+
+### Customizing the Recurrence Summary
+
+Use the [`recurrenceSummaryTemplate`](slug:api_scheduler_schedulerformeditorprops#recurrenceSummaryTemplate) property to replace the summary shown below the recurrence button and inside the recurrence dialog. The template receives the `recurrenceRule`, the parsed rule, and the default summary text. It renders only when the event has a recurrence rule.
+
+The following example customizes the recurrence summary in both the event editor and the recurrence dialog.
+
+<demo metaUrl="scheduler/customization/editor/recurrence-summary/" height="750"></demo>
 
 ## Provide Custom Editor
 

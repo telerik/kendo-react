@@ -6,7 +6,7 @@ slug: overview_colorpicker
 position: 1
 ---
 
-# KendoReact ColorPicker Overview
+# ColorPicker Overview
 
 The ColorPicker enables the user to select and submit color values.
 

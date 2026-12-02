@@ -49,4 +49,4 @@ The Window can be animated with CSS.
 	}
 ```
 
-A runnable example is available [here.](https://stackblitz.com/edit/kendo-react-widnow-animation?file=app/main.jsx)
+A runnable example is available in the [window animation StackBlitz demo](https://stackblitz.com/edit/kendo-react-widnow-animation?file=app/main.jsx).

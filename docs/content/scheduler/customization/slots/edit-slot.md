@@ -1,9 +1,11 @@
 ---
 title: EditSlot
 description: 'Overview of the SchedulerEditSlot component. Provide custom editing logic by extend ing the SchedulerEditSlot component'
-components: ["scheduler"]
+components: ['scheduler']
 slug: edit-slot_slots_scheduler
 position: 3
+tag: updated
+release_tag: Q4 2026
 ---
 
 # SchedulerEditSlot
@@ -17,15 +19,15 @@ To extend the default `SchedulerEditSlot`, set the [editSlot]({% slug api_schedu
 The `SchedulerEditSlot` exposes the following properties to allow controlling the internal edit state.
 
 -   [formItem]({% slug api_scheduler_schedulereditslotprops %}#toc-formitem) and [onFormItemChange]({% slug api_scheduler_schedulereditslotprops %}#toc-onformitemchange)
+-   [quickCreateFormItem](slug:api_scheduler_schedulereditslotprops#quickCreateFormItem) and [onQuickCreateFormItemChange](slug:api_scheduler_schedulereditslotprops#onQuickCreateFormItemChange)
 
 To control the state, provide the the `value`-`handler` pair. For example, if you want to control the `formItem`, provide your own `onFormItemChange` handler, modify the `DataItem` as needed, and pass it back through the `formItem` property.
 
-The following example demonstrates controlling the `formItem` state to disallow item creation outside working hours. We will be using the `view` slot from the [SchedulerViewSlot]({% slug slot_slots_scheduler %}) article.
+To restrict event creation, control both pairs: `quickCreateFormItem` opens the quick-create popover, and `formItem` opens the full editor. Always accept `null` so that the popover and editor can close.
 
-{% meta height:780 %}
-{% embed_file slots/edit-slot/controlled-state/func/app.tsx preview %}
-{% embed_file slots/edit-slot/controlled-state/func/main.tsx %}
-{% endmeta %}
+The following example demonstrates controlling both states to disallow item creation outside working hours. We will be using the `view` slot from the [SchedulerViewSlot]({% slug slot_slots_scheduler %}) article.
+
+<demo metaUrl="scheduler/slots/edit-slot/controlled-state/func/" height="780"></demo>
 
 ## Suggested Links
 

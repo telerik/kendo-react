@@ -7,8 +7,18 @@ slug: api_charts_dashtype
 ---
 
 # DashType
-The dash line type.
+Specifies the dash line type.
 
+The possible values are:
+- `"dash"`&mdash;Creates a line that consists of dashes.
+- `"dashDot"`&mdash;Creates a line that consists of a repeating dash-dot pattern.
+- `"dot"`&mdash;Creates a line that consists of dots.
+- `"longDash"`&mdash;Creates a line that consists of a repeating long-dash pattern.
+- `"longDashDot"`&mdash;Creates a line that consists of a repeating long-dash-dot pattern.
+- `"longDashDotDot"`&mdash;Creates a line that consists of a repeating long-dash-dot-dot pattern.
+- `"solid"`&mdash;Creates a solid line.
+
+Basic usage of the `dashType` option in the Chart value axis configuration.
 ```jsx
 import {
  Chart,

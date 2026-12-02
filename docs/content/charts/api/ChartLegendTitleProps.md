@@ -50,12 +50,7 @@ Represents the props of the KendoReact ChartLegendTitle component.
 <td class="table-cell-comment">
 
 
-The alignment of the title.
-
-The available options are:
-- `"center"`&mdash;The text is aligned to the middle.
-- `"left"`&mdash;The text is aligned to the left.
-- `"right"`&mdash;The text is aligned to the right.
+Specifies the alignment of the title.
 
 
 </td>
@@ -90,7 +85,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the title. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the title. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -125,7 +120,7 @@ The background color of the title. Accepts a valid CSS color string, including h
 <td class="table-cell-comment">
 
 
-The border of the title.
+Specifies the border of the title.
 
 
 </td>
@@ -160,7 +155,7 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the title. Accepts a valid CSS color string, including hex and rgb.
+Specifies the text color of the title. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -195,7 +190,7 @@ string
 <td class="table-cell-comment">
 
 
-The font of the title.
+Specifies the font of the title.
 
 
 </td>
@@ -230,7 +225,7 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the title. A numeric value sets all margins.
+Specifies the margin of the title. A numeric value sets all margins.
 
 
 </td>
@@ -265,7 +260,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the title. A numeric value sets all margins.
+Specifies the padding of the title. A numeric value sets all margins.
 
 
 </td>
@@ -300,11 +295,7 @@ The padding of the title. A numeric value sets all margins.
 <td class="table-cell-comment">
 
 
-The position of the title.
-
-The available options are:
-- `"bottom"`&mdash;The title is positioned beneath the legend.
-- `"top"`&mdash;The title is positioned above the legend.
+Specifies the position of the title.
 
 
 </td>
@@ -339,7 +330,7 @@ string
 <td class="table-cell-comment">
 
 
-The text of the title.
+Specifies the text of the title.
 You can split the text into multiple lines by using the line feed characters ("\n").
 
 
@@ -375,7 +366,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the Legend title. By default, the title is displayed.
+Determines whether the Chart displays the Legend title.
+When set to `true`, the title is visible. By default, the title is displayed.
 
 
 </td>
@@ -394,7 +386,7 @@ If set to `true`, the Chart displays the Legend title. By default, the title is 
 <code>
 
 
-(args: [TitleVisualArgs]({% slug api_charts_titlevisualargs %})) => Element
+(args: [TitleVisualArgs]({% slug api_charts_titlevisualargs %})&lt;[Chart]({% slug api_charts_chart %})&gt;) => Element
 
 
 </code>
@@ -410,7 +402,7 @@ If set to `true`, the Chart displays the Legend title. By default, the title is 
 <td class="table-cell-comment">
 
 
-A function for creating a custom visual for the title.
+Specifies a function for creating a custom visual for the title.
 
 
 </td>

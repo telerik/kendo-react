@@ -1,22 +1,19 @@
 ---
-title: Disabled Chip
-description: 'Enable or disable the KendoReact Chip in React projects.'
-components: ["chip"]
+title: Disabled State
+description: 'Learn how to disable individual Chips in the KendoReact ChipList so that users cannot interact with them.'
+components: ['chip']
 slug: disabled_chip
-position: 4
+position: 8
 ---
 
-# Disabled Chip
+# Chip Disabled State
 
-By default, the Chip is enabled.
+The Chip is enabled by default. Set its [`disabled`](slug:api_buttons_chipprops#toc-disabled) prop to `true` to prevent users from interacting with it.
 
-To disable the Chip, set the [`disabled`]({% slug api_buttons_chipprops %}#toc-disabled) property to `true`.
+The following example demonstrates disabling individual Chips in a ChipList.
 
-{% meta height:130 %}
-{% embed_file chip/disabled/func/app.tsx preview %}
-{% embed_file chip/disabled/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/chip/disabled/func/" height="130"></demo>
 
 ## Suggested Links
 
--   [API Reference of the Chip]({% slug api_buttons_chipprops %})
+-   [API Reference of the Chip](slug:api_buttons_chipprops)

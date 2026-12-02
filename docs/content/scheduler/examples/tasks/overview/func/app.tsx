@@ -8,7 +8,12 @@ const CustomTask = (props: SchedulerTaskProps) => {
             {...props}
             style={{
                 ...props.style,
-                backgroundColor: props.isAllDay ? '#ccccff' : '#ffcccc',
+                backgroundColor: props.isAllDay
+                    ? 'color-mix(in srgb, #5B4BC4 18%, var(--kendo-color-app-surface))'
+                    : 'color-mix(in srgb, #D33F00 18%, var(--kendo-color-app-surface))',
+                color: 'var(--kendo-color-on-app-surface)',
+                boxShadow: `inset 3px 0 0 0 ${props.isAllDay ? '#5B4BC4' : '#D33F00'}`,
+                paddingInlineStart: 12,
                 borderRadius: '8px',
                 height: 32
             }}

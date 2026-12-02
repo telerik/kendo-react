@@ -59,6 +59,23 @@ const ButtonContainer = () => {
                         />
                     </div>
                 </div>
+
+                <div className="col-xs-12 col-sm-6 example-col">
+                    <p>Image icon</p>
+                    <div className="buttons-container">
+                        <DropDownButton
+                            className="buttons-container-button"
+                            items={settings}
+                            imageUrl="https://demos.telerik.com/kendo-ui/content/shared/icons/sports/golf.png"
+                            text="User Settings"
+                        />
+                        <DropDownButton
+                            className="buttons-container-button k-ml-4"
+                            items={settings}
+                            imageUrl="https://demos.telerik.com/kendo-ui/content/shared/icons/sports/golf.png"
+                        />
+                    </div>
+                </div>
             </div>
         </div>
     );

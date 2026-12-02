@@ -5,31 +5,19 @@ slug: overview_dialogs
 position: 0
 ---
 
-# KendoReact Dialogs Overview
+# React Dialogs Overview
 
 The KendoReact Dialogs is a collection of free, customizable, responsive, and interactive UI components that you can use to trigger actions or display content in your React apps.
 
 <CtaPanelOverview></CtaPanelOverview>
 
-The following demo shows the components included in the KendoReact Dialogs package:
+## React Dialogs Example
 
-{% meta height:480 %}
-{% embed_file overview/overview-combined/func/app.tsx preview %}
-{% embed_file overview/overview-combined/func/main.tsx %}
-{% embed_file overview/overview-combined/func/styles.css %}
-{% endmeta %}
+<demo metaUrl="dialogs/overview/overview-combined/func/" height="480"></demo>
 
-## What are the KendoReact Dialogs?
-
-The Dialogs are native KendoReact components that provide a way to display modal dialogs built specifically for the React ecosystem and distributed via npm.
-
-> [@progress/kendo-react-dialogs](https://www.npmjs.com/package/@progress/kendo-react-dialogs)
-
-### Package Contents
+## Available Components
 
 All KendoReact Dialogs are freely available for use without a commercial license.
-
-The package provides the following free React components:
 
 <Row>
   <Column count={12}>
@@ -54,40 +42,40 @@ The package provides the following free React components:
   </Column>
 </Row>
 
-### Key Features
+## React Dialogs Key Features
 
 The KendoReact Dialogs provide the following key features. Note that this is not an exhaustive list.
 
--   Highly customizable and easy to style **appearance**
-    -   [Built-in themes](slug://themesandstyles)
-    -   [Theme customization](slug://customizingthemes)
-    -   [Custom themes](slug://themebuilder)
--   Fully customizable [Action Buttons](slug://actionbuttons_dialog)
--   Flexible [Title customization](slug://title_dialog)
--   Adjustable dimensions via the `width` and `height` properties
--   [Globalization](slug://globalization_dialog)
--   Out-of-the-box **accessibility** and **keyboard navigation**
+### Appearance
 
-## How Do the KendoReact Dialogs Work?
+The Dialogs inherit their colors and styles from the current [Kendo UI theme](slug:themesandstyles). You can customize their appearance through [theme variables](slug:customizingthemes) or create [custom themes](slug:themebuilder).
 
-> The KendoReact Dialogs provide [free React dialogs](#package-contents) that don't require a commercial license key or an active trial license key to install or use.
+### Action Buttons
 
-The KendoReact Dialogs are built natively for React, with no dependencies. They leverage key React concepts such as components-based architecture, props and state management, conditional rendering, and event handling.
+The Dialog provides fully customizable action buttons. [Read more about action buttons...](slug:actionbuttons_dialog)
 
-You have complete control over your React dialogs and you can extend or override their default behaviors and appearance via props and event handlers.
+### Title
 
-### React Dialogs with Other KendoReact Components
+The Dialog provides flexible title customization. [Read more about title customization...](slug:title_dialog)
 
-You can combine multiple KendoReact components with the React dialogs in the same application:
+### Dimensions
 
--   Display confirmation Dialog in a [Grid](slug://overview_grid) for row actions
--   Embed [Form](slug://overview_form) inside a Window
+The Dialogs provide adjustable dimensions through the `width` and `height` properties. [Read more about Dialog dimensions...](slug:dimensions_dialog)
 
-> The Dialogs package is a dependency for multiple other KendoReact components.
+### Globalization
 
-### React Dialogs with Other Telerik Components
+The Dialog supports globalization. [Read more about globalization...](slug:globalization_dialog)
 
-Based on the frameworks and technologies used in your project, you can combine UI components from different Telerik and Progress suites.
+### Accessibility and Keyboard Navigation
+
+The Dialogs provide out-of-the-box accessibility and keyboard navigation.
+
+- [Read more about Dialog accessibility...](slug:accessibility_dialog)
+- [Read more about Dialog keyboard navigation...](slug:keyboard_navigation_dialog)
+
+## Licensing
+
+The KendoReact Dialogs package is completely free to use in commercial and non-commercial applications&mdash;no license, trial, or registration with Progress or Telerik is required.
 
 ## Frequently Asked Questions
 
@@ -99,27 +87,27 @@ Yes. All KendoReact Dialogs are free to use without any license or registration 
 
 To create an dialog in React, you need to install the KendoReact Dialogs package and then import the respective dialog components in your application. After that, you can use the various available dialogs in your React application. For more information, refer to the [Getting Started with the KendoReact Dialogs](slug://get_started_dialogs) article.
 
-### What are the Available Support Options?
+## Support Options
 
 For any questions about the use of the KendoReact Dialogs, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
 
--   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
--   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap) provide information on the features in discussion and also those planned for release.
--   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+- KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+- The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
+- [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap) provide information on the features in discussion and also those planned for release.
+- KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react/issues) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+- Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
-**KendoReact license holders and anyone in an active trial** can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+## Learning Resources
 
-Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
+- [Getting Started with KendoReact](slug:getting_started)
+- [Getting Started with the KendoReact Dialogs](slug:get_started_dialogs)
+- [API Reference of the KendoReact Dialogs](slug:api_dialogs)
+- [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+- [Video Courses](slug:virtualclass)
+- [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+- [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)
 
-## Suggested Links
+### Sample Applications
 
--   [Getting Started with the KendoReact Free Components](https://www.telerik.com/kendo-react-ui/components/getting-started)
-
--   [Getting Started with the KendoReact Dialogs]({% slug get_started_dialogs %})
--   [Getting Started with KendoReact (Online Guide)]({% slug getting_started %})
--   [Getting Started with KendoReact (Video Tutorials)](https://www.telerik.com/kendo-react-ui/resources#videos)
--   [Virtual Classroom (Introductory Course Available to Trial and Commercial License Holders)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
--   [React UI Components](https://www.telerik.com/kendo-react-ui/)
--   [Getting Started with the KendoReact Free Components](slug:getting_started_free_vs_premium)
--   [Explore the Free Project Tracker Sample Application](slug:project-tracker-with-free-components)
--   [Free Project Tracker app page template (built with free components)](https://www.telerik.com/design-system/docs/ui-templates/templates/project-tracker/)
+- [Explore the Free Project Tracker Sample Application](slug:project-tracker-with-free-components)
+- [Free Project Tracker app page template (built with free components)](https://www.telerik.com/design-system/docs/ui-templates/templates/project-tracker/)

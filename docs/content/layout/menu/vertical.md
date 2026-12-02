@@ -3,7 +3,7 @@ title: Vertical Menu
 description: "Display the KendoReact Menu vertically in React projects."
 components: ["menu"]
 slug: vertical_menu
-position: 4
+position: 6
 ---
 
 # Vertical Menu

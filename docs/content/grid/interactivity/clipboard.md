@@ -36,6 +36,8 @@ As a result, the Grid allows you to:
 
 The [`populateClipboardData`](slug:api_data-tools_populateclipboarddata) function populates the clipboard data. It takes the [`ClipboardDataEvent`](slug:api_data-tools_clipboarddataevent) event arguments, the current data loaded in the Grid and the selection state, and returns the [ClipboardData](slug:api_data-tools_clipboarddata) containing the collection of copied and pasted items.
 
+When calling `populateClipboardData` yourself, retain both `copiedItems` and `clipboardData` from the last copy or cut action and pass them as `previousCopiedItems` and `previousCopiedText` on subsequent calls. Matching native pastes use these values to preserve the original cell data when formula protection is enabled.
+
 In case you want to disable any of the copy/paste/cut operations, you can determine the current action type based on the `event.type` value of the `ClipboardDataEvent` object.
 
 The following example demonstrates how to cut or copy selected row(s) and paste the copied content in the same Grid or in Microsoft Excel.
@@ -52,6 +54,9 @@ The content of the Grid is copied in an Excel compatible format where the cells 
 -   [`cellDelimitter`](slug:api_data-tools_clipboardsettings#toc-celldelimiter)&mdash;Determines what is the delimiter used to separate the cells. Defaults to `'\t'`.
 -   [`copyHeaders`](slug:api_data-tools_clipboardsettings#toc-copyheaders)&mdash;Determines whether column titles or field names will be included in the generated data during the `copy` and `cut` actions. Defaults to `false`.
 -   [`newLineDelimiter`](slug:api_data-tools_clipboardsettings#toc-newlinedelimiter)&mdash;Determines what is the delimiter used to separate the rows. Defaults to `'\r\n'`.
+-   [`preventFormulaInjection`](slug:api_data-tools_clipboardsettings#toc-preventformulainjection)&mdash;Prefixes copied values that start with `=`, `+`, `-`, `@`, tab, or carriage return with an apostrophe to prevent spreadsheet formula injection. Defaults to `true`; set to `false` only when copying trusted data that must retain these prefixes.
+
+Copied values containing cell or row delimiters, newlines, or double quotes are quoted so they remain in one cell when pasted into a spreadsheet or back into the Grid.
 
 The following example illustrates how by activating the `copyHeaders` prop you gain the ability to copy the headers of the selected cells, regardless of whether the headers are included in the current selection. To test this functionality copy a range of cells from the Grid below and paste them in Microsoft Excel:
 

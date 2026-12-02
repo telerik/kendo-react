@@ -19,13 +19,13 @@ const App = () => {
     return (
         <div className="example">
             <div className="row">
-                <div className="col-6">
+                <div className="col-4">
                     <p>Horizontal offset</p>
-                    <NumericTextBox value={xValue} onChange={handleXChange} />
+                    <NumericTextBox style={{ width: '250px' }} value={xValue} onChange={handleXChange} />
                 </div>
-                <div className="col-6">
+                <div className="col-4">
                     <p>Vertical offset</p>
-                    <NumericTextBox value={yValue} onChange={handleYChange} />
+                    <NumericTextBox style={{ width: '250px' }} value={yValue} onChange={handleYChange} />
                 </div>
             </div>
 

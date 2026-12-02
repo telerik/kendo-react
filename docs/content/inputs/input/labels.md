@@ -6,7 +6,7 @@ slug: labels_input
 position: 2
 ---
 
-## Labels
+# Labels
 
 The KendoReact Input component enables you to render different labels.
 

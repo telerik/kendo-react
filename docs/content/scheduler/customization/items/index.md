@@ -1,7 +1,7 @@
 ---
 title: Overview
 description: 'Learn hot to customize the existing items inside the scheduler. Provide custom visuals, positioning logic or extend the editing functionality of the items inside the KendoReact Scheduler component'
-components: ["scheduler"]
+components: ['scheduler']
 slug: overview_items_scheduler
 position: 0
 ---
@@ -9,6 +9,8 @@ position: 0
 # Items Overview
 
 The KendoReact [Scheduler]({% slug overview_scheduler %}) component transforms the provided [data]({% slug api_scheduler_schedulerprops %}#toc-data) collection into `Item` components.
+
+> The [Agenda view]({% slug agenda_view_scheduler %}) does not render `Item` components. It renders `Task` components instead, so the `item`, `viewItem` and `editItem` properties have no effect on it. To customize the events in the Agenda view, use the [`task`, `viewTask` and `editTask`]({% slug overview_tasks_scheduler %}) properties.
 
 ## Item Composition
 
@@ -75,13 +77,13 @@ To customize a specific part of the `Item` tree, provide the corresponding [item
 
 For example, if you want to modify the visual part of all items inside the [Scheduler]({% slug overview_scheduler %}), set the [item]({% slug api_scheduler_schedulerprops %}#toc-item) property. But first, let's define our `CustomItem`.
 
-The following `CustomItem` modifies the `style` property based on the `isAllDay` property.
+The following `CustomItem` adds a `className` based on the custom `category` field of the event, so that each category can be styled through CSS.
 
 ```jsx-no-run
 const CustomItem = (props) => (
     <SchedulerItem
         {...props}
-        style={{ ...props.style, backgroundColor: props.isAllDay ? 'pink' : 'blue' }}
+        className={`event-${props.dataItem.category}`}
     />)
 ```
 
@@ -94,7 +96,7 @@ Now lets tell the `Scheduler` to use our component instead of the default one.
 </Scheduler>
 ```
 
-Pass some dummy data and see our custom items in action. The following example changes the color of every item inside the `Scheduler`.
+Pass some dummy data and see our custom items in action. The following example styles every item inside the `Scheduler` by its category.
 
 {% meta height:780 %}
 {% embed_file items/overview/func/app.tsx preview %}

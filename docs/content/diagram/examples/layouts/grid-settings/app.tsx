@@ -1,6 +1,5 @@
 import * as React from 'react';
-import { Diagram, DiagramLayout } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
+import { Diagram, DiagramWidget, DiagramLayout } from '@progress/kendo-react-diagram';
 import { shapes, connections } from './data';
 
 const treeLayout: DiagramLayout = {

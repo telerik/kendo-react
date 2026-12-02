@@ -9,6 +9,8 @@ slug: api_layout_splitter
 # Splitter
 Represents the [KendoReact Splitter component](https://www.telerik.com/kendo-react-ui/components/layout/splitter).
 
+A [Functional Component](https://react.dev/reference/react/Component).
+
 ```jsx
 const App = () => {
    return (
@@ -52,7 +54,7 @@ const App = () => {
 <code>
 
 
-Readonly&lt;[SplitterProps]({% slug api_layout_splitterprops %})&gt;
+[SplitterProps]({% slug api_layout_splitterprops %}) [intersected](https://www.typescriptlang.org/docs/handbook/advanced-types.html#intersection-types) with RefAttributes&lt;[SplitterHandle]({% slug api_layout_splitterhandle %})&gt;
 
 
 </code>

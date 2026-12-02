@@ -7,7 +7,7 @@ slug: api_charts_trendlineforecast
 ---
 
 # TrendlineForecast
-The series trendline forecast settings.
+Specifies the series trendline forecast settings.
 
 
 <table class="api-table api-table-properties">
@@ -50,7 +50,7 @@ number
 <td class="table-cell-comment">
 
 
-The number of intervals to extend the trendline after the last data point.
+Specifies the number of intervals to extend the trendline after the last data point.
 
 
 </td>
@@ -85,7 +85,7 @@ number
 <td class="table-cell-comment">
 
 
-The number of intervals to extend the trendline before the first data point.
+Specifies the number of intervals to extend the trendline before the first data point.
 
 
 </td>

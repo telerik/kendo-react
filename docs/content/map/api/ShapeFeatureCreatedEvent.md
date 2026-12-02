@@ -174,7 +174,7 @@ A reference to the `dataItem.properties` object.
 <code>
 
 
-[Map]({% slug api_map_map %})
+[MapHandle]({% slug api_map_maphandle %})
 
 
 </code>

@@ -39,6 +39,7 @@ const saveState = (state: any) => {
     cookies().set(TAG, JSON.stringify(state));
 };
 const onDataStateChange = async (event: ServerEvent<GridDataStateChangeEvent>) => {
+    // Required so the Grid runs this callback on the server.
     'use server';
 
     saveState(event.dataState);

@@ -7,8 +7,19 @@ slug: api_charts_baseunit
 ---
 
 # BaseUnit
-The `baseUnit` type of an X or Y axis.
+Specifies the `baseUnit` type of an X or Y axis.
 
+The possible values are:
+- `"milliseconds"`&mdash;Sets the base unit to milliseconds.
+- `"seconds"`&mdash;Sets the base unit to seconds.
+- `"minutes"`&mdash;Sets the base unit to minutes.
+- `"hours"`&mdash;Sets the base unit to hours.
+- `"days"`&mdash;Sets the base unit to days.
+- `"weeks"`&mdash;Sets the base unit to weeks.
+- `"months"`&mdash;Sets the base unit to months.
+- `"years"`&mdash;Sets the base unit to years.
+
+Basic usage of the `baseUnit` option in the Chart value axis configuration.
 ```jsx
 import {
  Chart,

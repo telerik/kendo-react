@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { SpeechToTextButton } from '@progress/kendo-react-buttons';
-import { DropDownList } from '@progress/kendo-react-dropdowns';
+import { SpeechToTextButton, SpeechToTextErrorEvent, SpeechToTextResultEvent } from '@progress/kendo-react-buttons';
+import { DropDownList, DropDownListChangeEvent } from '@progress/kendo-react-dropdowns';
+import { Label } from '@progress/kendo-react-labels';
 import './styles.css';
 
 const alternativesOptions = [
@@ -14,7 +15,7 @@ const App = () => {
     const [isListening, setIsListening] = useState(false);
     const [maxAlternatives, setMaxAlternatives] = useState(alternativesOptions[1]);
     const [statusText, setStatusText] = useState('Ready to listen');
-    const [currentAlternatives, setCurrentAlternatives] = useState<{ transcript: string; confidence?: number }[]>([]);
+    const [currentAlternatives, setCurrentAlternatives] = useState<{ transcript: string; confidence: number }[]>([]);
 
     const onStart = () => {
         setIsListening(true);
@@ -26,13 +27,13 @@ const App = () => {
         setStatusText('Ready to listen');
     };
 
-    const onError = (event) => {
+    const onError = (event: SpeechToTextErrorEvent) => {
         setIsListening(false);
         setStatusText('Error occurred');
         console.error('Speech recognition error:', event);
     };
 
-    const onResult = (event) => {
+    const onResult = (event: SpeechToTextResultEvent) => {
         const { isFinal, alternatives } = event;
         if (isFinal && alternatives.length > 0) {
             setCurrentAlternatives(alternatives);
@@ -40,7 +41,7 @@ const App = () => {
         }
     };
 
-    const onConfigChange = (e) => {
+    const onConfigChange = (e: DropDownListChangeEvent) => {
         setMaxAlternatives(e.value);
         setCurrentAlternatives([]);
         setStatusText('Ready to listen');
@@ -52,7 +53,7 @@ const App = () => {
                 <p>Configure maxAlternatives to see different interpretations of your speech</p>
 
                 <div className="config-controls">
-                    <label htmlFor="max-alternatives">Max Alternatives:</label>
+                    <Label editorId="max-alternatives">Max Alternatives:</Label>
                     <DropDownList
                         id="max-alternatives"
                         data={alternativesOptions}
@@ -62,9 +63,7 @@ const App = () => {
                         onChange={onConfigChange}
                         style={{ width: '200px' }}
                     />
-                    <p className="config-description">
-                        Current setting: {maxAlternatives.text} alternative{maxAlternatives.value > 1 ? 's' : ''}
-                    </p>
+                    <p className="config-description">Requested alternatives: {maxAlternatives.text}</p>
                 </div>
 
                 <div className="speech-controls">
@@ -88,7 +87,7 @@ const App = () => {
                                     <span className="alternative-rank">
                                         {index === 0 ? 'Primary' : `Alternative ${index}`}
                                     </span>
-                                    {alt.confidence && (
+                                    {alt.confidence !== undefined && (
                                         <span className="confidence-score">
                                             {(alt.confidence * 100).toFixed(1)}% confidence
                                         </span>

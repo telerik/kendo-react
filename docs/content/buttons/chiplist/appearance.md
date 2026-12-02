@@ -1,90 +1,89 @@
 ---
 title: Appearance
-description: 'Add alternative styling options to the KendoReact ChipList in React projects.'
-components: ["chiplist"]
+description: 'Configure the size, roundness, fill mode, and theme color of the Chips in the KendoReact ChipList to match your application design.'
+components: ['chiplist']
 slug: appearance_chiplist
-position: 6
+position: 5
 ---
 
-# Appearance
+# ChipList Appearance
 
-The ChipList provides a predefined set of appearance options.
+The ChipList provides a [`size`](slug:api_buttons_chiplistprops#toc-size) option that applies to all of its Chips. To set the roundness, fill mode, and theme color, pass a custom Chip through the [`chip`](slug:api_buttons_chiplistprops#toc-chip) property.
 
 Apart from the default vision of the ChipList, these alternative styling options enable you to configure each individual aspect of the appearance of a ChipList.
 
--   [`size`]({% slug api_buttons_chiplistprops %}#toc-size)
-
-The following example showcases the different sizes in action:
-
-{% meta height:100 %}
-{% embed_file chiplist/appearance/func/app.tsx preview %}
-{% embed_file chiplist/appearance/func/main.tsx %}
-{% embed_file chiplist/appearance/func/styles.css %}
-{% endmeta %}
-
-You can also use the [`chip`]({% slug api_buttons_chiplistprops %}#toc-chip) prop to pass a `Chip` component and apply the following options:
-
--   [Border Radius](#chip-border-radius)
+-   [Size](#size)
+-   [Roundness](#chip-roundness)
 -   [Fill Mode](#chip-fill-mode)
 -   [Theme Color](#chip-theme-color)
--   [SVG Icon](#chip-with-svg-icons)
--   [Icon](#chip-with-icons)
+
+The following example demonstrates all the available appearance options of the ChipList in a single, configurable demo.
+
+<demo metaUrl="buttons/chiplist/appearance/func/" height="250"></demo>
+
+## Size
+
+The KendoReact ChipList enables you to configure the size of its Chips by using the [`size`](slug:api_buttons_chiplistprops#toc-size) property.
+
+The [`size`](slug:api_buttons_chiplistprops#toc-size) option supports the following values:
+
+-   `small`
+-   `medium`
+-   `large`
+
+If you omit the property, the active Kendo theme controls the default appearance.
+
+The following example demonstrates how to define the size of the ChipList.
+
+<demo metaUrl="buttons/chiplist/appearance/size/" height="100"></demo>
+
+## Chip Roundness
+
+The ChipList lets you apply different roundness to its Chips through the [`rounded`](slug:api_buttons_chipprops#toc-rounded) property of the custom Chip.
+
+The [`rounded`](slug:api_buttons_chipprops#toc-rounded) option supports the following values:
+
+-   `small`
+-   `medium`
+-   `large`
+-   `full`
+-   `none`
+
+The following example demonstrates how to define the border radius of the ChipList Chips.
+
+<demo metaUrl="buttons/chiplist/appearance/border-radius/" height="100"></demo>
 
 ## Chip Fill Mode
 
-Fill modes create a certain look-and-feel of the UI and also signify hierarchy between components of the same type. The Chip allows you to set different fill modes by using the [`fillMode`]({% slug api_buttons_chipprops %}#toc-fillmode) property.
+The ChipList allows you to set different fill modes for its Chips by using the [`fillMode`](slug:api_buttons_chipprops#toc-fillMode) property of the Chip.
 
-{% meta height:100 %}
-{% embed_file chiplist/appearance/fill-mode/app.tsx preview %}
-{% embed_file chiplist/appearance/fill-mode/main.tsx %}
-{% endmeta %}
+The [`fillMode`](slug:api_buttons_chipprops#toc-fillMode) option supports the following values:
 
-## Chip Border Radius
+-   `solid`
+-   `outline`
 
-The Chip provides the [`rounded`]({% slug api_buttons_chipprops %}#rounded) property that enables you to control how much `border radius` will apply to the rendered Chip.
+The following example demonstrates how to define the fill mode of the ChipList Chips.
 
-{% meta height:100 %}
-{% embed_file chiplist/appearance/border-radius/app.tsx preview %}
-{% embed_file chiplist/appearance/border-radius/main.tsx %}
-{% endmeta %}
-
-## Chip with SVG icons
-
-You can render an SVG icon through the [`svgIcon`]({% slug api_buttons_chipprops %}#toc-svgicon) property.
-
-{% meta height:120 %}
-{% embed_file chiplist/appearance/svg-icons/app.tsx preview %}
-{% embed_file chiplist/appearance/svg-icons/main.tsx %}
-{% endmeta %}
-
-## Chip with Avatars
-
-The Chip enables you to render an avatar through the [`avatar`]({% slug api_buttons_chipprops %}#toc-avatar) property.
-
-{% meta height:120 %}
-{% embed_file chiplist/appearance/avatar/app.tsx preview %}
-{% embed_file chiplist/appearance/avatar/main.tsx %}
-{% endmeta %}
-
-## Chip with Icons
-
-Font icons can be rendered through the [`icon`]({% slug api_buttons_chipprops %}#toc-icon) property.
-
-{% meta height:120 %}
-{% embed_file chiplist/appearance/icon/app.tsx preview %}
-{% embed_file chiplist/appearance/icon/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/chiplist/appearance/fill-mode/" height="100"></demo>
 
 ## Chip Theme Color
 
-The Chip allows you to set different theme colors by using the [`themeColor`]({% slug api_buttons_chipprops %}#toc-themecolor) property.
+The ChipList allows you to set different theme colors for its Chips with the [`themeColor`](slug:api_buttons_chipprops#toc-themeColor) property of the custom Chip.
 
-{% meta height:100 %}
-{% embed_file chiplist/appearance/theme-color/app.tsx preview %}
-{% embed_file chiplist/appearance/theme-color/main.tsx %}
-{% endmeta %}
+The [`themeColor`](slug:api_buttons_chipprops#toc-themeColor) option supports the following values:
+
+-   `base`
+-   `info`
+-   `success`
+-   `warning`
+-   `error`
+
+The following example demonstrates how to define the theme color of the ChipList Chips.
+
+<demo metaUrl="buttons/chiplist/appearance/theme-color/" height="100"></demo>
 
 ## Suggested Links
 
--   [API Reference of the ChipList]({% slug api_buttons_chiplistprops %})
--   [Creating Custom Styles]({% slug themebuilder %})
+-   [API Reference of the ChipList](slug:api_buttons_chiplistprops)
+-   [Chip Appearance](slug:appearance_chip)
+-   [Creating Custom Styles with ThemeBuilder](slug:themebuilder)

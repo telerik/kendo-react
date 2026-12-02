@@ -1,73 +1,93 @@
 import * as React from 'react';
+import { ChipList, Chip, ChipProps } from '@progress/kendo-react-buttons';
 import {
-  ChipListDataChangeEvent,
-  ChipList,
-} from '@progress/kendo-react-buttons';
+  useConfigurator,
+  sizeOptions,
+  roundedOptions,
+  fillModeOptions,
+  themeColorOptions,
+} from '@docs-shared/configurator';
 
 import './styles.css';
 
+const data = [
+  { text: 'Ketchup', value: 'ketchup' },
+  { text: 'Mustard', value: 'mustard' },
+  { text: 'Mayonnaise', value: 'mayonnaise' },
+];
+
 const App = () => {
-  const [peopleSmall, setPeopleSmall] = React.useState(dataSmall);
-  const [peopleMedium, setPeopleMedium] = React.useState(dataMedium);
-  const [peopleLarge, setPeopleLarge] = React.useState(dataLarge);
-
-  const handleSmallDataChange = (event: ChipListDataChangeEvent) => {
-    setPeopleSmall(event.value);
-  };
-
-  const handleMediumDataChange = (event: ChipListDataChangeEvent) => {
-    setPeopleMedium(event.value);
-  };
-
-  const handleLargeDataChange = (event: ChipListDataChangeEvent) => {
-    setPeopleLarge(event.value);
+  const config = useConfigurator({
+    sections: [
+      {
+        label: 'Size',
+        controls: [
+          {
+            type: 'segmented',
+            name: 'size',
+            options: sizeOptions(['default', 'small', 'medium', 'large']),
+            defaultValue: 'default',
+          },
+        ],
+      },
+      {
+        label: 'Roundness',
+        controls: [
+          {
+            type: 'segmented',
+            name: 'rounded',
+            options: roundedOptions(['default', 'none', 'small', 'medium', 'large', 'full']),
+            defaultValue: 'default',
+          },
+        ],
+      },
+      {
+        label: 'Fill Mode',
+        controls: [
+          {
+            type: 'segmented',
+            name: 'fillMode',
+            options: fillModeOptions(['default', 'solid', 'outline']),
+            defaultValue: 'default',
+          },
+        ],
+      },
+      {
+        label: 'Theme Color',
+        controls: [
+          {
+            type: 'dropdown',
+            name: 'themeColor',
+            options: themeColorOptions(['base', 'info', 'success', 'warning', 'error']),
+            defaultValue: 'base',
+          },
+        ],
+      },
+    ],
+  }) as {
+    size: ChipProps['size'];
+    rounded: ChipProps['rounded'];
+    fillMode: ChipProps['fillMode'];
+    themeColor: ChipProps['themeColor'];
   };
 
   return (
-    <div>
+    <div className="example-wrapper-center">
       <ChipList
-        size={'small'}
-        data={peopleSmall}
+        data={data}
+        size={config.size}
         selection={'multiple'}
-        onDataChange={handleSmallDataChange}
-      />
-      <ChipList
-        size={'medium'}
-        data={peopleMedium}
-        selection={'multiple'}
-        onDataChange={handleMediumDataChange}
-      />
-      <ChipList
-        size={'large'}
-        data={peopleLarge}
-        selection={'multiple'}
-        onDataChange={handleLargeDataChange}
+        chip={(props: ChipProps) => (
+          <Chip
+            {...props}
+            rounded={config.rounded}
+            fillMode={config.fillMode}
+            themeColor={config.themeColor}
+          />
+        )}
       />
     </div>
   );
 };
 
-const dataSmall = [
-  {
-    text: 'Edward',
-    value: 'christopher',
-    icon: 'k-chip-avatar k-avatar christopher',
-  },
-];
-
-const dataMedium = [
-  {
-    text: 'Harold',
-    value: 'maximilian',
-    icon: 'k-chip-avatar k-avatar maximilian',
-  },
-];
-
-const dataLarge = [
-  {
-    text: 'Thomas',
-    value: 'samantha',
-    icon: 'k-chip-avatar k-avatar samantha',
-  },
-];
 export default App;

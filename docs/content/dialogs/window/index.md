@@ -1,7 +1,7 @@
 ---
 title: Overview
 description: 'Learn about the KendoReact Window which is delivered by the Dialogs package.'
-components: ["window"]
+components: ['window']
 slug: overview_window
 position: 0
 ---
@@ -32,6 +32,7 @@ The following example demonstrates the Window in action.
 -   [Positioning and dragging]({% slug positioningdragging_window %})&mdash;You can enable or disable the Window dragging.
 -   [Minimizing and maximizing]({% slug windowstage_window %})&mdash;You can control the `minimized`, `default`, and `full screen` state of the Window.
 -   [Action Buttons]({% slug actionbuttons_window %})&mdash;You can add different actions buttons to the Window.
+-   [Initial Focus](slug:initial_focus_window)&mdash;You can control whether the Window focuses its container when it opens.
 -   [Globalization]({% slug globalization_dialog %})&mdash;The built-in globalization support allows you to create apps that are ready to be implemented worldwide.
 -   [Keyboard navigation]({% slug keyboard_navigation_window %})&mdash;The Window supports various keyboard shortcuts.
 

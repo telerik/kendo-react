@@ -12,11 +12,15 @@ const App = () => {
     return (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
             <div>
+                <p style={{ marginBottom: '8px' }}>Extra Small (xs)</p>
+                <SegmentedControl size="xs" items={items} defaultValue="bold" />
+            </div>
+            <div>
                 <p style={{ marginBottom: '8px' }}>Small</p>
                 <SegmentedControl size="small" items={items} defaultValue="bold" />
             </div>
             <div>
-                <p style={{ marginBottom: '8px' }}>Medium (default)</p>
+                <p style={{ marginBottom: '8px' }}>Medium</p>
                 <SegmentedControl size="medium" items={items} defaultValue="bold" />
             </div>
             <div>

@@ -1,0 +1,37 @@
+.example-wrapper {
+    display: flex;
+    gap: 20px;
+    height: 600px;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+}
+
+.chart {
+    flex: 1;
+    min-height: 300px;
+    min-width: 0;
+}
+
+.json-output {
+    width: 300px;
+    background: var(--kendo-color-base);
+    color: var(--kendo-color-text-secondary);
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    border: 1px solid #dee2e6;
+    margin: 0;
+    overflow-y: auto;
+    flex-shrink: 0;
+}

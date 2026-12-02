@@ -50,7 +50,7 @@ Date
 <td class="table-cell-comment">
 
 
-The lower boundary of the selected range.
+Specifies the lower boundary of the selected range.
 
 
 </td>
@@ -85,7 +85,8 @@ boolean | [MousewheelSelect]({% slug api_charts_mousewheelselect %})
 <td class="table-cell-comment">
 
 
-The configuration of the mousewheel selection. If set to `false`, the mousewheel does not update the selection.
+Specifies the configuration of the mousewheel selection.
+When set to `false`, the mousewheel does not update the selection.
 
 
 </td>
@@ -120,7 +121,7 @@ Date
 <td class="table-cell-comment">
 
 
-The upper boundary of the selected range.
+Specifies the upper boundary of the selected range.
 
 
 </td>

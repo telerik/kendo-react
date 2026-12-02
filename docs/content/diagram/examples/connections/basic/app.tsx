@@ -1,12 +1,12 @@
 import * as React from 'react';
 import {
     Diagram,
+    DiagramWidget,
     ShapeOptions,
     ConnectionOptions,
     ShapeDefaults,
     ConnectionDefaults
 } from '@progress/kendo-react-diagram';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
 import { useConfigurator } from '@docs-shared/configurator';
 import { BORDER_COLORS, COLORS, TEXT_COLOR, type ColorKey, arrowCap, labelContent } from './diagram-data';
 import './demo-styles.css';

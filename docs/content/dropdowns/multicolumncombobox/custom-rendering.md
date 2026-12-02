@@ -10,7 +10,7 @@ position: 3
 
 The MultiColumnComboBox provides options for customizing the way it renders its elements and rows.
 
-# Custom Items
+## Custom Items
 
 In order to customize an item, use the [`itemRender`]({% slug api_dropdowns_multicolumncomboboxprops %}#toc-itemRender) property and change the child appearance.
 
@@ -30,7 +30,7 @@ To customize the element content that holds the selected text, use the [`valueRe
 {% embed_file multicolumncombobox/value-render/func/main.tsx %}
 {% endmeta %}
 
-# Custom Row Style
+## Custom Row Style
 
 Using the [`itemRender`]({% slug api_dropdowns_multicolumncomboboxprops %}#toc-itemRender) can also customize and each row appearance.
 

@@ -79,7 +79,7 @@ Specifies if the Button is disabled ([see example](https://www.telerik.com/kendo
 <code>
 
 
-React.ReactNode
+string
 
 
 </code>
@@ -95,9 +95,52 @@ React.ReactNode
 <td class="table-cell-comment">
 
 
-Sets an SVG icon or custom element after the content of the Button. For the custom component, consider using
-[Phrasing content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#phrasing_content).
-Do not use [Interactive content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content).
+Sets the font icon rendered after the Button text.
+
+```tsx
+<Button endIcon="chevron-right">Continue</Button>
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### endSvgIcon?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+SVGIcon
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets the SVG icon rendered after the Button text.
+
+```tsx
+<Button endSvgIcon={chevronRightIcon}>Continue</Button>
+```
+
 
 
 </td>
@@ -346,6 +389,43 @@ Defines a URL which is used as an `img` element inside the Button ([see example]
 <td class="table-cell-name">
 
 
+#### prefix?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+React.ReactNode
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets React content before the leading icon and text of the Button. For custom elements, consider using
+[Phrasing content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#phrasing_content).
+Do not use [Interactive content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content).
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### rounded?
 
 
@@ -488,7 +568,7 @@ Configures the `size` of the Button. See [Button Appearance](https://www.telerik
 <td class="table-cell-name">
 
 
-#### startIcon?
+#### suffix?
 
 
 </td>
@@ -514,7 +594,7 @@ React.ReactNode
 <td class="table-cell-comment">
 
 
-Sets an SVG icon or custom element before the content of the Button. For the custom component, consider using
+Sets React content after the text and trailing icon of the Button. For custom elements, consider using
 [Phrasing content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#phrasing_content).
 Do not use [Interactive content](https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories#interactive_content).
 

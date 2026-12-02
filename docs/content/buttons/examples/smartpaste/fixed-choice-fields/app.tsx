@@ -1,36 +1,40 @@
 import * as React from 'react';
-import { Form, FormElement, FormRenderProps, FieldWrapper } from '@progress/kendo-react-form';
+import { Form, Field, FormElement, FormRenderProps, FieldWrapper, FieldRenderProps } from '@progress/kendo-react-form';
+import { Label } from '@progress/kendo-react-labels';
+import { DropDownList } from '@progress/kendo-react-dropdowns';
 import { SmartPasteButton, Button, SmartPasteFormField } from '@progress/kendo-react-buttons';
 import { Card, CardHeader, CardTitle, CardBody, CardActions } from '@progress/kendo-react-layout';
 import { copyIcon, arrowRotateCcwIcon } from '@progress/kendo-svg-icons';
 import './styles.css';
 
-const priorities = ['Critical', 'High', 'Medium', 'Low'];
-const statuses = ['New', 'In Progress', 'On Hold', 'Resolved', 'Closed'];
-const categories = ['Bug', 'Feature Request', 'Documentation', 'Support'];
+const departments = ['Engineering', 'Sales', 'Marketing', 'HR', 'Finance'];
+const priorities = ['Low', 'Medium', 'High', 'Critical'];
 
-const sampleData = `Issue Report
-Title: Login page crashes on mobile devices
-Category: Bug
-Priority: Low
-Status: In Progress
-Reported by: Alex Thompson`;
+const sampleData = `Department: Software Engineering
+Priority: Urgent`;
 
-const formBreakpoints = [
-    { minWidth: 0, maxWidth: 464, value: 1 },
-    { minWidth: 465, value: 2 }
+const formFields: SmartPasteFormField[] = [
+    { field: 'department', type: 'kendo-input', description: 'Employee department', allowedValues: departments },
+    { field: 'priority', type: 'kendo-input', description: 'Task priority level', allowedValues: priorities }
 ];
+
+const FormDropDownList = (fieldRenderProps: FieldRenderProps) => {
+    const { validationMessage, touched, label, id, valid, disabled, hint, ...others } = fieldRenderProps;
+
+    return (
+        <FieldWrapper>
+            <Label editorId={id} editorValid={valid} editorDisabled={disabled} className="k-form-label">
+                {label}
+            </Label>
+            <div className="k-form-field-wrap">
+                <DropDownList id={id} valid={valid} disabled={disabled} {...others} />
+            </div>
+        </FieldWrapper>
+    );
+};
 
 const App = () => {
     const [isLoading, setIsLoading] = React.useState(false);
-
-    const formFields: SmartPasteFormField[] = [
-        { field: 'title', type: 'string', description: 'Issue title or summary' },
-        { field: 'category', type: 'fixed-choices', description: 'Issue category', allowedValues: categories },
-        { field: 'priority', description: 'Priority level', type: 'kendo-input', allowedValues: priorities },
-        { field: 'status', type: 'fixed-choices', description: 'Current status', allowedValues: statuses },
-        { field: 'reporter', type: 'string', description: 'Person who reported the issue' }
-    ];
 
     const copyToClipboard = () => {
         navigator.clipboard.writeText(sampleData);
@@ -77,110 +81,26 @@ const App = () => {
                 <div className="form-container">
                     <Form
                         render={(formRenderProps: FormRenderProps) => (
-                            <FormElement cols={formBreakpoints}>
-                                <legend className="k-form-legend">Issue Tracker</legend>
+                            <FormElement>
+                                <legend className="k-form-legend">Task Assignment</legend>
 
-                                {/* Native HTML text input */}
-                                <FieldWrapper>
-                                    <label htmlFor="title" className="k-label k-form-label">
-                                        Title
-                                    </label>
-                                    <div className="k-form-field-wrap">
-                                        <input
-                                            type="text"
-                                            id="title"
-                                            name="title"
-                                            className="native-input"
-                                            data-smartpaste-description="Issue title or summary"
-                                        />
-                                    </div>
-                                </FieldWrapper>
+                                <Field
+                                    name="department"
+                                    id="department"
+                                    component={FormDropDownList}
+                                    label="Department"
+                                    data={departments}
+                                />
 
-                                {/* Native HTML select (dropdown) */}
-                                <FieldWrapper>
-                                    <label htmlFor="category" className="k-label k-form-label">
-                                        Category (dropdown)
-                                    </label>
-                                    <div className="k-form-field-wrap">
-                                        <select
-                                            id="category"
-                                            name="category"
-                                            className="native-select"
-                                            data-smartpaste-description="Issue category"
-                                        >
-                                            <option value="">Select...</option>
-                                            {categories.map((item) => (
-                                                <option key={item} value={item}>
-                                                    {item}
-                                                </option>
-                                            ))}
-                                        </select>
-                                    </div>
-                                </FieldWrapper>
+                                <Field
+                                    name="priority"
+                                    id="priority"
+                                    component={FormDropDownList}
+                                    label="Priority"
+                                    data={priorities}
+                                />
 
-                                {/* Native HTML radio buttons */}
-                                <FieldWrapper>
-                                    <label className="k-label k-form-label">Priority (radio buttons)</label>
-                                    <div className="k-form-field-wrap">
-                                        <div className="radio-group" role="radiogroup">
-                                            {priorities.map((item) => (
-                                                <label key={item} className="radio-label">
-                                                    <input
-                                                        type="radio"
-                                                        name="priority"
-                                                        data-smartpaste-description={`Priority: ${item}`}
-                                                        value={item}
-                                                        className="k-radio k-radio-md"
-                                                    />
-                                                    <span className="k-radio-label">{item}</span>
-                                                </label>
-                                            ))}
-                                        </div>
-                                    </div>
-                                </FieldWrapper>
-
-                                {/* Native HTML select (dropdown) */}
-                                <FieldWrapper>
-                                    <label htmlFor="status" className="k-label k-form-label">
-                                        Status (dropdown)
-                                    </label>
-                                    <div className="k-form-field-wrap">
-                                        <select
-                                            id="status"
-                                            name="status"
-                                            className="native-select"
-                                            data-smartpaste-description="Current status"
-                                        >
-                                            <option value="">Select...</option>
-                                            {statuses.map((item) => (
-                                                <option key={item} value={item}>
-                                                    {item}
-                                                </option>
-                                            ))}
-                                        </select>
-                                    </div>
-                                </FieldWrapper>
-
-                                {/* Native HTML text input */}
-                                <FieldWrapper>
-                                    <label htmlFor="reporter" className="k-label k-form-label">
-                                        Reported By
-                                    </label>
-                                    <div className="k-form-field-wrap">
-                                        <input
-                                            type="text"
-                                            id="reporter"
-                                            name="reporter"
-                                            className="native-input"
-                                            data-smartpaste-description="Person who reported the issue"
-                                        />
-                                    </div>
-                                </FieldWrapper>
-
-                                <div
-                                    className="k-form-buttons"
-                                    style={{ gridColumn: '1 / -1', justifyContent: 'flex-start' }}
-                                >
+                                <div className="k-form-buttons">
                                     <Button
                                         svgIcon={arrowRotateCcwIcon}
                                         fillMode="flat"

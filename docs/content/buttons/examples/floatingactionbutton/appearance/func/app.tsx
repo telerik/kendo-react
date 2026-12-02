@@ -13,13 +13,15 @@ const App = () => {
                     {
                         type: 'segmented',
                         name: 'size',
-                        options: sizeOptions(['default', 'small', 'medium', 'large']),
+                        options: sizeOptions(['default', 'xs', 'small', 'medium', 'large']).map((option) =>
+                            option.value === 'xs' ? { ...option, value: 'xsmall' } : option
+                        ),
                         defaultValue: 'default'
                     }
                 ]
             },
             {
-                label: 'Border Radius',
+                label: 'Roundness',
                 controls: [
                     {
                         type: 'segmented',

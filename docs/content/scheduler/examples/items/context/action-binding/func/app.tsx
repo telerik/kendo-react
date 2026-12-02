@@ -24,8 +24,8 @@ const resources: SchedulerResource[] = [
     {
         name: 'Rooms',
         data: [
-            { text: 'Meeting Room 101', value: 1, color: '#5392E4' },
-            { text: 'Meeting Room 201', value: 2, color: '#FF7272' }
+            { text: 'Meeting Room 101', value: 1, color: '#8735B2' },
+            { text: 'Meeting Room 201', value: 2, color: '#5B4BC4' }
         ],
         field: 'roomId',
         valueField: 'value',
@@ -198,6 +198,7 @@ const App = () => {
                 onDataChange={handleDataChange}
                 defaultDate={displayDate}
                 editable={true}
+                eventOverview={false}
                 item={CustomItem}
                 view={'month'}
                 height={600}

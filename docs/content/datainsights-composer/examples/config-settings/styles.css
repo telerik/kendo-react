@@ -1,0 +1,21 @@
+.di-settings-demo {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.di-settings-demo .event-log-panel {
+    margin-inline: 0;
+}
+
+.di-settings-json {
+    flex: 1;
+    margin: 0;
+    overflow: auto;
+    font-family: 'Roboto Mono', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 22px;
+    color: var(--color-text-code);
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) var(--color-bg);
+}

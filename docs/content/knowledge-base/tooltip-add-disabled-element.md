@@ -43,11 +43,7 @@ To add a tooltip to a disabled button in a React application using the KendoReac
 2. Set the `title` attribute of the `<span>` that wraps the button.
 3. Set the `display` CSS property of the `<span>` to `inline-block`.
 4. Wrap the `<span>` and the disabled button both with the KendoReact Tooltip and set the `anchorElement` prop to `"target"`.
-
-{% meta  height:900 %}
-{% embed_file tooltip/add-to-disabled-element/app.tsx preview %}
-{% embed_file tooltip/add-to-disabled-element/main.tsx %}
-{% endmeta %}
+<demo metaUrl="knowledge-base/tooltip/add-to-disabled-element/" height="900"></demo>
 
 ## See Also
 

@@ -6,7 +6,7 @@ slug: overview_drawer
 position: 1
 ---
 
-# KendoReact Drawer Overview
+# Drawer Overview
 
 The KendoReact Drawer component is a dismissible panel for navigating in responsive web applications.
 

@@ -1,9 +1,9 @@
 ---
 title: Events
 description: 'Using the KendoReact Chart events in React projects.'
-components: ["chart"]
+components: ['chart']
 slug: events_chart
-position: 9
+position: 10
 ---
 
 # KendoReact Chart Events

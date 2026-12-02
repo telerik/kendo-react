@@ -23,7 +23,7 @@ The TileLayout features the following options:
 {% embed_file tilelayout/get-started/config/func/main.tsx %}
 {% endmeta %}
 
-# TileLayout items unique keys
+## TileLayout items unique keys
 
 The KendoReact TileLayout provides option for setting unique item key. Set the [dataItemKey]({% slug api_layout_tilelayoutprops %}#toc-dataitemkey) property to determine the key field. Make sure that the field contains unique values.
 

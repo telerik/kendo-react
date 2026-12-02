@@ -50,9 +50,10 @@ any
 <td class="table-cell-comment">
 
 
-* (Only for objects) The value at which the category axis crosses this axis.
-* (Only for arrays) The value indices at which the category axes cross the value axis.
-* (Only for dates) The date at which the category axis crosses this axis.
+Specifies the value at which the category axis crosses this axis.
+For objects, sets the crossing value directly.
+For arrays, sets the value indices at which the category axes cross the value axis.
+For dates, sets the date at which the category axis crosses this axis.
 
 
 </td>
@@ -87,7 +88,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the axis.
+Specifies the background color of the axis.
 
 
 </td>
@@ -122,7 +123,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the value axis. Accepts a valid CSS color string, including hex and rgb.
+Specifies the color of the value axis. Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -141,7 +142,7 @@ The color of the value axis. Accepts a valid CSS color string, including hex and
 <code>
 
 
-ValueAxisCrosshair
+[ValueAxisCrosshair]({% slug api_charts_valueaxiscrosshair %})
 
 
 </code>
@@ -157,9 +158,9 @@ ValueAxisCrosshair
 <td class="table-cell-comment">
 
 
-The crosshair configuration options.
+Specifies the crosshair configuration options.
 
-The crosshair is displayed when the [`valueAxis.crosshair.visible`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartvalueaxiscrosshairprops#toc-visible) option is set to `true`.
+The crosshair displays when the [`valueAxis.crosshair.visible`]({% slug api_charts_valueaxiscrosshair %}#visible) option is set to `true`.
 
 
 </td>
@@ -178,7 +179,7 @@ The crosshair is displayed when the [`valueAxis.crosshair.visible`](https://www.
 <code>
 
 
-ValueAxisLabels
+[ValueAxisLabels]({% slug api_charts_valueaxislabels %})
 
 
 </code>
@@ -194,7 +195,7 @@ ValueAxisLabels
 <td class="table-cell-comment">
 
 
-The axis labels configuration.
+Specifies the axis labels configuration.
 
 
 </td>
@@ -229,7 +230,8 @@ The axis labels configuration.
 <td class="table-cell-comment">
 
 
-The configuration of the axis lines. Also affects the major and minor ticks, but not the grid lines.
+Specifies the configuration of the axis lines.
+Also affects the major and minor ticks, but not the grid lines.
 
 
 </td>
@@ -264,7 +266,8 @@ The configuration of the axis lines. Also affects the major and minor ticks, but
 <td class="table-cell-comment">
 
 
-The configuration of the major grid lines. These are the lines that are an extension of the major ticks through the body of the Chart.
+Specifies the configuration of the major grid lines.
+These lines extend the major ticks through the body of the Chart.
 
 
 </td>
@@ -299,7 +302,7 @@ The configuration of the major grid lines. These are the lines that are an exten
 <td class="table-cell-comment">
 
 
-The configuration of the value axis major ticks.
+Specifies the configuration of the value axis major ticks.
 
 
 </td>
@@ -334,7 +337,9 @@ number
 <td class="table-cell-comment">
 
 
-The interval between major divisions. If [`valueAxis.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartvalueaxisitemprops#toc-type) is set to `"log"`, the `majorUnit` value is used for the base of the logarithm.
+Specifies the interval between major divisions.
+If [`valueAxis.type`]({% slug api_charts_valueaxis %}#type) is set to `"log"`, the `majorUnit` value is used for the base of the
+logarithm.
 
 
 </td>
@@ -369,7 +374,7 @@ any
 <td class="table-cell-comment">
 
 
-The maximum value of the axis.
+Specifies the maximum value of the axis.
 
 
 </td>
@@ -404,7 +409,7 @@ any
 <td class="table-cell-comment">
 
 
-The minimum value of the axis.
+Specifies the minimum value of the axis.
 
 
 </td>
@@ -439,7 +444,8 @@ The minimum value of the axis.
 <td class="table-cell-comment">
 
 
-The configuration of the minor grid lines. These are the lines that are an extension of the minor ticks through the body of the Chart.
+Specifies the configuration of the minor grid lines.
+These lines extend the minor ticks through the body of the Chart.
 
 
 </td>
@@ -474,7 +480,7 @@ The configuration of the minor grid lines. These are the lines that are an exten
 <td class="table-cell-comment">
 
 
-The configuration of the value axis minor ticks.
+Specifies the configuration of the value axis minor ticks.
 
 
 </td>
@@ -509,7 +515,10 @@ number
 <td class="table-cell-comment">
 
 
-The interval between minor divisions. It defaults to one-fifth (1/5) of the [`valueAxis.majorUnit`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartvalueaxisitemprops#toc-majorunit). If [`valueAxis.type`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartvalueaxisitemprops#toc-type) is set to `"log"`, the `minorUnit` value represents the number of divisions between two major units and defaults to the major unit minus one.
+Specifies the interval between minor divisions.
+Defaults to one-fifth (1/5) of the [`valueAxis.majorUnit`]({% slug api_charts_valueaxis %}#majorunit).
+If [`valueAxis.type`]({% slug api_charts_valueaxis %}#type) is set to `"log"`, the `minorUnit` value represents the number of divisions
+between two major units and defaults to the major unit minus one.
 
 
 </td>
@@ -544,7 +553,8 @@ string
 <td class="table-cell-comment">
 
 
-The unique axis name. Used to associate a series with a value axis by using the [`series.axis`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartseriesitemprops#toc-axis) option.
+Specifies the unique axis name.
+Use this to associate a series with a value axis by using the [`series.axis`]({% slug api_charts_series %}#axis) option.
 
 
 </td>
@@ -579,7 +589,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart prevents the automatic axis range from snapping to zero. Setting it to `false` forces the automatic axis range to snap to zero.
+Determines whether the Chart prevents the automatic axis range from snapping to zero.
+Set to `false` to force the automatic axis range to snap to zero.
 
 
 </td>
@@ -598,7 +609,7 @@ If set to `true`, the Chart prevents the automatic axis range from snapping to z
 <code>
 
 
-ValueAxisNotes
+[ValueAxisNotes]({% slug api_charts_valueaxisnotes %})
 
 
 </code>
@@ -614,7 +625,7 @@ ValueAxisNotes
 <td class="table-cell-comment">
 
 
-The value axis notes configuration.
+Specifies the value axis notes configuration.
 
 
 </td>
@@ -649,7 +660,8 @@ string
 <td class="table-cell-comment">
 
 
-The name of the pane that the value axis has to be rendered in. If not set, the axis is rendered in the first (default) pane.
+Specifies the name of the pane that renders the value axis.
+If not set, the axis renders in the first (default) pane.
 
 
 </td>
@@ -684,7 +696,7 @@ The name of the pane that the value axis has to be rendered in. If not set, the 
 <td class="table-cell-comment">
 
 
-The plot bands of the value axis.
+Specifies the plot bands of the value axis.
 
 
 </td>
@@ -719,9 +731,10 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the value axis direction is reversed. By default, the categories are listed from left to right and from bottom to top.
+Determines whether the value axis direction is reversed.
+By default, categories are listed from left to right and from bottom to top.
 
-> Radar and Polar Charts do not support reverse value axes.
+Radar and Polar Charts do not support reverse value axes.
 
 
 </td>
@@ -740,7 +753,7 @@ If set to `true`, the value axis direction is reversed. By default, the categori
 <code>
 
 
-ValueAxisTitle
+[ValueAxisTitle]({% slug api_charts_valueaxistitle %})
 
 
 </code>
@@ -756,9 +769,9 @@ ValueAxisTitle
 <td class="table-cell-comment">
 
 
-The title configuration of the value axis.
+Specifies the title configuration of the value axis.
 
-To display the title, set the [`valueAxis.title.text`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartvalueaxistitleprops#toc-text) option.
+To display the title, set the [`valueAxis.title.text`]({% slug api_charts_valueaxistitle %}#text) option.
 
 
 </td>
@@ -793,11 +806,9 @@ To display the title, set the [`valueAxis.title.text`](https://www.telerik.com/k
 <td class="table-cell-comment">
 
 
-The axis type.
+Specifies the axis type.
 
-The supported values are:
-- `"numeric"`&mdash;Numeric axis.
-- `"log"`&mdash;Logarithmic axis.
+Use `"numeric"` for a numeric axis or `"log"` for a logarithmic axis.
 
 
 </td>
@@ -832,7 +843,7 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the value axis. By default, the value axis is visible.
+Determines whether to display the value axis. By default, the value axis is visible.
 
 
 </td>

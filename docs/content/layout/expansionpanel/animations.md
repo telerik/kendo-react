@@ -4,13 +4,16 @@ description: 'Get started with the React ExpansionPanel by KendoReact and learn 
 components: ['expansionpanel']
 slug: animations_expansionpanel
 position: 2
+tags: updated
 ---
 
 # Animations
 
-The ExpansionPanel allows you to add expand and collapse animations to it by using the KendoReact Animation components from the [`@progress/kendo-react-animation`]({% slug overview_animation %}) package.
+The ExpansionPanel provides built-in animations for expanding and collapsing its content.
 
-To animate the ExpansionPanel, wrap its content in the desired KendoReact Animation component.
+Animations are enabled by default with a duration of 300 milliseconds. To set a custom duration for both transitions, pass the duration in milliseconds to the [`animation`](slug:api_layout_expansionpanelprops#animation) property. To disable the animations, set the property to `false`.
+
+The following example sets the animation duration to 150 milliseconds.
 
 {% meta height:850 %}
 {% embed_file expansionpanel/animations/func/app.tsx preview %}
@@ -22,6 +25,6 @@ To animate the ExpansionPanel, wrap its content in the desired KendoReact Animat
 ## Suggested Links
 
 -   [Learn about KendoReact Free.](slug:getting_started_free_vs_premium)
-
-*   [API Reference of the ExpansionPanel]({% slug api_layout_expansionpanel %})
-*   [API Reference of the ExpansionPanelProps]({% slug api_layout_expansionpanelprops %})
+-   [KendoReact Animation Components]({% slug overview_animation %})
+-   [API Reference of the ExpansionPanel]({% slug api_layout_expansionpanel %})
+-   [API Reference of the ExpansionPanelProps]({% slug api_layout_expansionpanelprops %})

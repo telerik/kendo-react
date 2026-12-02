@@ -30,11 +30,11 @@ To improve the collaboration between designers and developers, KendoReact comes 
     ![Color Styles in a UI Kit for Figma](./images/theme-builder-ui-kit-color-styles.png)
 
 1. Create a new theme in the ThemeBuilder application.
-    - To select the correct **Base Theme**, ask your designer which UI Kit was used: **Default**, **Bootstrap**, **Material**, **Fluent**, or **Meridian**.
+    - To select the correct **Base Theme**, ask your designer which UI Kit was used: **Meridian**, **Bootstrap**, **Material**, **Fluent**, or **Default**.
 1. Copy the color codes from the **Color Styles** in Figma and paste them in the ThemeBuilder color editor with the same name. For example, copy the value of the `$kendo-color-primary` color in Figma and paste it in the **Primary** color editor in the ThemeBuilder.
 
 ## Suggested Links
 
 -   [Themes and Styling with KendoReact]({% slug themesandstyles %})
--   [Preview of the KendoReact Default Theme for React](https://www.telerik.com/design-system/docs/themes/kendo-themes/default/)
+-   [Preview of the KendoReact Meridian Theme for React](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/)
 -   [Preview of the KendoReact Bootstrap Theme for React](https://www.telerik.com/design-system/docs/themes/kendo-themes/bootstrap/)

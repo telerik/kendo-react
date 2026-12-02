@@ -68,6 +68,17 @@ To show a loading indicator, use the `k-i-loading` CSS class. You can adjust the
 
 To add a Kendo UI SVG icon to your page, use the [KendoReact Svg Icon component](slug:overview_svgicon).
 
+Each SVG icon is a named export of the `@progress/kendo-svg-icons` package. The export name is the camel-case form of the icon name followed by `Icon`. For example, the `justify-content-around-alt` icon is exported as `justifyContentAroundAltIcon`. An icon only defines the graphic and has no behavior. To render it, pass the export to the [`icon`](slug:api_common_svgiconprops#icon) property of the SvgIcon.
+
+The following snippet shows how to render the `justify-content-around-alt` icon.
+
+```tsx
+import { SvgIcon } from '@progress/kendo-react-common';
+import { justifyContentAroundAltIcon } from '@progress/kendo-svg-icons';
+
+<SvgIcon icon={justifyContentAroundAltIcon} />;
+```
+
 ## Icons List
 
 The Progress Design System website provides a [list of all built-in icons in Kendo UI for React](https://www.telerik.com/design-system/docs/foundation/iconography/icon-list/).

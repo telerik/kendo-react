@@ -32,34 +32,54 @@ import {
 const ToolbarContainer = () => {
     return (
         <Toolbar>
-            <ButtonGroup>
-                <Button className="k-toolbar-button" svgIcon={boldIcon} title="Bold" togglable={true} />
-                <Button className="k-toolbar-button" svgIcon={italicIcon} title="Italic" togglable={true} />
-                <Button className="k-toolbar-button" svgIcon={underlineIcon} title="Underline" togglable={true} />
-            </ButtonGroup>
-            <ButtonGroup>
-                <Button className="k-toolbar-button" svgIcon={alignLeftIcon} title="Align Left" togglable={true} />
-                <Button className="k-toolbar-button" svgIcon={alignCenterIcon} title="Align Center" togglable={true} />
-                <Button className="k-toolbar-button" svgIcon={alignRightIcon} title="Align Right" togglable={true} />
-                <Button
-                    className="k-toolbar-button"
-                    svgIcon={alignJustifyIcon}
-                    title="Align Justify"
-                    togglable={true}
-                />
-            </ButtonGroup>
+            <ToolbarItem>
+                <ButtonGroup>
+                    <Button className="k-toolbar-button" svgIcon={boldIcon} title="Bold" togglable={true} />
+                    <Button className="k-toolbar-button" svgIcon={italicIcon} title="Italic" togglable={true} />
+                    <Button className="k-toolbar-button" svgIcon={underlineIcon} title="Underline" togglable={true} />
+                </ButtonGroup>
+            </ToolbarItem>
+            <ToolbarItem>
+                <ButtonGroup>
+                    <Button className="k-toolbar-button" svgIcon={alignLeftIcon} title="Align Left" togglable={true} />
+                    <Button
+                        className="k-toolbar-button"
+                        svgIcon={alignCenterIcon}
+                        title="Align Center"
+                        togglable={true}
+                    />
+                    <Button
+                        className="k-toolbar-button"
+                        svgIcon={alignRightIcon}
+                        title="Align Right"
+                        togglable={true}
+                    />
+                    <Button
+                        className="k-toolbar-button"
+                        svgIcon={alignJustifyIcon}
+                        title="Align Justify"
+                        togglable={true}
+                    />
+                </ButtonGroup>
+            </ToolbarItem>
             <ToolbarSeparator />
-            <SplitButton className="k-toolbar-split-button" text="Insert">
-                <SplitButtonItem svgIcon={imageIcon} text="Image" />
-                <SplitButtonItem svgIcon={tableIcon} text="Table" />
-            </SplitButton>
+            <ToolbarItem>
+                <SplitButton className="k-toolbar-split-button" text="Insert">
+                    <SplitButtonItem svgIcon={imageIcon} text="Image" />
+                    <SplitButtonItem svgIcon={tableIcon} text="Table" />
+                </SplitButton>
+            </ToolbarItem>
             <ToolbarSpacer />
-            <Button className="k-toolbar-button" svgIcon={cutIcon} title="Cut">
-                Cut
-            </Button>
-            <Button className="k-toolbar-button" svgIcon={copyIcon} title="Copy">
-                Copy
-            </Button>
+            <ToolbarItem>
+                <Button className="k-toolbar-button" svgIcon={cutIcon} title="Cut">
+                    Cut
+                </Button>
+            </ToolbarItem>
+            <ToolbarItem>
+                <Button className="k-toolbar-button" svgIcon={copyIcon} title="Copy">
+                    Copy
+                </Button>
+            </ToolbarItem>
             <ToolbarItem>
                 <DropDownButton text="Paste" svgIcon={clipboardIcon} popupSettings={{ popupClass: 'k-toolbar-popup' }}>
                     <DropDownButtonItem svgIcon={clipboardTextIcon} text="Plain Text" />

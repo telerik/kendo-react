@@ -7,37 +7,23 @@ position: 0
 hideCta: true
 ---
 
-# KendoReact Dropdowns Overview
+# React Dropdowns Overview
 
-The KendoReact Dropdowns allow you to choose from a predefined list of options.
+The KendoReact Dropdowns are components for displaying predefined lists of options.
 
-The Dropdowns components are part of the KendoReact library which provides native KendoReact components for the React ecosystem and are available under the [kendo-react-dropdowns NPM package](https://www.npmjs.com/package/@progress/kendo-react-dropdowns).
+They include a variety of drop-down types and styles that have extensive configuration options. This flexibility allows you to quickly and easily create the exact Dropdowns component you need to fit your specific requirements for functionality and appearance.
 
 > tip **Jumpstart Your DropDowns** <br/><br/> With the Agentic UI Generator, you can build components and layouts using natural language prompts — directly inside AI-powered IDEs like VS Code and Cursor. Get intelligent assistance with component implementation, styling, layout design, and iconography powered by our documentation and APIs. <br/><br/>[Try the Agentic UI Generator](slug:agentic_ui_generator_getting_started)
 
 <!-- <CtaPanelOverview></CtaPanelOverview> -->
 
-The following example demonstrates the AutoComplete, ComboBox, MultiColumnComboBox, DropDownList, and MultiSelect components in action.
+## React Dropdowns Example
 
-{% meta height:770 %}
-{% embed_file overview/func/app.tsx preview %}
-{% embed_file overview/func/main.tsx %}
-{% embed_file shared/shared-dd-data.ts preview %}
-{% endmeta %}
+<demo metaUrl="dropdowns/overview/func/" height="770"></demo>
 
-## What are the KendoReact Dropdowns?
-
-The Dropdowns are native KendoReact components built specifically for the React ecosystem and distributed via npm.
-
-> [@progress/kendo-react-dropdowns](https://www.npmjs.com/package/@progress/kendo-react-dropdowns)
-
-### Package Contents
-
-The package includes a rich selection of fully configurable dropdowns that help you create stylish and practical applications.
+## Available Components
 
 #### Free React Dropdowns
-
-The following components are available for use without a commercial license.
 
 <Row>
     <Column count={6}>
@@ -93,7 +79,7 @@ The following components are available for use without a commercial license.
     </Column>
 </Row>
 
-### Free React Dropdowns with Premium features
+#### Free React Dropdowns with Premium Features
 
 <Row>
     <Column count={6}>
@@ -116,39 +102,45 @@ The following components are available for use without a commercial license.
     </Column>
 </Row>
 
-### Key Features
+## React Dropdowns Key Features
 
-The KendoReact Dropdowns provide the following key features. Note that this is not an exhaustive list.
+Each KendoReact Dropdowns component delivers a range of developer-friendly features whose number and further development are not limited by the list in this section.
 
--   Highly customizable and easy to style **appearance**
-    -   Built-in appearance options to adjust the form and dimensions of your dropdowns
-    -   [Built-in themes](slug://themesandstyles)
-    -   [Theme customization](slug://customizingthemes)
-    -   [Custom themes](slug://themebuilder)
-    -   [Unstyled mode](slug://overview_unstyled)
--   Built-in **disabling** of items
--   Option to enable adaptive mode for the component via the `adaptive` prop
--   Displaying grouped data
--   Built-in form support
--   [Globalization](slug://globalization_dropdowns)
--   Out-of-the-box **accessibility** and **keyboard navigation**
+### Appearance
 
-## How Do the KendoReact Dropdowns Work?
+The Dropdowns provide highly customizable and easy-to-style appearance options, including [built-in themes](slug://themesandstyles), [theme customization](slug://customizingthemes), [custom themes](slug://themebuilder), and an [unstyled mode](slug://overview_unstyled) for full control over the rendered markup. [Read more about the appearance of the AutoComplete...](slug:appearance_autocomplete)
 
-> The KendoReact Dropdowns provide both [free React dropdowns](#free-react-dropdowns), free dropdowns with premium features and premium dropdowns which require a commercial license key or an active trial license key. If you need to develop apps using the [premium React dropdowns](#premium-react-dropdowns) or other premium KendoReact components and features, follow the instructions on the [My License page](slug://my_license) to activate your license.
+### Data Binding
 
-### React Dropdowns with Other KendoReact Components
+The Dropdowns support binding their data to lists of primitive or complex values. [Read more about the data binding of the AutoComplete...](slug:binding_autocomplete)
 
-You can combine multiple KendoReact components with the React dropdowns in the same application:
+### Disabled Items
 
--   Add dropdowns to your [Grid](slug://overview_grid) custom cells.
--   Use dropdowns to submit data with [Forms](slug://overview_form).
+You can disable specific items in the predefined list of options so that users cannot interact with them. [Read more about the disabled items of the AutoComplete...](slug:disableditem_autocomplete)
 
-> The Dropdowns package is a dependency for multiple other KendoReact components.
+### Adaptive Mode
 
-### React Dropdowns with Other Telerik Components
+The Dropdowns support a mobile-friendly rendering mode for their popups by enabling the `adaptive` prop, which automatically adapts the popup to the current screen size. [Read more about the adaptive rendering of the AutoComplete...](slug:adaptive_rendering_autocomplete)
 
-Based on the frameworks and technologies used in your project, you can combine UI components from different Telerik and Progress suites.
+### Grouping
+
+The Dropdowns let you display grouped data by organizing the predefined list of options based on a specified field. [Read more about the grouping of the AutoComplete...](slug:grouping_autocomplete)
+
+### Forms Support
+
+The Dropdowns provide built-in support for form validation. [Read more about the forms support of the AutoComplete...](slug:forms_autocomplete)
+
+### Globalization
+
+The Dropdowns support globalization to ensure that they fit well in any application, no matter what languages and locales need to be supported. [Read more about the globalization of the Dropdowns...](slug://globalization_dropdowns)
+
+### Accessibility and Keyboard Navigation
+
+The Dropdowns are accessible for screen readers, support WAI-ARIA attributes, and provide a number of keyboard shortcuts that let users accomplish various commands. [Read more about the accessibility of the AutoComplete...](slug:accessibility_autocomplete)
+
+## Licensing
+
+The KendoReact Dropdowns package provides both [free components](#free-react-dropdowns) and [premium components](#premium-react-dropdowns). The free components can be used without any license or registration, while the premium components require a commercial license key or an active trial license key. The Dropdowns package is part of the KendoReact library, which offers a 30-day trial with a full-featured version of the library&mdash;no restrictions! Sign up for a [free trial](https://www.telerik.com/try/kendo-react-ui) of KendoReact.
 
 ## Frequently Asked Questions
 
@@ -166,27 +158,22 @@ To create a dropdown in React, you need to install the KendoReact dropdowns pack
 
 If you want to use any of the premium [React dropdowns](#premium-react-dropdowns), UI components, or component features, you need a valid commercial license or an active trial license. A [free trial](https://www.telerik.com/try/kendo-react-ui) is available, if you want to try out the premium features before purchase.
 
-### What are the Available Support Options
+## Support Options
 
-For any questions about the use of KendoReact Dropdowns, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several free support options available](https://www.telerik.com/kendo-react-ui/support):
+For any questions about the use of the KendoReact Dropdowns, or any other [KendoReact components](https://www.telerik.com/kendo-react-ui/components/), there are [several support options available](https://www.telerik.com/kendo-react-ui/support):
 
+-   KendoReact license holders and anyone in an active trial can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Kendo UI support system](https://www.telerik.com/account/support-tickets).
 -   The [KendoReact forums](https://www.telerik.com/forums/kendo-ui-react) are part of the free support you can get from the community and from the KendoReact team on all kinds of general issues.
--   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap/) provide information on the features in discussion and also those planned for release.
+-   [KendoReact Feedback Portal](https://feedback.telerik.com/kendo-react-ui) and [KendoReact Roadmap](https://www.telerik.com/support/whats-new/kendo-react-ui/roadmap) provide information on the features in discussion and also those planned for release.
 -   KendoReact uses [GitHub Issues](https://github.com/telerik/kendo-react) as its bug tracker, and you can submit any related reports there. Also, check out the [closed list](https://github.com/telerik/kendo-react/issues?q=is%3Aissue+is%3Aclosed).
+-   Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
 
-**KendoReact license holders and anyone in an active trial** can take advantage of the outstanding KendoReact customer support delivered by the developers who built the library. To submit a support ticket, use the [Telerik support system](https://www.telerik.com/account/support-tickets).
+## Learning Resources
 
-Need something unique that is tailor-made for your project? Progress offers its [Progress Services](https://www.progress.com/services) group that can work with you to create any customized solution that you might need.
-
-## Suggested Links
-
--   [Getting Started with the KendoReact Dropdowns](slug://get_started_dropdowns)
--   [Getting Started with KendoReact (Online Guide)](slug://getting_started)
--   [Getting Started with KendoReact (Video Tutorials)](https://www.telerik.com/kendo-react-ui/resources#videos)
--   [Virtual Classroom (Training Courses for Registered Users)](https://learn.telerik.com/learn/course/external/view/elearning/14/kendoreact)
--   [React UI Components](https://www.telerik.com/kendo-react-ui/)
-<!-- More links
--   Freemium hub page
--   Freemium Sample app
--   Freemium Page templates
-    -->
+- [Getting Started with KendoReact](slug:getting_started)
+- [Getting Started with the KendoReact Dropdowns](slug:get_started_dropdowns)
+- [API Reference of the KendoReact Dropdowns](slug:api_dropdowns)
+- [KendoReact Free vs. Premium](slug:getting_started_free_vs_premium)
+- [Video Courses](slug:virtualclass)
+- [Before You Start: All Things React (Telerik Blog Post)](https://www.telerik.com/blogs/all-things-react)
+- [Knowledge Base](https://www.telerik.com/kendo-react-ui/components/knowledge-base)

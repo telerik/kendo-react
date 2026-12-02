@@ -34,7 +34,7 @@ A [Functional Component](https://react.dev/reference/react/Component).
 <code>
 
 
-[SortableProps]({% slug api_sortable_sortableprops %}) [intersected](https://www.typescriptlang.org/docs/handbook/advanced-types.html#intersection-types) with RefAttributes&lt;any&gt;
+[SortableProps]({% slug api_sortable_sortableprops %}) [intersected](https://www.typescriptlang.org/docs/handbook/advanced-types.html#intersection-types) with RefAttributes&lt;[SortableHandle]({% slug api_sortable_sortablehandle %})&gt;
 
 
 </code>

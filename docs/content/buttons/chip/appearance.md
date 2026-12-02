@@ -1,98 +1,87 @@
 ---
 title: Appearance
-description: 'Add alternative styling options to the KendoReact Chip in React projects.'
+description: 'Configure the size, roundness, fill mode, and theme color of the KendoReact Chip to match your application design.'
 components: ['chip']
 slug: appearance_chip
 position: 6
 ---
 
-# Appearance
+# Chip Appearance
 
-The Chip provides a predefined set of appearance options.
+The Chip provides predefined appearance options such as different sizes, border radii, fill modes, and theme colors. If you omit an appearance property, the active Kendo theme supplies its default value.
 
 Apart from the default vision of the Chip, these alternative styling options enable you to configure each individual aspect of the appearance of a Chip.
 
--   [Size](#chip-size)
--   [Border Radius](#chip-border-radius)
--   [Fill Mode](#chip-fill-mode)
--   [Theme Colors](#chip-theme-color)
+-   [Size](#size)
+-   [Roundness](#roundness)
+-   [Fill Mode](#fill-mode)
+-   [Theme Color](#theme-color)
 
 The following example demonstrates all the available appearance options of the Chip in a single, configurable demo.
 
-{% meta height:180 %}
-{% embed_file chip/appearance/func/app.tsx preview %}
-{% embed_file chip/appearance/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/chip/appearance/func/" height="180"></demo>
 
-## Chip Size
+## Size
 
-The Chip provides the [`size`]({% slug api_buttons_chipprops %}#toc-size) property that enables you to control how big or small the rendered Chip will be.
+The KendoReact Chip enables you to configure its size by using the [`size`](slug:api_buttons_chipprops#toc-size) property.
 
-{% meta height:180 %}
-{% embed_file chip/appearance/size/app.tsx preview %}
-{% embed_file chip/appearance/size/main.tsx %}
-{% embed_file chip/appearance/size/style.css %}
-{% endmeta %}
+The [`size`](slug:api_buttons_chipprops#toc-size) option supports the following values:
 
-## Chip Fill Mode
+-   `small`
+-   `medium`
+-   `large`
 
-The Chip allows you to set different fill modes by using the [`fillMode`]({% slug api_buttons_chipprops %}) property.
+The following example demonstrates how to define the size of the Chip.
 
-{% meta height:180 %}
-{% embed_file chip/appearance/fill-mode/app.tsx preview %}
-{% embed_file chip/appearance/fill-mode/main.tsx %}
-{% embed_file chip/appearance/fill-mode/style.css %}
-{% endmeta %}
+<demo metaUrl="buttons/chip/appearance/size/" height="180"></demo>
 
-## Chip Border Radius
+## Roundness
 
-The Chip provides the [`rounded`]({% slug api_buttons_chipprops %}#rounded) property that enables you to control how much `border radius` will apply to the rendered Chip.
+The Chip lets you apply different roundness to the component through its [`rounded`](slug:api_buttons_chipprops#toc-rounded) property.
 
-{% meta height:180 %}
-{% embed_file chip/appearance/border-radius/app.tsx preview %}
-{% embed_file chip/appearance/border-radius/main.tsx %}
-{% embed_file chip/appearance/border-radius/style.css %}
-{% endmeta %}
+The [`rounded`](slug:api_buttons_chipprops#toc-rounded) option supports the following values:
 
-## Chip with SVG icons
+-   `small`
+-   `medium`
+-   `large`
+-   `full`
+-   `none`
 
-The Chip enables you to render an SVG icon through the [`svgIcon`]({% slug api_buttons_chipprops %}) property.
+The following example demonstrates how to define the border radius of the Chip.
 
-{% meta height:180 %}
-{% embed_file chip/svg-icon-chip/app.tsx preview %}
-{% embed_file chip/svg-icon-chip/main.tsx %}
-{% embed_file chip/svg-icon-chip/styles.css %}
-{% endmeta %}
+<demo metaUrl="buttons/chip/appearance/border-radius/" height="180"></demo>
 
-## Chip with Avatars
+## Fill Mode
 
-The Chip enables you to render an avatar through the [`avatar`]({% slug api_buttons_chipprops %}) property.
+The Chip allows you to set different fill modes by using its [`fillMode`](slug:api_buttons_chipprops#toc-fillMode) property.
 
-{% meta height:180 %}
-{% embed_file chip/avatar-chip/app.tsx preview %}
-{% embed_file chip/avatar-chip/main.tsx %}
-{% endmeta %}
+The [`fillMode`](slug:api_buttons_chipprops#toc-fillMode) option supports the following values:
 
-## Chip with Icons
+-   `solid`
+-   `outline`
 
-The Chip enables you to render a font icon through the [`icon`]({% slug api_buttons_chipprops %}#icon) property.
+The following example demonstrates how to define the fill mode of the Chip.
 
-{% meta height:180 %}
-{% embed_file chip/icon-chip/app.tsx preview %}
-{% embed_file chip/icon-chip/main.tsx %}
-{% endmeta %}
+<demo metaUrl="buttons/chip/appearance/fill-mode/" height="180"></demo>
 
-## Chip Theme Color
+## Theme Color
 
-The Chip allows you to set different theme colors by using the [`themeColor`](slug:api_buttons_chipprops#themecolor) property.
+The Chip allows you to set different theme colors with its [`themeColor`](slug:api_buttons_chipprops#toc-themeColor) property.
 
-{% meta height:180 %}
-{% embed_file chip/appearance/theme-color/app.tsx preview %}
-{% embed_file chip/appearance/theme-color/main.tsx %}
-{% embed_file chip/appearance/theme-color/style.css %}
-{% endmeta %}
+The [`themeColor`](slug:api_buttons_chipprops#toc-themeColor) option supports the following values:
+
+-   `base`
+-   `info`
+-   `success`
+-   `warning`
+-   `error`
+
+The following example demonstrates how to define the theme color of the Chip.
+
+<demo metaUrl="buttons/chip/appearance/theme-color/" height="180"></demo>
 
 ## Suggested Links
 
--   [API Reference of the Chip]({% slug api_buttons_chipprops %})
--   [Creating Custom Styles]({% slug themebuilder %})
+-   [API Reference of the Chip](slug:api_buttons_chipprops)
+-   [Chip Customization](slug:customization_chip)
+-   [Creating Custom Styles with ThemeBuilder](slug:themebuilder)

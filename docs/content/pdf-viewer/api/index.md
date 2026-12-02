@@ -1,7 +1,7 @@
 ---
-title: PDF Viewer API
-page_title: React PDF Viewer API | Kendo UI for React
-description: "Learn how to build custom functionality of the React PDF Viewer by Kendo UI with the help of the options available in the API."
+title: PDFViewer API
+page_title: React PDFViewer API | Kendo UI for React
+description: "Learn how to build custom functionality of the React PDFViewer by Kendo UI with the help of the options available in the API."
 slug: api_pdf-viewer
 api_reference: true
 type: index_api
@@ -11,7 +11,7 @@ position: 1
 <span class="api-text">
 
 
-# PDF Viewer API
+# PDFViewer API
 
 
 </span>

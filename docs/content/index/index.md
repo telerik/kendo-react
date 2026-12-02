@@ -22,18 +22,20 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
 <TabStrip>
     <TabStripTab title="Components" href="#explore-all-120-kendoreact-components" linktext="See All Components">
         <SmallCardContainer>
-            <SmallCard title="Grid" href="slug:overview_grid" src="./images/popular/grid.svg" tag="updated" release_tag="Q3 2026"></SmallCard>
-            <SmallCard title="Charts" href="slug:overview_charts" src="./images/popular/charts.svg" tag="updated" release_tag="Q3 2026"></SmallCard>
-            <SmallCard title="Form" href="slug:overview_form" src="./images/popular/form.svg"></SmallCard>
-            <SmallCard title="Scheduler" href="slug:overview_scheduler" src="./images/popular/scheduler.svg" tag="updated" release_tag="Q3 2026"></SmallCard>
-            <SmallCard title="AIPrompt" href="slug:overview_aiprompt" src="./images/popular/aiprompt.svg"></SmallCard>
-            <SmallCard title="Editor" href="slug:overview_editor" src="./images/popular/editor.svg"></SmallCard>
+            <SmallCard title="Grid" href="slug:overview_grid" src="./images/popular/grid.svg" ></SmallCard>
+            <SmallCard title="Charts" href="slug:overview_charts" src="./images/popular/charts.svg" ></SmallCard>
+            <SmallCard title="Scheduler" href="slug:overview_scheduler" src="./images/popular/scheduler.svg" ></SmallCard>
             <SmallCard title="Spreadsheet" href="slug:overview_spreadsheet" src="./images/popular/spreadsheet.svg"></SmallCard>
-            <SmallCard title="DateRangePicker" href="slug:overview_daterangepicker" src="./images/popular/daterangepicker.svg"></SmallCard>
+            <SmallCard title="Editor" href="slug:overview_editor" src="./images/popular/editor.svg"></SmallCard>
+            <SmallCard title="Form" href="slug:overview_form" src="./images/popular/form.svg"></SmallCard>
+            <SmallCard title="Date Inputs" href="slug:overview_dateinputs" src="./images/popular/datepicker.svg"></SmallCard>
+            <SmallCard title="DropDowns" href="slug:overview_dropdowns" src="./images/popular/dropdowns.svg"></SmallCard>
         </SmallCardContainer>
     </TabStripTab>
     <TabStripTab title="AI Components & Features" href="slug:ai_components" linktext="See All AI Components & Features">
         <SmallCardContainer>
+        <SmallCard type="ai" title="DatAInsights Composer" tag="new" release_tag="Q4 2026"
+            href="slug://overview_datainsights-composer" src="./images/ai/DatAInsightsComposer-Light.svg" subtitle="UI Component" ></SmallCard>
             <SmallCard type="ai" title="AI Chat"
             href="slug://overview_chat" src="./images/ai/AI-Chat-Light.svg" subtitle="Chat Feature" ></SmallCard>
             <SmallCard type="ai" title="Semantic Search"
@@ -42,8 +44,6 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             href="slug://overview_smartpaste" src="./images/ai/SmartPaste-Light.svg" subtitle="UI Component"></SmallCard>
              <SmallCard type="ai" title="AI Data Operations"
             href="slug://smart_grid_toolbar_assistant" src="./images/ai/AI-Data-Operations-Light.svg" subtitle="Smart Grid Feature"></SmallCard>
-            <SmallCard type="ai" title="AI Column Assistant"
-            href="slug://ai_custom_column" src="./images/ai/AI-Column-Assistant-Light.svg" subtitle="Smart Grid Feature"></SmallCard>
             <SmallCard type="ai" title="PromptBox"
             href="slug://overview_promptbox" src="./images/ai/PromptBox-Light.svg" subtitle="UI Component"></SmallCard>
             <SmallCard type="ai" title="AI Chat Integration"
@@ -119,7 +119,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
 
 ## Explore All 120+ KendoReact Components
 
-120+ premium components, plus five complete, ready-to-use [design themes](https://www.telerik.com/design-system/docs/themes/get-started/introduction/) (Default, Material, Bootstrap, Fluent, Meridian), [page templates and building blocks](https://www.telerik.com/design-system/docs/ui-templates/overview), and [ThemeBuilder](https://www.telerik.com/themebuilder) tool.
+120+ premium components, plus five complete, ready-to-use [design themes](https://www.telerik.com/design-system/docs/themes/get-started/introduction/) (Meridian, Bootstrap, Material, Fluent, Default), [page templates and building blocks](https://www.telerik.com/design-system/docs/ui-templates/overview), and [ThemeBuilder](https://www.telerik.com/themebuilder) tool.
 
 <ComponentsTabStrip>
     <ComponentsTabStripTab title="Components" filterable="true">
@@ -146,6 +146,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="free" href="slug://overview_chiplist" title="ChipList"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_dropdownbutton" title="DropDownButton"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_floatingactionbutton" title="FloatingActionButton"></ComponentsLink>
+            <ComponentsLink tier="premium" href="slug://overview_floatingtoolbar" title="FloatingToolbar" tag="new" release_tag="Q4 2026"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_segmentedcontrol" title="SegmentedControl" ></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_smartpaste" title="SmartPasteButton"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_speechtotextbutton" title="SpeechToTextButton"></ComponentsLink>
@@ -153,7 +154,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="free" href="slug://overview_toolbar" title="Toolbar"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="premium" href="slug://overview_charts" title="Charts" tag="updated" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="premium" href="slug://overview_charts" title="Charts" ></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_chart_charts" title="Chart"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_sankey" title="Sankey"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_sparkline_charts" title="Sparkline"></ComponentsLink>
@@ -163,7 +164,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="premium" href="slug://boxplot_seriestypes_charts" title="Box Plot"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://bubble_seriestypes_charts" title="Bubble"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://bullet_seriestypes_charts" title="Bullet"></ComponentsLink>
-            <ComponentsLink tier="premium" href="slug://combination_seriestypes_charts" title="Combination" tag="new" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="premium" href="slug://combination_seriestypes_charts" title="Combination" ></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://donut_seriestypes_charts" title="Donut"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://drilldown_charts" title="Drilldown"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://funnel_seriestypes_charts" title="Funnel"></ComponentsLink>
@@ -185,21 +186,21 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="premium" href="slug://overview_dataquery" title="Data Query"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="mixed" href="slug://overview_convui" title="Conversational UI" tag="updated" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="mixed" href="slug://overview_convui" title="Conversational UI" ></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_aiprompt" title="AIPrompt"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_chat" title="Chat" ></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_inlineaiprompt" title="InlineAIPrompt"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_promptbox" title="PromptBox" ></ComponentsLink>
-            <ComponentsLink tier="free" href="slug://overview_llmkit" title="LLM Kit" tag="new" release_tag="Q3 2026"></ComponentsLink>
-        </ComponentsLinkGroup>
-        <ComponentsLinkGroup>
-            <ComponentsLink tier="mixed" href="slug://overview_grid" title="Data Grid" tag="updated" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="free" href="slug://overview_llmkit" title="LLM Kit" ></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
             <ComponentsLink tier="mixed" href="slug://overview_datatools" title="Data Tools"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_pager" title="Pager"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_filter" title="Filter"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_datasource" title="DataSource"></ComponentsLink>
+        </ComponentsLinkGroup>
+        <ComponentsLinkGroup>
+            <ComponentsLink tier="premium" href="slug://overview_datainsights-composer" title="DatAInsights Composer" tag="new" release_tag="Q4 2026"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
             <ComponentsLink tier="mixed" href="slug://overview_dateinputs" title="Date Inputs"></ComponentsLink>
@@ -220,19 +221,19 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="free" href="slug://overview_window" title="Window"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="premium" href="slug://overview_diagram" title="Diagram"></ComponentsLink>
+            <ComponentsLink tier="premium" href="slug://overview_diagram" title="Diagram" tag="updated" release_tag="Q4 2026"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
             <ComponentsLink tier="premium" href="slug://overview_drawing" title="Drawing"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="mixed" href="slug://overview_dropdowns" title="Dropdowns" tag="updated" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="mixed" href="slug://overview_dropdowns" title="Dropdowns" ></ComponentsLink>
             <ComponentsLink tier="mixed" href="slug://overview_autocomplete" title="AutoComplete"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_combobox" title="ComboBox"></ComponentsLink>
             <ComponentsLink tier="mixed" href="slug://overview_dropdownlist" title="DropDownList"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_dropdowntree" title="DropDownTree"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_multicolumncombobox" title="MultiColumnComboBox"></ComponentsLink>
-            <ComponentsLink tier="mixed" href="slug://overview_multiselect" title="MultiSelect" tag="updated" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="mixed" href="slug://overview_multiselect" title="MultiSelect" ></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_multiselecttree" title="MultiSelectTree"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
@@ -246,6 +247,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
             <ComponentsLink tier="premium" href="slug://overview_form" title="Form"></ComponentsLink>
+            <ComponentsLink tier="premium" href="slug://overview_form_wizard" title="Form Wizard"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
             <ComponentsLink tier="premium" href="slug://overview_gantt" title="Gantt"></ComponentsLink>
@@ -255,6 +257,9 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="premium" href="slug://overview_lineargauge_gauges" title="LinearGauge"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_radialgauge_gauges" title="RadialGauge"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_circulargauge_gauges" title="CircularGauge"></ComponentsLink>
+        </ComponentsLinkGroup>
+        <ComponentsLinkGroup>
+            <ComponentsLink tier="mixed" href="slug://overview_grid" title="Grid" ></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
             <ComponentsLink tier="free" href="slug://overview_icon" title="Icons" ></ComponentsLink>
@@ -268,7 +273,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="free" href="slug://overview_skeleton" title="Skeleton"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="mixed" href="slug://overview_inputs" title="Inputs" tag="updated" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="mixed" href="slug://overview_inputs" title="Inputs" ></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_checkbox" title="Checkbox"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_colorpicker" title="ColorPicker"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_colorgradient" title="ColorGradient"></ComponentsLink>
@@ -277,7 +282,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="free" href="slug://overview_input" title="Input"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_maskedtextbox" title="MaskedTextBox"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_numerictextbox" title="NumericTextBox"></ComponentsLink>
-            <ComponentsLink tier="free" href="slug://overview_otpinput" title="OTPInput" tag="new" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="free" href="slug://overview_otpinput" title="OTPInput" ></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_radiobutton" title="RadioButton"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_radiogroup" title="RadioGroup"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_rangeslider" title="RangeSlider"></ComponentsLink>
@@ -291,12 +296,12 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
         <ComponentsLinkGroup>
             <ComponentsLink tier="mixed" href="slug://overview_labels" title="Labels"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://error_labels" title="Error"></ComponentsLink>
-            <ComponentsLink tier="free" href="slug://floating_label_labels" title="Floating Label"></ComponentsLink>
+            <ComponentsLink tier="free" href="slug://floating_label_labels" title="FloatingLabel"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://hint_labels" title="Hint"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://label_labels" title="Label"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="mixed" href="slug://overview_layout" title="Layout"></ComponentsLink>
+            <ComponentsLink tier="mixed" href="slug://overview_layout" title="Layout" tag="updated" release_tag="Q4 2026"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_actionsheet" title="ActionSheet"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_appbar" title="AppBar"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_avatar" title="Avatar"></ComponentsLink>
@@ -307,7 +312,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="free" href="slug://overview_drawer" title="Drawer"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_expansionpanel" title="ExpansionPanel"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_gridlayout" title="GridLayout"></ComponentsLink>
-            <ComponentsLink tier="free" href="slug://overview_menu" title="Menu"></ComponentsLink>
+            <ComponentsLink tier="free" href="slug://overview_menu" title="Menu" tag="updated" release_tag="Q4 2026"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_panelbar" title="PanelBar"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_splitter" title="Splitter"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_stacklayout" title="StackLayout"></ComponentsLink>
@@ -335,7 +340,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="premium" href="slug://overview_pdfgenerator" title="PDF Processing"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="premium" href="slug://overview_pdfviewer" title="PDF Viewer"></ComponentsLink>
+            <ComponentsLink tier="premium" href="slug://overview_pdfviewer" title="PDFViewer"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
             <ComponentsLink tier="premium" href="slug://overview_pivotgrid" title="PivotGrid"></ComponentsLink>
@@ -344,7 +349,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="free" href="slug://overview_popup" title="Popup"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="mixed" href="slug://overview_progressbars" title="Progress Bars"></ComponentsLink>
+            <ComponentsLink tier="mixed" href="slug://overview_progressbars" title="ProgressBars"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_progressbar" title="ProgressBar"></ComponentsLink>
             <ComponentsLink tier="premium" href="slug://overview_chunkprogressbar" title="ChunkProgressBar"></ComponentsLink>
         </ComponentsLinkGroup>
@@ -352,7 +357,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="premium" href="slug://overview_ripple" title="Ripple"></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
-            <ComponentsLink tier="premium" href="slug://overview_scheduler" title="Scheduler" tag="updated" release_tag="Q3 2026"></ComponentsLink>
+            <ComponentsLink tier="premium" href="slug://overview_scheduler" title="Scheduler" ></ComponentsLink>
         </ComponentsLinkGroup>
         <ComponentsLinkGroup>
             <ComponentsLink tier="premium" href="slug://overview_scrollview" title="ScrollView"></ComponentsLink>
@@ -386,6 +391,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
             <ComponentsLink tier="premium" href="slug://overview_drag-and-drop" title="Drag and Drop"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_typography" title="Typography"></ComponentsLink>
             <ComponentsLink tier="free" href="slug://overview_navigation" title="Keyboard Navigation"></ComponentsLink>
+            <ComponentsLink tier="free" href="slug://overview_adaptive_mode" title="AdaptiveModeContext"></ComponentsLink>
         </ComponentsLinkGroup>
       </ComponentsTabList>
     </ComponentsTabStripTab>
@@ -501,7 +507,7 @@ Explore a variety of KendoReact examples and demos, showcasing powerful React co
         </MoreResourcesSection>
          <MoreResourcesSection title="Common Features" type="links">
             <MoreResourcesLink href="slug://web_mcp_overview"  iscategory="true" title="WebMCP Browser Extension"></MoreResourcesLink>
-            <MoreResourcesLink href="slug://agentic_ui_generator_getting_started" iscategory="true" title="Agentic UI Generator" tag="updated" release_tag="Q3 2026"></MoreResourcesLink>
+            <MoreResourcesLink href="slug://agentic_ui_generator_getting_started" iscategory="true" title="Agentic UI Generator" ></MoreResourcesLink>
             <MoreResourcesLink tier="premium" href="slug://ai_components" iscategory="true" title="AI Components & Features"></MoreResourcesLink>
             <MoreResourcesLink href="slug://overview_accessibilty" iscategory="true" title="Accessibility"></MoreResourcesLink>
             <MoreResourcesLink href="slug://overview_globalization" iscategory="true" title="Globalization"></MoreResourcesLink>

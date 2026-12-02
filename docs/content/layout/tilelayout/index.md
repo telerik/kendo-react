@@ -6,7 +6,7 @@ slug: overview_tilelayout
 position: 0
 ---
 
-# KendoReact TileLayout Overview
+# TileLayout Overview
 
 The KendoReact TileLayout component is based on the two-dimensional [CSS Grid](https://css-tricks.com/snippets/css/complete-guide-grid/) and displays content in tiles. They can be `resized` and `reordered` as desired by the user.
 

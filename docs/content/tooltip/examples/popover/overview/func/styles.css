@@ -1,0 +1,84 @@
+.conference {
+    position: relative;
+    color: #c41e3a;
+    line-height: 32px;
+    width: 32px;
+    display: block;
+}
+
+.conference::after {
+    position: absolute;
+    bottom: 1px;
+    left: 50%;
+    width: 3px;
+    height: 3px;
+    margin-left: -1.5px;
+    content: '';
+    border-radius: 50%;
+    background-color: #c41e3a;
+}
+
+.k-selected .conference {
+    color: #fff;
+}
+
+.event-wrapper {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid lightgrey;
+    border-radius: 4px;
+    margin-bottom: 6px;
+    padding: 3px 10px;
+}
+
+.title {
+    color: #ff6978;
+}
+
+.centered-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.margin-top--20 {
+    margin-top: 20px;
+}
+
+.no-events-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 32px 20px;
+    text-align: center;
+    min-height: 160px;
+}
+
+.empty-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #f5f5f5;
+    color: #a0a0a0;
+}
+
+.empty-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.empty-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #424242;
+}
+
+.empty-subtitle {
+    font-size: 13px;
+    color: #858585;
+}

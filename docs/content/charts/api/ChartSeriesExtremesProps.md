@@ -50,7 +50,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the series extremes.
+Sets the background color of the series extremes.
 
 
 </td>
@@ -85,7 +85,7 @@ The background color of the series extremes.
 <td class="table-cell-comment">
 
 
-The border of the extremes.
+Configures the border of the extremes.
 
 
 </td>
@@ -120,7 +120,7 @@ number
 <td class="table-cell-comment">
 
 
-The rotation angle of the extremes.
+Sets the rotation angle of the extremes.
 
 
 </td>
@@ -155,7 +155,7 @@ number
 <td class="table-cell-comment">
 
 
-The extremes size in pixels.
+Sets the extremes size in pixels.
 
 
 </td>
@@ -190,13 +190,7 @@ The extremes size in pixels.
 <td class="table-cell-comment">
 
 
-The shape of the series extremes.
-
-The supported values are:
-* `"circle"`&mdash;The marker shape is a circle.
-* `"square"`&mdash;The marker shape is a square.
-* `"triangle"`&mdash;The marker shape is a triangle.
-* `"cross"`&mdash;The marker shape is a cross.
+Sets the shape of the series extremes.
 
 
 </td>

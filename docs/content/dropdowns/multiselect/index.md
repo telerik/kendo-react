@@ -6,7 +6,7 @@ slug: overview_multiselect
 position: 1
 ---
 
-# KendoReact MultiSelect Overview
+# MultiSelect Overview
 
 The KendoReact MultiSelect is a form component that displays a list of options and allows for multiple selections from this list and supports custom rendering of popup items and tags, header and footer elements, virtualization, and configurable options for controlling the list behavior.
 

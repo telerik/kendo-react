@@ -1,0 +1,52 @@
+html,
+body {
+    background-color: transparent !important;
+}
+
+my-app {
+    padding: 0
+}
+
+.demo-preview {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+    color: #242424;
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+
+.demo-suggestions {
+    box-sizing: border-box;
+    padding: 1.25rem 1.375rem;
+    background: #eff6ff;
+    border: 1px solid #dbe5f2;
+    border-radius: 1rem
+}
+
+.demo-suggestions-title {
+    margin: 0 0 1rem;
+    font-weight: 500;
+    color: #10254d;
+    font-size: 1.125rem;
+    line-height: 1.35
+}
+
+.demo-suggestion-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .75rem
+}
+
+.demo-suggestion-list .k-button {
+    height: auto;
+    min-height: 2rem;
+    text-align: start;
+    white-space: normal
+}
+
+.demo-suggestion-list .k-button.k-selected .k-svg-icon {
+    color: var(--kendo-color-success, #2e7d32)
+}

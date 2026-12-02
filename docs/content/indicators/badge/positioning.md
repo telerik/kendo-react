@@ -50,6 +50,7 @@ The available [`position`]({% slug api_indicators_badgeprops %}#toc-position) va
 * `edge`&mdash;(Default)The center of the badge is positioned on the edge of the parent container.
 * `inside`&mdash;The badge is positioned entirely inside the parent container.
 * `outside`&mdash;The badge is positioned entirely outside the parent container.
+* `inline`&mdash;The badge is positioned inline without position or alignment classes.
 
 
 

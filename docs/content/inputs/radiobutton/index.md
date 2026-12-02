@@ -6,7 +6,7 @@ slug: overview_radiobutton
 position: 1
 ---
 
-# KendoReact RadioButton Overview
+# RadioButton Overview
 
 The KendoReact RadioButton lets the user to choose only one from multiple options.
 

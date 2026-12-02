@@ -562,10 +562,13 @@ React.ComponentType&lt;[RecurrenceButtonTextTemplateProps]({% slug api_scheduler
 <td class="table-cell-comment">
 
 
-Overrides the content rendered inside the "Make recurring" button in the event edit form.
+Overrides the content rendered inside the recurrence button in the event edit form.
 
-Receives the current `recurrenceRule` (RRULE string or `null` when no recurrence is set).
-The developer controls the entire button content for both states.
+
+
+
+
+
 
 
 </td>
@@ -640,7 +643,9 @@ React.ComponentType&lt;[RecurrenceSummaryTemplateProps]({% slug api_scheduler_re
 <td class="table-cell-comment">
 
 
-Overrides the recurrence summary hint displayed inside the recurrence editor dialog.
+Overrides the recurrence summary rendered:
+  1. below the recurrence button inside the Create / Edit Event dialog; and
+  2. inside the recurrence editor dialog.
 
 Receives the current `recurrenceRule` (RRULE string) and should render the desired summary.
 This template is only used when a recurrence rule exists.

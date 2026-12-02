@@ -1,0 +1,206 @@
+.info-popup-anchor-container {
+    position: fixed;
+    bottom: 12px;
+    right: 12px;
+    z-index: 2;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f5ff;
+    border: 1px solid #1053d940;
+    border-radius: 99px;
+    box-shadow: none;
+}
+
+.info-popup-anchor-container.info-popup-embedded {
+    bottom: 0;
+    right: 0;
+}
+
+.info-popup-anchor {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 0;
+    border-radius: 99px;
+    cursor: pointer;
+    padding: 0;
+    color: #383f55;
+}
+
+html.cfg-dark .info-popup-anchor-container {
+    background: #172952;
+    border-color: #85adff80;
+}
+
+html.cfg-dark .info-popup-anchor {
+    color: #dedeeb;
+}
+
+.info-popup-anchor-container.selected {
+    border-color: #1053d9;
+}
+
+html.cfg-dark .info-popup-anchor-container.selected {
+    border-color: #98b9fe;
+}
+
+.info-popup-anchor:focus {
+    outline: none;
+    box-shadow: inset 0 0 0 1px #1053d9;
+}
+
+.info-popup-anchor svg {
+    position: relative;
+}
+
+.info-popup-anchor:hover {
+    color: #000;
+    background: #1053d914;
+}
+
+html.cfg-dark .info-popup-anchor:hover {
+    color: #fff;
+    background: #85adff14;
+}
+
+.info-popup {
+    position: fixed;
+    bottom: 12px;
+    right: 12px;
+    z-index: 100003;
+    width: 300px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: 20px;
+    border: 1px solid var(--border-accent, #1053d9);
+    background-color: var(--card-bg, #f0f5ff);
+    box-shadow: none;
+    font-family: Metric, Helvetica, Arial, sans-serif;
+}
+
+html.cfg-dark .info-popup {
+    --border-accent: #71a6ff;
+    --card-bg: #151950;
+    --text-label: #bcbcd5;
+    --text-secondary: #bcbcd5;
+    --demo-icon-button-hover-bg: #20256c;
+}
+
+.info-popup.info-popup-embedded {
+    bottom: 0;
+    right: 0;
+}
+
+my-app:has(.event-log-panel) .info-popup,
+my-app:has(.event-log-panel) .info-popup-anchor-container {
+    bottom: 268px;
+}
+
+my-app:has(.data-binding) .info-popup,
+my-app:has(.data-binding) .info-popup-anchor-container {
+    bottom: 112px;
+}
+
+my-app:has(.event-log-panel) .info-popup.info-popup-embedded,
+my-app:has(.event-log-panel) .info-popup-anchor-container.info-popup-embedded {
+    bottom: 256px;
+}
+
+my-app:has(.data-binding) .info-popup.info-popup-embedded,
+my-app:has(.data-binding) .info-popup-anchor-container.info-popup-embedded {
+    bottom: 100px;
+}
+
+.info-popup-header {
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+    width: 100%;
+    padding-block: 4px;
+    padding-inline-start: 20px;
+    padding-inline-end: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.info-popup-accent {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 2px;
+    background-color: var(--border-accent, #1053d9);
+    border-radius: 3px;
+    transform: translateX(-50%);
+    transition: width 7s linear;
+}
+
+.info-popup-accent--expanded {
+    width: calc(100% - 40px);
+}
+
+.info-popup-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-label, #536071);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    white-space: nowrap;
+    padding-block: 6px;
+}
+
+.info-popup-title svg {
+    flex-shrink: 0;
+    color: var(--border-accent, #1053d9);
+}
+
+.info-popup-close {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 99px;
+    color: var(--text-label, #536071);
+    flex-shrink: 0;
+    padding: 0;
+}
+
+.info-popup-close:hover {
+    background-color: var(--demo-icon-button-hover-bg, #e0e5e8);
+}
+
+.info-popup-close:focus {
+    outline: none;
+}
+
+.info-popup-content {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 16px 24px 24px;
+    color: var(--text-secondary, #383f55);
+    font-size: 18px;
+    line-height: normal;
+}
+
+.info-popup-content p {
+    margin: 0;
+}
+
+.info-popup-content p + p {
+    margin-top: 1em;
+}

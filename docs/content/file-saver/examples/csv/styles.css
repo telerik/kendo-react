@@ -1,0 +1,38 @@
+.demo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.demo-container .info-banner {
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background-color: var(--kendo-color-info-subtle);
+    color: var(--kendo-color-info-on-subtle);
+    border-radius: var(--kendo-border-radius-md);
+    font-size: 0.875rem;
+}
+
+.demo-container .preview {
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+.demo-container .preview th,
+.demo-container .preview td {
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--kendo-color-border);
+    text-align: left;
+}
+
+.demo-container .preview th {
+    background-color: var(--kendo-color-surface-alt);
+    color: var(--kendo-color-on-app-surface);
+    font-weight: 600;
+}
+
+.demo-container .preview tbody tr:nth-child(even) {
+    background-color: var(--kendo-color-surface-alt);
+}

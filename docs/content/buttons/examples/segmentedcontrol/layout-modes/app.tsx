@@ -109,7 +109,7 @@ const App = () => {
                         <DropDownButton
                             text={selectedLanguage}
                             svgIcon={lucideGlobeIcon}
-                            endIcon={<SvgIcon icon={chevronDownIcon} />}
+                            suffix={<SvgIcon icon={chevronDownIcon} />}
                             items={languageItems}
                             onItemClick={(event) => setSelectedLanguage(event.item.text)}
                         />

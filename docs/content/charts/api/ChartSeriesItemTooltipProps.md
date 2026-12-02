@@ -50,7 +50,8 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the tooltip. Accepts a valid CSS color string, including hex and rgb.
+Sets the background color of the tooltip.
+Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -85,7 +86,7 @@ The background color of the tooltip. Accepts a valid CSS color string, including
 <td class="table-cell-comment">
 
 
-The border configuration options.
+Configures the border options.
 
 
 </td>
@@ -120,7 +121,8 @@ string
 <td class="table-cell-comment">
 
 
-The text color of the tooltip. Accepts a valid CSS color string, including hex and rgb.
+Sets the text color of the tooltip.
+Accepts a valid CSS color string, including HEX and RGB.
 
 
 </td>
@@ -155,7 +157,7 @@ string
 <td class="table-cell-comment">
 
 
-The font of the tooltip.
+Sets the font of the tooltip.
 
 
 </td>
@@ -190,15 +192,20 @@ string
 <td class="table-cell-comment">
 
 
-The format of the labels. Uses the [`format`](https://www.telerik.com/kendo-react-ui/components/intl/api/intlservice#toc-format) method of IntlService.
+Sets the format of the labels.
+The value is formatted using the [`format` method from `@progress/kendo-intl`](https://github.com/telerik/kendo-intl?tab=readme-ov-file#general-formatting).
 
-The available format placeholders are:
-- Area, Bar, Column, Line, Funnel, Pyramid, Pie, radarArea, radarColumn and radarLine: {0} - value.
-- Bubble: {0} - x value, {1} - y value, {2} - size value, {3} - category name.
-- Scatter, scatterLine: {0} - x value, {1} - y value.
-- PolarArea, polarLine and polarScatterL: {0} - x value (degrees), {1} - y value.
-- Candlestick and OHLC: {0} - open value, {1} - high value, {2} - low value, {3} - close value, {4} - category name.
-- RangeArea, rangeBar, rangeColumn: {0} - from value, {1} - to value.
+Use different value placeholders depending on the Chart type.
+
+The Area, Bar, Column, Funnel, Pyramid, Line, and Pie Charts use `{0}` as the value placeholder.
+
+The Bubble Chart uses `{0}` for x value, `{1}` for y value, `{2}` for size value, and `{3}` for category name.
+
+The Scatter and ScatterLine Charts use `{0}` for x value and `{1}` for y value.
+
+The Candlestick and OHLC Charts use `{0}` for open value, `{1}` for high value, `{2}` for low value, `{3}` for close value, and `{4}` for category name.
+
+The RangeArea, RangeBar, and RangeColumn Charts use `{0}` for from value and `{1}` for to value.
 
 
 </td>
@@ -233,7 +240,8 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the tooltip. A numeric value sets all paddings.
+Sets the padding of the tooltip.
+A numeric value sets all paddings.
 
 
 </td>
@@ -306,7 +314,8 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the series tooltip. By default, the series tooltip is not displayed.
+Determines if the Chart displays the series tooltip.
+By default, the series tooltip is not displayed.
 
 
 </td>

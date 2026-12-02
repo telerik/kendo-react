@@ -7,7 +7,7 @@ slug: api_buttons_dropdownbuttonitem
 ---
 
 # DropDownButtonItem
-
+A [Functional Component](https://react.dev/reference/react/Component).
 
 
 <table class="api-table api-table-properties">
@@ -34,7 +34,7 @@ slug: api_buttons_dropdownbuttonitem
 <code>
 
 
-Readonly&lt;[DropDownButtonItemProps]({% slug api_buttons_dropdownbuttonitemprops %})&gt;
+[DropDownButtonItemProps]({% slug api_buttons_dropdownbuttonitemprops %})
 
 
 </code>

@@ -50,12 +50,8 @@ Represents the props of the KendoReact ChartLegend component ([see example](http
 <td class="table-cell-comment">
 
 
-The legend is horizontally aligned when [`legend.position`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartlegendprops#toc-position) is set to `"top"` or `"bottom"`. The legend is vertically aligned when [`legend.position`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartlegendprops#toc-position) is set to `"left"` or `"right"`.
-
-The supported values are:
-- `"start"`&mdash;The legend is aligned to the start.
-- `"center"`&mdash;The legend is aligned to the center.
-- `"end"`&mdash;The legend is aligned to the end.
+Specifies how the legend aligns horizontally when [`position`](#position) is set to `"top"` or `"bottom"`
+or aligns vertically when [`position`](#position) is set to `"left"` or `"right"`.
 
 
 </td>
@@ -90,7 +86,7 @@ string
 <td class="table-cell-comment">
 
 
-The background color of the legend. Accepts a valid CSS color string, including hex and rgb.
+Specifies the background color of the legend. Accepts a valid CSS color string, including hex and rgb.
 
 
 </td>
@@ -125,7 +121,7 @@ The background color of the legend. Accepts a valid CSS color string, including 
 <td class="table-cell-comment">
 
 
-The border of the legend.
+Specifies the border of the legend.
 
 
 </td>
@@ -160,7 +156,7 @@ The border of the legend.
 <td class="table-cell-comment">
 
 
-The focus highlight configuration options of the Chart legend.
+Specifies the focus highlight configuration options of the Chart legend.
 
 
 </td>
@@ -195,7 +191,7 @@ number
 <td class="table-cell-comment">
 
 
-The height of the legend when [`legend.orientation`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartlegendprops#toc-orientation) is set to `"vertical"`.
+Specifies the height of the legend when [`orientation`](#orientation) is set to `"vertical"`.
 
 
 </td>
@@ -214,7 +210,7 @@ The height of the legend when [`legend.orientation`](https://www.telerik.com/ken
 <code>
 
 
-LegendInactiveItems
+[LegendInactiveItems]({% slug api_charts_legendinactiveitems %})
 
 
 </code>
@@ -230,7 +226,7 @@ LegendInactiveItems
 <td class="table-cell-comment">
 
 
-The configuration of the Chart inactive legend items.
+Specifies the configuration of the Chart inactive legend items.
 
 
 </td>
@@ -265,7 +261,7 @@ The configuration of the Chart inactive legend items.
 <td class="table-cell-comment">
 
 
-The configuration of the Chart legend item.
+Specifies the configuration of the Chart legend item.
 
 
 </td>
@@ -300,7 +296,7 @@ The configuration of the Chart legend item.
 <td class="table-cell-comment">
 
 
-The label configuration of the Chart legend.
+Specifies the label configuration of the Chart legend.
 
 
 </td>
@@ -335,7 +331,42 @@ number | [Margin]({% slug api_charts_margin %})
 <td class="table-cell-comment">
 
 
-The margin of the Chart legend. A numeric value sets all paddings.
+Specifies the margin of the Chart legend. A numeric value sets all paddings.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### markers?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+LegendMarkers
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the configuration of the Chart legend markers.
 
 
 </td>
@@ -370,7 +401,9 @@ number
 <td class="table-cell-comment">
 
 
-The X offset of the Chart legend. The offset is relative to the default position of the legend. For example, a value of `20` moves the legend 20 pixels to the right of its initial position. Negative values move the legend to the left of its current position.
+Specifies the X offset of the Chart legend. The offset is relative to the default position of the legend.
+For example, a value of `20` moves the legend 20 pixels to the right of its initial position.
+Negative values move the legend to the left of its current position.
 
 
 </td>
@@ -405,7 +438,9 @@ number
 <td class="table-cell-comment">
 
 
-The Y offset of the chart legend. The offset is relative to the current position of the legend. For example, a value of `20` moves the legend 20 pixels down from its initial position. Negative values move the legend upwards from its current position.
+Specifies the Y offset of the chart legend. The offset is relative to the current position of the legend.
+For example, a value of `20` moves the legend 20 pixels down from its initial position.
+Negative values move the legend upwards from its current position.
 
 
 </td>
@@ -440,11 +475,7 @@ The Y offset of the chart legend. The offset is relative to the current position
 <td class="table-cell-comment">
 
 
-The orientation of the legend items.
-
-The supported values are:
-- `"vertical"`&mdash;The legend items are added vertically.
-- `"horizontal"`&mdash;The legend items are added horizontally.
+Specifies the orientation of the legend items.
 
 
 </td>
@@ -479,7 +510,7 @@ number | [Padding]({% slug api_charts_padding %})
 <td class="table-cell-comment">
 
 
-The padding of the Chart legend. A numeric value sets all paddings.
+Specifies the padding of the Chart legend. A numeric value sets all paddings.
 
 
 </td>
@@ -514,14 +545,8 @@ The padding of the Chart legend. A numeric value sets all paddings.
 <td class="table-cell-comment">
 
 
-The positions of the Chart legend.
-
-The supported values are:
-- `"top"`&mdash;The legend is positioned on the top.
-- `"bottom"`&mdash;The legend is positioned on the bottom.
-- `"left"`&mdash;The legend is positioned on the left.
-- `"right"`&mdash;The legend is positioned on the right.
-- `"custom"`&mdash;The legend is positioned by using [`legend.offsetX`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartlegendprops#toc-offsetx) and [`legend.offsetY`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartlegendprops#toc-offsety).
+Specifies the positions of the Chart legend.
+Setting the legend position to `custom` allows you to position the legend using the [`offsetX`](#offsetx) and [`offsetY`](#offsety) options.
 
 
 </td>
@@ -556,7 +581,42 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the legend items are reversed.
+Determines whether the legend items are reversed.
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### spacing?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Specifies the distance (in pixels) between the legend items. Defaults to `6`.
 
 
 </td>
@@ -575,7 +635,7 @@ If set to `true`, the legend items are reversed.
 <code>
 
 
-LegendTitle
+[LegendTitle]({% slug api_charts_legendtitle %})
 
 
 </code>
@@ -591,7 +651,7 @@ LegendTitle
 <td class="table-cell-comment">
 
 
-The title of the Chart legend.
+Specifies the title of the Chart legend.
 By default, the Chart will not render a legend title.
 
 
@@ -627,7 +687,7 @@ boolean
 <td class="table-cell-comment">
 
 
-If set to `true`, the Chart displays the legend ([see example](https://www.telerik.com/kendo-react-ui/components/charts/chart/elements/legend#toc-hiding-the-legend)). By default, the Chart legend is visible.
+Determines whether the Chart displays the legend. By default, the Chart legend is visible.
 
 
 </td>
@@ -662,7 +722,7 @@ number
 <td class="table-cell-comment">
 
 
-The legend width when the [`legend.orientation`](https://www.telerik.com/kendo-react-ui/components/charts/api/chartlegendprops#toc-orientation) is set to `"horizontal"`.
+Specifies the legend width when the [`orientation`](#orientation) is set to `"horizontal"`.
 
 
 </td>

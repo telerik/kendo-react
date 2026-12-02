@@ -1,7 +1,6 @@
 import * as React from 'react';
-import { Diagram, ShapeDefaults } from '@progress/kendo-react-diagram';
+import { Diagram, DiagramWidget, ShapeDefaults } from '@progress/kendo-react-diagram';
 import { shapes } from './data';
-import { Diagram as DiagramWidget } from '@progress/kendo-diagram-common';
 
 const shapeDefaults: ShapeDefaults = {
     width: 120,

@@ -1,13 +1,13 @@
 ---
 title: PDFViewer
-description: "Learn how to build custom functionality when working with the React PDF Viewer by Kendo UI with the help of the PDFViewer."
+description: "Learn how to build custom functionality when working with the React PDFViewer by Kendo UI with the help of the PDFViewer."
 api_reference: true
 type: inner_api
 slug: api_pdf-viewer_pdfviewer
 ---
 
 # PDFViewer
-Represents the [KendoReact PDF Viewer component](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewerprops).
+Represents the [KendoReact PDFViewer component](https://www.telerik.com/kendo-react-ui/components/pdf-viewer/api/pdfviewerprops).
 
 A [Functional Component](https://react.dev/reference/react/Component).
 

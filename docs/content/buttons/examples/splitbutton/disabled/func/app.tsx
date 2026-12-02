@@ -1,13 +1,15 @@
 import * as React from 'react';
-import { SplitButton } from '@progress/kendo-react-buttons';
+import { Button, SplitButton } from '@progress/kendo-react-buttons';
+
+const items: string[] = ['Save as', 'Upload to drive'];
 
 const App = () => {
-    const items: string[] = ['Item1', 'Item2', 'Item3'];
+    const [disabled, setDisabled] = React.useState(true);
 
     return (
         <div>
-            <SplitButton items={items} text="Enabled Button" /> &nbsp;
-            <SplitButton disabled={true} items={items} text="Disabled Button" />
+            <SplitButton disabled={disabled} items={items} text="Save" /> &nbsp;
+            <Button onClick={() => setDisabled(!disabled)}>Toggle disabled</Button>
         </div>
     );
 };

@@ -51,7 +51,7 @@ string
 <td class="table-cell-comment">
 
 
-The color of the legend item. Accepts a valid CSS color string, including HEX and RGB.
+Specifies the color of the legend item. Accepts a valid CSS color string, including HEX and RGB.
 Defaults to the series color.
 
 
@@ -87,7 +87,7 @@ Defaults to the series color.
 <td class="table-cell-comment">
 
 
-The dash type of the legend item.
+Specifies the dash type of the legend item.
 Defaults to the series dash type.
 
 
@@ -123,7 +123,7 @@ number
 <td class="table-cell-comment">
 
 
-The opacity of the legend item.
+Specifies the opacity of the legend item.
 Defaults to the series opacity.
 
 

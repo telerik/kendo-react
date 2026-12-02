@@ -65,6 +65,6 @@ Input rules in the example:
 
 ## Suggested Links
 
--   [React Rich Text Editor](slug://overview_editor)
+-   [React Editor](slug://overview_editor)
 -   [API Reference of the Editor]({% slug api_editor_editor %})
 -   [ProseMirror Plugin System](http://prosemirror.net/docs/ref/#state.Plugin_System)

@@ -3,7 +3,7 @@ title: Performance
 description: 'Get more information on how to improve the KendoReact Grid performance when working with large data sets.'
 components: ['grid']
 slug: performance_grid
-position: 5
+position: 165
 ---
 
 # Performance

@@ -34,7 +34,7 @@ Represents the props of the KendoReact Chart component.
 <code>
 
 
-AxisDefaults
+[AxisDefaults]({% slug api_charts_axisdefaults %})
 
 
 </code>
@@ -996,7 +996,7 @@ This option allows to override the default pane options.
 <code>
 
 
-Pane[]
+[Pane]({% slug api_charts_pane %})[]
 
 
 </code>
@@ -1140,7 +1140,7 @@ The default colors for the Chart series. When all colors are used, new colors ar
 <code>
 
 
-SeriesDefaults
+[SeriesDefaults]({% slug api_charts_seriesdefaults %})
 
 
 </code>
@@ -1281,7 +1281,7 @@ Requires a parent `WebMcpProvider` from `@progress/kendo-react-webmcp`.
 <code>
 
 
-boolean | Zoomable
+boolean | [Zoomable]({% slug api_charts_zoomable %})
 
 
 </code>

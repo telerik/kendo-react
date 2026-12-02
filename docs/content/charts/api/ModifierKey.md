@@ -9,4 +9,13 @@ slug: api_charts_modifierkey
 # ModifierKey
 Specifies a modifier key.
 
+The possible values are:
+- `"none"`&mdash;Requires no modifier key.
+- `"ctrl"`&mdash;Requires the `Ctrl` key.
+- `"shift"`&mdash;Requires the `Shift` key.
+- `"alt"`&mdash;Requires the `Alt` key.
+
+Basic usage of the `key` option in the Chart zoomable configuration.
+
+
 `type` ModifierKey = "none" | "ctrl" | "shift" | "alt";
