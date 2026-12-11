@@ -30,16 +30,25 @@ function createTrackingPlugin(isTrackingEnabled: () => boolean) {
     return new Plugin({
         props: {
             handleTextInput(view: InstanceType<typeof EditorView>, from: number, to: number, text: string) {
-                if (!isTrackingEnabled()) {
-                    return false;
-                }
-
                 const { state } = view;
-                const trackedMark = state.schema.marks.trackedText?.create();
+                const trackedMarkType = state.schema.marks.trackedText;
 
-                if (!trackedMark) {
+                if (!trackedMarkType) {
                     return false;
                 }
+
+                if (!isTrackingEnabled()) {
+                    // Remove the inclusive mark to avoid tracking adjacent text.
+                    const marks = state.storedMarks || state.selection.$from.marks();
+                    if (!trackedMarkType.isInSet(marks)) {
+                        return false;
+                    }
+
+                    view.dispatch(state.tr.replaceWith(from, to, state.schema.text(text, trackedMarkType.removeFromSet(marks))));
+                    return true;
+                }
+
+                const trackedMark = trackedMarkType.create();
 
                 const textNode = state.schema.text(text, [trackedMark]);
 
@@ -113,33 +122,37 @@ const App = () => {
         trackingPluginRef.current = createTrackingPlugin(() => trackingEnabledRef.current);
     }
 
-    const EnableTrackingTool = ({ view }: { view: InstanceType<typeof EditorView> }) => {
+    const TrackChangesTool = ({ view }: { view: InstanceType<typeof EditorView> }) => {
         const click = () => {
-            trackingEnabledRef.current = true;
-            setTrackingEnabled(true);
+            const enabled = !trackingEnabledRef.current;
+            trackingEnabledRef.current = enabled;
+            setTrackingEnabled(enabled);
 
-            const trackedMark = view.state.schema.marks.trackedText?.create();
-            if (!trackedMark) {
+            const trackedMarkType = view.state.schema.marks.trackedText;
+            if (!trackedMarkType) {
                 return;
             }
 
-            const tr = view.state.tr.setStoredMarks([trackedMark]);
+            const tr = enabled
+                ? view.state.tr.setStoredMarks([trackedMarkType.create()])
+                : view.state.tr.removeStoredMark(trackedMarkType);
             view.dispatch(tr);
             view.focus();
         };
 
         return (
             <Button
-                themeColor={trackingEnabled ? 'primary' : 'base'}
+                togglable={true}
+                selected={trackingEnabled}
                 onMouseDown={(e: React.MouseEvent) => e.preventDefault()}
                 onClick={click}
             >
-                {trackingEnabled ? 'Tracking Enabled' : 'Enable Tracking'}
+                Track New Content
             </Button>
         );
     };
 
-    (EnableTrackingTool as any).toolName = 'enableTracking';
+    (TrackChangesTool as any).toolName = 'trackNewContent';
 
     const onMount = (e: any) => {
         const { schema: base, plugins } = e.viewProps.state;
@@ -199,7 +212,7 @@ const App = () => {
     return (
         <Editor
             onMount={onMount}
-            tools={[[EnableTrackingTool]]}
+            tools={[[TrackChangesTool]]}
             contentStyle={{ height: 240 }}
             ref={editorRef}
         />

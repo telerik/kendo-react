@@ -2,6 +2,7 @@
 title: Axes
 description: 'Provide a value scale for the plotted data series when working with KendoReact Charts in React projects.'
 slug: axes_chart_charts
+components: ['chart']
 ---
 
 # Axes
@@ -171,6 +172,61 @@ The example illustrates a weather report and includes information for the: max a
 {% embed_file chart/axes/multi-axis/func/main.tsx %}
 {% endmeta %}
 
+## Centering Zero on the Value Axis
+
+By default, the Chart calculates the range of the value axis automatically from the data. The [`narrowRange`](slug:api_charts_chartvalueaxisitemprops#narrowrange) property determines whether the automatic range snaps to zero. When the data contains both positive and negative values, the automatic range includes zero, which may appear off-center on the axis.
+
+To display zero in the middle of the value axis, set symmetric [`min`](slug:api_charts_chartvalueaxisitemprops#min) and [`max`](slug:api_charts_chartvalueaxisitemprops#max) values.
+
+The following example calculates the value axis range from the data of a Column and a Line series.
+
+{% meta height:450 %}
+{% embed_file chart/axes/centered-zero/func/app.tsx preview %}
+{% embed_file chart/axes/centered-zero/func/main.tsx %}
+{% endmeta %}
+
+To calculate the axis range from the data:
+
+1. Collect the finite values of all series that use the axis and find the largest absolute value.
+
+    ```tsx
+    const values = [...profit, ...forecast].filter(
+        (value): value is number => typeof value === 'number' && Number.isFinite(value)
+    );
+    const maxAbs = values.length ? Math.max(...values.map(Math.abs)) : 0;
+    ```
+
+1. Round the largest absolute value up to give the axis a readable endpoint.
+
+    ```jsx
+    const magnitude = maxAbs > 0 ? Math.pow(10, Math.floor(Math.log10(maxAbs))) : 1;
+    const limit = maxAbs > 0 ? Math.ceil(maxAbs / magnitude) * magnitude : 1;
+    ```
+
+1. Set `min` to the negative and `max` to the positive rounded value.
+
+    ```jsx
+    const min = -limit;
+    const max = limit;
+    ```
+
+1. Set the [`majorUnit`](slug:api_charts_chartvalueaxisitemprops#majorunit) to an even division of the range to include zero among the axis labels.
+
+    ```jsx
+    const majorUnit = limit / 4;
+    ```
+
+1. When the data is empty or contains only zeros, use a fallback range, such as `-1` to `1`.
+
+    ```jsx
+    const range = maxAbs === 0 ? { min: -1, max: 1, majorUnit: 0.25 } : { min, max, majorUnit };
+
+    <ChartValueAxisItem min={range.min} max={range.max} majorUnit={range.majorUnit} />
+    ```
+
+Recalculate the range when the data changes.
+
 ## Suggested Links
 
 -   [API Reference of the Chart]({% slug api_charts %})
+- [API Reference of the ChartValueAxisItem](slug:api_charts_chartvalueaxisitemprops)

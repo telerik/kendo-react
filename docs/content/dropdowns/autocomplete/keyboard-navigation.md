@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact AutoComplete Documentation | Keyboard Navigation
-description: "Get started with the KendoReact AutoComplete and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact AutoComplete and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_autocomplete
 position: 110
+components: ['autocomplete']
 ---
 
 # Keyboard Navigation

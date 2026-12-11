@@ -1,0 +1,7 @@
+.custom-loading .k-clear-value {
+    display: none;
+}
+
+.custom-loading .k-input-suffix {
+    padding-inline-end: var(--kendo-spacing-2);
+}

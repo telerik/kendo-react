@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React ProgressBars package by KendoReact and learn how to use the free React components.'
 slug: get_started_progressbars
 position: 1
+components: ['chunkprogressbar', 'progressbar']
 ---
 
 # Getting Started with the KendoReact ProgressBars

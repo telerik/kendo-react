@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { DateInput } from '@progress/kendo-react-dateinputs';
 import { IntlProvider, IntlService } from '@progress/kendo-react-intl';
 import { Label } from '@progress/kendo-react-labels';
@@ -6,10 +6,11 @@ import { Label } from '@progress/kendo-react-labels';
 const App = () => {
     // JSON data with ISO8601-formatted date string
     const initialModel = { hireDate: '2025-03-26' };
+    const [year, month, day] = initialModel.hireDate.split('-').map(Number);
 
     // State for the parsed user object
     const [user, setUser] = useState({
-        hireDate: new Date(initialModel.hireDate)
+        hireDate: new Date(year, month - 1, day)
     });
 
     // State for the JSON model (stringified for presentation)

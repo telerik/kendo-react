@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Common Utilities package by KendoReact and learn how to use the free React components'
 slug: get_started_common
 position: 1
+components: ['general']
 ---
 
 # Getting Started with the KendoReact Common Utilities

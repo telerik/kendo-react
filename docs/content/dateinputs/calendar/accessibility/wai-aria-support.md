@@ -1,10 +1,11 @@
 ---
 title: Wai-Aria Support
 page_title: KendoReact Calendar Documentation | Calendar  Accessibility
-description: "Get started with the KendoReact Calendar and learn about its accessibility support for WAI-ARIA, Section 508, and WCAG 2.1."
+description: 'Get started with the KendoReact Calendar and learn about its accessibility support for WAI-ARIA, Section 508, and WCAG 2.1.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag
 slug: accessibility_calendar
 position: 100
+components: ['calendar']
 ---
 
 # Calendar Accessibility

@@ -154,6 +154,110 @@ Sets the default zoom value.
 <td class="table-cell-name">
 
 
+#### loadOnDemand?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+false
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets whether the component loads all PDF document pages at once or loads new pages on demand when needed.
+Enable it to improve the initial loading time and the memory consumption of large documents.
+The PDFViewer applies the value when it loads a document.
+
+
+
+
+```jsx
+<PDFViewer url="large-document.pdf" loadOnDemand={true} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### loadOnDemandPageSize?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+number
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+<code>
+
+
+1
+
+
+</code>
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Sets the number of pages that render initially when the `loadOnDemand` property is `true`.
+The rest of the pages render as you scroll through the document.
+The PDFViewer applies the value when it loads a document.
+
+
+
+
+```jsx
+<PDFViewer url="large-document.pdf" loadOnDemand={true} loadOnDemandPageSize={2} />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
 #### maxZoom?
 
 
@@ -814,6 +918,46 @@ Sets the URL of the PDF file.
 
 ```jsx
 <PDFViewer url="https://example.com/sample.pdf" />
+```
+
+
+
+</td>
+</tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### webMcp?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean | WebMcpProps
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Enables Web MCP navigation and zoom tools for the loaded document only.
+
+```tsx
+<PDFViewer webMcp={{ dataName: 'report' }} />
 ```
 
 

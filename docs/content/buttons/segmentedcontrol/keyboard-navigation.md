@@ -5,6 +5,7 @@ description: 'Get started with the KendoReact SegmentedControl and learn about t
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_segmentedcontrol
 position: 110
+components: ['segmentedcontrol']
 ---
 
 # Keyboard Navigation

@@ -3,6 +3,7 @@ title: Animation
 description: 'Learn how the KendoReact Charts animate on initial render and how to customize or disable their motion.'
 slug: animation_charts
 position: 40
+components: ['chart']
 ---
 
 # Animation

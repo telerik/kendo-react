@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact Toolbar Documentation | Keyboard Navigation
-description: "Get started with the KendoReact Toolbar and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact Toolbar and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_toolbar
 position: 110
+components: ['toolbar']
 ---
 
 # Keyboard Navigation

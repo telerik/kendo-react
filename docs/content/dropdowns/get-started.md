@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Dropdowns package by KendoReact and learn how to use the components in a React project.'
 slug: get_started_dropdowns
 position: 1
+components: ['autocomplete', 'combobox', 'dropdownlist', 'dropdowntree', 'multicolumncombobox', 'multiselect', 'multiselecttree']
 ---
 
 # Getting Started with the KendoReact Dropdowns

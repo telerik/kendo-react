@@ -1,13 +1,14 @@
 ---
 title: Configuring Child Components
-description: 'Apply additional configuration to the child components of the KendoReact DateRangePicker.'
+description: 'Apply additional configuration to the child components of the KendoReact DateRangePicker, such as the start and end DateInput components.'
+components: ['daterangepicker']
 slug: child_settings_daterangepicker
-position: 9
+position: 13
 ---
 
-# Configuring Child Components
+# DateRangePicker Configuring Child Components
 
-By default, the DateRangePicker sets only the [`value`]({% slug api_dateinputs_daterangepickerprops %}) and [`show`]({% slug api_dateinputs_daterangepickerprops %}) properties for its child components.
+By default, the DateRangePicker sets only the [`value`](slug:api_dateinputs_daterangepickerprops#value) and [`show`](slug:api_dateinputs_daterangepickerprops#show) properties for its child components.
 
 To implement additional settings, use the options which the DateRangePicker provides for the following child components:
 
@@ -17,36 +18,27 @@ To implement additional settings, use the options which the DateRangePicker prov
 
 ## Configuring DateInputs
 
-To enable the passing of additional props to the start and end child Date Inputs, configure the [`startDateInputSettings`]({% slug api_dateinputs_daterangepickerprops %}#toc-startdateinputsettings) and [`endDateInputSettings`]({% slug api_dateinputs_daterangepickerprops %}#toc-enddateinputsettings).
+To enable the passing of additional props to the start and end child Date Inputs, configure the [`startDateInputSettings`](slug:api_dateinputs_daterangepickerprops#startdateinputsettings) and [`endDateInputSettings`](slug:api_dateinputs_daterangepickerprops#enddateinputsettings).
 
-{% meta height:430 %}
-{% embed_file daterangepicker/settings/dateinputs/func/app.tsx preview %}
-{% embed_file daterangepicker/settings/dateinputs/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/daterangepicker/settings/dateinputs/func/" height="430"></demo>
 
 ## Configuring the Popup
 
-To enable the passing of additional props to the Popup child component, configure the [`popupSettings`]({% slug api_dateinputs_daterangepickerprops %}#toc-popupsettings).
+To enable the passing of additional props to the Popup child component, configure the [`popupSettings`](slug:api_dateinputs_daterangepickerprops#popupsettings).
 
-{% meta height:430 %}
-{% embed_file daterangepicker/settings/popup/app.tsx preview %}
-{% embed_file daterangepicker/settings/popup/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/daterangepicker/settings/popup/" height="430"></demo>
 
 ## Configuring the MultiViewCalendar
 
-To enable the passing of additional props to the MultiViewCalendar child component, configure the [`calendarSettings`]({% slug api_dateinputs_daterangepickerprops %}#toc-calendarsettings).
+To enable the passing of additional props to the MultiViewCalendar child component, configure the [`calendarSettings`](slug:api_dateinputs_daterangepickerprops#calendarsettings).
 
-{% meta height:430 %}
-{% embed_file daterangepicker/settings/calendar/func/app.tsx preview %}
-{% embed_file daterangepicker/settings/calendar/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/daterangepicker/settings/calendar/func/" height="430"></demo>
 
 ## Suggested Links
 
--   [API Reference of the DateRangePicker]({% slug api_dateinputs_daterangepickerprops %})
--   [startDateInputSettings]({% slug api_dateinputs_daterangepickerprops %}#toc-startdateinputsettings)
--   [endDateInputSettings]({% slug api_dateinputs_daterangepickerprops %}#toc-enddateinputsettings)
--   [popupSettings]({% slug api_dateinputs_daterangepickerprops %}#toc-popupsettings)
--   [calendarSettings]({% slug api_dateinputs_daterangepickerprops %}#toc-calendarsettings)
+-   [API Reference of the DateRangePicker](slug:api_dateinputs_daterangepickerprops)
+-   [startDateInputSettings](slug:api_dateinputs_daterangepickerprops#startdateinputsettings)
+-   [endDateInputSettings](slug:api_dateinputs_daterangepickerprops#enddateinputsettings)
+-   [popupSettings](slug:api_dateinputs_daterangepickerprops#popupsettings)
+-   [calendarSettings](slug:api_dateinputs_daterangepickerprops#calendarsettings)
 -   [React Date Inputs](slug:overview_dateinputs)

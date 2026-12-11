@@ -6,6 +6,7 @@ slug: versions-with-breaking-changes
 position: 0
 tag: updated
 release_tag: Q1 2027
+components: ['general']
 ---
 
 # List of KendoReact Versions with Breaking Changes

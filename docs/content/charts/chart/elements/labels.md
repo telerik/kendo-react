@@ -121,6 +121,36 @@ The following example demonstrates how to override the rendering of the series l
 {% embed_file chart/labels/visual-series/func/main.tsx %}
 {% endmeta %}
 
+#### Getting the Label Position and Size
+
+The [`rect`](slug:api_charts_axislabelvisualargs#rect) field of `AxisLabelVisualArgs` is a geometry [`Rect`](slug:api_kendo-drawing_geometry_rect) from the `@progress/kendo-drawing` package, distinct from the Drawing [`Rect`](slug:api_kendo-drawing_rect) shape. To get the label coordinates, use its [`origin`](slug:api_kendo-drawing_geometry_rect#origin) point and [`size`](slug:api_kendo-drawing_geometry_rect#size), or its corner methods, rather than `top`, `bottom`, `left`, or `right` properties:
+
+- `e.rect.origin.y` or [`e.rect.topLeft().y`](slug:api_kendo-drawing_geometry_rect#topleft)&mdash;The top Y coordinate.
+- [`e.rect.bottomLeft().y`](slug:api_kendo-drawing_geometry_rect#bottomleft) or `e.rect.origin.y + e.rect.size.height`&mdash;The bottom Y coordinate.
+- `e.rect.origin.x` and [`e.rect.topRight().x`](slug:api_kendo-drawing_geometry_rect#topright)&mdash;The left and right X coordinates.
+- [`e.rect.width()`](slug:api_kendo-drawing_geometry_rect#width), [`e.rect.height()`](slug:api_kendo-drawing_geometry_rect#height), and [`e.rect.center()`](slug:api_kendo-drawing_geometry_rect#center)&mdash;The dimensions and the center point.
+
+The `rect` field defines the normal position of the label. To get the area that the rendered default label occupies, call the [`bbox()`](slug:api_kendo-drawing_element#bbox) method of the visual that [`e.createVisual()`](slug:api_charts_axislabelvisualargs#createvisual) returns. The `bbox()` method also returns a geometry `Rect` with the same members.
+
+The following snippet draws a line along the bottom edge of the label position.
+
+```tsx
+import { AxisLabelVisualArgs } from '@progress/kendo-react-charts';
+import { Group, Path } from '@progress/kendo-drawing';
+
+const labelVisual = (e: AxisLabelVisualArgs) => {
+    const bottom = e.rect.bottomLeft().y;
+    const line = new Path({ stroke: { color: 'red', width: 1 } })
+        .moveTo(e.rect.origin.x, bottom)
+        .lineTo(e.rect.topRight().x, bottom);
+
+    const group = new Group();
+    group.append(e.createVisual(), line);
+
+    return group;
+};
+```
+
 ## Suggested Links
 
 -   [API Reference of the Chart]({% slug api_charts %})

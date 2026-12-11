@@ -1,7 +1,7 @@
 ---
 title: Getting Started
 description: 'Get an overview of the features the KendoReact Icon delivers and use the component in React projects.'
-components: ['general']
+components: ['icon']
 slug: overview_icon
 position: 1
 ---

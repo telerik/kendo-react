@@ -34,7 +34,7 @@ The KendoReact [PDFViewer](https://www.telerik.com/kendo-react-ui/components/pdf
 <code>
 
 
-SyntheticEvent&lt;any&gt;
+undefined | SyntheticEvent&lt;any&gt;
 
 
 </code>
@@ -50,7 +50,7 @@ SyntheticEvent&lt;any&gt;
 <td class="table-cell-comment">
 
 
-A React `SyntheticEvent`.
+A React `SyntheticEvent`. It is not available when the zoom changes through the mouse wheel or a pinch gesture.
 
 
 </td>

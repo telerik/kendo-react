@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Data Tools package by KendoReact and learn how to use the components in a React project.'
 slug: get_started_datatools
 position: 1
+components: ['filter', 'pager']
 ---
 
 # Getting Started with the KendoReact Data Tools

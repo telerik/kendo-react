@@ -11,7 +11,7 @@ components:
         'floatingactionbutton',
         'floatingtoolbar',
         'segmentedcontrol',
-        'smartpaste',
+        'smartpastebutton',
         'speechtotextbutton',
         'splitbutton',
         'toolbar'

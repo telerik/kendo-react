@@ -1,73 +1,30 @@
 ---
 title: Focused and Selected Dates
-description: 'Handle the focused and selected dates of the KendoReact MultiViewCalendar in React projects.'
-components: ["multiviewcalendar"]
+description: 'Set the focused date and the single, multiple, or range selected dates of the KendoReact MultiViewCalendar in React projects.'
+components: ['multiviewcalendar']
 slug: dates_multiviewcalendar
 position: 3
 ---
 
-# Dates
+# MultiViewCalendar Focused and Selected Dates
 
-The MultiViewCalendar enables you to handle the configuration of its [focused](#focused-dates) and [selected](#selected-dates) dates.
+The MultiViewCalendar enables you to handle the configuration of its [focused](#toc-focused-dates) and [selected](#toc-selected-dates) dates, and control the [partial date selection](slug:viewselection_multiviewcalendar#toc-view-selection-depth).
 
 ## Focused Dates
 
-The MultiViewCalendar always displays a focused date and, by default, the focused date is today's date. To change the initial focused date, use the [`focusedDate`]({% slug api_dateinputs_multiviewcalendarprops %}#toc-focuseddate) property by setting it to a specific `Date` value. The `Date` value has to be a valid JavaScript `Date` object.
+The MultiViewCalendar always displays a focused date and, by default, the focused date is today's date. To change the focused date, use the [`focusedDate`](slug:api_dateinputs_multiviewcalendarprops#focuseddate) property by setting it to a specific `Date` value. The `Date` value has to be a valid JavaScript `Date` object.
 
-```jsx
-const App = () => {
-    return <MultiViewCalendar focusedDate={new Date(2010, 10, 10)} />;
-};
-```
+<demo metaUrl="dateinputs/multiviewcalendar/dates/focused/func/" height="480"></demo>
 
 ## Selected Dates
 
-By default, the selected date is not set and the MultiViewCalendar displays only the focused date. To define the selected date, use the [`value`]({% slug api_dateinputs_multiviewcalendarprops %}#toc-value) property.
+By default, the selected date is not set and the MultiViewCalendar displays only the focused date. To define the selected date, use the [`value`](slug:api_dateinputs_multiviewcalendarprops#value) property and pass a JavaScript `Date` object. To select multiple dates or a date range, see [Selection Modes](slug:selection_modes_multiviewcalendar).
 
-The MultiViewCalendar accepts the following values that you can set as selected:
-
--   [A single date](#toc-single-dates)
--   [Multiple dates](#toc-multiple-dates)
--   [Range date selections](#toc-range-date-selections)
-
-### Single Dates
-
-To set a single date as selected, pass the JavaScript `Date` object as a value.
-
-```jsx
-const App = () => {
-    return <MultiViewCalendar value={new Date(2010, 10, 10)} />;
-};
-```
-
-### Multiple Dates
-
-To set multiple dates as selected, pass an array of JavaScript `Date` objects as a value.
-
-```jsx
-const App = () => {
-    return <MultiViewCalendar value={[new Date(2010, 10, 10), new Date(2010, 10, 11), new Date(2010, 10, 12)]} />;
-};
-```
-
-### Range Date Selections
-
-To set a range of dates as selected, pass an object with `start` and `end` keys which represent the selected range.
-
-```jsx
-const App = () => {
-    return (
-        <MultiViewCalendar
-            value={{
-                start: new Date(2010, 10, 10),
-                end: new Date(2010, 10, 20)
-            }}
-        />
-    );
-};
-```
+<demo metaUrl="dateinputs/multiviewcalendar/dates/selected/func/" height="480"></demo>
 
 ## Suggested Links
 
--   [API Reference of the Calendar]({% slug api_dateinputs_calendarprops %})
+-   [Selection Modes](slug:selection_modes_multiviewcalendar)
+-   [Disabled Dates](slug:disabled_dates_multiviewcalendar)
+-   [API Reference of the MultiViewCalendar](slug:api_dateinputs_multiviewcalendarprops)
 -   [React Date Inputs](slug:overview_dateinputs)

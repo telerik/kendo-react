@@ -22,6 +22,7 @@ To configure toolbar tools, wrap them with the [`GridToolbar`](slug:api_grid_gri
 -   [`GridToolbarGroup`](slug:api_grid_gridtoolbargroupprops) - component for applying grouping to the Grid.
 -   [`GridToolbarColumnsChooser`](slug:api_grid_gridtoolbarcolumnschooserprops) - component for controlling the visibility of the columns inside the Grid.
 -   [`GridToolbarCheckboxFilter`](slug:api_grid_gridtoolbarcheckboxfilterprops) - component for filtering the Grid records using Checkboxes.
+-   [`GridSearchBox`](slug:api_grid_gridsearchbox) - component for searching the Grid data.
 
 > The Grid Toolbar Tools supports [adaptive rendering](slug:grid_adaptive_rendering), use the screen resolution configurator or resize the browser to explore how the Toolbar Tools adapts to different resolutions.
 
@@ -79,6 +80,75 @@ The following example demonstrates the `GridToolbarCheckboxFilter` component, wh
 {% embed_file toolbar-tools/checkbox-filter/app.tsx preview %}
 {% embed_file toolbar-tools/checkbox-filter/main.tsx %}
 {% endmeta %}
+
+## Search Box
+
+The `GridSearchBox` component renders a search input in the toolbar and searches the Grid data as the user types. The search box creates a filter descriptor with the `or` logic and the `contains` operator for each searched field.
+
+The following example stores the search text and controls the Grid search through their respective change events.
+
+<demo metaUrl="grid/toolbar-tools/search/" height="650"></demo>
+
+Configure the search behavior through the following Grid properties:
+
+<TabStrip>
+<TabStripTab title="searchFields">
+
+Set [`searchFields`](slug:api_grid_gridprops#searchfields) to the fields that the search box will search. Each item can be a field name or an object with [`field`](slug:api_data-tools_searchfield#field), [`operator`](slug:api_data-tools_searchfield#operator), and [`ignoreCase`](slug:api_data-tools_searchfield#ignorecase) members. If you do not set `searchFields`, the Grid searches all columns that have a [`field`](slug:api_grid_gridcolumnprops#field).
+
+```jsx
+<Grid data={products} searchFields={['ProductName', 'QuantityPerUnit']} />
+```
+
+</TabStripTab>
+<TabStripTab title="autoProcessData">
+
+Set [`autoProcessData`](slug:api_grid_gridprops#autoprocessdata) to `true` or to an object with `search: true` to let the Grid apply the search to the data. Otherwise, process the data yourself.
+
+```jsx
+<Grid data={products} autoProcessData={{ search: true }} />
+```
+
+</TabStripTab>
+<TabStripTab title="Search state">
+
+To set the initial search, use the [`defaultSearch`](slug:api_grid_gridprops#defaultsearch) property. To control the search, use the [`search`](slug:api_grid_gridprops#search) property together with the `onSearchChange` event. The first filter descriptor of the search populates the search box.
+
+```jsx
+<Grid data={products} search={search} onSearchChange={handleSearchChange} />
+```
+
+</TabStripTab>
+</TabStrip>
+
+The Grid and the search box expose two different change events:
+
+<TabStrip>
+<TabStripTab title="GridSearchBox onChange">
+
+The [`onChange`](slug:api_grid_gridsearchboxprops#onchange) event of the `GridSearchBox` fires when the input value changes. Read the typed text from the [`value`](slug:api_grid_gridsearchboxchangeevent#value) field of the [`GridSearchBoxChangeEvent`](slug:api_grid_gridsearchboxchangeevent), for example to store it in the application state.
+
+```tsx
+const handleSearchBoxChange = (event: GridSearchBoxChangeEvent) => {
+    setSearchText(String(event.value ?? ''));
+};
+```
+
+</TabStripTab>
+<TabStripTab title="Grid onSearchChange">
+
+The [`onSearchChange`](slug:api_grid_gridprops#onsearchchange) event of the Grid fires with the same input change. Its [`GridSearchChangeEvent`](slug:api_grid_gridsearchchangeevent) provides the resulting [`search`](slug:api_grid_gridsearchchangeevent#search) descriptor.
+
+```tsx
+const handleSearchChange = (event: GridSearchChangeEvent) => {
+    setSearch(event.search);
+};
+```
+
+</TabStripTab>
+</TabStrip>
+
+The `GridSearchBox` accepts the [TextBox properties](slug:api_inputs_textboxprops), such as `placeholder`, `style`, and `onKeyDown`. When you set a custom `placeholder`, add an `aria-label` that describes the search.
 
 ## Styling the Toolbar Tools Icon
 

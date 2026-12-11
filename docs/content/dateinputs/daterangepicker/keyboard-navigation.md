@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact DateRangePicker Documentation | Keyboard Navigation
-description: "Get started with the KendoReact DateRangePicker and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact DateRangePicker and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_daterangepicker
-position: 110
+position: 70
+components: ['daterangepicker']
 ---
 
 # Keyboard Navigation
@@ -22,7 +23,7 @@ Focus goes through the two date inputs. The popup becomes the active element whe
 
 The DateRangePicker implements the keyboard shortcuts for the DateInput component:
 
-[DateInput  specification]({% slug keyboard_navigation_dateinput %})
+[DateInput  specification](slug:keyboard_navigation_dateinput)
 
 
 Apart from that, it also features the following shortcuts related to ist Popup:
@@ -38,7 +39,7 @@ Apart from that, it also features the following shortcuts related to ist Popup:
 
 Ones the popup is open, navigation is handled through the **MultiViewCalendar** component:
 
-[MultiViewCalendar  specification]({% slug keyboard_navigation_multiviewcalendar %})
+[MultiViewCalendar  specification](slug:keyboard_navigation_multiviewcalendar)
 
 ## Resources
 
@@ -46,20 +47,17 @@ Ones the popup is open, navigation is handled through the **MultiViewCalendar** 
 
 
 
-{% meta height:600 %}
-{% embed_file daterangepicker/keyboard/func/app.tsx preview %}
-{% embed_file daterangepicker/keyboard/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/daterangepicker/keyboard/func/" height="600"></demo>
 
 
 ## Navigation Scenarios
 
-When the popup of the DateRangePicker is opened, it adopts the same keyboard shortcuts as the keyboard shortcuts of the [MultiViewCalendar]({% slug keyboard_navigation_multiviewcalendar %}).
+When the popup of the DateRangePicker is opened, it adopts the same keyboard shortcuts as the keyboard shortcuts of the [MultiViewCalendar](slug:keyboard_navigation_multiviewcalendar).
 
-When the inputs of the DateRangePicker is focused, it adopts the same keyboard shortcuts as the keyboard shortcuts of the [DateInput]({% slug keyboard_navigation_dateinput %}).
+When the inputs of the DateRangePicker is focused, it adopts the same keyboard shortcuts as the keyboard shortcuts of the [DateInput](slug:keyboard_navigation_dateinput).
 
 ## See Also
 
-* [Accessibility in KendoReact]({% slug overview_accessibilty %})
-* [Accessibility Compliance and Keyboard Support in KendoReact]({% slug compliance_accessibilty %})
+* [Accessibility in KendoReact](slug:overview_accessibilty)
+* [Accessibility Compliance and Keyboard Support in KendoReact](slug:compliance_accessibilty)
 * [React Date Inputs](slug:overview_dateinputs)

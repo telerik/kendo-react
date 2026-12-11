@@ -4,6 +4,7 @@ page_title: On-Premises Deployment - KendoReact Agentic UI Generator
 description: 'Learn how to deploy the KendoReact Agentic UI Generator Context API stack on-premises using the provided Helm chart in your Kubernetes cluster.'
 slug: agentic_ui_generator_on_premises
 position: 15
+components: ['general']
 ---
 
 # On-Premises Deployment

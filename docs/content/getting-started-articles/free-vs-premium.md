@@ -5,6 +5,7 @@ slug: getting_started_free_vs_premium
 position: 40
 category: getting-started
 tier: mixed
+components: ['general']
 ---
 
 # KendoReact Free vs. Premium

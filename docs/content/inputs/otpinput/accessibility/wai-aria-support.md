@@ -5,6 +5,7 @@ description: 'Get started with the KendoReact OTPInput and learn about its acces
 tags: telerik,kendoreact,accessibility,wai-aria,wcag
 slug: accessibility_otpinput
 position: 100
+components: ['otpinput']
 ---
 
 # OTPInput Accessibility

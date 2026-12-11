@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the KendoReact Diagram package and learn how to use the component in your React projects.'
 slug: getstarted_diagram
 position: 5
+components: ['diagram']
 ---
 
 # Getting Started with the KendoReact Diagram

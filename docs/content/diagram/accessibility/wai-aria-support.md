@@ -6,6 +6,7 @@ tags: telerik,kendoreact,accessibility,wai-aria,wcag
 slug: accessibility_diagram
 position: 100
 tier: premium
+components: ['diagram']
 ---
 
 # Accessibility

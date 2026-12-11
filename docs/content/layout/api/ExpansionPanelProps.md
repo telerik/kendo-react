@@ -651,6 +651,46 @@ Specifies the primary text in the header of the ExpansionPanel.
 
 </td>
 </tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### webMcp?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean | WebMcpProps
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Enables Web MCP tools for this panel. Requires a WebMcpProvider ancestor.
+
+```tsx
+<ExpansionPanel webMcp={{ dataName: 'details' }} />
+```
+
+
+
+</td>
+</tr>
 </tbody>
 </table>
 

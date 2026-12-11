@@ -1,10 +1,11 @@
 ---
 title: Wai-Aria Support
 page_title: KendoReact TimePicker Documentation | TimePicker  Accessibility
-description: "Get started with the KendoReact TimePicker and learn about its accessibility support for WAI-ARIA, Section 508, and WCAG 2.1."
+description: 'Get started with the KendoReact TimePicker and learn about its accessibility support for WAI-ARIA, Section 508, and WCAG 2.1.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag
 slug: accessibility_timepicker
 position: 100
+components: ['timepicker']
 ---
 
 # TimePicker Accessibility
@@ -82,10 +83,10 @@ The TimePicker has been tested with the following screen readers and browsers co
 
 ## Keyboard Navigation
 
-For more details about the TimePicker component's keyboard navigation, refer to the article on [keyboard navigation in the TimePicker component]({% slug keyboard_navigation_timepicker %}).
+For more details about the TimePicker component's keyboard navigation, refer to the article on [keyboard navigation in the TimePicker component](slug:keyboard_navigation_timepicker).
 
 ## See Also
 
-* [Accessibility in KendoReact]({% slug overview_accessibilty %})
-* [Accessibility Compliance and Keyboard Support in KendoReact]({% slug compliance_accessibilty %})
+* [Accessibility in KendoReact](slug:overview_accessibilty)
+* [Accessibility Compliance and Keyboard Support in KendoReact](slug:compliance_accessibilty)
 * [React Date Inputs](slug:overview_dateinputs)

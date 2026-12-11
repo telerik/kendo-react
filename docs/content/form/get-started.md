@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Form package by KendoReact and learn more about how to use the component in React projects.'
 slug: getting_started_form
 position: 1
+components: ['form']
 ---
 
 # Getting Started with the KendoReact Form

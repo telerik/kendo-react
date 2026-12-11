@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact DateInput Documentation | Keyboard Navigation
-description: "Get started with the KendoReact DateInput and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact DateInput and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_dateinput
-position: 110
+position: 70
+components: ['dateinput']
 ---
 
 # Keyboard Navigation
@@ -25,16 +26,13 @@ The component follows standard `input date` behaviour.
 
 
 
-{% meta height:300 %}
-{% embed_file dateinput/keyboard/func/app.tsx preview %}
-{% embed_file dateinput/keyboard/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/dateinput/keyboard/func/" height="300"></demo>
 
 ## See Also
 
 * [Learn about KendoReact Free.](slug:getting_started_free_vs_premium)
-* [API Reference of the DateInput]({% slug api_dateinputs_dateinputprops %})
-* [Accessibility]({% slug accessibility_dateinput %})
-* [Accessibility in KendoReact]({% slug overview_accessibilty %})
-* [Accessibility Compliance and Keyboard Support in KendoReact]({% slug compliance_accessibilty %})
+* [API Reference of the DateInput](slug:api_dateinputs_dateinputprops)
+* [Accessibility](slug:accessibility_dateinput)
+* [Accessibility in KendoReact](slug:overview_accessibilty)
+* [Accessibility Compliance and Keyboard Support in KendoReact](slug:compliance_accessibilty)
 * [React Date Inputs](slug:overview_dateinputs)

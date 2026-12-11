@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Barcodes package by KendoReact and learn how to use the components in a React project.'
 slug: get_started_barcodes
 position: 1
+components: ['barcode', 'qrcode']
 ---
 
 # Getting Started with the KendoReact Barcodes

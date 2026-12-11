@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact PDFViewer Documentation | Keyboard Navigation
-description: "Get started with the KendoReact PDFViewer and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact PDFViewer and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_pdfviewer
 position: 110
+components: ['pdfviewer']
 ---
 
 # Keyboard Navigation
@@ -13,7 +14,7 @@ position: 110
 ## Managing the Focus
 
 
-The PDFViewer integrates the **Toolbar** component and inherits all shortcuts from it. So, the component has two tab stops - one the toolbar and one the page container.
+The PDF Viewer integrates the **Toolbar** component and inherits all shortcuts from it. So, the component has two tab stops - one the toolbar and one the page container.
 
 ## Keyboard Shortcuts
 

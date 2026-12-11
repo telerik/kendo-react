@@ -4,6 +4,7 @@ page_title: License Activation Errors and Warnings - KendoReact
 description: 'Learn how to handle license activation errors and warnings in the KendoReact suite.'
 slug: license_activation_errors
 position: 40
+components: ['general']
 ---
 
 # License Activation Errors and Warnings

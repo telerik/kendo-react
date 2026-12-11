@@ -4,6 +4,7 @@ description: Look into the KendoReact releases which provide changes in the styl
 page_title: List of Releases Introducing Rendering Changes
 slug: versions-with-rendering-changes
 position: 0
+components: ['general']
 ---
 
 # List of KendoReact Releases Introducing Rendering Changes

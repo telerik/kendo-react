@@ -6,6 +6,7 @@ tags: telerik,kendoreact,accessibility,wai-aria,wcag
 slug: accessibility_floatingtoolbar
 position: 100
 tier: premium
+components: ['floatingtoolbar']
 ---
 
 # FloatingToolbar Accessibility

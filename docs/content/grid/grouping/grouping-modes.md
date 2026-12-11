@@ -1,7 +1,7 @@
 ---
 title: Display Modes
 description: 'Learn about the available grouping layout modes of the KendoReact Data Grid and how to configure them.'
-components: ['datagrid']
+components: ['grid']
 slug: groupingmodes_grid
 position: 15
 tier: premium

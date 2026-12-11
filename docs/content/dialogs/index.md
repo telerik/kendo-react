@@ -3,6 +3,7 @@ title: Overview
 description: 'Get started with the React Dialogs package by KendoReact and learn more about how to use the Dialogs components in React projects.'
 slug: overview_dialogs
 position: 0
+components: ['dialog', 'window']
 ---
 
 # React Dialogs Overview

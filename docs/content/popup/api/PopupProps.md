@@ -827,6 +827,46 @@ Represents the styles that are applied to the Popup.
 
 </td>
 </tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### webMcp?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean | WebMcpProps [intersected](https://www.typescriptlang.org/docs/handbook/advanced-types.html#intersection-types) with { onShowChange?: (show: boolean) => void; }
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Enables Web MCP visibility tools. onShowChange must update the controlled show prop.
+
+```tsx
+<Popup webMcp={{ dataName: 'details', onShowChange: setShow }} />
+```
+
+
+
+</td>
+</tr>
 </tbody>
 </table>
 

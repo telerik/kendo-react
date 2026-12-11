@@ -3,6 +3,7 @@ title: Custom Rendering
 description: 'Customize the KendoReact PDFViewer rendering in React projects.'
 slug: custom_rendering_pdfviewer
 position: 6
+components: ['pdfviewer']
 ---
 
 # Custom Rendering

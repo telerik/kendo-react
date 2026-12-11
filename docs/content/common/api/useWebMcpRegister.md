@@ -54,3 +54,13 @@ boolean | Record&lt;string&gt; | [WebMcpProps]({% slug api_common_webmcpprops %}
 </code>
 The component's `webMcp` prop. `true` for defaults, object for config.
 
+##### capabilityKey?
+<code>
+
+
+string
+
+
+</code>
+Changes when props that enable or disable tools change, re-registering the tools.
+

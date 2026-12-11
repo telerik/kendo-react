@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact MultiSelect Documentation | Keyboard Navigation
-description: "Get started with the KendoReact MultiSelect and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact MultiSelect and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_multiselect
 position: 110
+components: ['multiselect']
 ---
 
 # Keyboard Navigation

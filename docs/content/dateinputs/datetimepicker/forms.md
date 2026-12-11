@@ -1,16 +1,16 @@
 ---
 title: Forms Support
 description: 'Use the native HTML5 forms implementation of the KendoReact DateTimePicker component in React projects.'
-components: ["datetimepicker"]
+components: ['datetimepicker']
 slug: forms_datetimepicker
-position: 18
+position: 20
 ---
 
-# Forms Support
+# DateTimePicker Forms Support
 
 The DateTimePicker supports a native KendoReact implementation of [HTML5 form validation](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Form_validation).
 
-The forms supports enables you to validate input values and prevent the submission of forms which are in an invalid state.
+The forms support enables you to validate input values and prevent the submission of forms which are in an invalid state.
 
 ## Functionality and Features
 
@@ -21,41 +21,29 @@ The forms supports enables you to validate input values and prevent the submissi
 
 ### Setting Validation Requirements
 
-The DateTimePicker supports props for setting basic validation requirements&mdash;for example, the minimum and maximum date. The [`min`]({% slug api_dateinputs_datetimepickerprops %}#toc-min), [`max`]({% slug api_dateinputs_datetimepickerprops %}#toc-max), and [`required`]({% slug api_dateinputs_datetimepickerprops %}#toc-required) properties enable the user to pre-define minimum requirements which define the validity state of the component and allow a successful form submission.
+The DateTimePicker supports props for setting basic validation requirements&mdash;for example, the minimum and maximum date. The [`min`](slug:api_dateinputs_datetimepickerprops#min), [`max`](slug:api_dateinputs_datetimepickerprops#max), and [`required`](slug:api_dateinputs_datetimepickerprops#required) properties enable the user to pre-define minimum requirements which define the validity state of the component and allow a successful form submission.
 
-{% meta height:770 %}
-{% embed_file datetimepicker/forms/basic/func/app.tsx preview %}
-{% embed_file datetimepicker/forms/basic/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/datetimepicker/forms/basic/func/" height="770"></demo>
 
 ### Setting Custom Validation Messages
 
-You can implement custom error messages which will be displayed when the DateTimePicker is in an invalid state and the user tries to submit the form. To render a custom validation message, set the [`validationMessage`]({% slug api_dateinputs_datetimepickerprops %}#toc-validationmessage) prop.
+You can implement custom error messages which will be displayed when the DateTimePicker is in an invalid state and the user tries to submit the form. To render a custom validation message, set the [`validationMessage`](slug:api_dateinputs_datetimepickerprops#validationmessage) prop.
 
-{% meta height:770 %}
-{% embed_file datetimepicker/forms/custom-message/func/app.tsx preview %}
-{% embed_file datetimepicker/forms/custom-message/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/datetimepicker/forms/custom-message/func/" height="770"></demo>
 
 ### Enforcing the Validity State
 
-The DateTimePicker enables you to set its validity state by utilizing its props. Setting the validity state allows for the implementation of complex validation scenarios that are based on multiple sources. To override the current validity state and apply the corresponding styles, use the [`valid`]({% slug api_dateinputs_datetimepickerprops %}#toc-valid) prop.
+The DateTimePicker enables you to set its validity state by utilizing its props. Setting the validity state allows for the implementation of complex validation scenarios that are based on multiple sources. To override the current validity state and apply the corresponding styles, use the [`valid`](slug:api_dateinputs_datetimepickerprops#valid) prop.
 
-{% meta height:770 %}
-{% embed_file datetimepicker/forms/override/func/app.tsx preview %}
-{% embed_file datetimepicker/forms/override/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/datetimepicker/forms/override/func/" height="770"></demo>
 
 ### Disabling the Validation Styling
 
-By default, to achieve a visual representation of its invalid state, the DateTimePicker applies the `k-invalid` class name to the wrapping component. To disable the utilization of `k-invalid`, set the [`validityStyles`]({% slug api_dateinputs_datetimepickerprops %}#toc-validitystyles) property to `false`.
+By default, to achieve a visual representation of its invalid state, the DateTimePicker applies the `k-invalid` class name to the wrapping component. To disable the utilization of `k-invalid`, set the [`validityStyles`](slug:api_dateinputs_datetimepickerprops#validitystyles) property to `false`.
 
-{% meta height:750 %}
-{% embed_file datetimepicker/forms/disable-styles/func/app.tsx preview %}
-{% embed_file datetimepicker/forms/disable-styles/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/datetimepicker/forms/disable-styles/func/" height="750"></demo>
 
 ## Suggested Links
 
--   [API Reference of the DateTimePicker Props]({% slug api_dateinputs_datetimepickerprops %})
+-   [API Reference of the DateTimePicker Props](slug:api_dateinputs_datetimepickerprops)
 -   [React Date Inputs](slug:overview_dateinputs)

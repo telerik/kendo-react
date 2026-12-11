@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact Colorpalette Documentation | Keyboard Navigation
-description: "Get started with the KendoReact Colorpalette and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact Colorpalette and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_colorpalette
 position: 110
+components: ['colorpalette']
 ---
 
 # Keyboard Navigation

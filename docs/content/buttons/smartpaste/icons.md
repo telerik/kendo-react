@@ -1,7 +1,7 @@
 ---
 title: Icon Options
 description: 'Customize the icon of the KendoReact SmartPasteButton by using SVG icons, font icons, icon classes, or image URLs.'
-components: ['smartpaste']
+components: ['smartpastebutton']
 slug: icons_smartpaste
 position: 40
 ---

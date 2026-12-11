@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact TimePicker Documentation | Keyboard Navigation
-description: "Get started with the KendoReact TimePicker and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact TimePicker and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_timepicker
-position: 110
+position: 70
+components: ['timepicker']
 ---
 
 # Keyboard Navigation
@@ -48,15 +49,12 @@ Enhanced Mouse UX - when mouse is over a timelist - it gets the focus.
 
 
 
-{% meta height:450 %}
-{% embed_file timepicker/keyboard/func/app.tsx preview %}
-{% embed_file timepicker/keyboard/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/timepicker/keyboard/func/" height="450"></demo>
 
 ## See Also
 
-* [API Reference of the TimePicker]({% slug api_dateinputs_timepicker %})
-* [Accessibility]({% slug accessibility_timepicker %})
-* [Accessibility in KendoReact]({% slug overview_accessibilty %})
-* [Accessibility Compliance and Keyboard Support in KendoReact]({% slug compliance_accessibilty %})
+* [API Reference of the TimePicker](slug:api_dateinputs_timepicker)
+* [Accessibility](slug:accessibility_timepicker)
+* [Accessibility in KendoReact](slug:overview_accessibilty)
+* [Accessibility Compliance and Keyboard Support in KendoReact](slug:compliance_accessibilty)
 * [React Date Inputs](slug:overview_dateinputs)

@@ -1,48 +1,22 @@
 import * as React from 'react';
-
-import { TimePicker } from '@progress/kendo-react-dateinputs';
-
-interface EventLogProps {
-    logs: string[];
-    title: string;
-}
-
-const EventLog = (props: EventLogProps) => {
-    const renderLogs = () => props.logs.map((log, index) => <li key={index}>{log}</li>);
-    return (
-        <div className="example-config">
-            <h5>{props.title}</h5>
-            <ul className="event-log" style={{ maxHeight: '300px' }}>
-                {renderLogs()}
-            </ul>
-        </div>
-    );
-};
-
-let logs: any = [];
+import { TimePicker, TimePickerChangeEvent } from '@progress/kendo-react-dateinputs';
+import { EventLog } from '@docs-shared/EventLog';
 
 const App = () => {
-    const [state, setState] = React.useState({ value: new Date(), events: logs });
+    const [value, setValue] = React.useState<Date | null>(new Date());
+    const [events, setEvents] = React.useState<string[]>([]);
+    const log = (text: string) => setEvents((prev) => [text, ...prev]);
 
-    const handleChange = (event) => {
-        logs.unshift('change: ' + event.target.value);
-
-        setState({
-            value: event.target.value,
-            events: logs.slice()
-        });
+    const handleChange = (event: TimePickerChangeEvent) => {
+        setValue(event.target.value);
+        log('change: ' + event.target.value);
     };
 
     return (
-        <div className="row">
-            <div className="col-md-6">
-                <p>Select time:</p>
-                <TimePicker onChange={handleChange} value={state.value} width={300} />
-            </div>
-            <div className="col-md-6">
-                <EventLog logs={state.events} title={'TimePicker Events'} />
-            </div>
-        </div>
+        <EventLog events={events} onClear={() => setEvents([])}>
+            <p>Select time:</p>
+            <TimePicker onChange={handleChange} value={value} width={300} />
+        </EventLog>
     );
 };
 

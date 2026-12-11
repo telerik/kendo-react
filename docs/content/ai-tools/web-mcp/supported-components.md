@@ -6,6 +6,7 @@ slug: web_mcp_supported_components
 tags: webmcp, mcp
 published: True
 position: 5
+components: ['general']
 ---
 
 # WebMCP Supported Components
@@ -17,6 +18,19 @@ For general information about the WebMCP API and how to configure tool overrides
 All tool names use the pattern `{dataName}_{component}_{action}` where `{dataName}` is the value you set in the `webMcp={{ dataName: '...' }}` prop.
 
 > tip In the tables below, a condition "Always" indicates a tool that is enabled by default, regardless of component configuration. You can disable such tools by setting `enabled: false` in the `tools` override of the `webMcp` prop. For opt-in tools, the condition column notes this explicitly — you must set `enabled: true` to register them.
+
+For the components added in this release, tools are re-registered when a prop that controls their availability changes, such as `disabled`, an event handler, or `webMcp.onShowChange`. For example, enabling a disabled DropDownButton registers its tools without remounting the component.
+
+Item selection tools match the text, title, or name of a configured item, case-insensitively. They reject labels that are unknown, ambiguous, or that belong to disabled items, instead of forwarding the label to the selection handler.
+
+## Animation Container
+
+React exposes animation-container tools through `Animation` and its derived animations, such as `Fade`, rather than a separate `AnimationContainer` component. Set `webMcp.onShowChange` to update the state that controls whether the configured children are rendered. Keep the animation component mounted so its tools remain available while its content is hidden.
+
+| Tool   | Default Name                         | Condition                      |
+| ------ | ------------------------------------ | ------------------------------ |
+| `show` | `{dataName}_animationcontainer_show` | `webMcp.onShowChange` provided |
+| `hide` | `{dataName}_animationcontainer_hide` | `webMcp.onShowChange` provided |
 
 ## AutoComplete
 
@@ -59,24 +73,30 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## DatePicker
 
-| Tool       | Default Name                      | Condition |
-| ---------- | --------------------------------- | --------- |
-| `setValue` | `{dataName}_datepicker_set_value` | Always    |
-| `clear`    | `{dataName}_datepicker_clear`     | Always    |
+| Tool       | Default Name                      | Condition                                                                                |
+| ---------- | --------------------------------- | ---------------------------------------------------------------------------------------- |
+| `setValue` | `{dataName}_datepicker_set_value` | Always                                                                                   |
+| `clear`    | `{dataName}_datepicker_clear`     | Always                                                                                   |
+| `open`     | `{dataName}_datepicker_open`      | Picker enabled; controlled `show` requires `onOpen`. Does not change the value.          |
+| `close`    | `{dataName}_datepicker_close`     | Picker enabled; controlled `show` requires `onClose`. Does not commit a draft selection. |
 
 ## DateRangePicker
 
-| Tool       | Default Name                           | Condition |
-| ---------- | -------------------------------------- | --------- |
-| `setValue` | `{dataName}_daterangepicker_set_value` | Always    |
-| `clear`    | `{dataName}_daterangepicker_clear`     | Always    |
+| Tool       | Default Name                           | Condition                                                                              |
+| ---------- | -------------------------------------- | -------------------------------------------------------------------------------------- |
+| `setValue` | `{dataName}_daterangepicker_set_value` | Always                                                                                 |
+| `clear`    | `{dataName}_daterangepicker_clear`     | Always                                                                                 |
+| `open`     | `{dataName}_daterangepicker_open`      | Picker enabled; controlled `show` requires `onOpen`.                                   |
+| `close`    | `{dataName}_daterangepicker_close`     | Picker enabled; controlled `show` requires `onClose`. Does not change range endpoints. |
 
 ## DateTimePicker
 
-| Tool       | Default Name                          | Condition |
-| ---------- | ------------------------------------- | --------- |
-| `setValue` | `{dataName}_datetimepicker_set_value` | Always    |
-| `clear`    | `{dataName}_datetimepicker_clear`     | Always    |
+| Tool       | Default Name                          | Condition                                                                                |
+| ---------- | ------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `setValue` | `{dataName}_datetimepicker_set_value` | Always                                                                                   |
+| `clear`    | `{dataName}_datetimepicker_clear`     | Always                                                                                   |
+| `open`     | `{dataName}_datetimepicker_open`      | Picker enabled; controlled `show` requires `onOpen`.                                     |
+| `close`    | `{dataName}_datetimepicker_close`     | Picker enabled; controlled `show` requires `onClose`. Does not confirm draft selections. |
 
 ## Dialog
 
@@ -87,10 +107,25 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## Drawer
 
-| Tool    | Default Name              | Condition |
-| ------- | ------------------------- | --------- |
-| `open`  | `{dataName}_drawer_open`  | Always    |
-| `close` | `{dataName}_drawer_close` | Always    |
+| Tool          | Default Name                    | Condition                                                                                                                                                           |
+| ------------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `open`        | `{dataName}_drawer_open`        | Always                                                                                                                                                              |
+| `close`       | `{dataName}_drawer_close`       | Always                                                                                                                                                              |
+| `select_item` | `{dataName}_drawer_select_item` | Requires `onSelect`. Use `text` to match a configured item's text, title, or name, case-insensitively. Labels must be unique; use `itemIndex` only to disambiguate. |
+
+> Drawer `select_item` rejects disabled and separator items. Matching is case-insensitive.
+
+## DropDownButton
+
+Select configured actions by their text, title, or name using `text`. Labels are case-insensitive and must identify one enabled item. Use `itemIndex` only as an alternative for disambiguation.
+
+String and numeric item labels are supported. For a numeric item such as `20`, pass `text: '20'`. The `select_item` tool is registered only when `onItemClick` is available; adding or removing the handler refreshes registration.
+
+| Tool          | Default Name                            | Condition                                                                  |
+| ------------- | --------------------------------------- | -------------------------------------------------------------------------- |
+| `open`        | `{dataName}_dropdownbutton_open`        | Component enabled; controlled `opened` requires `onOpen`.                  |
+| `close`       | `{dataName}_dropdownbutton_close`       | Component enabled; controlled `opened` requires `onClose`.                 |
+| `select_item` | `{dataName}_dropdownbutton_select_item` | Component and item enabled; requires `onItemClick` to activate the action. |
 
 ## DropDownList
 
@@ -112,12 +147,18 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## Editor
 
-| Tool           | Default Name                      | Condition           |
-| -------------- | --------------------------------- | ------------------- |
+| Tool           | Default Name                      | Condition                                                |
+| -------------- | --------------------------------- | -------------------------------------------------------- |
 | `getContent`   | `{dataName}_editor_get_content`   | Disabled by default. Enable via `webMcp.tools` callback. |
-| `setContent`   | `{dataName}_editor_set_content`   | `readOnly !== true` |
-| `insertHtml`   | `{dataName}_editor_insert_html`   | `readOnly !== true` |
-| `clearContent` | `{dataName}_editor_clear_content` | `readOnly !== true` |
+| `setContent`   | `{dataName}_editor_set_content`   | `readOnly !== true`                                      |
+| `insertHtml`   | `{dataName}_editor_insert_html`   | `readOnly !== true`                                      |
+| `clearContent` | `{dataName}_editor_clear_content` | `readOnly !== true`                                      |
+
+## ExpansionPanel
+
+| Tool           | Default Name                             | Condition                                                                                                                           |
+| -------------- | ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `set_expanded` | `{dataName}_expansionpanel_set_expanded` | Requires `onAction` and an enabled panel. Accepts `expanded: boolean`; no action is dispatched when already in the requested state. |
 
 ## Gantt
 
@@ -144,43 +185,43 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## Grid
 
-| Tool               | Default Name                          | Condition                                                                           |
-| ------------------ | ------------------------------------- | ----------------------------------------------------------------------------------- |
-| `filter`           | `{dataName}_grid_filter`              | `filterable={true}`                                                                 |
-| `clearFilters`     | `{dataName}_grid_clear_filters`       | `filterable={true}`                                                                 |
-| `sort`             | `{dataName}_grid_sort`                | `sortable={true}`                                                                   |
-| `clearSort`        | `{dataName}_grid_clear_sort`          | `sortable={true}`                                                                   |
-| `group`            | `{dataName}_grid_group`               | `groupable={true}`                                                                  |
-| `clearGroup`       | `{dataName}_grid_clear_group`         | `groupable={true}`                                                                  |
-| `page`             | `{dataName}_grid_page`                | `pageable={true}`                                                                   |
-| `setPageSize`      | `{dataName}_grid_set_page_size`       | `pageable={true}` and `pageSizes` has values                                        |
-| `highlight`        | `{dataName}_grid_highlight`           | `onHighlightChange` callback present                                                |
-| `clearHighlight`   | `{dataName}_grid_clear_highlight`     | `onHighlightChange` callback present                                                |
-| `select`           | `{dataName}_grid_select`              | `selectable` prop enabled                                                           |
-| `clearSelect`      | `{dataName}_grid_clear_select`        | `selectable` prop enabled                                                           |
-| `selectAll`        | `{dataName}_grid_select_all`          | `selectable` prop enabled with `onHeaderSelectionChange` or `dataItemKey`            |
-| `detailExpand`     | `{dataName}_grid_detail_expand`       | `detail` and `onDetailExpandChange` present                                         |
-| `detailCollapse`   | `{dataName}_grid_detail_collapse`     | `detail` and `onDetailExpandChange` present                                         |
-| `detailExpandAll`  | `{dataName}_grid_detail_expand_all`   | `detail` and `onDetailExpandChange` present                                         |
-| `detailCollapseAll`| `{dataName}_grid_detail_collapse_all` | `detail` and `onDetailExpandChange` present                                         |
-| `groupExpand`      | `{dataName}_grid_group_expand`        | `groupable={true}` and `onGroupExpandChange` present                                |
-| `groupCollapse`    | `{dataName}_grid_group_collapse`      | `groupable={true}` and `onGroupExpandChange` present                                |
-| `groupExpandAll`   | `{dataName}_grid_group_expand_all`    | `groupable={true}` and `onGroupExpandChange` present                                |
-| `groupCollapseAll` | `{dataName}_grid_group_collapse_all`  | `groupable={true}` and `onGroupExpandChange` present                                |
-| `setAggregates`    | `{dataName}_grid_set_aggregates`      | `groupable={true}` and `onGroupExpandChange` present                                |
-| `exportPdf`        | `{dataName}_grid_export_pdf`          | `pdf` prop set                                                                      |
-| `exportCsv`        | `{dataName}_grid_export_csv`          | `csv` prop set                                                                      |
-| `exportExcel`      | `{dataName}_grid_export_excel`        | Custom tool (C). Use `ExcelExport` wrapper with `webMcp.tools` callback.            |
-| `reorderColumn`    | `{dataName}_grid_reorder_column`      | `reorderable={true}`                                                                |
-| `resizeColumn`     | `{dataName}_grid_resize_column`       | `resizable={true}`                                                                  |
-| `showColumn`       | `{dataName}_grid_show_column`         | `onColumnsStateChange` present                                                      |
-| `hideColumn`       | `{dataName}_grid_hide_column`         | `onColumnsStateChange` present                                                      |
-| `lockColumn`       | `{dataName}_grid_lock_column`         | `onColumnsStateChange` present                                                      |
-| `unlockColumn`     | `{dataName}_grid_unlock_column`       | `onColumnsStateChange` present                                                      |
-| `add`              | `{dataName}_grid_add`                 | `onItemChange` or `editable` prop set                                               |
-| `update`           | `{dataName}_grid_update`              | `onItemChange` or `editable` prop set                                               |
-| `delete`           | `{dataName}_grid_delete`              | `onItemChange` or `editable` prop set                                               |
-| `getData`          | `{dataName}_grid_get_data`            | Disabled by default. Enable via `webMcp.tools` callback.                            |
+| Tool                | Default Name                          | Condition                                                                 |
+| ------------------- | ------------------------------------- | ------------------------------------------------------------------------- |
+| `filter`            | `{dataName}_grid_filter`              | `filterable={true}`                                                       |
+| `clearFilters`      | `{dataName}_grid_clear_filters`       | `filterable={true}`                                                       |
+| `sort`              | `{dataName}_grid_sort`                | `sortable={true}`                                                         |
+| `clearSort`         | `{dataName}_grid_clear_sort`          | `sortable={true}`                                                         |
+| `group`             | `{dataName}_grid_group`               | `groupable={true}`                                                        |
+| `clearGroup`        | `{dataName}_grid_clear_group`         | `groupable={true}`                                                        |
+| `page`              | `{dataName}_grid_page`                | `pageable={true}`                                                         |
+| `setPageSize`       | `{dataName}_grid_set_page_size`       | `pageable={true}` and `pageSizes` has values                              |
+| `highlight`         | `{dataName}_grid_highlight`           | `onHighlightChange` callback present                                      |
+| `clearHighlight`    | `{dataName}_grid_clear_highlight`     | `onHighlightChange` callback present                                      |
+| `select`            | `{dataName}_grid_select`              | `selectable` prop enabled                                                 |
+| `clearSelect`       | `{dataName}_grid_clear_select`        | `selectable` prop enabled                                                 |
+| `selectAll`         | `{dataName}_grid_select_all`          | `selectable` prop enabled with `onHeaderSelectionChange` or `dataItemKey` |
+| `detailExpand`      | `{dataName}_grid_detail_expand`       | `detail` and `onDetailExpandChange` present                               |
+| `detailCollapse`    | `{dataName}_grid_detail_collapse`     | `detail` and `onDetailExpandChange` present                               |
+| `detailExpandAll`   | `{dataName}_grid_detail_expand_all`   | `detail` and `onDetailExpandChange` present                               |
+| `detailCollapseAll` | `{dataName}_grid_detail_collapse_all` | `detail` and `onDetailExpandChange` present                               |
+| `groupExpand`       | `{dataName}_grid_group_expand`        | `groupable={true}` and `onGroupExpandChange` present                      |
+| `groupCollapse`     | `{dataName}_grid_group_collapse`      | `groupable={true}` and `onGroupExpandChange` present                      |
+| `groupExpandAll`    | `{dataName}_grid_group_expand_all`    | `groupable={true}` and `onGroupExpandChange` present                      |
+| `groupCollapseAll`  | `{dataName}_grid_group_collapse_all`  | `groupable={true}` and `onGroupExpandChange` present                      |
+| `setAggregates`     | `{dataName}_grid_set_aggregates`      | `groupable={true}` and `onGroupExpandChange` present                      |
+| `exportPdf`         | `{dataName}_grid_export_pdf`          | `pdf` prop set                                                            |
+| `exportCsv`         | `{dataName}_grid_export_csv`          | `csv` prop set                                                            |
+| `exportExcel`       | `{dataName}_grid_export_excel`        | Custom tool (C). Use `ExcelExport` wrapper with `webMcp.tools` callback.  |
+| `reorderColumn`     | `{dataName}_grid_reorder_column`      | `reorderable={true}`                                                      |
+| `resizeColumn`      | `{dataName}_grid_resize_column`       | `resizable={true}`                                                        |
+| `showColumn`        | `{dataName}_grid_show_column`         | `onColumnsStateChange` present                                            |
+| `hideColumn`        | `{dataName}_grid_hide_column`         | `onColumnsStateChange` present                                            |
+| `lockColumn`        | `{dataName}_grid_lock_column`         | `onColumnsStateChange` present                                            |
+| `unlockColumn`      | `{dataName}_grid_unlock_column`       | `onColumnsStateChange` present                                            |
+| `add`               | `{dataName}_grid_add`                 | `onItemChange` or `editable` prop set                                     |
+| `update`            | `{dataName}_grid_update`              | `onItemChange` or `editable` prop set                                     |
+| `delete`            | `{dataName}_grid_delete`              | `onItemChange` or `editable` prop set                                     |
+| `getData`           | `{dataName}_grid_get_data`            | Disabled by default. Enable via `webMcp.tools` callback.                  |
 
 ## ListBox
 
@@ -214,9 +255,15 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## Menu
 
-| Tool         | Default Name                  | Condition |
-| ------------ | ----------------------------- | --------- |
-| `selectItem` | `{dataName}_menu_select_item` | Always    |
+| Tool            | Default Name                    | Condition                                                                                                                                          |
+| --------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `select_item`   | `{dataName}_menu_select_item`   | Requires `onSelect`. Use `text` to match a configured item's text, title, or name, case-insensitively. Labels must identify a unique enabled item. |
+| `expand_item`   | `{dataName}_menu_expand_item`   | Configured, enabled item with a submenu. Accepts a unique `text` label or zero-based `itemPath`.                                                   |
+| `collapse_item` | `{dataName}_menu_collapse_item` | Configured, enabled item with a submenu. Accepts a unique `text` label or zero-based `itemPath`.                                                   |
+
+The existing `select_item` tool also accepts `itemPath` as an alternative to `text`. Do not provide both selectors. Disabled ancestors make their descendants unavailable.
+
+`select_item` passes the configured item and its hierarchical `itemId` to `onSelect`. The tools follow the rendered menu: an item with `contentRender` can be expanded and collapsed, while its configured `items` are not available because `contentRender` replaces them.
 
 ## MultiColumnComboBox
 
@@ -253,6 +300,31 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 | `expand`   | `{dataName}_panelbar_expand`   | Always    |
 | `collapse` | `{dataName}_panelbar_collapse` | Always    |
 
+## PDFViewer
+
+These tools operate on the loaded document only. They do not load, replace, download, or print a document.
+
+| Tool         | Default Name                      | Condition                                                                                                                    |
+| ------------ | --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `go_to_page` | `{dataName}_pdfviewer_go_to_page` | A loaded document; `page` is an integer from 1 through its page count.                                                       |
+| `set_zoom`   | `{dataName}_pdfviewer_set_zoom`   | A loaded document; finite `zoom` factor within `minZoom` and `maxZoom`. `1` means 100%. Controlled `zoom` requires `onZoom`. |
+
+## Popover
+
+| Tool   | Default Name              | Condition                                                 |
+| ------ | ------------------------- | --------------------------------------------------------- |
+| `show` | `{dataName}_popover_show` | `webMcp.onShowChange` updates the controlled `show` prop. |
+| `hide` | `{dataName}_popover_hide` | `webMcp.onShowChange` updates the controlled `show` prop. |
+
+## Popup
+
+| Tool   | Default Name            | Condition                                                 |
+| ------ | ----------------------- | --------------------------------------------------------- |
+| `show` | `{dataName}_popup_show` | `webMcp.onShowChange` updates the controlled `show` prop. |
+| `hide` | `{dataName}_popup_hide` | `webMcp.onShowChange` updates the controlled `show` prop. |
+
+For Popup and Popover, `onOpen` and `onClose` remain lifecycle notifications, not visibility setters. Keep the component mounted while hidden so its Show tool remains registered.
+
 ## RangeSlider
 
 | Tool       | Default Name                       | Condition |
@@ -268,13 +340,13 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## Scheduler
 
-| Tool          | Default Name                        | Condition                          |
-| ------------- | ----------------------------------- | ---------------------------------- |
-| `createEvent` | `{dataName}_scheduler_create_event` | `onAdd` callback present           |
-| `updateEvent` | `{dataName}_scheduler_update_event` | `onDataStateChange` present        |
-| `deleteEvent` | `{dataName}_scheduler_delete_event` | `onRemove` callback present        |
-| `setView`     | `{dataName}_scheduler_set_view`     | More than one view defined         |
-| `navigate`    | `{dataName}_scheduler_navigate`     | Always                             |
+| Tool          | Default Name                        | Condition                   |
+| ------------- | ----------------------------------- | --------------------------- |
+| `createEvent` | `{dataName}_scheduler_create_event` | `onAdd` callback present    |
+| `updateEvent` | `{dataName}_scheduler_update_event` | `onDataStateChange` present |
+| `deleteEvent` | `{dataName}_scheduler_delete_event` | `onRemove` callback present |
+| `setView`     | `{dataName}_scheduler_set_view`     | More than one view defined  |
+| `navigate`    | `{dataName}_scheduler_navigate`     | Always                      |
 
 ## ScrollView
 
@@ -290,22 +362,34 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 | ---------- | ----------------------------- | --------- |
 | `setValue` | `{dataName}_slider_set_value` | Always    |
 
+## SplitButton
+
+Use the single `click` tool with a configured action label in `target`, such as `"Export"`, or `"primary"` for the main action. Explicit `"item:0"` targets are also supported. Unknown, ambiguous, and disabled actions are rejected.
+
+Numeric item labels can be passed as strings. The `click` tool is registered only when `onButtonClick` or `onItemClick` is available; adding or removing either handler refreshes registration.
+
+| Tool    | Default Name                   | Condition                                                                                    |
+| ------- | ------------------------------ | -------------------------------------------------------------------------------------------- |
+| `open`  | `{dataName}_splitbutton_open`  | Component enabled; controlled `opened` requires `onOpen`.                                    |
+| `close` | `{dataName}_splitbutton_close` | Component enabled; controlled `opened` requires `onClose`.                                   |
+| `click` | `{dataName}_splitbutton_click` | Component and target enabled; primary requires `onButtonClick`, items require `onItemClick`. |
+
 ## Spreadsheet
 
-| Tool             | Default Name                              | Condition |
-| ---------------- | ----------------------------------------- | --------- |
-| `setCell`        | `{dataName}_spreadsheet_set_cell`         | Always    |
-| `setCells`       | `{dataName}_spreadsheet_set_cells`        | Always    |
-| `getCell`        | `{dataName}_spreadsheet_get_cell`         | Disabled by default. Enable via `webMcp.tools` callback. |
-| `getData`        | `{dataName}_spreadsheet_get_data`         | Disabled by default. Enable via `webMcp.tools` callback. |
-| `setData`        | `{dataName}_spreadsheet_set_data`         | Always    |
-| `getSheets`      | `{dataName}_spreadsheet_get_sheets`       | Disabled by default. Enable via `webMcp.tools` callback. |
-| `switchSheet`    | `{dataName}_spreadsheet_switch_sheet`     | Always    |
-| `navigateSheet`  | `{dataName}_spreadsheet_navigate_sheet`   | Always    |
-| `addSheet`       | `{dataName}_spreadsheet_add_sheet`        | Always    |
-| `renameSheet`    | `{dataName}_spreadsheet_rename_sheet`     | Always    |
-| `export`         | `{dataName}_spreadsheet_export`           | Always    |
-| `executeCommand` | `{dataName}_spreadsheet_execute_command`  | Always    |
+| Tool             | Default Name                             | Condition                                                |
+| ---------------- | ---------------------------------------- | -------------------------------------------------------- |
+| `setCell`        | `{dataName}_spreadsheet_set_cell`        | Always                                                   |
+| `setCells`       | `{dataName}_spreadsheet_set_cells`       | Always                                                   |
+| `getCell`        | `{dataName}_spreadsheet_get_cell`        | Disabled by default. Enable via `webMcp.tools` callback. |
+| `getData`        | `{dataName}_spreadsheet_get_data`        | Disabled by default. Enable via `webMcp.tools` callback. |
+| `setData`        | `{dataName}_spreadsheet_set_data`        | Always                                                   |
+| `getSheets`      | `{dataName}_spreadsheet_get_sheets`      | Disabled by default. Enable via `webMcp.tools` callback. |
+| `switchSheet`    | `{dataName}_spreadsheet_switch_sheet`    | Always                                                   |
+| `navigateSheet`  | `{dataName}_spreadsheet_navigate_sheet`  | Always                                                   |
+| `addSheet`       | `{dataName}_spreadsheet_add_sheet`       | Always                                                   |
+| `renameSheet`    | `{dataName}_spreadsheet_rename_sheet`    | Always                                                   |
+| `export`         | `{dataName}_spreadsheet_export`          | Always                                                   |
+| `executeCommand` | `{dataName}_spreadsheet_execute_command` | Always                                                   |
 
 ## Stepper
 
@@ -351,10 +435,25 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## TimePicker
 
-| Tool       | Default Name                      | Condition |
-| ---------- | --------------------------------- | --------- |
-| `setValue` | `{dataName}_timepicker_set_value` | Always    |
-| `clear`    | `{dataName}_timepicker_clear`     | Always    |
+| Tool       | Default Name                      | Condition                                                                                |
+| ---------- | --------------------------------- | ---------------------------------------------------------------------------------------- |
+| `setValue` | `{dataName}_timepicker_set_value` | Always                                                                                   |
+| `clear`    | `{dataName}_timepicker_clear`     | Always                                                                                   |
+| `open`     | `{dataName}_timepicker_open`      | Picker enabled; controlled `show` requires `onOpen`.                                     |
+| `close`    | `{dataName}_timepicker_close`     | Picker enabled; controlled `show` requires `onClose`. Does not confirm draft selections. |
+
+## Tooltip
+
+| Tool   | Default Name              | Condition                                                                                                                                                   |
+| ------ | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `show` | `{dataName}_tooltip_show` | `targetId` must match an existing configured `targetElement` or an ID in `webMcp.targetIds`, pass the existing `filter`, and have configured title content. |
+| `hide` | `{dataName}_tooltip_hide` | Tooltip enabled for Web MCP. Cancels pending delayed display.                                                                                               |
+
+Controlled tooltips require `webMcp.onShowChange(show, target)` to update `open` and, when showing, `targetElement`. The tools do not create targets or accept arbitrary DOM selectors.
+
+For uncontrolled tooltips, `show` uses the element resolved from `targetId`, even when `targetElement` specifies another default target.
+
+Set `anchorElement="target"` when using WebMCP tools. With the default `anchorElement="pointer"`, a tooltip shown through `show` appears at the last pointer position instead of next to its target. Uncontrolled tooltips also support SVG targets whose content is a child `<title>` element.
 
 ## TreeList
 
@@ -394,11 +493,11 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## Window
 
-| Tool        | Default Name                   | Condition                  |
-| ----------- | ------------------------------ | -------------------------- |
-| `minimize`  | `{dataName}_window_minimize`   | `onStageChange` provided   |
-| `maximize`  | `{dataName}_window_maximize`   | `onStageChange` provided   |
-| `restore`   | `{dataName}_window_restore`    | `onStageChange` provided   |
+| Tool       | Default Name                 | Condition                |
+| ---------- | ---------------------------- | ------------------------ |
+| `minimize` | `{dataName}_window_minimize` | `onStageChange` provided |
+| `maximize` | `{dataName}_window_maximize` | `onStageChange` provided |
+| `restore`  | `{dataName}_window_restore`  | `onStageChange` provided |
 
 ## AIPrompt
 
@@ -409,9 +508,9 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## Button
 
-| Tool    | Default Name               | Condition |
-| ------- | -------------------------- | --------- |
-| `click` | `{dataName}_button_click`  | Always    |
+| Tool    | Default Name              | Condition |
+| ------- | ------------------------- | --------- |
+| `click` | `{dataName}_button_click` | Always    |
 
 ## Chat
 
@@ -421,48 +520,48 @@ All tool names use the pattern `{dataName}_{component}_{action}` where `{dataNam
 
 ## Form
 
-| Tool       | Default Name                | Condition |
-| ---------- | --------------------------- | --------- |
-| `fill`     | `{dataName}_form_fill`      | Always    |
-| `validate` | `{dataName}_form_validate`  | Always    |
-| `submit`   | `{dataName}_form_submit`    | Always    |
-| `reset`    | `{dataName}_form_reset`     | Always    |
+| Tool       | Default Name               | Condition |
+| ---------- | -------------------------- | --------- |
+| `fill`     | `{dataName}_form_fill`     | Always    |
+| `validate` | `{dataName}_form_validate` | Always    |
+| `submit`   | `{dataName}_form_submit`   | Always    |
+| `reset`    | `{dataName}_form_reset`    | Always    |
 
 ## Notification
 
-| Tool      | Default Name                        | Condition |
-| --------- | ----------------------------------- | --------- |
-| `show`    | `{dataName}_notification_show`      | Always    |
-| `dismiss` | `{dataName}_notification_dismiss`   | Always    |
+| Tool      | Default Name                      | Condition |
+| --------- | --------------------------------- | --------- |
+| `show`    | `{dataName}_notification_show`    | Always    |
+| `dismiss` | `{dataName}_notification_dismiss` | Always    |
 
 ## PivotGrid
 
-| Tool          | Default Name                      | Condition |
-| ------------- | --------------------------------- | --------- |
-| `setRows`     | `{dataName}_pivot_set_rows`       | Always    |
-| `setColumns`  | `{dataName}_pivot_set_columns`    | Always    |
-| `setMeasures` | `{dataName}_pivot_set_measures`   | Always    |
-| `expand`      | `{dataName}_pivot_expand`         | Always    |
-| `collapse`    | `{dataName}_pivot_collapse`       | Always    |
-| `exportPdf`   | `{dataName}_pivot_export_pdf`     | Always    |
+| Tool          | Default Name                    | Condition |
+| ------------- | ------------------------------- | --------- |
+| `setRows`     | `{dataName}_pivot_set_rows`     | Always    |
+| `setColumns`  | `{dataName}_pivot_set_columns`  | Always    |
+| `setMeasures` | `{dataName}_pivot_set_measures` | Always    |
+| `expand`      | `{dataName}_pivot_expand`       | Always    |
+| `collapse`    | `{dataName}_pivot_collapse`     | Always    |
+| `exportPdf`   | `{dataName}_pivot_export_pdf`   | Always    |
 
 ## Signature
 
-| Tool    | Default Name                   | Condition |
-| ------- | ------------------------------ | --------- |
-| `clear` | `{dataName}_signature_clear`   | Always    |
+| Tool    | Default Name                 | Condition |
+| ------- | ---------------------------- | --------- |
+| `clear` | `{dataName}_signature_clear` | Always    |
 
 ## Sortable
 
-| Tool      | Default Name                    | Condition |
-| --------- | ------------------------------- | --------- |
-| `reorder` | `{dataName}_sortable_reorder`   | Always    |
+| Tool      | Default Name                  | Condition |
+| --------- | ----------------------------- | --------- |
+| `reorder` | `{dataName}_sortable_reorder` | Always    |
 
 ## Upload
 
-| Tool    | Default Name               | Condition |
-| ------- | -------------------------- | --------- |
-| `clear` | `{dataName}_upload_clear`  | Always    |
+| Tool    | Default Name              | Condition |
+| ------- | ------------------------- | --------- |
+| `clear` | `{dataName}_upload_clear` | Always    |
 
 ## See Also
 

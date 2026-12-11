@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the Inputs package by KendoReact and learn how to use the free React components.'
 slug: getstarted_inputs
 position: 1
+components: ['checkbox', 'colorgradient', 'colorpalette', 'colorpicker', 'flatcolorpicker', 'input', 'maskedtextbox', 'numerictextbox', 'radiobutton', 'radiogroup', 'rangeslider', 'rating', 'signature', 'slider', 'switch', 'textarea', 'textbox', 'otpinput']
 ---
 
 # Getting Started with the KendoReact Inputs

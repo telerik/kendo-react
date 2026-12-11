@@ -2,6 +2,7 @@
 title: Series
 description: 'Configure the KendoReact Chart series in React projects.'
 slug: series_chart_charts
+components: ['chart']
 ---
 
 # Series

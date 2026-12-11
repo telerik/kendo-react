@@ -5,7 +5,7 @@ description: 'Get started with the KendoReact Calendar and learn about the acces
 components: ["calendar"]
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_calendar
-position: 110
+position: 70
 ---
 
 # Keyboard Navigation
@@ -33,14 +33,11 @@ The Calendar supports the following keyboard shortcuts:
 | `Ctrl`+`Left Arrow` & `Cmd`+`Left Arrow`   | Navigates to the previous period.            |
 | `t`                                        | Focuses the today date.                      |
 
-{% meta height:410 %}
-{% embed_file calendar/keyboard/func/app.tsx preview %}
-{% embed_file calendar/keyboard/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/calendar/keyboard/func/" height="410"></demo>
 
 ## See Also
 
--   [API Reference of the Calendar]({% slug api_dateinputs_calendarprops %})
+-   [API Reference of the Calendar](slug:api_dateinputs_calendarprops)
 -   [Accessibility in KendoReact](https://www.telerik.com/kendo-react-ui/components/accessibility/)
 -   [Accessibility Compliance and Keyboard Support in KendoReact](https://www.telerik.com/kendo-react-ui/components/accessibility/accessibility-compliance/)
 -   [React Date Inputs](slug:overview_dateinputs)

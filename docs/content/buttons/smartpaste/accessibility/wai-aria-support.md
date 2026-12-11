@@ -5,6 +5,7 @@ description: 'Get started with the KendoReact SmartPasteButton and learn about i
 tags: telerik,kendoreact,accessibility,wai-aria,wcag
 slug: accessibility_smartpaste
 position: 100
+components: ['smartpastebutton']
 ---
 
 # SmartPasteButton Accessibility

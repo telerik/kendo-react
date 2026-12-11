@@ -1,0 +1,249 @@
+{
+    "key": "sales_targets",
+    "label": "Sales Targets",
+    "description": "Quarterly revenue targets and actual revenue by sales region from Q1 2025 to Q2 2026, with target attainment. Actual revenue excludes cancelled and returned orders.",
+    "fields": [
+        {
+            "name": "Region",
+            "type": "string",
+            "label": "Region",
+            "description": "Sales region"
+        },
+        {
+            "name": "Quarter",
+            "type": "string",
+            "label": "Quarter",
+            "description": "Calendar quarter in the format YYYY Qn, for example 2026 Q2"
+        },
+        {
+            "name": "TargetRevenue",
+            "type": "number",
+            "label": "Target Revenue (USD)",
+            "description": "Revenue target for the region and quarter in USD"
+        },
+        {
+            "name": "ActualRevenue",
+            "type": "number",
+            "label": "Actual Revenue (USD)",
+            "description": "Revenue achieved by the region in the quarter in USD"
+        },
+        {
+            "name": "AttainmentPct",
+            "type": "number",
+            "label": "Target Attainment (%)",
+            "description": "Actual revenue as a percentage of the target; 100 means the target was met"
+        }
+    ],
+    "rows": [
+        {
+            "Region": "North America",
+            "Quarter": "2025 Q1",
+            "TargetRevenue": 23000,
+            "ActualRevenue": 19353.47,
+            "AttainmentPct": 84.1
+        },
+        {
+            "Region": "North America",
+            "Quarter": "2025 Q2",
+            "TargetRevenue": 23000,
+            "ActualRevenue": 23946.53,
+            "AttainmentPct": 104.1
+        },
+        {
+            "Region": "North America",
+            "Quarter": "2025 Q3",
+            "TargetRevenue": 25000,
+            "ActualRevenue": 18360.01,
+            "AttainmentPct": 73.4
+        },
+        {
+            "Region": "North America",
+            "Quarter": "2025 Q4",
+            "TargetRevenue": 25500,
+            "ActualRevenue": 34831.6,
+            "AttainmentPct": 136.6
+        },
+        {
+            "Region": "North America",
+            "Quarter": "2026 Q1",
+            "TargetRevenue": 26000,
+            "ActualRevenue": 12451.06,
+            "AttainmentPct": 47.9
+        },
+        {
+            "Region": "North America",
+            "Quarter": "2026 Q2",
+            "TargetRevenue": 26000,
+            "ActualRevenue": 30338.66,
+            "AttainmentPct": 116.7
+        },
+        {
+            "Region": "Europe",
+            "Quarter": "2025 Q1",
+            "TargetRevenue": 21000,
+            "ActualRevenue": 16375.23,
+            "AttainmentPct": 78
+        },
+        {
+            "Region": "Europe",
+            "Quarter": "2025 Q2",
+            "TargetRevenue": 22500,
+            "ActualRevenue": 24777.18,
+            "AttainmentPct": 110.1
+        },
+        {
+            "Region": "Europe",
+            "Quarter": "2025 Q3",
+            "TargetRevenue": 24500,
+            "ActualRevenue": 19570.49,
+            "AttainmentPct": 79.9
+        },
+        {
+            "Region": "Europe",
+            "Quarter": "2025 Q4",
+            "TargetRevenue": 24000,
+            "ActualRevenue": 24732.01,
+            "AttainmentPct": 103.1
+        },
+        {
+            "Region": "Europe",
+            "Quarter": "2026 Q1",
+            "TargetRevenue": 24500,
+            "ActualRevenue": 31107.66,
+            "AttainmentPct": 127
+        },
+        {
+            "Region": "Europe",
+            "Quarter": "2026 Q2",
+            "TargetRevenue": 27000,
+            "ActualRevenue": 27542.77,
+            "AttainmentPct": 102
+        },
+        {
+            "Region": "Asia Pacific",
+            "Quarter": "2025 Q1",
+            "TargetRevenue": 20000,
+            "ActualRevenue": 13909.68,
+            "AttainmentPct": 69.5
+        },
+        {
+            "Region": "Asia Pacific",
+            "Quarter": "2025 Q2",
+            "TargetRevenue": 22000,
+            "ActualRevenue": 19252.76,
+            "AttainmentPct": 87.5
+        },
+        {
+            "Region": "Asia Pacific",
+            "Quarter": "2025 Q3",
+            "TargetRevenue": 21500,
+            "ActualRevenue": 20091.73,
+            "AttainmentPct": 93.4
+        },
+        {
+            "Region": "Asia Pacific",
+            "Quarter": "2025 Q4",
+            "TargetRevenue": 22500,
+            "ActualRevenue": 36266.81,
+            "AttainmentPct": 161.2
+        },
+        {
+            "Region": "Asia Pacific",
+            "Quarter": "2026 Q1",
+            "TargetRevenue": 23500,
+            "ActualRevenue": 24754.39,
+            "AttainmentPct": 105.3
+        },
+        {
+            "Region": "Asia Pacific",
+            "Quarter": "2026 Q2",
+            "TargetRevenue": 23500,
+            "ActualRevenue": 31143.35,
+            "AttainmentPct": 132.5
+        },
+        {
+            "Region": "Latin America",
+            "Quarter": "2025 Q1",
+            "TargetRevenue": 7000,
+            "ActualRevenue": 6964.25,
+            "AttainmentPct": 99.5
+        },
+        {
+            "Region": "Latin America",
+            "Quarter": "2025 Q2",
+            "TargetRevenue": 7000,
+            "ActualRevenue": 7406.48,
+            "AttainmentPct": 105.8
+        },
+        {
+            "Region": "Latin America",
+            "Quarter": "2025 Q3",
+            "TargetRevenue": 7500,
+            "ActualRevenue": 4049.19,
+            "AttainmentPct": 54
+        },
+        {
+            "Region": "Latin America",
+            "Quarter": "2025 Q4",
+            "TargetRevenue": 7500,
+            "ActualRevenue": 7712.5,
+            "AttainmentPct": 102.8
+        },
+        {
+            "Region": "Latin America",
+            "Quarter": "2026 Q1",
+            "TargetRevenue": 7500,
+            "ActualRevenue": 8191.52,
+            "AttainmentPct": 109.2
+        },
+        {
+            "Region": "Latin America",
+            "Quarter": "2026 Q2",
+            "TargetRevenue": 8000,
+            "ActualRevenue": 8930.32,
+            "AttainmentPct": 111.6
+        },
+        {
+            "Region": "Middle East & Africa",
+            "Quarter": "2025 Q1",
+            "TargetRevenue": 6000,
+            "ActualRevenue": 3486.35,
+            "AttainmentPct": 58.1
+        },
+        {
+            "Region": "Middle East & Africa",
+            "Quarter": "2025 Q2",
+            "TargetRevenue": 6000,
+            "ActualRevenue": 6225.69,
+            "AttainmentPct": 103.8
+        },
+        {
+            "Region": "Middle East & Africa",
+            "Quarter": "2025 Q3",
+            "TargetRevenue": 6500,
+            "ActualRevenue": 7265.51,
+            "AttainmentPct": 111.8
+        },
+        {
+            "Region": "Middle East & Africa",
+            "Quarter": "2025 Q4",
+            "TargetRevenue": 7000,
+            "ActualRevenue": 8918.62,
+            "AttainmentPct": 127.4
+        },
+        {
+            "Region": "Middle East & Africa",
+            "Quarter": "2026 Q1",
+            "TargetRevenue": 7000,
+            "ActualRevenue": 9975.7,
+            "AttainmentPct": 142.5
+        },
+        {
+            "Region": "Middle East & Africa",
+            "Quarter": "2026 Q2",
+            "TargetRevenue": 6500,
+            "ActualRevenue": 3176.67,
+            "AttainmentPct": 48.9
+        }
+    ]
+}

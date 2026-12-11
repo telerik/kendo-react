@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the Buttons package by KendoReact and learn how to use the Button components in React projects.'
 slug: getstarted_buttons
 position: 2
+components: ['button', 'buttongroup', 'chip', 'chiplist', 'dropdownbutton', 'floatingactionbutton', 'floatingtoolbar', 'speechtotextbutton', 'splitbutton', 'toolbar', 'segmentedcontrol', 'smartpastebutton']
 ---
 
 # Getting Started with the KendoReact Buttons

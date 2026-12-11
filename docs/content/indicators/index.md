@@ -3,6 +3,7 @@ title: Overview
 description: 'Try now the React Indicators package by KendoReact and discover the variety of features that it provides for your next React project.'
 slug: overview_indicators
 position: 0
+components: ['badge', 'loader', 'skeleton']
 ---
 
 # React Indicators Overview

@@ -1,25 +1,22 @@
 ---
 title: Week Number Column
-description: 'Show the week number column in the KendoReact Calendar.'
-components: ["calendar"]
+description: 'Show the week number column in the KendoReact Calendar by using the weekNumber property in React projects.'
+components: ['calendar']
 slug: weeksnumbers_calendar
-position: 10
+position: 13
 ---
 
-# Week Number Column
+# Calendar Week Number Column
 
 By default, the Calendar does not render a week number column.
 
-You can render a week number column by setting the [`weekNumber`]({% slug api_dateinputs_calendarprops %}#toc-weeknumber) property. When set to `true`, a column which displays the numbers of the weeks is rendered.
+You can render a week number column by setting the [`weekNumber`](slug:api_dateinputs_calendarprops#weeknumber) property. When set to `true`, a column which displays the numbers of the weeks is rendered.
 
 The following demo lets you show and hide the week number column of the Calendar through a switch.
 
-{% meta height:460 %}
-{% embed_file calendar/week-numbers/func/app.tsx preview %}
-{% embed_file calendar/week-numbers/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/calendar/week-numbers/func/" height="460"></demo>
 
 ## Suggested Links
 
--   [API Reference of the Calendar]({% slug api_dateinputs_calendarprops %})
+-   [API Reference of the Calendar](slug:api_dateinputs_calendarprops)
 -   [React Date Inputs](slug:overview_dateinputs)

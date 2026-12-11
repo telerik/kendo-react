@@ -3,6 +3,7 @@ title: React Form Guidelines
 description: 'KendoReact makes building web forms easy: just use the feature-rich React Form component and follow these design guidelines with examples and best practices.'
 slug: forms_guideline
 position: 2
+components: ['form']
 ---
 
 # React Form Guidelines

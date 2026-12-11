@@ -3,6 +3,7 @@ title: Services
 description: 'Use the KendoReact Internationalization service in React projects.'
 slug: services_intl
 position: 50
+components: ['general']
 ---
 
 # Services

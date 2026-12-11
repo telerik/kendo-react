@@ -6,6 +6,7 @@ tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_floatingtoolbar
 position: 110
 tier: premium
+components: ['floatingtoolbar']
 ---
 
 # Keyboard Navigation

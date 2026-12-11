@@ -84,6 +84,34 @@ The following example demonstrates how to bind the Chart category axis to an arr
 {% embed_file data-binding/arrays-labels/func/main.tsx %}
 {% endmeta %}
 
+### Extending a Series Value Across Categories
+
+A series renders a point only for the categories that have a value in its data. When one series has a single value and other series have more categories, extending the single-value series requires additional data points. The [`missingValues`](slug:api_charts_chartseriesitemprops#missingvalues) property controls how the Chart handles `null` values between and around existing points through its `"interpolate"`, `"gap"`, and `"zero"` options.
+
+The following example demonstrates a target that is set in March and extends to the last category of the Chart.
+
+{% meta height:470 %}
+{% embed_file data-binding/extend-value/func/app.tsx preview %}
+{% embed_file data-binding/extend-value/func/main.tsx %}
+{% endmeta %}
+
+To display the value as a line that continues to the end of the axis, supply the value for every remaining category:
+
+1. In the series data array, use `null` for each category before the line's starting category.
+
+    ```jsx
+    const categories = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'];
+    const targetData = [null, null, 150, 150, 150, 150];
+    ```
+
+1. Repeat the value for the category of the value and for every category after it.
+
+    ```jsx
+    <ChartSeriesItem type="line" name="Target" data={targetData} />
+    ```
+
+The repeated values are regular data points. They display tooltips and count toward the value axis range. To show only the line, set the [`markers.visible`](slug:api_charts_chartseriesitemprops#markers) property of the series to `false`. The line ends at the center of the last category. To position the points on the major ticks and extend the line to the end of the axis, set the [`justified`](slug:api_charts_chartcategoryaxisitemprops#justified) property of the category axis to `true`.
+
 ### Category Fields
 
 The [previous approach](#toc-arrays-of-labels) is error-prone because of the necessity for you to maintain a category and a particular data order. To avoid this requirement, bind the categories to the same model object as the series. In this way, the series points and categories will always be matched automatically.

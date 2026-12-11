@@ -15,6 +15,7 @@ The KendoReact Form provides comprehensive validation capabilities through diffe
 -   [Field Validation](#field-validation)
 -   [FieldArray Validation](#fieldarray-validation)
 -   [Form Validation](#form-validation)
+- [Cross-Field Validation on Blur](#cross-field-validation-on-blur)
 
 ## Validation with errors and onChange
 
@@ -106,6 +107,58 @@ You can setup form validation using the [`validator`]({% slug api_form_formprops
 {% endmeta %}
 
 > The `validator` prop only supports synchronous validation. For async validation or server-side validation, see [Validation with errors and onChange](#validation-with-errors-and-onchange).
+
+## Cross-Field Validation on Blur
+
+The Form runs field and form validators whenever it renders, for example, on each value change. The [`touched`](slug:api_form_fieldrenderprops#touched) and [`visited`](slug:api_form_fieldrenderprops#visited) states only control when you display an error, not when the validators run.
+
+To compare two fields only after the user leaves one of them, run the comparison in a blur handler and pass the result through the `errors` prop.
+
+The following example compares the **Email** and **Confirm email** fields when either field loses focus and again on submit. The error appears after the **Confirm email** field is visited and clears after the next blur when the values match.
+
+{% meta height:340 %}
+{% embed_file cross-field-blur-validation/app.tsx preview %}
+{% embed_file cross-field-blur-validation/main.tsx %}
+{% endmeta %}
+
+To validate fields on blur:
+
+1. Store the cross-field errors in a state and pass them to the `errors` prop of the Form.
+
+    ```jsx
+    const [errors, setErrors] = React.useState({});
+
+    <Form errors={errors} />
+    ```
+
+1. In a custom field component, call the [`onBlur`](slug:api_form_fieldrenderprops#onblur) callback from the field render props and then run your validation. Calling `onBlur` keeps the built-in `touched` and `visited` updates.
+
+    ```jsx
+    const handleBlur = () => {
+        onBlur();
+        onValidate();
+    };
+
+    <Input onBlur={handleBlur} />
+    ```
+
+1. Read the current field values through the [`valueGetter`](slug:api_form_formrenderprops#valuegetter) function of the form render props, compare them, and update the errors state.
+
+    ```tsx
+    const validateEmails = (valueGetter: (name: string) => string) => {
+        const email = valueGetter('email');
+        const confirmEmail = valueGetter('confirmEmail');
+        setErrors(
+            email && confirmEmail && email !== confirmEmail
+                ? { confirmEmail: 'The email addresses do not match.' }
+                : {}
+        );
+    };
+    ```
+
+1. Recheck the current values in the submit handler before submitting because pressing Enter does not necessarily blur the focused field.
+
+> The `Field` component overrides an `onBlur` prop that you set on it with its own handler. To run custom logic on blur, wrap the `onBlur` callback inside the component that you pass to the [`component`](slug:api_form_fieldprops#component) prop of the `Field`.
 
 ## Suggested Links
 

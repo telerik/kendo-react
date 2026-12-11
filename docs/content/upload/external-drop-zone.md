@@ -1,7 +1,7 @@
 ---
 title: External Drop Zone
 description: 'Learn about the KendoReact component which is delivered by the Upload package.'
-components: ["upload"]
+components: ['upload', 'externaldropzone']
 slug: external_drop_zone
 position: 9
 ---

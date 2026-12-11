@@ -1,7 +1,7 @@
 ---
 title: Appearance
 description: 'Specify the appearance of the KendoReact Icon component in React projects.'
-components: ['general']
+components: ['icon']
 slug: appearance_icon
 position: 2
 ---

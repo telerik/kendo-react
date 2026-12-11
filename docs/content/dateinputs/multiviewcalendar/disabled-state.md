@@ -1,23 +1,18 @@
 ---
-title: Disabled MultiViewCalendar
-description: 'Enable or disable the KendoReact MultiViewCalendar in React projects.'
-components: ["multiviewcalendar"]
+title: Disabled State
+description: 'Enable or disable the KendoReact MultiViewCalendar in React projects by using the disabled property and a boolean value.'
+components: ['multiviewcalendar']
 slug: disabled_multiviewcalendar
-position: 2
+position: 49
 ---
 
-# Disabled MultiViewCalendar
+# MultiViewCalendar Disabled State
 
-By default, the MultiViewCalendar is enabled.
+By default, the MultiViewCalendar is enabled. You can disable the MultiViewCalendar by setting its [`disabled`](slug:api_dateinputs_multiviewcalendarprops#disabled) property to `true`.
 
-To disable the component, set its [`disabled`]({% slug api_dateinputs_multiviewcalendarprops %}#toc-disabled) property to `true`.
-
-{% meta height:380 %}
-{% embed_file multiviewcalendar/disabled/func/app.tsx preview %}
-{% embed_file multiviewcalendar/disabled/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/multiviewcalendar/disabled/func/" height="380"></demo>
 
 ## Suggested Links
 
--   [API Reference of the MultiViewCalendar]({% slug api_dateinputs_multiviewcalendarprops %})
+-   [API Reference of the MultiViewCalendar](slug:api_dateinputs_multiviewcalendarprops)
 -   [React Date Inputs](slug:overview_dateinputs)

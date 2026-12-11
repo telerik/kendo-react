@@ -1,16 +1,16 @@
 ---
 title: Incremental Steps
-description: 'Override the default incremental steps in the KendoReact DateInput.'
+description: 'Override the default incremental steps of the KendoReact DateInput in React projects to control how its date parts change with the arrow keys.'
 components: ['dateinput']
 slug: incrementalsteps_dateinput
-position: 6
+position: 5
 ---
 
-# Incremental Steps
+# DateInput Incremental Steps
 
 By default, the DateInput increments or decrements each part of its date values by one step.
 
-To change the default setup, use the [`steps`]({% slug api_dateinputs_dateinputprops %}#toc-steps) property.
+To change the default setup, use the [`steps`](slug:api_dateinputs_dateinputprops#steps) property.
 
 The available options are:
 
@@ -23,13 +23,10 @@ The available options are:
 
 The following demo displays a DateInput with predefined incremental steps for `year` to 10, for `day` to 5, for `hour` to 2 and for `minute` to 15.
 
-{% meta height:150 %}
-{% embed_file dateinput/incremental/func/app.tsx preview %}
-{% embed_file dateinput/incremental/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/dateinput/incremental/func/" height="150"></demo>
 
 ## Suggested Links
 
 -   [Learn about KendoReact Free.](slug:getting_started_free_vs_premium)
--   [API Reference of the DateInput]({% slug api_dateinputs_dateinputprops %})
+-   [API Reference of the DateInput](slug:api_dateinputs_dateinputprops)
 -   [React Date Inputs](slug:overview_dateinputs)

@@ -97,31 +97,95 @@ The following code snippet demonstrates all tool settings and their correspondin
   } = EditorTools;
 ```
 
-To customize the ColorPicker of ForeColor or BackColor tools, wrap the tool into a function and pass the new props to
-[colorPickerProps]({% slug api_inputs_colorpickerprops %}).
+### Customizing the Color Tools
 
-```jsx-no-run
-  import { Editor, EditorTools } from '@progress/kendo-react-editor';
+To customize the ColorPicker of the [`ForeColor`](slug:api_editor_editortools#forecolor) or [`BackColor`](slug:api_editor_editortools#backcolor) tool, wrap the tool in a function and pass the new [ColorPicker props](slug:api_inputs_colorpickerprops) through its `colorPickerProps` prop.
 
-  const { ForeColor, BackColor, Bold, Italic, Underline } = EditorTools;
+The `colorPickerProps` object that you pass replaces the default one. The default object contains the tool icon, the localization keys of the tool title and `aria-label`, and the initial view. To retain the default icon, title, and accessible name, spread the `colorPickerProps` object from [`EditorToolsSettings.foreColor`](slug:api_editor_editortoolssettings) or [`EditorToolsSettings.backColor`](slug:api_editor_editortoolssettings#backcolor), and then override only the props that you need.
 
-  const CustomForeColor = props => (
-    <ForeColor {...props} colorPickerProps={{ view: 'gradient' }} />
-  );
-  const CustomBackColor = props => (
-    <BackColor {...props} colorPickerProps={{ view: 'gradient' }} />
-  );
+To keep the default ColorPicker settings while customizing the tools:
 
-  const App = () => {
-    return (
-      <Editor
-        tools={[[Bold, Italic, Underline], CustomForeColor, CustomBackColor]}
-        contentStyle={{ height: 300 }}
-        defaultContent={'<p>Editor Content</p>'}
-      />
+- The [`view`](slug:api_inputs_colorpickerprops#view) prop switches the ForeColor tool to the gradient view.
+
+    ```jsx
+    const CustomForeColor = (props) => (
+        <ForeColor {...props} colorPickerProps={{ ...EditorToolsSettings.foreColor.colorPickerProps, view: 'gradient' }} />
     );
-  };
+    ```
+
+- The [`paletteSettings`](slug:api_inputs_colorpickerpalettesettings) prop sets a custom color list ([`palette`](slug:api_inputs_colorpickerpalettesettings#palette)), number of [`columns`](slug:api_inputs_colorpickerpalettesettings#columns), and [`tileSize`](slug:api_inputs_colorpickerpalettesettings#tilesize) for the BackColor palette.
+
+    ```jsx
+    const CustomBackColor = (props) => (
+        <BackColor {...props} colorPickerProps={{
+            ...EditorToolsSettings.backColor.colorPickerProps,
+            paletteSettings: { palette: ['#ffffff', '#000000'], columns: 2, tileSize: 24 }
+        }} />
+    );
+    ```
+
+The following example combines both custom tools in an Editor.
+
+```jsx
+const { ForeColor, BackColor, Bold, Italic, Underline } = EditorTools;
+
+const CustomForeColor = props => (
+  <ForeColor
+    {...props}
+    colorPickerProps={{ ...EditorToolsSettings.foreColor.colorPickerProps, view: 'gradient' }}
+  />
+);
+const CustomBackColor = props => (
+  <BackColor
+    {...props}
+    colorPickerProps={{
+      ...EditorToolsSettings.backColor.colorPickerProps,
+      paletteSettings: {
+        palette: ['#ffffff', '#fff2cc', '#d9ead3', '#cfe2f3', '#f4cccc', '#000000'],
+        columns: 6,
+        tileSize: 24
+      }
+    }}
+  />
+);
+
+const App = () => {
+  return (
+    <Editor
+      tools={[[Bold, Italic, Underline], CustomForeColor, CustomBackColor]}
+      contentStyle={{ height: 300 }}
+      defaultContent={'<p>Editor Content</p>'}
+    />
+  );
+};
 ```
+
+## Detecting Changes Made in the View HTML Dialog
+
+The [`ViewHtml`](slug:api_editor_editortools#viewhtml) tool opens a dialog that shows the Editor content as HTML in a separate text area. The Editor applies changes and fires its [`onChange`](slug:api_editor_editorprops#onchange) event when the user clicks **Update**, rather than while they type in the dialog.
+
+The update dispatches a transaction that changes the Editor document. Clicking **Cancel** closes the dialog and discards the HTML changes without firing `onChange`.
+
+To track the content that the user commits through the View HTML dialog, handle `onChange` and read the [`html`](slug:api_editor_editorchangeevent#html) field of the event. The same handler also receives changes made through typing and the other tools.
+
+```jsx
+const { Bold, Italic, ViewHtml } = EditorTools;
+
+const App = () => {
+  const [html, setHtml] = React.useState('<p>Editor Content</p>');
+
+  return (
+    <Editor
+      tools={[[Bold, Italic], ViewHtml]}
+      contentStyle={{ height: 300 }}
+      defaultContent={html}
+      onChange={(event) => setHtml(event.html)}
+    />
+  );
+};
+```
+
+> The `html` getter serializes the whole document each time you read it. For large content, read it only when you need the HTML, for example, when saving.
 
 ## Using Custom Tools
 

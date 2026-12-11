@@ -1,7 +1,7 @@
 ---
 title: Overview
 description: 'Use the KendoReact SmartPasteButton component to intelligently fill form fields from clipboard content using AI.'
-components: ['smartpaste']
+components: ['smartpastebutton']
 slug: overview_smartpaste
 position: 1
 ---

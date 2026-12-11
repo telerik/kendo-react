@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Date Inputs package by KendoReact and learn how to use the free React components.'
 slug: get_started_dateinputs
 position: 1
+components: ['calendar', 'dateinput', 'datepicker', 'daterangepicker', 'datetimepicker', 'multiviewcalendar', 'timepicker']
 ---
 
 # Getting Started with the KendoReact Date Inputs

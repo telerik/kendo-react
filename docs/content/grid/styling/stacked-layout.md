@@ -4,6 +4,7 @@ description: 'Learn how to use the stacked layout mode of the KendoReact Grid to
 slug: stacked_layout_grid
 position: 40
 tier: premium
+components: ['grid']
 ---
 
 # Stacked Layout

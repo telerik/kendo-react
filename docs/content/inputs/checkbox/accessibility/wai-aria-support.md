@@ -1,10 +1,11 @@
 ---
 title: Wai-Aria Support
 page_title: KendoReact Checkbox Documentation | Checkbox  Accessibility
-description: "Get started with the KendoReact Checkbox and learn about its accessibility support for WAI-ARIA, Section 508, and WCAG 2.1."
+description: 'Get started with the KendoReact Checkbox and learn about its accessibility support for WAI-ARIA, Section 508, and WCAG 2.1.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag
 slug: accessibility_checkbox
 position: 100
+components: ['checkbox']
 ---
 
 # Checkbox Accessibility

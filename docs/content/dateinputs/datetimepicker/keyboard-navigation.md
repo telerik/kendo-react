@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact DateTimePicker Documentation | Keyboard Navigation
-description: "Get started with the KendoReact DateTimePicker and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact DateTimePicker and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_datetimepicker
-position: 110
+position: 70
+components: ['datetimepicker']
 ---
 
 # Keyboard Navigation
@@ -25,7 +26,7 @@ Focus is trapped in the picker's popup. Meaning that once the popup is opened, T
 
 The DateInput part of the component implements the specification for the DateInput component:
 
-[DateInput  specification]({% slug keyboard_navigation_dateinput %})
+[DateInput  specification](slug:keyboard_navigation_dateinput)
 
 
 In addition to that it also features the following shortcuts:
@@ -42,14 +43,14 @@ In addition to that it also features the following shortcuts:
 
 Calendar navigation is handled following the Calendar component specification:
 
-[Calendar  specification]({% slug keyboard_navigation_calendar %})
+[Calendar  specification](slug:keyboard_navigation_calendar)
 
 ### Actions applied to the time part of the Popup
 
 
 TimePicker navigation is handled following the TimePicker component specification:
 
-[TimePicker  specification]({% slug keyboard_navigation_timepicker %})
+[TimePicker  specification](slug:keyboard_navigation_timepicker)
 
 ## Resources
 
@@ -57,23 +58,20 @@ TimePicker navigation is handled following the TimePicker component specificatio
 
 
 
-{% meta height:700 %}
-{% embed_file datetimepicker/keyboard/func/app.tsx preview %}
-{% embed_file datetimepicker/keyboard/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/datetimepicker/keyboard/func/" height="700"></demo>
 
 
 ## Navigation Scenarios
 
-When the popup of the DateTimePicker is opened, it adopts the same keyboard shortcuts as the keyboard shortcuts of the [Calendar]({% slug keyboard_navigation_calendar %}) or the `time` part.
+When the popup of the DateTimePicker is opened, it adopts the same keyboard shortcuts as the keyboard shortcuts of the [Calendar](slug:keyboard_navigation_calendar) or the `time` part.
 
-When the input of the DateTimePicker is focused, it adopts the same keyboard shortcuts as the keyboard shortcuts of the [DateInput]({% slug keyboard_navigation_dateinput %}).
+When the input of the DateTimePicker is focused, it adopts the same keyboard shortcuts as the keyboard shortcuts of the [DateInput](slug:keyboard_navigation_dateinput).
 
 ## See Also
 
 * [Learn about KendoReact Free.](slug:getting_started_free_vs_premium)
-* [API Reference of the DateTimePicker]({% slug api_dateinputs_datetimepicker %})
-* [Accessibility]({% slug accessibility_datetimepicker %})
-* [Accessibility in KendoReact]({% slug overview_accessibilty %})
-* [Accessibility Compliance and Keyboard Support in KendoReact]({% slug compliance_accessibilty %})
+* [API Reference of the DateTimePicker](slug:api_dateinputs_datetimepicker)
+* [Accessibility](slug:accessibility_datetimepicker)
+* [Accessibility in KendoReact](slug:overview_accessibilty)
+* [Accessibility Compliance and Keyboard Support in KendoReact](slug:compliance_accessibilty)
 * [React Date Inputs](slug:overview_dateinputs)

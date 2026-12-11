@@ -3,6 +3,7 @@ title: Overview
 description: 'Get started with the React Tooltips package by KendoReact and learn more about how to use the Tooltips components in React projects.'
 slug: overview_tooltips
 position: 0
+components: ['tooltip', 'popover']
 ---
 
 # React Tooltips Overview

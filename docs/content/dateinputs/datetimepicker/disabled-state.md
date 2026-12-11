@@ -1,12 +1,12 @@
 ---
-title: Disabled DateTimePicker
-description: 'Enable or disable the KendoReact DateTimePicker in React projects.'
+title: Disabled State
+description: 'Enable or disable the KendoReact DateTimePicker in React projects by using the disabled property to control user interaction with the component.'
 components: ["datetimepicker"]
 slug: disabled_datetimepicker
-position: 12
+position: 49
 ---
 
-# Disabled DateTimePicker
+# DateTimePicker Disabled State
 
 By default, the DateTimePicker is enabled.
 
@@ -14,12 +14,9 @@ You can disable the DateTimePicker by setting its [`disabled`](slug:api_dateinpu
 
 The following demo lets you switch between the enabled and the disabled DateTimePicker to explore the differences between the two.
 
-{% meta height:610 %}
-{% embed_file datetimepicker/disabled/func/app.tsx preview %}
-{% embed_file datetimepicker/disabled/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/datetimepicker/disabled/func/" height="610"></demo>
 
 ## Suggested Links
 
--   [API Reference of the DateTimePicker]({% slug api_dateinputs_datetimepicker %})
+-   [API Reference of the DateTimePicker](slug:api_dateinputs_datetimepicker)
 -   [React Date Inputs](slug:overview_dateinputs)

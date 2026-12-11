@@ -3,6 +3,7 @@ title: Overview
 description: 'Learn how to integrate Telerik and Kendo UI Themes with Tailwind CSS for consistent design in your React applications.'
 slug: tailwind_overview
 position: 0
+components: ['general']
 ---
 
 # Overview

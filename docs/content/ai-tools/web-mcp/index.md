@@ -6,6 +6,7 @@ slug: web_mcp_overview
 tags: web, mcp, tools, ai, model-context-protocol
 published: True
 position: 1
+components: ['general']
 ---
 
 # KendoReact WebMCP Tools Overview
@@ -132,6 +133,8 @@ You can customize individual tools through the `tools` configuration in the `web
 | ---------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `dataName` | `string`                                          | Human-readable data name exposed to AI agents. Used as the prefix for all tool names.                                                                              |
 | `tools`    | `(tools: WebMcpTool[], helpers?) => WebMcpTool[]` | A callback that receives the component's registered tools and returns the final tool list. Use it to override tool descriptions, remove tools, or add custom ones. |
+
+For DatePicker, DateRangePicker, DateTimePicker, TimePicker, and Menu tools, you can also supply `inputSchema` and `execute` overrides through `webMcp.tools`. A custom `execute` callback replaces the built-in action; overriding only `inputSchema` preserves the built-in behavior.
 
 > tip Components provide default descriptions for each tool. However, to ensure a smooth and more deterministic user experience, you can customize the description of each enabled tool and add more context for the AI model. For example, provide descriptions that reflect your data, as users rarely mention component names in their prompts. For example, _"show me sales above $500"_ should match a filter tool on a Sales table, not just any filter. Thus, the `filter` tool description of the Grid should mention "sales".
 

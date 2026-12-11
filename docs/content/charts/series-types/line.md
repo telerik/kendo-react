@@ -60,6 +60,41 @@ The following example demonstrates how to use the different types of lines in li
 {% embed_file series-types/line/line-style/func/main.tsx %}
 {% endmeta %}
 
+## Disabling the Hover Highlight
+
+When the user hovers over a point of a Line series, the Chart displays a highlight marker over the point. The highlight is separate from the series [`markers`](slug:api_charts_chartseriesitemprops#markers), which display regardless of hovering, and from the [tooltip](slug:tooltips_chart_charts).
+
+The following example demonstrates a series without a hover highlight and a series that disables the highlight only for its last point.
+
+{% meta height:430 %}
+{% embed_file series-types/line/hover-highlight/func/app.tsx preview %}
+{% embed_file series-types/line/hover-highlight/func/main.tsx %}
+{% endmeta %}
+
+To control the highlight, use the [`highlight`](slug:api_charts_chartseriesitemprops#highlight) property of the series:
+
+- To disable the highlight for all points of the series, set [`highlight.visible`](slug:api_charts_serieshighlight#visible) to `false`.
+
+    ```jsx
+    <ChartSeriesItem type="line" data={data} highlight={{ visible: false }} />
+    ```
+
+- To disable the highlight only for specific points, handle the [`highlight.toggle`](slug:api_charts_serieshighlight#toggle) callback and call the [`preventDefault`](slug:api_charts_highlighttoggleargs#preventdefault) method of its [arguments](slug:api_charts_highlighttoggleargs). The arguments provide the [`category`](slug:api_charts_highlighttoggleargs#category), [`value`](slug:api_charts_highlighttoggleargs#value), [`series`](slug:api_charts_highlighttoggleargs#series), and [`dataItem`](slug:api_charts_highlighttoggleargs#dataitem) of the point, and the [`show`](slug:api_charts_highlighttoggleargs#show) field indicates whether the highlight is about to be displayed or hidden.
+
+    ```tsx
+    const lastPointHighlight: SeriesHighlight = {
+        toggle: (event: HighlightToggleArgs) => {
+            if (event.category === 'Jul') {
+                event.preventDefault();
+            }
+        }
+    };
+
+    <ChartSeriesItem type="line" data={data} highlight={lastPointHighlight} />
+    ```
+
+Both approaches keep the tooltip of the points. To customize the highlight instead of disabling it, use the [`color`](slug:api_charts_serieshighlight#color), [`opacity`](slug:api_charts_serieshighlight#opacity), [`border`](slug:api_charts_serieshighlight#border), and [`markers`](slug:api_charts_serieshighlight#markers) options of the [`highlight`](slug:api_charts_serieshighlight) configuration.
+
 ## Suggested Links
 
 -   [API Reference of the Charts]({% slug api_charts %})

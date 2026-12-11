@@ -26,7 +26,7 @@ const labelVisual = (e: AxisLabelVisualArgs) => {
         }
     });
 
-    const bbox: any = defaultLabel.bbox();
+    const bbox = defaultLabel.bbox();
     path.moveTo(bbox.bottomLeft()).lineTo(bbox.bottomRight());
 
     const group = new Group();

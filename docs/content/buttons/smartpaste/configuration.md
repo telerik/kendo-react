@@ -1,7 +1,7 @@
 ---
 title: Configuration
 description: 'Configure the KendoReact SmartPasteButton component to work with AI services and customize its behavior.'
-components: ['smartpaste']
+components: ['smartpastebutton']
 slug: configuration_smartpaste
 position: 20
 ---

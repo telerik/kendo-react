@@ -1,7 +1,7 @@
 ---
 title: Sparkline
 description: 'Get an overview of the features the KendoReact Sparkline delivers and use the component in React projects.'
-components: ["chart"]
+components: ['chart', 'sparkline']
 slug: overview_sparkline_charts
 subject: Sparkline Chart
 position: 2

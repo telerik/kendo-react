@@ -3,6 +3,7 @@ title: Custom Rendering
 description: 'Learn more about the ActionSheet custom rendering options and customize the appearance of the items in React projects.'
 slug: custom_rendering_actionsheet
 position: 5
+components: ['actionsheet']
 ---
 
 # Custom Rendering

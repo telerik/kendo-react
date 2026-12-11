@@ -3,6 +3,7 @@ title: Override Theme Styles
 description: 'General rules of thumb to override styles of the KendoReact themes.'
 slug: custom_css_styles
 position: 27
+components: ['general']
 ---
 
 # Override Theme Styles

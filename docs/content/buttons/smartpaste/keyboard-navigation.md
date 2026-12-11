@@ -5,6 +5,7 @@ description: 'Get started with the KendoReact SmartPasteButton and learn about t
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_smartpaste
 position: 110
+components: ['smartpastebutton']
 ---
 
 # Keyboard Navigation

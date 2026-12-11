@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Dialogs package by KendoReact and learn how to use the components in a React project.'
 slug: get_started_dialogs
 position: 1
+components: ['dialog', 'window']
 ---
 
 # Getting Started with the KendoReact Dialogs

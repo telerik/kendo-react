@@ -6,6 +6,7 @@ position: 45
 tier: premium
 tag: new
 release_tag: Q4 2026
+components: ['diagram']
 ---
 
 # Diagram Editor

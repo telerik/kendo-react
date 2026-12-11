@@ -1,10 +1,11 @@
 ---
 title: Keyboard Navigation
 page_title: KendoReact TreeView Documentation | Keyboard Navigation
-description: "Get started with the KendoReact TreeView and learn about the accessibility support it provides through its keyboard navigation functionality."
+description: 'Get started with the KendoReact TreeView and learn about the accessibility support it provides through its keyboard navigation functionality.'
 tags: telerik,kendoreact,accessibility,wai-aria,wcag,keyboard,navigation
 slug: keyboard_navigation_treeview
 position: 110
+components: ['treeview']
 ---
 
 # Keyboard Navigation

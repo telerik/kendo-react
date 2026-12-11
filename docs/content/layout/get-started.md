@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the Layout package by KendoReact and learn how to use the Layout components in React projects.'
 slug: getstarted_layout
 position: 1
+components: ['actionsheet', 'appbar', 'general', 'avatar', 'bottomnavigation', 'breadcrumb', 'card', 'contextmenu', 'drawer', 'expansionpanel', 'gridlayout', 'menu', 'panelbar', 'splitter', 'stacklayout', 'stepper', 'tabstrip', 'tilelayout', 'timeline']
 ---
 
 # Getting Started with the KendoReact Layout

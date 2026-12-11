@@ -1,23 +1,20 @@
 ---
 title: Events
-description: 'Using the KendoReact DateTimePicker events in React projects.'
+description: 'Handle the events of the KendoReact DateTimePicker in React projects, such as the change, open, and close events, to react to user actions.'
 components: ["datetimepicker"]
 slug: events_datetimepicker
-position: 16
+position: 50
 ---
 
-# Events
+# DateTimePicker Events
 
 The KendoReact DateTimePicker generates a variety of events that you can handle. This allows you to tailor the behavior of the DateTimePicker to your specific requirements.
 
 The following example demonstrates the DateTimePicker events and how you can utilize the [`useAsyncFocusBlur`](slug:api_common_useasyncfocusblur) utility to handle the focus and blur events.
 
-{% meta height:570 %}
-{% embed_file datetimepicker/events/func/app.tsx preview %}
-{% embed_file datetimepicker/events/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/datetimepicker/events/func/" height="570"></demo>
 
 ## Suggested Links
 
--   [API Reference of the DateTimePicker]({% slug api_dateinputs_datetimepicker %})
+-   [API Reference of the DateTimePicker](slug:api_dateinputs_datetimepicker)
 -   [React Date Inputs](slug:overview_dateinputs)

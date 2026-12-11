@@ -1485,6 +1485,46 @@ The title of the component.
 
 </td>
 </tr>
+<tr>
+<td class="table-cell-name">
+
+
+#### webMcp?
+
+
+</td>
+<td type class="table-cell-type">
+
+
+<code>
+
+
+boolean | WebMcpProps
+
+
+</code>
+
+
+</td>
+<td class="table-cell-default">
+
+
+
+
+</td>
+<td class="table-cell-comment">
+
+
+Enables Web MCP action tools. Requires a WebMcpProvider ancestor.
+
+```tsx
+<SplitButton webMcp={{ dataName: 'actions' }} />
+```
+
+
+
+</td>
+</tr>
 </tbody>
 </table>
 

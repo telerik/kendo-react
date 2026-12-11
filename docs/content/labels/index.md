@@ -3,6 +3,7 @@ title: Overview
 description: 'Try now the React Labels package by KendoReact and discover the variety of features that it provides for your next React project.'
 slug: overview_labels
 position: 0
+components: ['error', 'floatinglabel', 'hint', 'label']
 ---
 
 # React Labels Overview

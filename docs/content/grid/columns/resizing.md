@@ -39,6 +39,8 @@ The following example demonstrates how to constrain column resizing using `minWi
 
 The KendoReact Grid enables you to auto-resize columns to fit their content by double-clicking on the resize handle. To enable column auto-resizing, set the [`resizable`]({% slug api_grid_gridprops %}#toc-resizable) property of the Grid to `true`.
 
+To auto-resize columns programmatically, call the [`fitColumns`](slug:api_grid_gridhandle#fitcolumns) method of the Grid handle with the IDs of the columns. The method measures the content that is rendered when you call it, including the header cells. For more information, see [Using the fitColumns Method](slug:grid-using-fitColumns-method).
+
 ## Suggested Links
 
 -   [Column Component]({% slug api_grid_gridcolumnprops %})

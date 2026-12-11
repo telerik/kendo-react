@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the Tooltips package by KendoReact and learn how to use the Tooltips components in React projects.'
 slug: getstarted_tooltips
 position: 1
+components: ['tooltip', 'popover']
 ---
 
 # Getting Started with the KendoReact Tooltips

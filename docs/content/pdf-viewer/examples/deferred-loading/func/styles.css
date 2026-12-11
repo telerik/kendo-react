@@ -1,0 +1,27 @@
+.pdf-preview {
+    position: relative;
+    cursor: pointer;
+}
+
+.pdf-preview-trigger,
+.pdf-preview-loading {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 12px;
+}
+
+.pdf-preview-loading {
+    z-index: 1;
+    background: var(--kendo-color-base);
+    color: var(--kendo-color-subtle);
+    font-size: 14px;
+}
+
+.pdf-preview-hint {
+    color: var(--kendo-color-on-base);
+    font-size: 13px;
+    white-space: nowrap;
+}

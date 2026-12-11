@@ -1,7 +1,7 @@
 ---
 title: Events
 description: 'Handle the click event of the KendoReact SmartPasteButton to send clipboard data to your AI service and populate the form.'
-components: ['smartpaste']
+components: ['smartpastebutton']
 slug: events_smartpaste
 position: 50
 ---

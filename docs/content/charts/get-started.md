@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Charts package by KendoReact and learn more about how to use the Charts components in React projects.'
 slug: getstarted_charts
 position: 1
+components: ['chart']
 ---
 
 # Getting Started with the KendoReact Charts

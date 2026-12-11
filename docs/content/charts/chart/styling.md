@@ -122,6 +122,46 @@ To limit the range which is displayed by the Chart:
 {% embed_file styling/range/func/main.tsx %}
 {% endmeta %}
 
+## Customizing the Grid Line Colors
+
+The Chart takes the default colors of the major and minor grid lines from the active Kendo theme. In the Kendo Meridian theme, the following Sass variables define these colors:
+
+- `$kendo-chart-major-lines`&mdash;The color of the major grid lines.
+- `$kendo-chart-minor-lines`&mdash;The color of the minor grid lines.
+
+The theme outputs the values as the `--kendo-chart-major-lines` and `--kendo-chart-minor-lines` CSS custom properties on the `.k-chart` element, and the Chart reads them from its own element when it renders. Use one of the following approaches to change the grid line colors for all Charts:
+
+- Set the Sass variables when you [compile the theme](slug:customizingthemes).
+
+    ```scss
+    @use '@progress/kendo-theme-meridian/scss/all.scss' as * with (
+        $kendo-chart-major-lines: #d6d6d6,
+        $kendo-chart-minor-lines: #ececec
+    );
+    ```
+
+- Override the CSS custom properties on the `.k-chart` element when you use the precompiled CSS of the theme.
+
+    ```css
+    .k-chart {
+        --kendo-chart-major-lines: #d6d6d6;
+        --kendo-chart-minor-lines: #ececec;
+    }
+    ```
+
+To change the grid lines of a single Chart or axis, set the [`color`](slug:api_charts_gridlines#color) option of the [`majorGridLines`](slug:api_charts_chartvalueaxisitemprops#majorgridlines) and [`minorGridLines`](slug:api_charts_chartvalueaxisitemprops#minorgridlines) settings of the axis. To apply the same settings to all axes of a Chart, use the [`ChartAxisDefaults`](slug:api_charts_chartaxisdefaultsprops) component. The [`GridLines`](slug:api_charts_gridlines) settings also control the [dash type](slug:api_charts_gridlines#dashtype), [width](slug:api_charts_gridlines#width), [step](slug:api_charts_gridlines#step), and [visibility](slug:api_charts_gridlines#visible) of the lines.
+
+The following snippet sets the grid line colors of all axes in a Chart.
+
+```jsx
+<Chart>
+    <ChartAxisDefaults majorGridLines={{ color: '#d6d6d6' }} minorGridLines={{ color: '#ececec', visible: true }} />
+    {/* Category axis, value axis, and series */}
+</Chart>
+```
+
+> The names and values of the theme variables can differ between themes and theme versions. To find the variables for your theme, see the [theme variables](https://www.telerik.com/design-system/docs/themes/kendo-themes/meridian/theme-variables/) reference.
+
 ## Suggested Links
 
 -   [API Reference of the Chart]({% slug api_charts %})

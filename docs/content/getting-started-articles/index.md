@@ -5,6 +5,7 @@ description: "Learn how to use KendoReact components and see how to take your Re
 slug: getting_started
 position: 10
 category: getting-started
+components: ['general']
 ---
 
 # Getting Started with KendoReact

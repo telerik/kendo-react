@@ -4,6 +4,7 @@ page_title: KendoReact AI Tools Overview
 description: Discover the KendoReact MCP server tools and learn how the Agentic UI Generator helps you build production-ready UIs faster.
 slug: ai_tools_overview
 position: 0
+components: ['general']
 ---
 
 # KendoReact AI Tools Overview

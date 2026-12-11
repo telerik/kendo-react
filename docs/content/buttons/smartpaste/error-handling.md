@@ -1,7 +1,7 @@
 ---
 title: Validation
 description: 'Handle form and clipboard validation and AI request errors when you use the KendoReact SmartPasteButton component with forms.'
-components: ['smartpaste']
+components: ['smartpastebutton']
 slug: error_handling_smartpaste
 position: 30
 ---

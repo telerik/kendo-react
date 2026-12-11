@@ -1,7 +1,7 @@
 ---
 title: Appearance
 description: 'Configure the KendoReact SmartPasteButton with supported sizes, roundness values, fill modes, and theme colors.'
-components: ['smartpaste']
+components: ['smartpastebutton']
 slug: appearance_smartpaste
 position: 41
 ---

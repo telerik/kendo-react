@@ -6,6 +6,7 @@ slug: web_mcp_extension
 tags: web, mcp, extension, chat, ai, browser
 published: True
 position: 3
+components: ['general']
 ---
 
 # Telerik & Kendo UI WebMCP Browser Extension

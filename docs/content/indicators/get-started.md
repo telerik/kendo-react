@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Indicators package by KendoReact and learn how to use the free React components.'
 slug: get_started_indicators
 position: 1
+components: ['badge', 'loader', 'skeleton']
 ---
 
 # Getting Started with the KendoReact Indicators

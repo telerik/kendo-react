@@ -1,9 +1,13 @@
 import * as React from 'react';
 import { PDFViewer } from '@progress/kendo-react-pdf-viewer';
-import { SampleFileBase64 } from './shared-pv-base64Sample';
+
+const pdf = new URL(
+    (import.meta.env.VITE_REACT_DEMOS_BASE_URL || '') + 'assets/pdfviewer/sample.pdf',
+    document.baseURI
+).href;
 
 function App() {
-    return <PDFViewer data={SampleFileBase64} style={{ height: 615 }} />;
+    return <PDFViewer url={pdf} style={{ height: 615 }} />;
 }
 
 export default App;

@@ -1,12 +1,12 @@
 ---
-title: Default Value
-description: 'Set the default value of the KendoReact TimePicker in React projects.'
-components: ["timepicker"]
+title: Default State
+description: 'Set the initial value of the KendoReact TimePicker by using its defaultValue property in an uncontrolled scenario.'
+components: ['timepicker']
 slug: default_value_timepicker
-position: 4
+position: 3
 ---
 
-# Default Value
+# TimePicker Default State
 
 By default, the TimePicker value is `null` and the TimeSelector popup is hidden.
 
@@ -17,24 +17,18 @@ The TimePicker provides options for:
 
 ## Setting the Default Value
 
-To set the initial value that is rendered by the TimePicker, set the [`defaultValue`]({% slug api_dateinputs_timepickerprops %}#toc-defaultvalue) property. This approach allows the component to display a value upon its initial render while remaining in an uncontrolled state.
+To set the initial value that is rendered by the TimePicker, set the [`defaultValue`](slug:api_dateinputs_timepickerprops#defaultvalue) property. This approach allows the component to display a value upon its initial render while remaining in an uncontrolled state.
 
-{% meta height:500 %}
-{% embed_file timepicker/default-value/func/app.tsx preview %}
-{% embed_file timepicker/default-value/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/timepicker/default-value/func/" height="500"></demo>
 
 ## Setting the Default Popup State
 
-To display a popup for the time selector when the TimePicker initially renders, set the [`defaultShow`]({% slug api_dateinputs_timepickerprops %}#toc-defaultshow) property to `true`. This approach allows the component to show an open popup for the time selector while remaining in an uncontrolled state.
+To display a popup for the time selector when the TimePicker initially renders, set the [`defaultShow`](slug:api_dateinputs_timepickerprops#defaultshow) property to `true`. This approach allows the component to show an open popup for the time selector while remaining in an uncontrolled state.
 
-{% meta height:500 %}
-{% embed_file timepicker/default-popup-value/func/app.tsx preview %}
-{% embed_file timepicker/default-popup-value/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/timepicker/default-popup-value/func/" height="500"></demo>
 
 ## Suggested Links
 
--   [React Time Picker](slug://overview_timepicker)
--   [API Reference of the TimePicker]({% slug api_dateinputs_timepicker %})
+-   [React Time Picker](slug:overview_timepicker)
+-   [API Reference of the TimePicker](slug:api_dateinputs_timepicker)
 -   [React Date Inputs](slug:overview_dateinputs)

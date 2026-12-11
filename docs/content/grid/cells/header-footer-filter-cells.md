@@ -87,6 +87,56 @@ Compose these slots inside the standard `k-cell-inner` / `k-link` structure and 
 
 <demo metaUrl="grid/grid-custom-cell/header-slots/func/" height="460"></demo>
 
+### Adding Tooltips to Header Cells
+
+To show a description for each column while keeping the default header features, combine the header slots with the KendoReact [Tooltip](slug:overview_tooltip) component.
+
+The following example demonstrates header cells with tooltips that preserve the sort, column menu, and resizing functionality.
+
+<demo metaUrl="grid/grid-custom-cell/header-tooltip/func/" height="610"></demo>
+
+To add the tooltips:
+
+1. In the custom header cell, set the `title` attribute of the `HeaderThElement` to the text of the tooltip. Continue forwarding [`thProps`](slug:api_grid_gridcustomheadercellprops#thprops) and render the [`titleElement`](slug:api_grid_gridcustomheadercellprops#titleelement), [`sortIcon`](slug:api_grid_gridcustomheadercellprops#sorticon), [`columnMenu`](slug:api_grid_gridcustomheadercellprops#columnmenu), and [`resizer`](slug:api_grid_gridcustomheadercellprops#resizer) slots to preserve sorting, the column menu, and resizing.
+
+    ```tsx
+    const TooltipHeaderCell = (props: GridCustomHeaderCellProps) => {
+        const description = props.field ? columnDescriptions[props.field] : undefined;
+        const clickProps = props.onClick ? { onClick: props.onClick } : {};
+
+        return (
+            <HeaderThElement columnId={props.thProps?.columnId || ''} {...props.thProps} title={description}>
+                <span className="k-cell-inner">
+                    <span className="k-link" {...clickProps}>
+                        {props.titleElement}
+                        {props.sortIcon}
+                    </span>
+                    {props.columnMenu}
+                </span>
+                {props.resizer}
+            </HeaderThElement>
+        );
+    };
+    ```
+
+1. Wrap the Grid in a `Tooltip` with [`anchorElement`](slug:api_tooltip_tooltipprops#anchorelement) set to `target` and [`parentTitle`](slug:api_tooltip_tooltipprops#parenttitle) set to `true`. The `parentTitle` option shows the title of the header cell when the user hovers over an element inside the cell, such as the title text.
+
+    ```jsx
+    <Tooltip anchorElement="target" parentTitle={true}>
+        <Grid data={products} cells={{ headerCell: TooltipHeaderCell }} />
+    </Tooltip>
+    ```
+
+1. To show the tooltip when a header cell receives focus through [keyboard navigation](slug:keyboard_navigation_grid), set the [`showOption`](slug:api_tooltip_tooltipshowoptions) of the Tooltip to `{ hover: true, focus: true }`.
+
+    ```jsx
+    <Tooltip anchorElement="target" parentTitle={true} showOption={{ hover: true, focus: true }}>
+        <Grid data={products} cells={{ headerCell: TooltipHeaderCell }} navigatable={true} />
+    </Tooltip>
+    ```
+
+For more ways to control which elements display a tooltip, see [Anchor Elements of the Tooltip](slug:filter_elements_tooltip).
+
 ## Custom Filter Cells
 
 A custom filter cell component receives [`GridCustomFilterCellProps`](slug:api_grid_gridcustomfiltercellprops). Unlike header cells, filter row cells are rendered as `<td>` elements with a `role="gridcell"` by default. The Grid passes both `thProps` and `tdProps` to the custom filter cell and both point to the same navigation attributes object, including the column ID and keyboard navigation hooks.

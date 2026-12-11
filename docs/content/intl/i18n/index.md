@@ -3,6 +3,7 @@ title: Overview
 description: 'Try now the KendoReact Internationalization package that provides services for parsing and formatting of dates and numbers.'
 slug: overview_intl
 position: 0
+components: ['general']
 ---
 
 # React Internationalization Overview

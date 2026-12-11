@@ -18,6 +18,8 @@ This article shows you how to build your own .NET backend service. You will lear
 -   Create an API endpoint that uses the library
 -   Understand the commands the library generates
 
+> This article provides the Smart Grid-specific snippets for an ASP.NET Core application. Add them to your own ASP.NET Core Web API application, and then configure the React Grid as described in [Smart Grid AI Assistant Tools Setup](slug:ai_assistant_tools_setup).
+
 ## How It Works
 
 The AI Assistant tools send user prompts to your backend service, which must return the response in a specific format that the Grid understands. The [`Telerik.AI.SmartComponents.Extensions`](https://www.nuget.org/packages/Telerik.AI.SmartComponents.Extensions) package for .NET simplifies this process by handling the request/response formatting automatically.
@@ -101,6 +103,9 @@ builder.Services.AddChatClient(services =>
 
 builder.Services.AddControllers();
 var app = builder.Build();
+
+app.MapControllers();
+app.Run();
 ```
 
 ### Process Grid AI Requests
@@ -121,7 +126,7 @@ public class GridController : Controller
 {
     private readonly IChatClient _chatClient;
 
-    public GridAIController(IChatClient chatClient)
+    public GridController(IChatClient chatClient)
     {
         _chatClient = chatClient;
     }
@@ -151,6 +156,8 @@ public class GridController : Controller
     }
 }
 ```
+
+The `[Route("/grid/smart-state")]` attribute exposes the action at `/grid/smart-state` on your server. Use this URL as the [`requestUrl`](slug:api_grid_gridtoolbaraiassistantprops#requesturl) of the Grid AI Assistant tool, for example, `https://localhost:5001/grid/smart-state`. If the React application and the ASP.NET Core service run on different origins, enable [Cross-Origin Resource Sharing (CORS)](https://learn.microsoft.com/en-us/aspnet/core/security/cors) in the service for the React application origin.
 
 With this setup, the library automatically handles the following tasks:
 

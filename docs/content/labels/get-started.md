@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Labels package by KendoReact and learn how to use the free React components.'
 slug: get_started_labels
 position: 1
+components: ['error', 'floatinglabel', 'hint', 'label']
 ---
 
 # Getting Started with the KendoReact Labels

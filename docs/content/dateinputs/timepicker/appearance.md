@@ -1,60 +1,74 @@
 ---
 title: Appearance
-description: 'Add alternative styling options to the KendoReact timepicker in React projects.'
+description: 'Add alternative styling options to the KendoReact TimePicker by configuring its size, roundness, and fill mode.'
 components: ['timepicker']
 slug: appearance_timepicker
-position: 6
+position: 13
 ---
 
-# Appearance
+# TimePicker Appearance
 
-The timepicker provides a predefined set of appearance options.
+The TimePicker provides a predefined set of appearance options. If you omit an appearance property, the active Kendo theme supplies its default value.
 
 Apart from the default vision of the TimePicker, these alternative styling options enable you to configure each individual aspect of the appearance of a TimePicker.
 
 -   [Size](#size)
+-   [Roundness](#roundness)
 -   [Fill Mode](#fill-mode)
--   [Rounded](#rounded)
 
 The following example demonstrates all the available appearance options of the TimePicker in a single, configurable demo.
 
-{% meta height:470 %}
-{% embed_file timepicker/appearance/func/app.tsx preview %}
-{% embed_file timepicker/appearance/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/timepicker/appearance/func/" height="470"></demo>
 
 ## Size
 
-You can set the size of the TimePicker through the [`size`]({% slug api_dateinputs_timepickerprops %}#toc-size) property. The TimePicker component comes in three different sizes: `small`, `medium` (default), and `large`.
+The TimePicker enables you to configure its size by using the [`size`](slug:api_dateinputs_timepickerprops#size) property.
 
-{% meta height:470 %}
-{% embed_file timepicker/appearance/size/func/app.tsx preview %}
-{% embed_file timepicker/appearance/size/func/main.tsx %}
-{% endmeta %}
+The [`size`](slug:api_dateinputs_timepickerprops#size) option supports the following values:
+
+-   `small`
+-   `medium`
+-   `large`
+
+The following example demonstrates how to set the size of the TimePicker.
+
+<demo metaUrl="dateinputs/timepicker/appearance/size/func/" height="470"></demo>
+
+## Roundness
+
+The TimePicker allows you to set the border radius of the component by using the [`rounded`](slug:api_dateinputs_timepickerprops#rounded) property.
+
+The [`rounded`](slug:api_dateinputs_timepickerprops#rounded) option supports the following values:
+
+-   `small`
+-   `medium`
+-   `large`
+-   `full`
+-   `none`
+
+The following example demonstrates how to set the border radius of the TimePicker.
+
+<demo metaUrl="dateinputs/timepicker/appearance/rounded/func/" height="580"></demo>
 
 ## Fill Mode
 
-You can set the fill mode of the TimePicker through the [`fillMode`]({% slug api_dateinputs_timepickerprops %}#toc-fillmode) property. The TimePicker provides three different fill mode options: `solid` (default), `outline`, and `flat`.
+The TimePicker lets you apply different fill modes by using the [`fillMode`](slug:api_dateinputs_timepickerprops#fillmode) property.
 
-{% meta height:470 %}
-{% embed_file timepicker/appearance/fillMode/func/app.tsx preview %}
-{% embed_file timepicker/appearance/fillMode/func/main.tsx %}
-{% endmeta %}
+The [`fillMode`](slug:api_dateinputs_timepickerprops#fillmode) option supports the following values:
 
-## Rounded
+-   `solid`
+-   `outline`
+-   `flat`
 
-You can set the roundness of the TimePicker through the [`rounded`]({% slug api_dateinputs_timepickerprops %}#toc-rounded) property. The TimePicker component supports five different degrees of roundness: `small`, `medium` (default), `large`, `full`, and `none`.
+The following example demonstrates how to set the fill mode of the TimePicker.
 
-{% meta height:580 %}
-{% embed_file timepicker/appearance/rounded/func/app.tsx preview %}
-{% embed_file timepicker/appearance/rounded/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/timepicker/appearance/fillMode/func/" height="470"></demo>
 
 ## Suggested Links
 
--   [API Reference of the TimePicker]({% slug api_dateinputs_timepickerprops %})
--   [TimePicker `size` options]({% slug api_dateinputs_timepickerprops %}#toc-size)
--   [TimePicker `fillMode` options]({% slug api_dateinputs_timepickerprops %}#toc-fillmode)
--   [TimePicker `rounded` options]({% slug api_dateinputs_timepickerprops %}#toc-rounded)
--   [Creating Custom Styles]({% slug themebuilder %})
+-   [API Reference of the TimePicker](slug:api_dateinputs_timepickerprops)
+-   [TimePicker `size` options](slug:api_dateinputs_timepickerprops#size)
+-   [TimePicker `fillMode` options](slug:api_dateinputs_timepickerprops#fillmode)
+-   [TimePicker `rounded` options](slug:api_dateinputs_timepickerprops#rounded)
+-   [Creating Custom Styles](slug:themebuilder)
 -   [React Date Inputs](slug:overview_dateinputs)

@@ -1,12 +1,12 @@
 ---
-title: Default Value
-description: 'Set the default value of the KendoReact DateRangePicker in React projects.'
+title: Default State
+description: 'Set the default value of the KendoReact DateRangePicker in React projects by using the defaultValue property to preselect a date range.'
 components: ["daterangepicker"]
 slug: default_value_daterangepicker
-position: 3
+position: 4
 ---
 
-# Default Value
+# DateRangePicker Default State
 
 By default, the DateRangePicker value is `null` and the Calendar popup is hidden.
 
@@ -17,16 +17,13 @@ The DateRangePicker provides options for:
 
 ## Setting the Default Value
 
-To set the initial value that is rendered by the DateRangePicker, set the [`defaultValue`]({% slug api_dateinputs_daterangepickerprops %}#toc-defaultvalue) property. This approach allows the component to display a value upon its initial render while remaining in an uncontrolled state.
+To set the initial value that is rendered by the DateRangePicker, set the [`defaultValue`](slug:api_dateinputs_daterangepickerprops#defaultvalue) property. This approach allows the component to display a value upon its initial render while remaining in an uncontrolled state.
 
-{% meta height:450 %}
-{% embed_file daterangepicker/default/value/func/app.tsx preview %}
-{% embed_file daterangepicker/default/value/func/main.tsx %}
-{% endmeta %}
+<demo metaUrl="dateinputs/daterangepicker/default/value/func/" height="450"></demo>
 
 ## Setting the Default Popup State
 
-To display the calendar popup when the DateRangePicker initially renders, set the [`defaultShow`]({% slug api_dateinputs_daterangepickerprops %}#toc-defaultshow) property to `true`. This approach allows the component to show an open calendar popup while remaining in an uncontrolled state.
+To display the calendar popup when the DateRangePicker initially renders, set the [`defaultShow`](slug:api_dateinputs_daterangepickerprops#defaultshow) property to `true`. This approach allows the component to show an open calendar popup while remaining in an uncontrolled state.
 
 ```jsx
 const App = () => {
@@ -43,5 +40,5 @@ const App = () => {
 
 ## Suggested Links
 
--   [API Reference of the DateRangePicker]({% slug api_dateinputs_daterangepickerprops %})
+-   [API Reference of the DateRangePicker](slug:api_dateinputs_daterangepickerprops)
 -   [React Date Inputs](slug:overview_dateinputs)

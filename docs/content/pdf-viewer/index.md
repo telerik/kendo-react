@@ -20,6 +20,10 @@ The React PDFViewer library, part of KendoReact, allows users to view and intera
 
 The React PDFViewer provides a wide and always growing range of built-in features that isn't limited by the list in this section. The component provides features such as paging, zooming, printing, text selection and search. In addition, users can upload and display a PDF file from their local device, or download the currently open file.
 
+### Data Binding
+
+You can load a PDF from a URL, a Base64 string, or an `ArrayBuffer`. [Read more about data binding...](slug:databinding_pdfviewer)
+
 ### Toolbar Customization
 
 You can customize the PDFViewer toolbar. [Read more about toolbar customization...](slug:toolbar_pdfviewer)

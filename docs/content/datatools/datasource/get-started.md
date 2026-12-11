@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the KendoReact DataSource hooks and learn how to implement data management in your React applications.'
 slug: get_started_datasource
 position: 20
+components: ['filter', 'pager']
 ---
 
 # Getting Started with DataSource

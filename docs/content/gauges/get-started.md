@@ -3,6 +3,7 @@ title: Getting Started
 description: 'Get started with the React Gauges package by KendoReact and learn how to use the components in a React project.'
 slug: get_started_gauges
 position: 1
+components: ['arcgauge', 'circulargauge', 'lineargauge', 'radialgauge']
 ---
 
 # Getting Started with the KendoReact Gauges
